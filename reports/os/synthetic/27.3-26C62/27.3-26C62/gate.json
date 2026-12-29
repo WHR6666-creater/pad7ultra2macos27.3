@@ -1,0 +1,86 @@
+{
+  "arch": "arm64",
+  "artifact": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "classification": "target"
+  },
+  "blocked": [],
+  "boot_authorized": false,
+  "cache_key": "synthetic/27.3-26C62/27.3-26C62/ae8bcd5881ef821030bc28902bb5667a5458b57b7c24a558b9db16edf963dd09",
+  "device_verified": false,
+  "expected_abi": {
+    "MockDisplay": {
+      "ProductBuildVersion": "26C62",
+      "arch": "arm64",
+      "interface": "test-v1-MockDisplay",
+      "page_size": 16384,
+      "sha256": "c1d82f044fa735ccc07cef10d3f55a508c5a602bfda75a7a0a01befff60499aa",
+      "source": "test-manifest"
+    },
+    "MockPlatform": {
+      "ProductBuildVersion": "26C62",
+      "arch": "arm64",
+      "interface": "test-v1-MockPlatform",
+      "page_size": 16384,
+      "sha256": "b2c5c974f6c04fb251feaaeccaac9f44de596627ece967d973418b1259f7f819",
+      "source": "test-manifest"
+    },
+    "kernel": {
+      "ProductBuildVersion": "26C62",
+      "arch": "arm64",
+      "interface": "test-v1-kernel",
+      "page_size": 16384,
+      "sha256": "22b210cefb8ceb643821f7d5a9736e6195277d2406f201f5643def928ebe2b0d",
+      "source": "test-manifest"
+    }
+  },
+  "inputs_sha256": {
+    "artifact": "7abd212cee31a08d7b85a091ab3bc8df1343c2856d4d9fe36d4a702c37034678",
+    "manifest": "47c89eeff76d1b490b8dec68c1ee16692c27e8347500b42a85120631a2ee669a",
+    "observation": "e5227bef8e1487341ac54707c0cea434e27b636ce9b6c77a0cc674afa6fbebe8"
+  },
+  "kind": "synthetic",
+  "observed_abi": {
+    "MockDisplay": {
+      "ProductBuildVersion": "26C62",
+      "arch": "arm64",
+      "interface": "test-v1-MockDisplay",
+      "page_size": 16384,
+      "sha256": "c1d82f044fa735ccc07cef10d3f55a508c5a602bfda75a7a0a01befff60499aa",
+      "source": "test-observation"
+    },
+    "MockPlatform": {
+      "ProductBuildVersion": "26C62",
+      "arch": "arm64",
+      "interface": "test-v1-MockPlatform",
+      "page_size": 16384,
+      "sha256": "b2c5c974f6c04fb251feaaeccaac9f44de596627ece967d973418b1259f7f819",
+      "source": "test-observation"
+    },
+    "kernel": {
+      "ProductBuildVersion": "26C62",
+      "arch": "arm64",
+      "interface": "test-v1-kernel",
+      "page_size": 16384,
+      "sha256": "22b210cefb8ceb643821f7d5a9736e6195277d2406f201f5643def928ebe2b0d",
+      "source": "test-observation"
+    }
+  },
+  "profile": "macos-27.3-26C5035r",
+  "required_components": [
+    "MockDisplay",
+    "MockPlatform"
+  ],
+  "resolved": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "classification": "target"
+  },
+  "schema_version": 1,
+  "status": "matched",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3"
+  }
+}

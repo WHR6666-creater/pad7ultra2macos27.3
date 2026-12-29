@@ -1,0 +1,152 @@
+{
+  "energy": {
+    "battery_positive": "charge",
+    "clock": "elapsed_including_suspend_ms",
+    "kind": "synthetic",
+    "power_unit": "interval_mean_mW",
+    "protection_policy": "oem_unchanged",
+    "runs": [
+      {
+        "adapter": "huawei_100_c",
+        "at_utc": null,
+        "capture_id": "sim-010",
+        "channels": [
+          "battery",
+          "usb_input"
+        ],
+        "conditions": {
+          "ambient_mC": 25000,
+          "bluetooth": true,
+          "brightness_nits": 200,
+          "keyboard_cover": true,
+          "network_mode": "none",
+          "picture_level_permille": 500,
+          "present_millifps": 60000,
+          "refresh_millihz": 120000,
+          "wifi": true
+        },
+        "firmware_sha256": null,
+        "intervals": [
+          {
+            "battery_direction": "charge",
+            "battery_mW": 1700,
+            "battery_temp_mC": 30000,
+            "capture_id": "sim-010",
+            "charge_permille": 500,
+            "end_ms": 15000,
+            "limit_reason": "none",
+            "reported_soc_limit_mW": null,
+            "soc_temp_mC": 42000,
+            "start_ms": 0,
+            "usb_input_mW": 8100
+          },
+          {
+            "battery_direction": "charge",
+            "battery_mW": 1700,
+            "battery_temp_mC": 30000,
+            "capture_id": "sim-010",
+            "charge_permille": 500,
+            "end_ms": 30000,
+            "limit_reason": "none",
+            "reported_soc_limit_mW": null,
+            "soc_temp_mC": 42000,
+            "start_ms": 15000,
+            "usb_input_mW": 8100
+          },
+          {
+            "battery_direction": "charge",
+            "battery_mW": 1700,
+            "battery_temp_mC": 30000,
+            "capture_id": "sim-010",
+            "charge_permille": 500,
+            "end_ms": 45000,
+            "limit_reason": "none",
+            "reported_soc_limit_mW": null,
+            "soc_temp_mC": 42000,
+            "start_ms": 30000,
+            "usb_input_mW": 8100
+          },
+          {
+            "battery_direction": "charge",
+            "battery_mW": 1700,
+            "battery_temp_mC": 30000,
+            "capture_id": "sim-010",
+            "charge_permille": 500,
+            "end_ms": 60000,
+            "limit_reason": "none",
+            "reported_soc_limit_mW": null,
+            "soc_temp_mC": 42000,
+            "start_ms": 45000,
+            "usb_input_mW": 8100
+          }
+        ],
+        "log_sha256": null,
+        "negotiated_limit_mW": 10000,
+        "protocol": "pd_fixed",
+        "sleep_residency_ms": 0,
+        "soc_scope": null,
+        "workload": "steady_load"
+      }
+    ],
+    "schema_version": 1,
+    "target": {
+      "ProductBuildVersion": "26C62",
+      "ProductVersion": "27.3",
+      "arch": "arm64",
+      "board": "O80",
+      "device": "jinghu",
+      "execution": "native XNU",
+      "ram_sku_gb": 12,
+      "soc": "XRING O1",
+      "storage_sku_gb": 512
+    }
+  },
+  "goal": {
+    "model": "HW-200500C02",
+    "nominal_ma": 3250,
+    "nominal_mv": 20000,
+    "nominal_mw": 65000,
+    "port": "USB-C",
+    "protocol": "pd_fixed_or_pps"
+  },
+  "kind": "synthetic",
+  "publication": {
+    "fixed_20v_ma": 3250,
+    "max_ma": 3250,
+    "max_mv": 21000,
+    "min_mv": 3400,
+    "pps_power_limited": null,
+    "raw_source_word": null,
+    "source": "https://www.chongdiantou.com/archives/352093.html",
+    "source_pdp_mw": null,
+    "ufcs_20v_ma": 5000
+  },
+  "schema": 1,
+  "trace": {
+    "adapter_model": "HW-200500C02",
+    "at_utc": null,
+    "cable_ma": 3000,
+    "capture_id": "sim-010",
+    "energy_sha256": "4869971cdb065dcd399e663089a23346256808309c41d5969d1dbad3efd4391c",
+    "event_sequence": {
+      "accept": 9,
+      "ps_rdy": 10,
+      "request": 6,
+      "source_caps": 2
+    },
+    "firmware_sha256": null,
+    "log_sha256": null,
+    "marker_5a": false,
+    "observed_ma": 2000,
+    "observed_mv": 5000,
+    "pdp_mw": 65000,
+    "port": "USB-C",
+    "request_word": "0x100320c8",
+    "selected_index_1based": 1,
+    "source_words": [
+      "0x0001912c"
+    ],
+    "stable_contract_entire_run": true,
+    "sop_hex": "0700a11f2c91010007008214c82003100300a3010300a603"
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "active_config_id": null,
+  "active_mode": null,
+  "actual_coordinate_units": null,
+  "actual_rotation": null,
+  "blocked": [
+    "same_boot_mode",
+    "coordinate_units",
+    "panel_and_firmware",
+    "actual_touch_test"
+  ],
+  "configuration_writes": false,
+  "darwin_hid_live": false,
+  "device_verified": false,
+  "fixture_sha256": "6687ca736420b015607da304324450c238ea23a3c8f15ef2f2925369b04310ad",
+  "formats": {
+    "ambiguous_header": {
+      "bytes": 16,
+      "coordinate": false,
+      "coordinate_prefix": true,
+      "linux_field": false,
+      "thp_header": true,
+      "woa_tlv": false
+    },
+    "linux_field": {
+      "bytes": 9100,
+      "coordinate": false,
+      "coordinate_prefix": false,
+      "linux_field": true,
+      "thp_header": false,
+      "woa_tlv": false
+    },
+    "woa_bad_body": {
+      "bytes": 7954,
+      "coordinate": false,
+      "coordinate_prefix": false,
+      "linux_field": false,
+      "thp_header": true,
+      "woa_tlv": false
+    },
+    "woa_long": {
+      "bytes": 9200,
+      "coordinate": false,
+      "coordinate_prefix": false,
+      "linux_field": false,
+      "thp_header": false,
+      "woa_tlv": true
+    },
+    "woa_valid": {
+      "bytes": 7954,
+      "coordinate": false,
+      "coordinate_prefix": false,
+      "linux_field": false,
+      "thp_header": true,
+      "woa_tlv": true
+    }
+  },
+  "frames": [
+    {
+      "contacts": [],
+      "kind": "fingers",
+      "micode_coordinate_model": {
+        "active": "none",
+        "previous_release": null,
+        "suppressed_new_tool": null,
+        "tilt_integer": null
+      },
+      "pen_dispatched": false,
+      "pen_present": false,
+      "slot_changes": {
+        "down": [],
+        "held": [],
+        "pen_end": false,
+        "up": []
+      }
+    },
+    {
+      "contacts": [
+        {
+          "absolute": [
+            65535,
+            65535
+          ],
+          "pixel": [
+            3199,
+            2135
+          ],
+          "reported_width": 16,
+          "synthetic_hid_id": 1
+        },
+        {
+          "absolute": [
+            0,
+            0
+          ],
+          "pixel": [
+            0,
+            0
+          ],
+          "reported_width": 12,
+          "synthetic_hid_id": 10
+        }
+      ],
+      "kind": "fingers",
+      "micode_coordinate_model": {
+        "active": "fingers",
+        "previous_release": null,
+        "suppressed_new_tool": null,
+        "tilt_integer": null
+      },
+      "pen_dispatched": false,
+      "pen_present": false,
+      "slot_changes": {
+        "down": [
+          0,
+          9
+        ],
+        "held": [],
+        "pen_end": false,
+        "up": []
+      }
+    },
+    {
+      "contacts": [
+        {
+          "absolute": [
+            65515,
+            65504
+          ],
+          "pixel": [
+            3198,
+            2134
+          ],
+          "reported_width": 16,
+          "synthetic_hid_id": 1
+        },
+        {
+          "absolute": [
+            0,
+            0
+          ],
+          "pixel": [
+            0,
+            0
+          ],
+          "reported_width": 12,
+          "synthetic_hid_id": 10
+        }
+      ],
+      "kind": "fingers",
+      "micode_coordinate_model": {
+        "active": "fingers",
+        "previous_release": null,
+        "suppressed_new_tool": null,
+        "tilt_integer": null
+      },
+      "pen_dispatched": false,
+      "pen_present": false,
+      "slot_changes": {
+        "down": [],
+        "held": [
+          0,
+          9
+        ],
+        "pen_end": false,
+        "up": []
+      }
+    },
+    {
+      "contacts": [
+        {
+          "absolute": [
+            0,
+            0
+          ],
+          "pixel": [
+            0,
+            0
+          ],
+          "reported_width": 12,
+          "synthetic_hid_id": 10
+        }
+      ],
+      "kind": "fingers",
+      "micode_coordinate_model": {
+        "active": "fingers",
+        "previous_release": null,
+        "suppressed_new_tool": null,
+        "tilt_integer": null
+      },
+      "pen_dispatched": false,
+      "pen_present": false,
+      "slot_changes": {
+        "down": [],
+        "held": [
+          9
+        ],
+        "pen_end": false,
+        "up": [
+          0
+        ]
+      }
+    },
+    {
+      "contacts": [],
+      "kind": "hover",
+      "micode_coordinate_model": {
+        "active": "none",
+        "previous_release": "fingers",
+        "suppressed_new_tool": "pen",
+        "tilt_integer": null
+      },
+      "pen_dispatched": false,
+      "pen_present": true,
+      "slot_changes": {
+        "down": [],
+        "held": [],
+        "pen_end": false,
+        "up": [
+          9
+        ]
+      }
+    },
+    {
+      "contacts": [],
+      "kind": "pen",
+      "micode_coordinate_model": {
+        "active": "pen",
+        "previous_release": null,
+        "suppressed_new_tool": null,
+        "tilt_integer": [
+          -2,
+          6
+        ]
+      },
+      "pen_dispatched": false,
+      "pen_present": true,
+      "slot_changes": {
+        "down": [],
+        "held": [],
+        "pen_end": false,
+        "up": []
+      }
+    },
+    {
+      "contacts": [],
+      "kind": "fingers",
+      "micode_coordinate_model": {
+        "active": "none",
+        "previous_release": "pen",
+        "suppressed_new_tool": null,
+        "tilt_integer": null
+      },
+      "pen_dispatched": false,
+      "pen_present": false,
+      "slot_changes": {
+        "down": [],
+        "held": [],
+        "pen_end": true,
+        "up": []
+      }
+    },
+    {
+      "contacts": [
+        {
+          "absolute": [
+            20,
+            62465
+          ],
+          "pixel": [
+            1,
+            2035
+          ],
+          "reported_width": 100,
+          "synthetic_hid_id": 1
+        },
+        {
+          "absolute": [
+            6166,
+            57094
+          ],
+          "pixel": [
+            301,
+            1860
+          ],
+          "reported_width": 101,
+          "synthetic_hid_id": 2
+        },
+        {
+          "absolute": [
+            12312,
+            51722
+          ],
+          "pixel": [
+            601,
+            1685
+          ],
+          "reported_width": 102,
+          "synthetic_hid_id": 3
+        },
+        {
+          "absolute": [
+            18458,
+            46350
+          ],
+          "pixel": [
+            901,
+            1510
+          ],
+          "reported_width": 103,
+          "synthetic_hid_id": 4
+        },
+        {
+          "absolute": [
+            24604,
+            40979
+          ],
+          "pixel": [
+            1201,
+            1335
+          ],
+          "reported_width": 104,
+          "synthetic_hid_id": 5
+        },
+        {
+          "absolute": [
+            30750,
+            35607
+          ],
+          "pixel": [
+            1501,
+            1160
+          ],
+          "reported_width": 105,
+          "synthetic_hid_id": 6
+        },
+        {
+          "absolute": [
+            36895,
+            30235
+          ],
+          "pixel": [
+            1801,
+            985
+          ],
+          "reported_width": 106,
+          "synthetic_hid_id": 7
+        },
+        {
+          "absolute": [
+            43041,
+            24863
+          ],
+          "pixel": [
+            2101,
+            810
+          ],
+          "reported_width": 107,
+          "synthetic_hid_id": 8
+        },
+        {
+          "absolute": [
+            49187,
+            19492
+          ],
+          "pixel": [
+            2401,
+            635
+          ],
+          "reported_width": 108,
+          "synthetic_hid_id": 9
+        },
+        {
+          "absolute": [
+            55333,
+            14120
+          ],
+          "pixel": [
+            2701,
+            460
+          ],
+          "reported_width": 109,
+          "synthetic_hid_id": 10
+        }
+      ],
+      "kind": "fingers",
+      "micode_coordinate_model": {
+        "active": "fingers",
+        "previous_release": null,
+        "suppressed_new_tool": null,
+        "tilt_integer": null
+      },
+      "pen_dispatched": false,
+      "pen_present": false,
+      "slot_changes": {
+        "down": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "held": [],
+        "pen_end": false,
+        "up": []
+      }
+    },
+    {
+      "contacts": [],
+      "kind": "fingers",
+      "micode_coordinate_model": {
+        "active": "none",
+        "previous_release": "fingers",
+        "suppressed_new_tool": null,
+        "tilt_integer": null
+      },
+      "pen_dispatched": false,
+      "pen_present": false,
+      "slot_changes": {
+        "down": [],
+        "held": [],
+        "pen_end": false,
+        "up": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    }
+  ],
+  "geometry": [
+    {
+      "axis_checks": 53360,
+      "exact_grid_points": 2584,
+      "grid_points": 3876,
+      "local_cw": 0,
+      "max_model_delta_px": 1,
+      "portrait_cw": 270,
+      "size_px": [
+        3200,
+        2136
+      ]
+    },
+    {
+      "axis_checks": 53360,
+      "exact_grid_points": 2584,
+      "grid_points": 3876,
+      "local_cw": 90,
+      "max_model_delta_px": 1,
+      "portrait_cw": 0,
+      "size_px": [
+        2136,
+        3200
+      ]
+    },
+    {
+      "axis_checks": 53360,
+      "exact_grid_points": 2584,
+      "grid_points": 3876,
+      "local_cw": 180,
+      "max_model_delta_px": 1,
+      "portrait_cw": 90,
+      "size_px": [
+        3200,
+        2136
+      ]
+    },
+    {
+      "axis_checks": 53360,
+      "exact_grid_points": 2584,
+      "grid_points": 3876,
+      "local_cw": 270,
+      "max_model_delta_px": 1,
+      "portrait_cw": 180,
+      "size_px": [
+        2136,
+        3200
+      ]
+    }
+  ],
+  "hardware_commands": 0,
+  "kind": "synthetic",
+  "scale_example": {
+    "as_pixels": [
+      2400,
+      935
+    ],
+    "as_tenths": [
+      240,
+      2015
+    ],
+    "received": [
+      1200,
+      2400
+    ]
+  },
+  "sensor": "GT7997F",
+  "status": "blocked"
+}

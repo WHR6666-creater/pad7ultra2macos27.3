@@ -1,0 +1,22 @@
+{
+  "availability": "selected-source",
+  "blob_ids": {
+    "LICENSE": "f63d2a6e4c80c3bf8d44b047458468289927593d"
+  },
+  "checked_utc": "2026-12-29T04:00:01+00:00",
+  "compiled": false,
+  "errors": {},
+  "expected_ref": "refs/heads/feat/macos-27.3-26C62",
+  "files": {
+    "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b"
+  },
+  "gitlinks": {},
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "anonymous HTTPS blobless tree, git ls-tree, raw text, Git blob + SHA-256",
+  "remote_resolved": true,
+  "resolved_sha": "a16e1e59edf494ceb82bf96279b5aa942d7d89e2",
+  "slug": "myendless1/XnuPrelink",
+  "source_obtained": true,
+  "url": "https://github.com/myendless1/XnuPrelink"
+}

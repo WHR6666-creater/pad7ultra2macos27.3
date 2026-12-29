@@ -1,0 +1,26 @@
+{
+  "availability": "selected-source",
+  "blob_ids": {
+    "rootfs-overlay/etc/pipewire/pipewire.conf.d/50-jinghu-speaker.conf": "be2f3c4a8984ce51880c8a7cbd7d0b5ea577b220",
+    "rootfs-overlay/etc/systemd/system/jinghu-audio-init.service": "1c1fb18de35d3a85c4c26803ef05c3693e0b2e86",
+    "rootfs-overlay/usr/local/bin/jinghu-audio-init.sh": "6895ca343c800e504ac13fa5355f56ea39b8be93"
+  },
+  "checked_utc": "2026-12-29T04:00:00+00:00",
+  "compiled": false,
+  "errors": {},
+  "expected_ref": "P0 fixed 2026-12-27",
+  "files": {
+    "rootfs-overlay/etc/pipewire/pipewire.conf.d/50-jinghu-speaker.conf": "6f89d803579037b689aac827497cdbaa11623fac1812871849512e0f3d751119",
+    "rootfs-overlay/etc/systemd/system/jinghu-audio-init.service": "7f16444613f15850f24e11fee8a5f22033569c841b8781b0a2157d66603bef33",
+    "rootfs-overlay/usr/local/bin/jinghu-audio-init.sh": "67bb478e4fd6ff4a87fb8c0ed39f4f06705ef29228fe7f4d983e5220178f0ad0"
+  },
+  "gitlinks": {},
+  "license": "MIT",
+  "local_modifications": false,
+  "method": "anonymous HTTPS blobless tree, git ls-tree, raw text, Git blob + SHA-256",
+  "remote_resolved": true,
+  "resolved_sha": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+  "slug": "ayyy7128/jinghu-linux",
+  "source_obtained": true,
+  "url": "https://github.com/ayyy7128/jinghu-linux"
+}

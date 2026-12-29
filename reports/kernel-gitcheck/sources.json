@@ -1,0 +1,89 @@
+{
+  "build_route": {
+    "evidence_lines": {
+      "scripts/build-xnu-4k-baseline.sh": [
+        47
+      ],
+      "scripts/unixnu/cli.py": [
+        338,
+        341,
+        343,
+        346
+      ],
+      "scripts/unixnu/kernel.py": [
+        286,
+        287
+      ],
+      "scripts/unixnu/patches.py": [
+        63,
+        65
+      ],
+      "scripts/unixnu/util.py": [
+        79
+      ]
+    },
+    "legacy_shell_loop_skipped_with_patch_list": true,
+    "ordered_apply_command": "git -C <work> apply <path>",
+    "recount_requested": false,
+    "release_check_stops_at_plan": true,
+    "revision": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+    "schema": 2
+  },
+  "device_accessed": false,
+  "full_plan_tested": false,
+  "git_source": {
+    "applies_only_to_reviewed_source_revision": true,
+    "apply_c_sha256": "1a7c6a46af07d7586fe5f42cc04fd4e83ec99ce28d19dd91259fde3ebd56c811",
+    "default_reduction_of_context": false,
+    "equal_distance_preference": "later_line",
+    "hunk_lengths_checked": true,
+    "inter_hunk_delta_is_a_separate_local_rule": true,
+    "interior_lookup_starts_at": "destination_line",
+    "revision": "c8dff95af823bd04181a583c03f3fbb954551c30",
+    "source": "git-for-windows/git"
+  },
+  "host_git_invoked": false,
+  "metadata": {
+    "coordinate_disagreements": [
+      {
+        "declared_new": 2667,
+        "declared_old": 2655,
+        "hunk": 22,
+        "implied_preceding_input_shift": -8,
+        "leading_context": 3,
+        "new_count": 11,
+        "new_if_coordinates_consistent": 2668,
+        "observed_context_start": 2660,
+        "offset_from_new_hint": -7,
+        "old_count": 6,
+        "prior_net_lines": 13,
+        "slot": 146,
+        "strict_delta_error": -1,
+        "trailing_context": 3
+      }
+    ],
+    "count_errors": 0,
+    "metadata_alone_proves_git_failure": false,
+    "ordered_slots": 22,
+    "repeated_context": {
+      "candidate_lines": [
+        1968,
+        1995
+      ],
+      "hunk": 18,
+      "predicted_first_exact": 1995,
+      "slot": 146
+    },
+    "selected_sections": 95,
+    "series_applicability": "unverified",
+    "slot_146_run_in_git": false,
+    "strict_report_rewritten": false
+  },
+  "patches_written": 0,
+  "slot_146_verified_by_git": false,
+  "source_checked": true,
+  "status": "source-metadata-reviewed",
+  "strict_subset_consistent": false,
+  "target_ready": false,
+  "upstream_scripts_executed": false
+}

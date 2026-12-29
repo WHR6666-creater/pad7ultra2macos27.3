@@ -1,0 +1,37 @@
+{
+  "device_verified": false,
+  "gop": {
+    "accepted": 88,
+    "cases": 503,
+    "rejected": 415
+  },
+  "kind": "synthetic",
+  "pogo": {
+    "active": 279,
+    "inactive": 622,
+    "malformed": 123
+  },
+  "raw": {
+    "accepted": 160,
+    "rejected": 640
+  },
+  "seed": 498032,
+  "source_sha256": {
+    "drivers/display/JinghuGop.c": "dae67bcb11976718d760e8ee7a907527fbfe79c72b71efc37d53c3be0ef75350",
+    "drivers/display/JinghuGop.h": "fa10f15d4dbee63f7ad6f80c31566c82a2fc568508fc4566fdb0b7e1eed04841",
+    "drivers/input/JinghuHid.c": "e28cc3eb58e92b3d88a2629f7dd61f36d04f16a6ac1cc07e62e1ecb4a46c0a6a",
+    "drivers/input/JinghuHid.h": "533fe195c023491624a96deaaab1547a08be8fd5b0a25a7255b9d24306c36cf5",
+    "drivers/input/JinghuPogo.c": "0fd80ce4aaf9f92c23d8cf058e3fd306c5380e15bbb71ab16af822d1316d2e23",
+    "drivers/input/JinghuPogo.h": "61ac553e46d06c4441651f93e81a7ab7cd315bc593d5aebcde06a424282043fe",
+    "drivers/input/JinghuRaw.c": "df00e138749562330feaa6b0b5e868c8057626c336c46b41bc7eecde46102024",
+    "drivers/input/JinghuRaw.h": "b231b0b7ff942d9dd5ff29a0145b64e5906b0c6bd7a3b2c2edf326291ebb1dfb",
+    "drivers/input/JinghuThp.c": "ba7e369f610dfaf549980bb85d3713718d8e0fcdf5aa65ef3a217b9b1b58084c",
+    "drivers/input/JinghuThp.h": "187727aabc68ddbc4359748291340d71d98b13c316d1078f068cdf6349f38584"
+  },
+  "status": "host-verified",
+  "thp": {
+    "bad_frames_rejected": 12,
+    "compared_frames": 1044,
+    "duplicate_id_rejected": 4
+  }
+}

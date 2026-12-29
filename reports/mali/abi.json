@@ -1,0 +1,251 @@
+{
+  "abi_version": 2,
+  "blocked": [
+    "missing_kernel_extensions_25_26",
+    "no_O80_runtime_evidence",
+    "no_26C62_Metal_IOKit_ABI_proof"
+  ],
+  "device_verified": false,
+  "empty_scanout_alias_list": "rejected_by_kernel",
+  "fixed_struct_size_assertions": 33,
+  "full_compatibility": "blocked",
+  "host_wc_page_bytes": 16384,
+  "selectors": [
+    {
+      "input": 0,
+      "name": "QUERY_DEVICE_INFO",
+      "output": 184,
+      "selector": 1,
+      "transport_references": true
+    },
+    {
+      "input": 16,
+      "name": "BO_ALLOC",
+      "output": 16,
+      "selector": 2,
+      "transport_references": true
+    },
+    {
+      "input": 8,
+      "name": "BO_FREE",
+      "output": 0,
+      "selector": 3,
+      "transport_references": true
+    },
+    {
+      "input": 8,
+      "name": "BO_CPU_MAP",
+      "output": 16,
+      "selector": 4,
+      "transport_references": true
+    },
+    {
+      "input": 16,
+      "name": "BO_CPU_UNMAP",
+      "output": 0,
+      "selector": 5,
+      "transport_references": true
+    },
+    {
+      "input": 40,
+      "name": "VM_MAP",
+      "output": 8,
+      "selector": 6,
+      "transport_references": true
+    },
+    {
+      "input": 16,
+      "name": "VM_UNMAP",
+      "output": 0,
+      "selector": 7,
+      "transport_references": true
+    },
+    {
+      "input": 16,
+      "name": "QUEUE_CREATE",
+      "output": 24,
+      "selector": 8,
+      "transport_references": false
+    },
+    {
+      "input": 8,
+      "name": "QUEUE_DESTROY",
+      "output": 0,
+      "selector": 9,
+      "transport_references": false
+    },
+    {
+      "input": 40,
+      "name": "SUBMIT_CS",
+      "output": 16,
+      "selector": 10,
+      "transport_references": false
+    },
+    {
+      "input": 16,
+      "name": "WAIT_SYNC",
+      "output": 8,
+      "selector": 11,
+      "transport_references": false
+    },
+    {
+      "input": 0,
+      "name": "GET_STATUS",
+      "output": 32,
+      "selector": 12,
+      "transport_references": true
+    },
+    {
+      "input": 24,
+      "name": "BO_IMPORT",
+      "output": 16,
+      "selector": 13,
+      "transport_references": true
+    },
+    {
+      "input": 48,
+      "name": "GROUP_CREATE",
+      "output": 32,
+      "selector": 14,
+      "transport_references": true
+    },
+    {
+      "input": 8,
+      "name": "GROUP_DESTROY",
+      "output": 0,
+      "selector": 15,
+      "transport_references": true
+    },
+    {
+      "input": 32,
+      "name": "GROUP_SUBMIT",
+      "output": 16,
+      "selector": 16,
+      "transport_references": true
+    },
+    {
+      "input": 32,
+      "name": "GROUP_WAIT",
+      "output": 16,
+      "selector": 17,
+      "transport_references": true
+    },
+    {
+      "input": 8,
+      "name": "GROUP_GET_STATE",
+      "output": 8,
+      "selector": 18,
+      "transport_references": true
+    },
+    {
+      "input": 16,
+      "name": "TILER_HEAP_CREATE",
+      "output": 24,
+      "selector": 19,
+      "transport_references": true
+    },
+    {
+      "input": 8,
+      "name": "TILER_HEAP_DESTROY",
+      "output": 0,
+      "selector": 20,
+      "transport_references": true
+    },
+    {
+      "input": 0,
+      "name": "GET_TIMESTAMP",
+      "output": 16,
+      "selector": 21,
+      "transport_references": false
+    },
+    {
+      "input": 32,
+      "name": "BO_CPU_SYNC",
+      "output": 0,
+      "selector": 22,
+      "transport_references": true
+    },
+    {
+      "input": "16 + 8 * alias_count",
+      "name": "SCANOUT_WRITE_BEGIN",
+      "output": 0,
+      "selector": 23,
+      "transport_references": true
+    },
+    {
+      "input": 16,
+      "name": "SCANOUT_WRITE_END",
+      "output": 0,
+      "selector": 24,
+      "transport_references": true
+    }
+  ],
+  "sources": [
+    {
+      "file": "liang1228/UniXNU-violin/a098e1f93b9424e20e7449a4d91c9d0248af3c5b/feeds.toml",
+      "sha256": "fe9ada41c80208b008dd9748af26dc5ad19331d7e018c041b0b757df75a5fd52"
+    },
+    {
+      "file": "liang1228/UniXNU-xring-o1-common/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringMaliCsf/XringMaliCsfABI.h",
+      "sha256": "ec3e3dd5e5ff97cf523e11a7dd3eed47294738337ce4b75e647c04c321d0fe47"
+    },
+    {
+      "file": "liang1228/UniXNU-xring-o1-common/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringMaliCsf/XringMaliCsf.cpp",
+      "sha256": "3101d7fc69d220810ab94e1407956544d5caae2192b23664608e77fcd6df7b68"
+    },
+    {
+      "file": "liang1228/NativeMaliMetal/a353fdb9656be66bffd669381cb12099e7bcc1c0/runner-ios/include/xring_mali_transport.hpp",
+      "sha256": "80500148ef29ba7215cbc0c0b7e4a8a020e00eb4e391c440f8841fa612703139"
+    },
+    {
+      "file": "liang1228/NativeMaliMetal/a353fdb9656be66bffd669381cb12099e7bcc1c0/runtime/include/nm_mali_xring_backend.hpp",
+      "sha256": "59a1f8773c7a5e943c678c9314d87f9648bec1160e803fd3be46161b8f4bf1b1"
+    }
+  ],
+  "status": "host-verified",
+  "syntax_only": "MSVC C11 /W4 /WX /Zs, original common ABI header",
+  "synthetic": {
+    "device_verified": false,
+    "hardware_transactions": 0,
+    "kind": "synthetic",
+    "messages": 9,
+    "metal_available": null,
+    "selectors": [
+      1,
+      14,
+      19,
+      23,
+      16,
+      16,
+      24,
+      20,
+      15
+    ],
+    "status": "evaluated"
+  },
+  "transport_selectors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24
+  ],
+  "unsupported_extensions": {
+    "kXringMaliMethodSyncDirtyAliases": 26,
+    "kXringMaliMethodSyncWrittenAliases": 25
+  }
+}

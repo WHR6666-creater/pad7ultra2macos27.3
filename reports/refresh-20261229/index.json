@@ -1,0 +1,400 @@
+{
+  "as_of_utc": "2026-12-29T03:39:00Z",
+  "baseline_sha256": "32a1d24cf5ac79db97c2e6034ad48757729a0e23cb8e6147ff57e500e1723ea5",
+  "blocked": [
+    "No O80 device logs",
+    "No local 26C62 artifact and matching ABI",
+    "No physical device access"
+  ],
+  "changed": [
+    "UniXNU/UniXNU",
+    "ayyy7128/Mu-XringO1",
+    "yzddmr6/onepluspad-2pro-macos"
+  ],
+  "checked_texts": 104,
+  "device_verified": false,
+  "kind": "public-source-audit",
+  "oneplus": [
+    {
+      "annotated_tag_sha": "54b89aafbf1b1caea909db38ba2e88a7b48cdd01",
+      "apple_builds": [
+        "26C91"
+      ],
+      "commit": "4c19514fc7847b5dd0d81e6828c0347e28923fb3",
+      "comparison": {
+        "CHANGELOG.md": {
+          "new_blob": "af85fb1c3f0d8f29e767d19af13b07079d05d28c",
+          "same": false,
+          "v017_blob": "c1b99532e6cb0110152441bad2c10ee6b899dd6c"
+        },
+        "LICENSE": {
+          "new_blob": "d1471d8073aceaeac10717d80793e84ec00e0ae4",
+          "same": true,
+          "v017_blob": "d1471d8073aceaeac10717d80793e84ec00e0ae4"
+        },
+        "README.md": {
+          "new_blob": "2ef494bb253c552361c4187f828a898b6daf6e99",
+          "same": false,
+          "v017_blob": "1250f5f0ae33b72a60b324678c4dab0bffdc6cec"
+        },
+        "boards/erhai/board.toml": {
+          "new_blob": "6684837b2bf4a86af011aed8bd8c447f22cce8eb",
+          "same": false,
+          "v017_blob": "7de52ea4a668107a7925b2eb2cb0467f26887305"
+        },
+        "boot/darwin/DarwinLoader.c": {
+          "new_blob": "c907d8379e60c761e0e462b7639f866766ba310d",
+          "same": true,
+          "v017_blob": "c907d8379e60c761e0e462b7639f866766ba310d"
+        },
+        "boot/darwin/ErhaiMemoryFdt.c": {
+          "new_blob": "cd9a8551e4bb0ff1e32630ba22ccebe798617305",
+          "same": true,
+          "v017_blob": "cd9a8551e4bb0ff1e32630ba22ccebe798617305"
+        },
+        "boot/darwin/ErhaiMemoryFdt.h": {
+          "new_blob": "d3e0b59342593ca68eb3d614f3b460e140cbc2c3",
+          "same": true,
+          "v017_blob": "d3e0b59342593ca68eb3d614f3b460e140cbc2c3"
+        },
+        "boot/darwin/MemoryHandoff.inc": {
+          "new_blob": "26a95d80a259994e462c5d3e675f9269ebaf6fd3",
+          "same": true,
+          "v017_blob": "26a95d80a259994e462c5d3e675f9269ebaf6fd3"
+        },
+        "docs/ARCHITECTURE.md": {
+          "new_blob": "5bd66a0c5625a7ee01677b857a58c2a0a42033fe",
+          "same": false,
+          "v017_blob": "189f86557b65da6198c1051470e422bde1af4c49"
+        },
+        "kernel/patches/xnu-12377.121.6/local/feat-macos-memory-window-kernel-policy-and-GPU-stack-work-fo.patch": {
+          "new_blob": "6f9f335af651742a9c3eb0cd716a996a6a4e52da",
+          "same": true,
+          "v017_blob": "6f9f335af651742a9c3eb0cd716a996a6a4e52da"
+        },
+        "kernel/patches/xnu-12377.121.6/local/fix-retain-split-outside-memory-ranges-from-the-loader.patch": {
+          "new_blob": "2d84d20260bacbad3b782c04f5b65ce47c2fae13",
+          "same": true,
+          "v017_blob": "2d84d20260bacbad3b782c04f5b65ce47c2fae13"
+        },
+        "kernel/patches/xnu-12377.121.6/local/vm-probe-every-page-in-loader-listed-outside-memory.patch": {
+          "new_blob": "00f671e9f7fdadb5a15a61304d734c0b2102cf68",
+          "same": true,
+          "v017_blob": "00f671e9f7fdadb5a15a61304d734c0b2102cf68"
+        },
+        "pins/apple.lock.toml": {
+          "new_blob": "5c95d92528f69444fa79b74072663f882ad81e21",
+          "same": true,
+          "v017_blob": "5c95d92528f69444fa79b74072663f882ad81e21"
+        },
+        "pins/kernel.lock.toml": {
+          "new_blob": "e5b4cb023a4c8ab735955c42b41cd83aa3e7ea2b",
+          "same": true,
+          "v017_blob": "e5b4cb023a4c8ab735955c42b41cd83aa3e7ea2b"
+        },
+        "tests/boot/memory_oracle.py": {
+          "new_blob": "1b155b113e155dc9b95e3e23dd5d54d78c15f02f",
+          "same": true,
+          "v017_blob": "1b155b113e155dc9b95e3e23dd5d54d78c15f02f"
+        },
+        "tests/boot/test_dynamic_memory.c": {
+          "new_blob": "f353b7889eb5cf15f9d6cdd728d7d7d9c786a398",
+          "same": true,
+          "v017_blob": "f353b7889eb5cf15f9d6cdd728d7d7d9c786a398"
+        },
+        "tests/boot/test_dynamic_memory.py": {
+          "new_blob": "730d9ad9c44c02350c70f9bac48ec27e278e699a",
+          "same": true,
+          "v017_blob": "730d9ad9c44c02350c70f9bac48ec27e278e699a"
+        },
+        "tests/boot/test_memory_map.py": {
+          "new_blob": "8279174125e6a15bac785680b0c999a428149e3f",
+          "same": true,
+          "v017_blob": "8279174125e6a15bac785680b0c999a428149e3f"
+        },
+        "tools/erhai-memory.py": {
+          "new_blob": "dc8e8eb6650eef459ab69774a6b4238100e827e8",
+          "same": true,
+          "v017_blob": "dc8e8eb6650eef459ab69774a6b4238100e827e8"
+        }
+      },
+      "comparison_method": "v0.17.0 SHA-256 and Git blobs vs pinned git ls-tree; no installer or image",
+      "same_memory_paths": [
+        "boot/darwin/DarwinLoader.c",
+        "boot/darwin/ErhaiMemoryFdt.c",
+        "boot/darwin/ErhaiMemoryFdt.h",
+        "boot/darwin/MemoryHandoff.inc",
+        "kernel/patches/xnu-12377.121.6/local/feat-macos-memory-window-kernel-policy-and-GPU-stack-work-fo.patch",
+        "kernel/patches/xnu-12377.121.6/local/fix-retain-split-outside-memory-ranges-from-the-loader.patch",
+        "kernel/patches/xnu-12377.121.6/local/vm-probe-every-page-in-loader-listed-outside-memory.patch",
+        "tests/boot/memory_oracle.py",
+        "tests/boot/test_dynamic_memory.c",
+        "tests/boot/test_dynamic_memory.py",
+        "tests/boot/test_memory_map.py",
+        "tools/erhai-memory.py"
+      ],
+      "tag": "v1.0.0"
+    },
+    {
+      "annotated_tag_sha": "840bd1e0487a1dee9d44a90cd804c6bda0d5cf9f",
+      "apple_builds": [
+        "26C91"
+      ],
+      "commit": "c19de4b5e850b762a1ce3d471b4d2b8133ddfad8",
+      "comparison": {
+        "CHANGELOG.md": {
+          "new_blob": "03f83bb042a76800b5b581ed229f615b42934095",
+          "same": false,
+          "v017_blob": "c1b99532e6cb0110152441bad2c10ee6b899dd6c"
+        },
+        "LICENSE": {
+          "new_blob": "d1471d8073aceaeac10717d80793e84ec00e0ae4",
+          "same": true,
+          "v017_blob": "d1471d8073aceaeac10717d80793e84ec00e0ae4"
+        },
+        "README.md": {
+          "new_blob": "2ef494bb253c552361c4187f828a898b6daf6e99",
+          "same": false,
+          "v017_blob": "1250f5f0ae33b72a60b324678c4dab0bffdc6cec"
+        },
+        "boards/erhai/board.toml": {
+          "new_blob": "6684837b2bf4a86af011aed8bd8c447f22cce8eb",
+          "same": false,
+          "v017_blob": "7de52ea4a668107a7925b2eb2cb0467f26887305"
+        },
+        "boot/darwin/DarwinLoader.c": {
+          "new_blob": "c907d8379e60c761e0e462b7639f866766ba310d",
+          "same": true,
+          "v017_blob": "c907d8379e60c761e0e462b7639f866766ba310d"
+        },
+        "boot/darwin/ErhaiMemoryFdt.c": {
+          "new_blob": "cd9a8551e4bb0ff1e32630ba22ccebe798617305",
+          "same": true,
+          "v017_blob": "cd9a8551e4bb0ff1e32630ba22ccebe798617305"
+        },
+        "boot/darwin/ErhaiMemoryFdt.h": {
+          "new_blob": "d3e0b59342593ca68eb3d614f3b460e140cbc2c3",
+          "same": true,
+          "v017_blob": "d3e0b59342593ca68eb3d614f3b460e140cbc2c3"
+        },
+        "boot/darwin/MemoryHandoff.inc": {
+          "new_blob": "26a95d80a259994e462c5d3e675f9269ebaf6fd3",
+          "same": true,
+          "v017_blob": "26a95d80a259994e462c5d3e675f9269ebaf6fd3"
+        },
+        "docs/ARCHITECTURE.md": {
+          "new_blob": "5bd66a0c5625a7ee01677b857a58c2a0a42033fe",
+          "same": false,
+          "v017_blob": "189f86557b65da6198c1051470e422bde1af4c49"
+        },
+        "kernel/patches/xnu-12377.121.6/local/feat-macos-memory-window-kernel-policy-and-GPU-stack-work-fo.patch": {
+          "new_blob": "6f9f335af651742a9c3eb0cd716a996a6a4e52da",
+          "same": true,
+          "v017_blob": "6f9f335af651742a9c3eb0cd716a996a6a4e52da"
+        },
+        "kernel/patches/xnu-12377.121.6/local/fix-retain-split-outside-memory-ranges-from-the-loader.patch": {
+          "new_blob": "2d84d20260bacbad3b782c04f5b65ce47c2fae13",
+          "same": true,
+          "v017_blob": "2d84d20260bacbad3b782c04f5b65ce47c2fae13"
+        },
+        "kernel/patches/xnu-12377.121.6/local/vm-probe-every-page-in-loader-listed-outside-memory.patch": {
+          "new_blob": "00f671e9f7fdadb5a15a61304d734c0b2102cf68",
+          "same": true,
+          "v017_blob": "00f671e9f7fdadb5a15a61304d734c0b2102cf68"
+        },
+        "pins/apple.lock.toml": {
+          "new_blob": "5c95d92528f69444fa79b74072663f882ad81e21",
+          "same": true,
+          "v017_blob": "5c95d92528f69444fa79b74072663f882ad81e21"
+        },
+        "pins/kernel.lock.toml": {
+          "new_blob": "e5b4cb023a4c8ab735955c42b41cd83aa3e7ea2b",
+          "same": true,
+          "v017_blob": "e5b4cb023a4c8ab735955c42b41cd83aa3e7ea2b"
+        },
+        "tests/boot/memory_oracle.py": {
+          "new_blob": "1b155b113e155dc9b95e3e23dd5d54d78c15f02f",
+          "same": true,
+          "v017_blob": "1b155b113e155dc9b95e3e23dd5d54d78c15f02f"
+        },
+        "tests/boot/test_dynamic_memory.c": {
+          "new_blob": "f353b7889eb5cf15f9d6cdd728d7d7d9c786a398",
+          "same": true,
+          "v017_blob": "f353b7889eb5cf15f9d6cdd728d7d7d9c786a398"
+        },
+        "tests/boot/test_dynamic_memory.py": {
+          "new_blob": "730d9ad9c44c02350c70f9bac48ec27e278e699a",
+          "same": true,
+          "v017_blob": "730d9ad9c44c02350c70f9bac48ec27e278e699a"
+        },
+        "tests/boot/test_memory_map.py": {
+          "new_blob": "8279174125e6a15bac785680b0c999a428149e3f",
+          "same": true,
+          "v017_blob": "8279174125e6a15bac785680b0c999a428149e3f"
+        },
+        "tools/erhai-memory.py": {
+          "new_blob": "dc8e8eb6650eef459ab69774a6b4238100e827e8",
+          "same": true,
+          "v017_blob": "dc8e8eb6650eef459ab69774a6b4238100e827e8"
+        }
+      },
+      "comparison_method": "v0.17.0 SHA-256 and Git blobs vs pinned git ls-tree; no installer or image",
+      "same_memory_paths": [
+        "boot/darwin/DarwinLoader.c",
+        "boot/darwin/ErhaiMemoryFdt.c",
+        "boot/darwin/ErhaiMemoryFdt.h",
+        "boot/darwin/MemoryHandoff.inc",
+        "kernel/patches/xnu-12377.121.6/local/feat-macos-memory-window-kernel-policy-and-GPU-stack-work-fo.patch",
+        "kernel/patches/xnu-12377.121.6/local/fix-retain-split-outside-memory-ranges-from-the-loader.patch",
+        "kernel/patches/xnu-12377.121.6/local/vm-probe-every-page-in-loader-listed-outside-memory.patch",
+        "tests/boot/memory_oracle.py",
+        "tests/boot/test_dynamic_memory.c",
+        "tests/boot/test_dynamic_memory.py",
+        "tests/boot/test_memory_map.py",
+        "tools/erhai-memory.py"
+      ],
+      "tag": "v1.0.1"
+    }
+  ],
+  "p0": {
+    "MiCode/Xiaomi_Kernel_OpenSource": {
+      "baseline": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "changed": false,
+      "commit_utc": "2025-08-16T11:00:47Z",
+      "ref": "refs/heads/dijun-v-oss",
+      "sha": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0"
+    },
+    "UniXNU/DarwinBoot": {
+      "baseline": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "changed": false,
+      "commit_utc": "2026-12-26T20:34:09Z",
+      "ref": "HEAD",
+      "sha": "e27fa7b0708023282b7bc9850e2b913efe96b51c"
+    },
+    "UniXNU/UniXNU": {
+      "baseline": "988d8affbe863b62a4101cef5164b8acfd1e555e",
+      "changed": true,
+      "commit_utc": "2026-12-28T22:18:15Z",
+      "ref": "HEAD",
+      "sha": "71222d64edd2abc26488368adf49898a08c5b0ed"
+    },
+    "ayyy7128/Mu-XringO1": {
+      "baseline": "4dccb88119fe24788c847506da57f095996b7e79",
+      "changed": true,
+      "commit_utc": "2026-12-27T14:11:28Z",
+      "ref": "HEAD",
+      "sha": "d2056215c99dee6fc2facd9a0a2dd2490889603b"
+    },
+    "ayyy7128/O1-WoA-Drivers": {
+      "baseline": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "changed": false,
+      "commit_utc": "2026-12-26T11:10:33Z",
+      "ref": "HEAD",
+      "sha": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc"
+    },
+    "ayyy7128/jinghu-linux": {
+      "baseline": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "changed": false,
+      "commit_utc": "2026-12-26T10:26:02Z",
+      "ref": "HEAD",
+      "sha": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2"
+    },
+    "liang1228/UniXNU-violin": {
+      "baseline": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+      "changed": false,
+      "commit_utc": "2026-12-23T16:05:27Z",
+      "ref": "HEAD",
+      "sha": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b"
+    },
+    "liang1228/UniXNU-xring-o1-common": {
+      "baseline": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "changed": false,
+      "commit_utc": "2026-12-23T16:04:09Z",
+      "ref": "HEAD",
+      "sha": "42939304126d8d211d0a5f234c2f0ec7cd6487be"
+    },
+    "yzddmr6/onepluspad-2pro-macos": {
+      "baseline": "8ba1bacd308cd8c9f370867ffa0f331450a854c4",
+      "changed": true,
+      "commit_utc": "2026-12-28T17:29:50Z",
+      "ref": "HEAD",
+      "sha": "c19de4b5e850b762a1ce3d471b4d2b8133ddfad8"
+    }
+  },
+  "registry": {
+    "board": "jinghu",
+    "components": [
+      "ArmDTPlatform",
+      "ArmCpu",
+      "XnuPrelink",
+      "DarwinBoot",
+      "GopFramebuffer"
+    ],
+    "format": 2,
+    "legacy_page": "link",
+    "name": "jinghu",
+    "os_profile": "macos-27.3-26C5035r",
+    "record_state": "available",
+    "repository": "yanghoalin/UniXNU-jinghu",
+    "repository_id": 1513981788,
+    "revision": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
+    "soc": "XRING O1",
+    "title": "Xiaomi Pad 7 Ultra O80 12 GiB - host validation only",
+    "title_zh": "Xiaomi Pad 7 Ultra O80 12 GiB - host validation only"
+  },
+  "selections": [
+    {
+      "file": "ayyy7128--Mu-XringO1--d2056215c99d.json",
+      "sha256": "ae77633c783a5acaa64422ae13c05b2f1d6385e8ddab1b3a957cbda5ec71fe1c"
+    },
+    {
+      "file": "UniXNU--UniXNU--71222d64edd2.json",
+      "sha256": "4da6bd1d957a578a93b81b088fba54394009720558892836e96e1c28711b436b"
+    },
+    {
+      "file": "yanghoalin--UniXNU-jinghu--8fd49e15ecb4.json",
+      "sha256": "c2b4ae929cc8894d1b884f5f804af276adffe0ee934c72079671731462df1328"
+    },
+    {
+      "file": "ayyy7128--O1-WoA-Drivers--b3fec281e2fb.json",
+      "sha256": "6ca9d37a0f77c4a53735a46318c2a80141bdd65bf468b3f0ec7857b5fb765e0e"
+    },
+    {
+      "file": "liang1228--UniXNU-xring-o1-common--42939304126d.json",
+      "sha256": "a5f8bbb214f71c7b02012f503b58de9b16d4a597cb1db087c78bf751c4771b8b"
+    },
+    {
+      "file": "ayyy7128--jinghu-linux--592599bcb171.json",
+      "sha256": "498f616cf07768891688435e9adb0396fa75db3186b6b10f8b98f61aab888479"
+    },
+    {
+      "file": "MiCode--Xiaomi_Kernel_OpenSource--0b426219a9a2.json",
+      "sha256": "8d94c092d850586e3e37208ec154995f9ae55a319def4b7904d31433ee39eb28"
+    },
+    {
+      "file": "myendless1--UniXNU--bc32834191fd.json",
+      "sha256": "adafcf546102884221dc91979e290c968651e0fee582ccfb6c99f56bca3b8171"
+    },
+    {
+      "file": "myendless1--UniXNU-sheng--d826b1de9a32.json",
+      "sha256": "03473d85b64be3b84d1d08486fbd8af67c1e7e1cea21af98080ab9edc16179bf"
+    },
+    {
+      "file": "myendless1--XnuPrelink--a16e1e59edf4.json",
+      "sha256": "b1a763fa187d5865710ecde20288c2613019bad2d3d6c262d7696e6bd1f62dd4"
+    },
+    {
+      "file": "myendless1--QcaBluetooth--c5d4b3061b93.json",
+      "sha256": "3743dfcd19428f837db64c6808f2ab0cb8deff10f543f0faaf2a30548da6dcbd"
+    },
+    {
+      "file": "yzddmr6--onepluspad-2pro-macos--4c19514fc784.json",
+      "sha256": "2d02e623fd7481b58f5eaa75b11dabab3640fca4ee59788e909013534422c6d6"
+    },
+    {
+      "file": "yzddmr6--onepluspad-2pro-macos--c19de4b5e850.json",
+      "sha256": "4fd845e5beb37131111e00f2172c0b237fea2235f02702dbec81eba655dbc8b2"
+    }
+  ],
+  "tip_method": "GitHub commits API; OnePlus tags and supplemental branches cross-checked by git ls-remote"
+}

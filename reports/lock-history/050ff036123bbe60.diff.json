@@ -1,0 +1,14 @@
+[
+  {
+    "current": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+    "prior": null,
+    "ref": "parent:gitlink",
+    "slug": "UniXNU/DarwinBoot"
+  },
+  {
+    "current": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+    "prior": null,
+    "ref": "parent:feeds.toml",
+    "slug": "liang1228/UniXNU-xring-o1-common"
+  }
+]

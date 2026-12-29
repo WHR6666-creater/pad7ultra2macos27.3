@@ -1,0 +1,5 @@
+/dts-v1/;
+/ {
+    model = "XiaoMi Franklin1 O80 PAD";
+    compatible = "XiaoMi,Franklin1-o80-pad";
+};

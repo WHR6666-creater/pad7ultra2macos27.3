@@ -1,0 +1,12 @@
+{
+  "schema": "jinghu-arrival-v1",
+  "kind": "manual",
+  "product": null,
+  "physical_ram_gb": null,
+  "storage_gb": null,
+  "hyperos_build": null,
+  "expansion": null,
+  "adapter": null,
+  "cable": null,
+  "keyboard_cover": null
+}

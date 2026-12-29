@@ -1,0 +1,230 @@
+{
+  "audio_device_opened": false,
+  "capture_verified": false,
+  "compiler": "MSVC C11 x64 /W4 /WX",
+  "device_verified": false,
+  "firmware_loaded": false,
+  "generated_count": 96,
+  "hardware_route": null,
+  "hardware_volume": null,
+  "hardware_writes": 0,
+  "pcm_bytes_unchanged": true,
+  "rejection_count": 33,
+  "rejections": {
+    "clock_gap": {
+      "native": 4,
+      "python": "clock"
+    },
+    "double_mute": {
+      "native": 5,
+      "python": "state"
+    },
+    "gain_outside": {
+      "native": 6,
+      "python": "value"
+    },
+    "missing_frame": {
+      "native": 3,
+      "python": "bytes"
+    },
+    "missing_volume": {
+      "native": 5,
+      "python": "state"
+    },
+    "non_volume_value": {
+      "native": 6,
+      "python": "value"
+    },
+    "partial_frame": {
+      "native": 3,
+      "python": "bytes"
+    },
+    "prefix_0": {
+      "native": 1,
+      "python": "event_count"
+    },
+    "prefix_1": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_10": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_11": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_12": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_13": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_14": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_15": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_16": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_2": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_3": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_4": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_5": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_6": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_7": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_8": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "prefix_9": {
+      "native": 7,
+      "python": "incomplete"
+    },
+    "repeated_frame": {
+      "native": 4,
+      "python": "clock"
+    },
+    "unexpected_frame": {
+      "native": 3,
+      "python": "bytes"
+    },
+    "unknown_control": {
+      "native": 6,
+      "python": "event"
+    },
+    "wrong_channels": {
+      "native": 2,
+      "python": "format"
+    },
+    "wrong_format": {
+      "native": 2,
+      "python": "format"
+    },
+    "wrong_period_frames": {
+      "native": 2,
+      "python": "format"
+    },
+    "wrong_position": {
+      "native": 2,
+      "python": "format"
+    },
+    "wrong_rate": {
+      "native": 2,
+      "python": "format"
+    },
+    "wrong_ring_periods": {
+      "native": 2,
+      "python": "format"
+    }
+  },
+  "seed": 80512,
+  "silence": {
+    "absolute_sum": [
+      0,
+      0
+    ],
+    "final_q15": 0,
+    "first_frame": [
+      null,
+      null
+    ],
+    "frames": 5760,
+    "muted_periods": 2,
+    "nonzero": [
+      0,
+      0
+    ],
+    "peak": [
+      0,
+      0
+    ],
+    "period_q15": [
+      24576,
+      0,
+      24576,
+      0,
+      8192,
+      0
+    ],
+    "signed_sum": [
+      0,
+      0
+    ],
+    "weighted_sum": [
+      0,
+      0
+    ]
+  },
+  "sources": {
+    "drivers/audio/JinghuPCM.c": "c274e25c726d0716278cee01a306678ef70c66cc2cca62b898cae09a85282f7e",
+    "drivers/audio/JinghuPCM.h": "bc10bb79f1f74859bc147d51ce8f9d0f32f9355d5a4282ff393407649037e3eb",
+    "fixtures/audio/replay.json": "a8c06e89ada0483ccfa05ce6312590a4bb79ccd69a83c97f49480a48ce49e398"
+  },
+  "speaker_output_verified": false,
+  "status": "host-only",
+  "stereo": {
+    "absolute_sum": [
+      42000,
+      28004
+    ],
+    "final_q15": 0,
+    "first_frame": [
+      19,
+      643
+    ],
+    "frames": 5760,
+    "muted_periods": 2,
+    "nonzero": [
+      3,
+      3
+    ],
+    "peak": [
+      18000,
+      12002
+    ],
+    "period_q15": [
+      24576,
+      0,
+      24576,
+      0,
+      8192,
+      0
+    ],
+    "signed_sum": [
+      42000,
+      -28004
+    ],
+    "weighted_sum": [
+      58440000,
+      -56438416
+    ]
+  },
+  "valid_cases": 98
+}

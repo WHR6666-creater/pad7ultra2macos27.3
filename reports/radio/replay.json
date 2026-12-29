@@ -1,0 +1,309 @@
+{
+  "blocked": [
+    "O80 供电与唤醒时序",
+    "UART 运行模式",
+    "动态 DMA 区域归属与地址转换",
+    "26C62 驱动 ABI"
+  ],
+  "device_verified": false,
+  "kind": "synthetic",
+  "level": "host-verified",
+  "rejected": 4,
+  "trace": [
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "wifi": 1
+      },
+      "op": "start",
+      "phase": "active",
+      "serial": 1,
+      "shared_holds": 1,
+      "starting": "wifi",
+      "ticket": 1,
+      "verdict": "ok"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "wifi": 1
+      },
+      "op": "start",
+      "phase": "active",
+      "serial": 1,
+      "shared_holds": 1,
+      "starting": "wifi",
+      "ticket": null,
+      "verdict": "start.busy"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "wifi": 1
+      },
+      "op": "ready",
+      "phase": "active",
+      "serial": 1,
+      "shared_holds": 1,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "start",
+      "phase": "active",
+      "serial": 2,
+      "shared_holds": 2,
+      "starting": "bt",
+      "ticket": 2,
+      "verdict": "ok"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "ready",
+      "phase": "active",
+      "serial": 2,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "reset",
+      "phase": "active",
+      "serial": 2,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "reset.peer_active"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": 3,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "submit",
+      "phase": "active",
+      "serial": 3,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": 3,
+      "verdict": "ok"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": 3,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "quiesce",
+      "phase": "active",
+      "serial": 3,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "dma.busy"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "complete",
+      "phase": "active",
+      "serial": 3,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [
+        "wifi"
+      ],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "arm",
+      "phase": "active",
+      "serial": 3,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [
+        "bt",
+        "wifi"
+      ],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "arm",
+      "phase": "active",
+      "serial": 3,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [
+        "bt",
+        "wifi"
+      ],
+      "cycle": 4,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "quiesce",
+      "phase": "quiescing",
+      "serial": 4,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": 4,
+      "verdict": "ok"
+    },
+    {
+      "armed": [
+        "bt",
+        "wifi"
+      ],
+      "cycle": 4,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "sleep",
+      "phase": "asleep",
+      "serial": 4,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [
+        "bt",
+        "wifi"
+      ],
+      "cycle": 4,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "wake",
+      "phase": "waking",
+      "serial": 4,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "resume",
+      "phase": "active",
+      "serial": 4,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "bt": 2,
+        "wifi": 1
+      },
+      "op": "stop",
+      "phase": "active",
+      "serial": 4,
+      "shared_holds": 2,
+      "starting": null,
+      "ticket": null,
+      "verdict": "power.peer_active"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {
+        "wifi": 1
+      },
+      "op": "stop",
+      "phase": "active",
+      "serial": 4,
+      "shared_holds": 1,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    },
+    {
+      "armed": [],
+      "cycle": null,
+      "dma": null,
+      "leases": {},
+      "op": "stop",
+      "phase": "off",
+      "serial": 4,
+      "shared_holds": 0,
+      "starting": null,
+      "ticket": null,
+      "verdict": "ok"
+    }
+  ]
+}

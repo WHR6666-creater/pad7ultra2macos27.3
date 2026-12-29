@@ -1,0 +1,231 @@
+{
+  "kind": "synthetic",
+  "schema_version": 1,
+  "target": {
+    "board": "O80",
+    "device": "jinghu",
+    "ram_sku_gb": 12,
+    "storage_sku_gb": 512,
+    "soc": "XRING O1",
+    "execution": "native XNU",
+    "arch": "arm64",
+    "ProductVersion": "27.3",
+    "ProductBuildVersion": "26C62"
+  },
+  "protection_policy": "oem_unchanged",
+  "clock": "elapsed_including_suspend_ms",
+  "power_unit": "interval_mean_mW",
+  "battery_positive": "charge",
+  "runs": [
+    {
+      "capture_id": "sim-101",
+      "workload": "screen_off",
+      "adapter": "unplugged",
+      "channels": [
+        "battery"
+      ],
+      "sleep_residency_ms": 0,
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "conditions": {
+        "brightness_nits": 0,
+        "refresh_millihz": 0,
+        "present_millifps": 0,
+        "picture_level_permille": 0,
+        "wifi": true,
+        "bluetooth": true,
+        "keyboard_cover": true,
+        "ambient_mC": 25000,
+        "network_mode": "none"
+      },
+      "intervals": [
+        {"capture_id": "sim-101", "start_ms": 0, "end_ms": 10000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 800, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null},
+        {"capture_id": "sim-101", "start_ms": 10000, "end_ms": 20000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 799, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null}
+      ],
+      "soc_scope": null,
+      "protocol": "none",
+      "negotiated_limit_mW": null
+    },
+    {
+      "capture_id": "sim-102",
+      "workload": "screen_off",
+      "adapter": "unplugged",
+      "channels": [
+        "battery"
+      ],
+      "sleep_residency_ms": 0,
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "conditions": {
+        "brightness_nits": 0,
+        "refresh_millihz": 0,
+        "present_millifps": 0,
+        "picture_level_permille": 0,
+        "wifi": true,
+        "bluetooth": true,
+        "keyboard_cover": true,
+        "ambient_mC": 25000,
+        "network_mode": "none"
+      },
+      "intervals": [
+        {"capture_id": "sim-102", "start_ms": 0, "end_ms": 20000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 800, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null},
+        {"capture_id": "sim-102", "start_ms": 20000, "end_ms": 40000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 799, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null}
+      ],
+      "soc_scope": null,
+      "protocol": "none",
+      "negotiated_limit_mW": null
+    },
+    {
+      "capture_id": "sim-103",
+      "workload": "deep_sleep",
+      "adapter": "unplugged",
+      "channels": [
+        "battery"
+      ],
+      "sleep_residency_ms": 90000,
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "conditions": {
+        "brightness_nits": 0,
+        "refresh_millihz": 0,
+        "present_millifps": 0,
+        "picture_level_permille": 0,
+        "wifi": true,
+        "bluetooth": true,
+        "keyboard_cover": true,
+        "ambient_mC": 25000,
+        "network_mode": "none"
+      },
+      "intervals": [
+        {"capture_id": "sim-103", "start_ms": 0, "end_ms": 45000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 800, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null},
+        {"capture_id": "sim-103", "start_ms": 45000, "end_ms": 90000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 799, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null}
+      ],
+      "soc_scope": null,
+      "protocol": "none",
+      "negotiated_limit_mW": null
+    },
+    {
+      "capture_id": "sim-104",
+      "workload": "deep_sleep",
+      "adapter": "unplugged",
+      "channels": [
+        "battery"
+      ],
+      "sleep_residency_ms": 80000,
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "conditions": {
+        "brightness_nits": 0,
+        "refresh_millihz": 0,
+        "present_millifps": 0,
+        "picture_level_permille": 0,
+        "wifi": true,
+        "bluetooth": true,
+        "keyboard_cover": true,
+        "ambient_mC": 25000,
+        "network_mode": "none"
+      },
+      "intervals": [
+        {"capture_id": "sim-104", "start_ms": 0, "end_ms": 40000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 800, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null},
+        {"capture_id": "sim-104", "start_ms": 40000, "end_ms": 80000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 799, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null}
+      ],
+      "soc_scope": null,
+      "protocol": "none",
+      "negotiated_limit_mW": null
+    },
+    {
+      "capture_id": "sim-105",
+      "workload": "deep_sleep",
+      "adapter": "unplugged",
+      "channels": [
+        "battery"
+      ],
+      "sleep_residency_ms": 60000,
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "conditions": {
+        "brightness_nits": 0,
+        "refresh_millihz": 0,
+        "present_millifps": 0,
+        "picture_level_permille": 0,
+        "wifi": true,
+        "bluetooth": true,
+        "keyboard_cover": true,
+        "ambient_mC": 25000,
+        "network_mode": "none"
+      },
+      "intervals": [
+        {"capture_id": "sim-105", "start_ms": 0, "end_ms": 30000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 800, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null},
+        {"capture_id": "sim-105", "start_ms": 30000, "end_ms": 60000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 799, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null}
+      ],
+      "soc_scope": null,
+      "protocol": "none",
+      "negotiated_limit_mW": null
+    },
+    {
+      "capture_id": "sim-106",
+      "workload": "deep_sleep",
+      "adapter": "unplugged",
+      "channels": [
+        "battery"
+      ],
+      "sleep_residency_ms": 30000,
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "conditions": {
+        "brightness_nits": 0,
+        "refresh_millihz": 0,
+        "present_millifps": 0,
+        "picture_level_permille": 0,
+        "wifi": true,
+        "bluetooth": true,
+        "keyboard_cover": true,
+        "ambient_mC": 25000,
+        "network_mode": "none"
+      },
+      "intervals": [
+        {"capture_id": "sim-106", "start_ms": 0, "end_ms": 15000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 800, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null},
+        {"capture_id": "sim-106", "start_ms": 15000, "end_ms": 30000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 799, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null}
+      ],
+      "soc_scope": null,
+      "protocol": "none",
+      "negotiated_limit_mW": null
+    },
+    {
+      "capture_id": "sim-107",
+      "workload": "deep_sleep",
+      "adapter": "unplugged",
+      "channels": [
+        "battery"
+      ],
+      "sleep_residency_ms": 70000,
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "conditions": {
+        "brightness_nits": 0,
+        "refresh_millihz": 0,
+        "present_millifps": 0,
+        "picture_level_permille": 0,
+        "wifi": true,
+        "bluetooth": true,
+        "keyboard_cover": true,
+        "ambient_mC": 25000,
+        "network_mode": "none"
+      },
+      "intervals": [
+        {"capture_id": "sim-107", "start_ms": 0, "end_ms": 35000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 800, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null},
+        {"capture_id": "sim-107", "start_ms": 35000, "end_ms": 70000, "battery_direction": "discharge", "battery_mW": -400, "battery_temp_mC": 30000, "charge_permille": 799, "soc_temp_mC": null, "limit_reason": "unknown", "reported_soc_limit_mW": null}
+      ],
+      "soc_scope": null,
+      "protocol": "none",
+      "negotiated_limit_mW": null
+    }
+  ]
+}

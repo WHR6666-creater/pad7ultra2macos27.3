@@ -1,0 +1,34 @@
+{
+  "actual_device_bytes": null,
+  "actual_free_bytes": null,
+  "authorized_increment_bytes": 0,
+  "bank2_claimed_bytes": 0,
+  "bootable": false,
+  "device_verified": false,
+  "extracted_hashes": {
+    "window-memory-excluded-ranges.patch": [
+      "a53fdc0d23cdac9d8764e81e64a37cbfa8cb46967ea1151ca7eedd20467fb9e0",
+      203,
+      311,
+      "f9ec7be3318894fb8e0802e67752adcec0b5e53193da20bc788dd62d9a857f84"
+    ],
+    "window-outside-memory-adoption.patch": [
+      "9496b5b0f92c93e55a00f878a8619e8f5ec9839dc82be71408bc3e408cf36f53",
+      328,
+      434,
+      "455b650c357ca4ca8affc9098ada7e01f4e169012a2d90c322462cd63841eb27"
+    ]
+  },
+  "provenance_proven": false,
+  "results": {
+    "disagreements": 0,
+    "extra_page_loss": 999,
+    "head_rejections": 2,
+    "kept_reduced": 1016,
+    "random": 2000,
+    "sessions": 8
+  },
+  "scope": "synthetic-math-only",
+  "status": "host-verified",
+  "target_objects_executed": false
+}

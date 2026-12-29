@@ -1,0 +1,235 @@
+{
+  "audio_device_opened": false,
+  "blockers": [
+    "no verified ADSP session, power transitions or routing on this target",
+    "no device-specific calibration, gain limits, or amplifier protection verification",
+    "no verified microphone path, sleep/wake state, or macOS audio service"
+  ],
+  "board": {
+    "amplifier_overrides": [
+      {
+        "chip": "cs35l43",
+        "irq_ref": "&dw_gpio0 6 0x0",
+        "label": "spk1",
+        "line": 16,
+        "prefix": "WUL",
+        "reset_ref": "&dw_gpio5 10 0",
+        "sound_channel": 0,
+        "supply": "mldo7"
+      },
+      {
+        "chip": "cs35l43",
+        "irq_ref": "&dw_gpio1 8 0x0",
+        "label": "spk3",
+        "line": 45,
+        "prefix": "WUR",
+        "reset_ref": "&dw_gpio5 10 0",
+        "sound_channel": 1,
+        "supply": "mldo7"
+      },
+      {
+        "chip": "cs35l45",
+        "irq_ref": "&dw_gpio2 5 0x0",
+        "label": "cs35l45_1",
+        "line": 74,
+        "prefix": "TUL",
+        "reset_ref": "&dw_gpio5 10 0",
+        "sound_channel": 2,
+        "supply": "mldo7"
+      },
+      {
+        "chip": "cs35l45",
+        "irq_ref": "&dw_gpio2 6 0x0",
+        "label": "cs35l45_2",
+        "line": 152,
+        "prefix": "TUR",
+        "reset_ref": "&dw_gpio5 10 0",
+        "sound_channel": 3,
+        "supply": "mldo7"
+      },
+      {
+        "chip": "cs35l43",
+        "irq_ref": "&dw_gpio0 25 0x0",
+        "label": "spk6",
+        "line": 230,
+        "prefix": "WDL",
+        "reset_ref": "&dw_gpio5 10 0",
+        "sound_channel": 0,
+        "supply": "mldo7"
+      },
+      {
+        "chip": "cs35l43",
+        "irq_ref": "&dw_gpio0 26 0x0",
+        "label": "spk8",
+        "line": 259,
+        "prefix": "WDR",
+        "reset_ref": "&dw_gpio5 10 0",
+        "sound_channel": 1,
+        "supply": "mldo7"
+      },
+      {
+        "chip": "cs35l45",
+        "irq_ref": "&dw_gpio0 27 0x0",
+        "label": "cs35l45_3",
+        "line": 288,
+        "prefix": "TDL",
+        "reset_ref": "&dw_gpio5 10 0",
+        "sound_channel": 2,
+        "supply": "mldo7"
+      },
+      {
+        "chip": "cs35l45",
+        "irq_ref": "&dw_gpio0 28 0x0",
+        "label": "cs35l45_4",
+        "line": 366,
+        "prefix": "TDR",
+        "reset_ref": "&dw_gpio5 10 0",
+        "sound_channel": 3,
+        "supply": "mldo7"
+      }
+    ],
+    "codec_override": {
+      "label": "cs47l92",
+      "line": 465,
+      "physical_mic_layout": null,
+      "status_from_overlay": null
+    },
+    "reset_reference_shared": true,
+    "sound_channel_is_unique": false
+  },
+  "capture_verified": false,
+  "conflicts": [
+    "Linux and WoA README assign opposite acoustic roles to the two chip families",
+    "WoA smartpa header mentions protected mute; actual runtime path unverified"
+  ],
+  "device_verified": false,
+  "firmware_loaded": false,
+  "hardware_route": null,
+  "hardware_volume": null,
+  "hardware_writes": 0,
+  "linux": {
+    "declared_capture": [
+      "XR_TDM9_TX",
+      "XR_media2"
+    ],
+    "declared_playback": [
+      "XR_media1",
+      "XR_TDM7_RX"
+    ],
+    "frontends": {
+      "Audio/Sink": {
+        "declared_path": "hw:0,1",
+        "profile": {
+          "channels": 2,
+          "format": "S16LE",
+          "period_frames": 960,
+          "position": "FL,FR",
+          "rate": 48000,
+          "ring_periods": 4
+        },
+        "suspend_setting_seconds": 5
+      },
+      "Audio/Source": {
+        "declared_path": "hw:0,2",
+        "profile": {
+          "channels": 2,
+          "format": "S16LE",
+          "period_frames": 960,
+          "position": "FL,FR",
+          "rate": 48000,
+          "ring_periods": 4
+        },
+        "suspend_setting_seconds": 5
+      }
+    },
+    "init_mentions_adsp_keep_powered": true,
+    "mixer_success_verified": false,
+    "power_down_verified": false,
+    "prefixes_match_overlay": true,
+    "real_standby_watts": null
+  },
+  "sources": [
+    {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "git_blob": "7766f8316396ed897684ff5c47e1c225ee7e9f2a",
+      "path": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_audio_overlay.dtsi",
+      "sha256": "abd1f7d71e1aae1ff4d52a68aaa2f04d9face0de0dea223e73fa198433bf0b76",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_audio_overlay.dtsi"
+    },
+    {
+      "commit": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "git_blob": "63beba6ec28e31101e7aa0d8a78f55c1deba6bd5",
+      "path": "README.md",
+      "sha256": "0413333ce631aac3a8db6b87e519ef918e0b3ce63afc3ac82742f2d5dd6135eb",
+      "slug": "ayyy7128/jinghu-linux",
+      "url": "https://github.com/ayyy7128/jinghu-linux/blob/592599bcb171bcc1840cb4dfe0aa0816c29fdad2/README.md"
+    },
+    {
+      "commit": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "git_blob": "c999184d711010925dce853440cc2129f15dffe5",
+      "path": "README.md",
+      "sha256": "3fe488d1c31014e8ddcc6b17994b4595fa45d1f41928b11e0dbf439d42b4f74f",
+      "slug": "ayyy7128/O1-WoA-Drivers",
+      "url": "https://github.com/ayyy7128/O1-WoA-Drivers/blob/b3fec281e2fbdb24ae8d24b7b5734ba7933235fc/README.md"
+    },
+    {
+      "commit": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "git_blob": "be2f3c4a8984ce51880c8a7cbd7d0b5ea577b220",
+      "path": "rootfs-overlay/etc/pipewire/pipewire.conf.d/50-jinghu-speaker.conf",
+      "sha256": "6f89d803579037b689aac827497cdbaa11623fac1812871849512e0f3d751119",
+      "slug": "ayyy7128/jinghu-linux",
+      "url": "https://github.com/ayyy7128/jinghu-linux/blob/592599bcb171bcc1840cb4dfe0aa0816c29fdad2/rootfs-overlay/etc/pipewire/pipewire.conf.d/50-jinghu-speaker.conf"
+    },
+    {
+      "commit": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "git_blob": "6895ca343c800e504ac13fa5355f56ea39b8be93",
+      "path": "rootfs-overlay/usr/local/bin/jinghu-audio-init.sh",
+      "sha256": "67bb478e4fd6ff4a87fb8c0ed39f4f06705ef29228fe7f4d983e5220178f0ad0",
+      "slug": "ayyy7128/jinghu-linux",
+      "url": "https://github.com/ayyy7128/jinghu-linux/blob/592599bcb171bcc1840cb4dfe0aa0816c29fdad2/rootfs-overlay/usr/local/bin/jinghu-audio-init.sh"
+    },
+    {
+      "commit": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "git_blob": "1c1fb18de35d3a85c4c26803ef05c3693e0b2e86",
+      "path": "rootfs-overlay/etc/systemd/system/jinghu-audio-init.service",
+      "sha256": "7f16444613f15850f24e11fee8a5f22033569c841b8781b0a2157d66603bef33",
+      "slug": "ayyy7128/jinghu-linux",
+      "url": "https://github.com/ayyy7128/jinghu-linux/blob/592599bcb171bcc1840cb4dfe0aa0816c29fdad2/rootfs-overlay/etc/systemd/system/jinghu-audio-init.service"
+    },
+    {
+      "commit": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "git_blob": "cca3fb3d4d048e5737c88b0e1a75c5e8a6e2def1",
+      "path": "drivers/audio/o1audio_portcls.h",
+      "sha256": "ef5f32e2c2c4f6cc9e3d504841308e761eb5ef76f861a02ff5692a339d4a686d",
+      "slug": "ayyy7128/O1-WoA-Drivers",
+      "url": "https://github.com/ayyy7128/O1-WoA-Drivers/blob/b3fec281e2fbdb24ae8d24b7b5734ba7933235fc/drivers/audio/o1audio_portcls.h"
+    },
+    {
+      "commit": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "git_blob": "9bfa3d5271a2e1525543ca1ce528ed84a09be681",
+      "path": "drivers/audio/o1audio_smartpa.h",
+      "sha256": "94d7b65eaff771379a5f8c67ee93ed1f1519baaecd5093392579338b5a79d5e7",
+      "slug": "ayyy7128/O1-WoA-Drivers",
+      "url": "https://github.com/ayyy7128/O1-WoA-Drivers/blob/b3fec281e2fbdb24ae8d24b7b5734ba7933235fc/drivers/audio/o1audio_smartpa.h"
+    }
+  ],
+  "speaker_output_verified": false,
+  "status": "source-only",
+  "windows": {
+    "calibration_obtained": false,
+    "dai_channels_parameterized": true,
+    "driver_executed": false,
+    "private_calibration_required_by_readme": true,
+    "property_names": [
+      "VOLUMELEVEL",
+      "MUTE"
+    ],
+    "smartpa_header_mentions_locked_mute": true,
+    "stream": {
+      "bit_width": 16,
+      "channels": 2,
+      "sample_rate": 48000
+    }
+  }
+}

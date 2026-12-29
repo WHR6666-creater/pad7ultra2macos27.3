@@ -1,0 +1,89 @@
+# Windows 主机复核
+
+主测试集共 1006 项，通过 1006，失败或错误 0，跳过 0。重复运行与原生对照不重复计入用例数。
+
+命令与检查共 73 项，符合预期 73 项。非零期望值为主动拒绝测试。复核时间 2026-12-29T09:23:57+00:00。
+
+原始 DTC 对照使用工程内由公开源码编译的工具。验证可执行文件和来源后仅为单元测试子进程提供，不改系统设置。干净副本也使用这个独立主机工具。所有板级回放均使用合成输入。预期拒绝属于防误判测试，不表示相关功能已在平板上实现。
+
+| 命令 | 期望 | 实际 | 结论 |
+|---|---:|---:|---|
+| `python tools/catalog.py` | 0 | 0 | 通过 |
+| `python fixtures/fdt/make_fixture.py` | 0 | 0 | 通过 |
+| `python tools/jinghu_memory.py --input fixtures/o80-synthetic.json --out reports/memory` | 0 | 0 | 通过 |
+| `python tools/jinghu_memory.py --input fixtures/o80-damaged.json --out reports/memory/negative` | 2 | 2 | 通过 |
+| `python tools/jinghu_fdt.py --meta fixtures/fdt/synthetic.json --dtb fixtures/fdt/synthetic.dtb --efi fixtures/fdt/synthetic.efi.bin --out reports/fdt` | 0 | 0 | 通过 |
+| `python tools/bank_budget.py` | 0 | 0 | 通过 |
+| `python tools/span_bounds.py` | 0 | 0 | 通过 |
+| `python tools/memory_lab.py` | 0 | 0 | 通过 |
+| `python tools/board.py --offline` | 0 | 0 | 通过 |
+| `python tools/board.py --offline --require-boot` | 2 | 2 | 通过 |
+| `python tools/input_demo.py` | 0 | 0 | 通过 |
+| `python tools/gop.py --input fixtures/input/gop-synthetic.json --out reports/input/gop.json` | 0 | 0 | 通过 |
+| `python tools/gop_handoff.py --input fixtures/input/gop-handoff.json --out reports/input/gop-handoff.json` | 0 | 0 | 通过 |
+| `python tools/input_replay.py --input fixtures/input/gt7997f-synthetic.json --out reports/input/gt7997f.json` | 0 | 0 | 通过 |
+| `python tools/input_pogo.py --input fixtures/input/pogo-synthetic.json --out reports/input/pogo.json` | 0 | 0 | 通过 |
+| `python tools/acceptance.py` | 0 | 0 | 通过 |
+| `python tools/arrival.py` | 0 | 0 | 通过 |
+| `python tools/arrival.py --require-boot` | 2 | 2 | 通过 |
+| `python tools/arrival.py --input fixtures/arrival/arrival.json` | 2 | 2 | 通过 |
+| `python tools/handoff_record.py --demo` | 0 | 0 | 通过 |
+| `python tools/handoff_record.py --template` | 2 | 2 | 通过 |
+| `python tools/entry_source.py` | 0 | 0 | 通过 |
+| `python tools/hob_review.py --demo` | 0 | 0 | 通过 |
+| `python tools/table_route.py` | 0 | 0 | 通过 |
+| `python tools/fdt_policy.py` | 0 | 0 | 通过 |
+| `python tools/boot_session.py` | 0 | 0 | 通过 |
+| `python tools/boot_session.py --require-device` | 2 | 2 | 通过 |
+| `python tools/ufs_handoff.py --demo` | 0 | 0 | 通过 |
+| `python tools/ufs_handoff.py --template` | 2 | 2 | 通过 |
+| `python tools/dma_coverage.py --demo` | 0 | 0 | 通过 |
+| `python tools/adt_projection.py --demo` | 0 | 0 | 通过 |
+| `python tools/digitizer.py` | 0 | 0 | 通过 |
+| `python tools/cpu_boot.py` | 0 | 0 | 通过 |
+| `python tools/cpu_boot.py --require-device` | 2 | 2 | 通过 |
+| `python tools/kernel_series.py` | 0 | 0 | 通过 |
+| `python tools/kernel_memory.py` | 0 | 0 | 通过 |
+| `python tools/vm_display.py` | 0 | 0 | 通过 |
+| `python tools/kernel_gitcheck.py` | 0 | 0 | 通过 |
+| `python tools/mali_bridge.py` | 0 | 0 | 通过 |
+| `python tools/mali_bridge.py --require-device` | 2 | 2 | 通过 |
+| `python tools/desk_replay_fixture.py` | 0 | 0 | 通过 |
+| `python tools/desk_replay.py` | 0 | 0 | 通过 |
+| `python tools/desk_replay.py --input fixtures/desk-replay/synthetic.json --out reports/desk-replay/synthetic` | 0 | 0 | 通过 |
+| `python tools/goodix_delta.py` | 0 | 0 | 通过 |
+| `python tools/radio_native.py` | 0 | 0 | 通过 |
+| `python tools/pd_session.py` | 0 | 0 | 通过 |
+| `python tools/pd_session.py --input fixtures/pd-session/synthetic.json --out reports/pd-session/synthetic` | 0 | 0 | 通过 |
+| `python tools/pps_refresh.py` | 0 | 0 | 通过 |
+| `python tools/pps_refresh.py --synthetic` | 0 | 0 | 通过 |
+| `python tools/app_session.py --check-assets` | 0 | 0 | 通过 |
+| `python tools/app_session.py --demo` | 0 | 0 | 通过 |
+| `python tools/mu_dynamic.py` | 0 | 0 | 通过 |
+| `python tools/ram_pressure.py` | 0 | 0 | 通过 |
+| `python tools/osdelta.py` | 0 | 0 | 通过 |
+| `python tools/osdelta.py --require-target` | 2 | 2 | 通过 |
+| `python tools/release_dry.py --report` | 0 | 0 | 通过 |
+| `python tools/release_dry.py --require-target` | 2 | 2 | 通过 |
+| `python tools/energy_audit.py` | 0 | 0 | 通过 |
+| `python tools/energy_audit.py --input fixtures/energy/synthetic.json --out reports/energy/synthetic` | 0 | 0 | 通过 |
+| `python tools/pps_audit.py` | 0 | 0 | 通过 |
+| `python tools/pps_audit.py --input fixtures/power/synthetic-pps.json --out reports/power/synthetic` | 0 | 0 | 通过 |
+| `python tools/charge_paths.py` | 0 | 0 | 通过 |
+| `python tools/pd_capture.py` | 0 | 0 | 通过 |
+| `python tools/pps_audit.py --input fixtures/power/synthetic-fixed-5v.json --out reports/power/synthetic-fixed-5v` | 0 | 0 | 通过 |
+| `python tools/pps_audit.py --input fixtures/power/synthetic-fixed-60.json --out reports/power/synthetic-fixed-60` | 0 | 0 | 通过 |
+| `python tools/pps_audit.py --input fixtures/power/synthetic-fixed-65.json --out reports/power/synthetic-fixed-65` | 0 | 0 | 通过 |
+| `python tools/pps_audit.py --input fixtures/power/synthetic-pps-60.json --out reports/power/synthetic-pps-60` | 0 | 0 | 通过 |
+| `python tools/o80_audio.py` | 0 | 0 | 通过 |
+| `python tools/sleep_audit.py` | 0 | 0 | 通过 |
+| `python tools/sleep_audit.py --input fixtures/sleep/synthetic.json --energy fixtures/sleep/energy-synthetic.json --out reports/sleep/synthetic` | 0 | 0 | 通过 |
+| `python tools/os_gate.py --input fixtures/os/synthetic-manifest.json --system-version fixtures/os/synthetic-SystemVersion.plist --abi fixtures/os/synthetic-abi.json --out build/synthetic-os` | 0 | 0 | 通过 |
+| `python -m unittest discover -s tests -v` | 0 | 0 | 通过 |
+| `python -m unittest discover -s tests -v`（无 refs 副本） | 0 | 0 | 通过 |
+
+本轮覆盖的工具、驱动、板级输入、测试与固定夹具共 407 项。
+
+输入清单 SHA-256 d1a3faccbfcfa5c4540d3c5f81ea83318721de41234a813be3cf6070d73ba46e
+
+运行前后输入一致。

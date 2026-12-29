@@ -1,0 +1,29 @@
+{
+  "availability": "selected-source",
+  "blob_ids": {
+    "xring-dts/O1/soc/O1.dtsi": "6eaa87be9d7fd6ef82657ca3d76e2dc66f2ea01d",
+    "xring-dts/O1/soc/O1_basic.dts": "934f298b4bae891fab8c0c06e69b914813cc2c07",
+    "xring-dts/O1/soc/O1_cpu.dtsi": "0b400ddd1f17ebbacd08483410e3b0e62d90aaa9",
+    "xring-dts/O1/soc/O1_dvfs_gov.dtsi": "cf54f42d9a9032ba0164f6ae675e1898fa6f1af0",
+    "xring-dts/O1/soc/O1_thermal.dtsi": "c877ad33d6bf2a4f02d1b151bd618a63f462b135"
+  },
+  "checked_utc": "2026-12-29T04:00:00+00:00",
+  "compiled": false,
+  "errors": {},
+  "expected_ref": "refs/heads/dijun-v-oss",
+  "files": {
+    "xring-dts/O1/soc/O1.dtsi": "267b8f210d99595025ab869e5a0352e03cf4c6454c664ee42240fe9ae719b92f",
+    "xring-dts/O1/soc/O1_basic.dts": "1aaa88c8c460d99bf5d93439bb3956f263bee84d691b155b96d93d6f166e8133",
+    "xring-dts/O1/soc/O1_cpu.dtsi": "919a6196a96c4abf6241b5af80bf875a7053048b9b90507d7e64455c69a3e98a",
+    "xring-dts/O1/soc/O1_dvfs_gov.dtsi": "22c115d5e917cafdaabbe28fdc230be3f185f017c4adadb69d04c68a45dec6c9",
+    "xring-dts/O1/soc/O1_thermal.dtsi": "4be5381a68a2d07263e57e3270cf4e389bb368b5fc98ea482f61b7560b3e39db"
+  },
+  "license": "unknown",
+  "local_modifications": false,
+  "method": "GitHub contents API O1/soc only, selected raw text, Git blob + SHA-256",
+  "remote_resolved": true,
+  "resolved_sha": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+  "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+  "source_obtained": true,
+  "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource"
+}

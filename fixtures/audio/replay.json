@@ -1,0 +1,38 @@
+{
+  "kind": "synthetic",
+  "board": "O80",
+  "device": "jinghu",
+  "build": "26C62",
+  "geometry": {
+    "format": "S16LE",
+    "rate": 48000,
+    "channels": 2,
+    "position": "FL,FR",
+    "period_frames": 960,
+    "ring_periods": 4
+  },
+  "periods": 6,
+  "impulses": [
+    {"frame": 19, "channel": "FL", "sample": 24001},
+    {"frame": 643, "channel": "FR", "sample": -16003}
+  ],
+  "timeline": [
+    ["open", 0, 0, 0],
+    ["volume", 0, 0, 24576],
+    ["start", 0, 0, 0],
+    ["period", 0, 0, 0],
+    ["mute", 960, 20000000, 0],
+    ["period", 960, 20000000, 0],
+    ["unmute", 1920, 40000000, 0],
+    ["period", 1920, 40000000, 0],
+    ["mute", 2880, 60000000, 0],
+    ["volume", 2880, 60000000, 8192],
+    ["period", 2880, 60000000, 0],
+    ["unmute", 3840, 80000000, 0],
+    ["period", 3840, 80000000, 0],
+    ["volume", 4800, 100000000, 0],
+    ["period", 4800, 100000000, 0],
+    ["stop", 5760, 120000000, 0],
+    ["close", 5760, 120000000, 0]
+  ]
+}

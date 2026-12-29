@@ -1,0 +1,68 @@
+{
+  "actual_device_bytes": null,
+  "actual_free_bytes": null,
+  "authorized_increment_bytes": 0,
+  "bank2_claimed_bytes": 0,
+  "bootable": false,
+  "bound_replays": 24,
+  "cases": {
+    "16384-early-auto": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "16384-early-config": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "16384-late-config": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "16384-partial": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "4096-early-auto": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "4096-early-config": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "4096-late-config": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "4096-partial": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    }
+  },
+  "device_access": false,
+  "device_verified": false,
+  "field_orders": 720,
+  "full_trees_saved": 0,
+  "provenance_proven": false,
+  "short_inputs": 1428,
+  "status": "synthetic-only",
+  "synthetic_only": true,
+  "unrelated_values_exported": 0,
+  "valid_comparisons": 744
+}

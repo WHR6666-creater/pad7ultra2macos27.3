@@ -1,0 +1,8 @@
+{
+  "status": "host-verified",
+  "kind": "synthetic",
+  "cpu_trace_cases": 52,
+  "ring_positive": 512,
+  "ring_negative": 512,
+  "device_verified": false
+}

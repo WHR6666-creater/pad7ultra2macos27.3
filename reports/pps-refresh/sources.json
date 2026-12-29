@@ -1,0 +1,143 @@
+{
+  "anchors": [
+    {
+      "label": "保存能力项",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3598"
+    },
+    {
+      "label": "供电就绪",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3807"
+    },
+    {
+      "label": "供电存在状态",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3810"
+    },
+    {
+      "label": "拒绝",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3850"
+    },
+    {
+      "label": "等待",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3851"
+    },
+    {
+      "label": "不支持",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3852"
+    },
+    {
+      "label": "恢复先前电压记录",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3869"
+    },
+    {
+      "label": "回到接收就绪",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3879"
+    },
+    {
+      "label": "接受",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3953"
+    },
+    {
+      "label": "进入电源过渡",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3968"
+    },
+    {
+      "label": "重传处理",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L4236"
+    },
+    {
+      "label": "从已存能力中选择",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L4602"
+    },
+    {
+      "label": "PPS 能力匹配",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L4836"
+    },
+    {
+      "label": "PPS 协商状态",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L5945"
+    },
+    {
+      "label": "接收能力变更后的回退路径",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L5962"
+    },
+    {
+      "label": "就绪前提",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L7705"
+    },
+    {
+      "label": "已有 PPS 的后续协商",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L7711"
+    },
+    {
+      "label": "退出 PPS 的路径",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L7833"
+    },
+    {
+      "label": "接受类型",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L19"
+    },
+    {
+      "label": "拒绝类型",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L20"
+    },
+    {
+      "label": "供电就绪类型",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L22"
+    },
+    {
+      "label": "等待类型",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L28"
+    },
+    {
+      "label": "不支持类型",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L31"
+    },
+    {
+      "label": "查询类型",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L35"
+    },
+    {
+      "label": "请求类型",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L46"
+    },
+    {
+      "label": "版本字段",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L82"
+    },
+    {
+      "label": "三位编号",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L89"
+    },
+    {
+      "label": "标准 SOP",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/tcpm.h#L43"
+    },
+    {
+      "label": "接收接口",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/tcpm.h#L184"
+    },
+    {
+      "label": "硬复位通知",
+      "url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/tcpm.h#L189"
+    }
+  ],
+  "device_verified": false,
+  "hardware_commands": 0,
+  "kind": "static_reference",
+  "linux_revision": "ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7",
+  "manual_specification_pages": [
+    "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB_5F00_PD_5F00_R3_5F00_0-V2.0-20190829-_2B00_-ECNs-2020_2D00_02_2D00_07.pdf#page=198",
+    "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB_5F00_PD_5F00_R3_5F00_0-V2.0-20190829-_2B00_-ECNs-2020_2D00_02_2D00_07.pdf#page=200",
+    "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB_5F00_PD_5F00_R3_5F00_0-V2.0-20190829-_2B00_-ECNs-2020_2D00_02_2D00_07.pdf#page=339",
+    "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB_5F00_PD_5F00_R3_5F00_0-V2.0-20190829-_2B00_-ECNs-2020_2D00_02_2D00_07.pdf#page=501"
+  ],
+  "sha256": {
+    "COPYING": "fb5a425bd3b3cd6071a3a9aff9909a859e7c1158d54d32e07658398cd67eb6a0",
+    "drivers/usb/typec/tcpm/tcpm.c": "5d49f8375a2439582bdc9bbb55e39075cfc32fa5c4c8f54175a07c70543ebfa9",
+    "include/linux/usb/pd.h": "c844b3db3f0e4f3cf760d68ba3ff96145d73988c8d030aad8c29b2c1e9a88b50",
+    "include/linux/usb/tcpm.h": "95f552f3d435439ebfeb6cfee4ceede1f4dbc9b9f446b9e21634bf1165ade527"
+  },
+  "specification_pdf_in_local_lock": false,
+  "timer_reference": "USB-PD-R3.0-v2.0-ECN-2020",
+  "timers_derived_from_linux": false
+}

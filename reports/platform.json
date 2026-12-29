@@ -1,0 +1,80 @@
+{
+  "blocked": [
+    "live topology",
+    "CNTFRQ_EL0",
+    "redistributor affinities",
+    "IPI and timer trace",
+    "arm64e features"
+  ],
+  "board_id_expression": "0x9080101",
+  "clusters": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9
+    ]
+  ],
+  "common_timer_hz_only": 38400000,
+  "console": [
+    2685140992,
+    262144
+  ],
+  "device_verified": false,
+  "gic": {
+    "distributor": [
+      3955228672,
+      65536
+    ],
+    "redistributors": [
+      3955752960,
+      2621440
+    ],
+    "stride": 262144
+  },
+  "kind": "source-only",
+  "method": "smc",
+  "mpidr": [
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1280,
+    1536,
+    1792,
+    2048,
+    2304
+  ],
+  "observed_cntfrq": null,
+  "ppi": [
+    13,
+    14,
+    11,
+    10
+  ],
+  "source_revisions": {
+    "MiCode/Xiaomi_Kernel_OpenSource": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+    "ayyy7128/Mu-XringO1": "4dccb88119fe24788c847506da57f095996b7e79",
+    "liang1228/UniXNU-xring-o1-common": "42939304126d8d211d0a5f234c2f0ec7cd6487be"
+  },
+  "status": "blocked",
+  "timer_intid": [
+    29,
+    30,
+    27,
+    26
+  ]
+}

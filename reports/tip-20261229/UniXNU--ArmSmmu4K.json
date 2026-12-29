@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-12-29T07:19:04+00:00",
+  "compiled": false,
+  "files": {
+    "ArmSmmu4KLive.c": "535db88814deee36b38cf92a258a2e18f15d96c5bcffddaede046f67365a72fa",
+    "ArmSmmu4KLive.h": "fe97ba73733d7442d7dd07a5c1a78423f730769bac0b31e2b9627c85b13bbbaa",
+    "LICENSE": "7a730b868c1ff986cdfc210a7b140ab4e0a31bf7db1d15db901427973efaa70f"
+  },
+  "git_blob_ids": {
+    "ArmSmmu4KLive.c": "eff36106b78450415f8654f30bd794950df41dd9",
+    "ArmSmmu4KLive.h": "1171102905b33bc953f1d95018f07fb821710a8f",
+    "LICENSE": "f5c414937b4ed3a6ab74952b5c2f29ad4471f563"
+  },
+  "license_file": "LICENSE",
+  "local_modifications": false,
+  "method": "selected HTTPS text with git tree IDs",
+  "resolved_sha": "1ed0093b003d6f90cbd2f93f01f2c27cb4afeaec",
+  "slug": "UniXNU/ArmSmmu4K",
+  "url": "https://github.com/UniXNU/ArmSmmu4K"
+}

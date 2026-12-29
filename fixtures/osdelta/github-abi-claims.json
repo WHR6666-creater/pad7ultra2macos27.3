@@ -1,0 +1,58 @@
+{
+  "candidate": {
+    "scripts/data/ioaccelerator-base-abi-26C62.json": {
+      "git_blob": "5376eed2f721446b4f8507f0dbecea41b0f93e82",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    }
+  },
+  "prelink": {
+    "fixtures/fileset-26C62-symbols.json": {
+      "git_blob": "e27e3bbcf50c94829c72e2b99bfad0b0adbd3037",
+      "field": "inputs.kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    }
+  },
+  "sheng": {
+    "scripts/hid-device-26C62.json": {
+      "git_blob": "69f451ed6110ebcafd6b5a56314cf86a40409955",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    },
+    "scripts/hid-event-service-26C62.json": {
+      "git_blob": "d28816f054ca34fb45c34df57f3c332742b9be40",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    },
+    "scripts/legacy-display-26C62.json": {
+      "git_blob": "d9a6d31cf98e7f18c306df88a740766f70b3083a",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    },
+    "scripts/net-ether-26C62.json": {
+      "git_blob": "f8de458a6c7c90819db8116aa16dbd74ecb0d8ba",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    },
+    "scripts/software-aes-26C62.json": {
+      "git_blob": "cdeea6296fae0c1da146b51c1a15aa22eaaeb239",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    },
+    "scripts/usb-uvc-26C62.json": {
+      "git_blob": "0f55165cc33a53cecbb360b22988f8ec20bf73b1",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    },
+    "scripts/usb-xdci-26C62.json": {
+      "git_blob": "c85b83bbba72d16f611489d7c4b3e40f97173e67",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    },
+    "scripts/usb-xhci-26C62.json": {
+      "git_blob": "6cd5106332423facba4bb0a18ba4897df7e37ba1",
+      "field": "kernelcache_sha256",
+      "declared_kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e"
+    }
+  }
+}

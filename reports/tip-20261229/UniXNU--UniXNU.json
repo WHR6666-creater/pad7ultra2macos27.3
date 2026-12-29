@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-29T07:19:10+00:00",
+  "compiled": false,
+  "files": {
+    "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b",
+    "devices.toml": "5e8b69d830775d08fb366202f72c29f8d12e8c11b37c1037050ed30632a7ffde",
+    "docs/zh/devices/jinghu.md": "399a97f0e3bb9531b8159ac9a8fc9bfbf5c2dcc1a8db89aa1f7c8ef5354b2760",
+    "profiles/os/macos-27.3-26C5035r/profile.toml": "6b1c6b053d768fb5a7d992f713fe115195f7d6cc4eb6bb922802fe423bfbbe80"
+  },
+  "git_blob_ids": {
+    "LICENSE": "f63d2a6e4c80c3bf8d44b047458468289927593d",
+    "devices.toml": "6f86902f974ecaced6163ddac07e024b2da983ee",
+    "docs/zh/devices/jinghu.md": "6a588b6c49697af197932df78d62783230a0a2b1",
+    "profiles/os/macos-27.3-26C5035r/profile.toml": "9fd2f063654170dd4654e814e6c825e373941175"
+  },
+  "license_file": "LICENSE",
+  "local_modifications": false,
+  "method": "selected HTTPS text with git tree IDs",
+  "resolved_sha": "c06ca3c49d1a3e18144421c80aa4386181f73b8c",
+  "slug": "UniXNU/UniXNU",
+  "url": "https://github.com/UniXNU/UniXNU"
+}

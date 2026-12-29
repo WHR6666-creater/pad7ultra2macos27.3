@@ -1,0 +1,38 @@
+{
+  "availability": "selected-source",
+  "blob_ids": {
+    "drivers/XringPerf/XringPmControllerPerf120V95.cpp": "20d045c4accd37e645d38cd607de84c30e028897",
+    "drivers/XringPerf/include/PlanCDvfsPolicyV95Core.h": "433298be3e086655df48935e91f998d7b682668f",
+    "drivers/XringPerf/include/XringPowerSnapshot.h": "9b2eafc033e18e7ff4299c434deed0b87e9ba3ca",
+    "drivers/XringPerf/include/XringThermalLevelCore.h": "c69a1b09b5a89d5c840aa0b95fdb99d92fa5e766",
+    "drivers/XringPower/XringBatteryFastChargeV22.cpp": "d6eb0c9a7d08544127881e7017100edbdcb027f8",
+    "drivers/XringPower/XringBatteryV2FixCore.h": "74ee3b8138bbdabca93555940b5c18570c692742",
+    "drivers/XringPower/XringChargePumpCore.h": "547dde47a1315f57fad5db6b4b09bddfb1e86d59",
+    "drivers/XringPower/XringFastChargeCore.h": "3615b93078c9c595a46801b883ec1dd104e45695",
+    "drivers/XringPower/XringPdSinkCore.h": "01cd0bdcdf81ac2422936c07a69185c66bcbf213"
+  },
+  "checked_utc": "2026-12-29T04:00:00+00:00",
+  "compiled": false,
+  "errors": {},
+  "expected_ref": "P0 fixed 2026-12-27",
+  "files": {
+    "drivers/XringPerf/XringPmControllerPerf120V95.cpp": "f43c202e5383f7ae246c59da14c39d8905deea18c789b8bcd92d2c44307ef5db",
+    "drivers/XringPerf/include/PlanCDvfsPolicyV95Core.h": "9a292c83178ea34414bb0e6930ace5b03fc4bb9f9c807421f0f9960b39132e01",
+    "drivers/XringPerf/include/XringPowerSnapshot.h": "f99a6313a04156bc5b731077fe7aa1f8f22c79a106c119025ea5ba517933d3b3",
+    "drivers/XringPerf/include/XringThermalLevelCore.h": "a6ee26bec5007a0f8119dc374fb87b7d1e26ad70d27dd743eb1a2e525875dacd",
+    "drivers/XringPower/XringBatteryFastChargeV22.cpp": "9c9d7ecbc02a630e3538357103c6ba3754aaf80df2f6c68f837c67c11d7f90c9",
+    "drivers/XringPower/XringBatteryV2FixCore.h": "705cc393bd53bce49482ecdeceea90b13f7c58821439925e82248620065a80fc",
+    "drivers/XringPower/XringChargePumpCore.h": "473e1670fec777e74a85fe835e068f75cee11eec3d06e44b24bc03f941e64b1e",
+    "drivers/XringPower/XringFastChargeCore.h": "5f549fe95c3a28723bfc6ce47651af7b0158e44c900acfe9296d7cc12fdeef47",
+    "drivers/XringPower/XringPdSinkCore.h": "ebf7976e47a7dbd0fe434e7012049330711bd0532ca1d04eba155dcd8812c8ae"
+  },
+  "gitlinks": {},
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "anonymous HTTPS blobless tree, git ls-tree, raw text, Git blob + SHA-256",
+  "remote_resolved": true,
+  "resolved_sha": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+  "slug": "liang1228/UniXNU-xring-o1-common",
+  "source_obtained": true,
+  "url": "https://github.com/liang1228/UniXNU-xring-o1-common"
+}

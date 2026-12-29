@@ -1,0 +1,14 @@
+{
+  "authorized_increment_bytes": 0,
+  "bank2_counted_bytes": 0,
+  "bootable": false,
+  "combinations": 128,
+  "device_access": false,
+  "device_verified": false,
+  "handoff_candidate_bytes": null,
+  "html_sha256": "2e792f84b668a03249892b2fe2087ca827d5ebe14818332181ad18d19547c8f0",
+  "kind": "static-geometry",
+  "runtime_free_bytes": null,
+  "status": "host-verified",
+  "xnu_owned_bytes": null
+}

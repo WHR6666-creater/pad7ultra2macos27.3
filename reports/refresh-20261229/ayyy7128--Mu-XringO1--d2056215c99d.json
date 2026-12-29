@@ -1,0 +1,36 @@
+{
+  "availability": "selected-source",
+  "blob_ids": {
+    "LICENSE": "808e3c34168e9df867e42fd40add680f0e2e1e27",
+    "Platforms/Xiaomi/jinghuPkg/Include/DXE.inc": "84da9484675ec21081f56eb0248a44609fcabd6a",
+    "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c": "ac6fa98b5941f0c80033645a9a2670f68dd9af34",
+    "Platforms/Xiaomi/jinghuPkg/Library/SmBiosTableLib/SmBiosTableLib.c": "220f0ea0025c2f5d9a292d04d9bbb24d6ebaf061",
+    "Platforms/Xiaomi/jinghuPkg/jinghu.dsc": "b637d4c6af5555ac1c7ee1bd7bbe2072a268d4f7",
+    "README.md": "335a092d76f25c97f6b4b73c7ce18867b6a59555",
+    "Silicon/Xring/O1Pkg/Drivers/O1FdtDxe/O1FdtDxe.c": "80a502a9a0a6697045554e83e777bbfdca04daa7",
+    "Silicon/Xring/O1Pkg/Include/O1DynamicRam.h": "e7d245d9457390d161783651f67f2d733d1bf0eb"
+  },
+  "checked_utc": "2026-12-29T04:00:00+00:00",
+  "compiled": false,
+  "errors": {},
+  "expected_ref": "HEAD @ 2026-12-29T03:39Z",
+  "files": {
+    "LICENSE": "7527aa4c7429870a190f389bf5b08dcfe38ae800bdd1131f06fa141ec5771389",
+    "Platforms/Xiaomi/jinghuPkg/Include/DXE.inc": "ea9457bed0f94419a89a771985fe2a348b523ad83bf3a5d8d58b767035b9c73b",
+    "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c": "c382bdbd1e1c9bf5d31b3b316b430c32346ed2ec85e9755ea8fdc38d785df3aa",
+    "Platforms/Xiaomi/jinghuPkg/Library/SmBiosTableLib/SmBiosTableLib.c": "fa715d261adebcbb08f9614457b99aa177ab5ff498700fee0f32dbeef8f25ec3",
+    "Platforms/Xiaomi/jinghuPkg/jinghu.dsc": "30b4b05aa71f7444fa800a52e7d9e8a08d69242bee3b1be78adeb7382e9a31e0",
+    "README.md": "2f50a432554cc5d3fa6c9df27ef50041c918be75820e581e2f32eeeb269ef21d",
+    "Silicon/Xring/O1Pkg/Drivers/O1FdtDxe/O1FdtDxe.c": "6d7c010b370afff8f052531258f87995a5306440ae667a496bb804289e8aac2c",
+    "Silicon/Xring/O1Pkg/Include/O1DynamicRam.h": "46ec3d2471bb413e69e8efb176585ae523a9cb552d597b4b6dc1009f1c75f319"
+  },
+  "gitlinks": {},
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "anonymous HTTPS blobless tree, git ls-tree, raw text, Git blob + SHA-256",
+  "remote_resolved": true,
+  "resolved_sha": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+  "slug": "ayyy7128/Mu-XringO1",
+  "source_obtained": true,
+  "url": "https://github.com/ayyy7128/Mu-XringO1"
+}

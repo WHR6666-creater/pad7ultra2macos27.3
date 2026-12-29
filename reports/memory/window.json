@@ -1,0 +1,153 @@
+{
+  "assumptions": {
+    "dram_bounds": [
+      0,
+      12884901888
+    ],
+    "layout_used": 134217728,
+    "offset": 0,
+    "release_boot_services": false
+  },
+  "bank2_negative": {
+    "eligible_increment": 0,
+    "limit": 17179869184,
+    "loader_span_if_incorrectly_added": 17179869184,
+    "minimum_joint_span_bytes": 30937186304,
+    "minimum_pa_bits": 36,
+    "xnu_below_base_filter": {
+      "eligible": 0,
+      "ranges": [],
+      "rejected": [
+        {
+          "bytes": 1073741824,
+          "end": "0x840000000",
+          "start": "0x800000000"
+        }
+      ],
+      "span": 0
+    }
+  },
+  "cases": {
+    "16384": {
+      "device_verified": false,
+      "early_reserve": 131072000,
+      "eligible_before_kernel_overhead": 9994420224,
+      "external_filter_loss": 0,
+      "head_bytes": 265289728,
+      "outside": {
+        "eligible": 1605828608,
+        "ranges": [
+          {
+            "bytes": 247463936,
+            "end": "0x20000000",
+            "start": "0x11400000"
+          },
+          {
+            "bytes": 327680000,
+            "end": "0x5dc80000",
+            "start": "0x4a400000"
+          },
+          {
+            "bytes": 712966144,
+            "end": "0xa0000000",
+            "start": "0x75810000"
+          },
+          {
+            "bytes": 317718528,
+            "end": "0xb4000000",
+            "start": "0xa1100000"
+          }
+        ],
+        "rejected": [],
+        "span": 2751463424
+      },
+      "partial_metadata_bytes": 6820352,
+      "pmap_pages": 679936,
+      "pp_attr_bytes": 1359872,
+      "pv_head_bytes": 5439488,
+      "runtime_free_bytes": null,
+      "status": "model-only",
+      "valid_bitmap_bytes": 20992,
+      "window_bytes": 8388608000,
+      "window_eligible": 8388591616,
+      "window_excluded": [
+        {
+          "bytes": 16384,
+          "end": "0x300000000",
+          "start": "0x2ffffc000"
+        }
+      ],
+      "window_start": 4496293888,
+      "xnu_owned_bytes": null
+    },
+    "4096": {
+      "device_verified": false,
+      "early_reserve": 131072000,
+      "eligible_before_kernel_overhead": 9994428416,
+      "external_filter_loss": 0,
+      "head_bytes": 265289728,
+      "outside": {
+        "eligible": 1605828608,
+        "ranges": [
+          {
+            "bytes": 247463936,
+            "end": "0x20000000",
+            "start": "0x11400000"
+          },
+          {
+            "bytes": 327680000,
+            "end": "0x5dc80000",
+            "start": "0x4a400000"
+          },
+          {
+            "bytes": 712966144,
+            "end": "0xa0000000",
+            "start": "0x75810000"
+          },
+          {
+            "bytes": 317718528,
+            "end": "0xb4000000",
+            "start": "0xa1100000"
+          }
+        ],
+        "rejected": [],
+        "span": 2730491904
+      },
+      "partial_metadata_bytes": 27229568,
+      "pmap_pages": 2714624,
+      "pp_attr_bytes": 5429248,
+      "pv_head_bytes": 21716992,
+      "runtime_free_bytes": null,
+      "status": "model-only",
+      "valid_bitmap_bytes": 83328,
+      "window_bytes": 8388608000,
+      "window_eligible": 8388599808,
+      "window_excluded": [
+        {
+          "bytes": 8192,
+          "end": "0x300000000",
+          "start": "0x2ffffe000"
+        }
+      ],
+      "window_start": 4496293888,
+      "xnu_owned_bytes": null
+    }
+  },
+  "inputs": [
+    {
+      "path": "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c",
+      "sha": "4dccb88119fe24788c847506da57f095996b7e79",
+      "sha256": "151fc3a727da7e7cecf241637dc0ead84965092d137d534ae826c185c3df0f70",
+      "slug": "ayyy7128/Mu-XringO1"
+    },
+    {
+      "path": "xring-dts/O1/soc/O1_reserved_memory.dtsi",
+      "sha": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "sha256": "1579143c4900ec4398c1245068026efdf904b9bc5606404a68e9d6ad2959f4ce",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource"
+    }
+  ],
+  "kind": "synthetic-window-study",
+  "measured": false,
+  "status": "blocked"
+}

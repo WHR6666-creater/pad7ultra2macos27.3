@@ -1,0 +1,145 @@
+{
+  "bootable": false,
+  "candidate_build": "26C62",
+  "changes": {
+    "UniXNU/UniXNU": [
+      "devices.toml",
+      "docs/.vitepress/device-catalog.json",
+      "docs/.vitepress/device-records/a31pro.toml",
+      "docs/.vitepress/device-records/amethyst-bluedmc-amethyst.toml",
+      "docs/.vitepress/device-records/axrpuck.toml",
+      "docs/.vitepress/device-records/enuma.toml",
+      "docs/.vitepress/device-records/fuxi-unixnu.toml",
+      "docs/.vitepress/device-records/infiniti.toml",
+      "docs/.vitepress/device-records/kebab-stevedang67889.toml",
+      "docs/.vitepress/device-records/madrid.toml",
+      "docs/.vitepress/device-records/nuwa-pubglite55.toml",
+      "docs/.vitepress/device-records/nuwa.toml",
+      "docs/.vitepress/device-records/opd2512.toml",
+      "docs/.vitepress/device-records/pandora-lifengfeng05-code.toml",
+      "docs/.vitepress/device-records/peridot-cheesemashiro.toml",
+      "docs/.vitepress/device-records/pjh110.toml",
+      "docs/.vitepress/device-records/rothko-ikun514.toml",
+      "docs/devices/a31pro.md",
+      "docs/devices/amethyst-bluedmc-amethyst.md",
+      "docs/devices/axrpuck.md",
+      "docs/devices/enuma.md",
+      "docs/devices/fuxi-kerfand.md",
+      "docs/devices/fuxi-unixnu.md",
+      "docs/devices/index.md",
+      "docs/devices/infiniti.md",
+      "docs/devices/j606f.md",
+      "docs/devices/kebab-stevedang67889.md",
+      "docs/devices/madrid.md",
+      "docs/devices/models/infiniti.md",
+      "docs/devices/models/opd2512.md",
+      "docs/devices/models/pandora.md",
+      "docs/devices/models/wuji.md",
+      "docs/devices/nuwa-pubglite55.md",
+      "docs/devices/nuwa.md",
+      "docs/devices/nx729j-celebrative.md",
+      "docs/devices/opd2512.md",
+      "docs/devices/pandora-lifengfeng05-code.md",
+      "docs/devices/peridot-cheesemashiro.md",
+      "docs/devices/pjh110.md",
+      "docs/devices/rothko-ikun514.md",
+      "docs/devices/uke-zz324.md",
+      "docs/devices/wuji-k1ym.md",
+      "docs/zh/devices/a31pro.md",
+      "docs/zh/devices/amethyst-bluedmc-amethyst.md",
+      "docs/zh/devices/axrpuck.md",
+      "docs/zh/devices/enuma.md",
+      "docs/zh/devices/fuxi-kerfand.md",
+      "docs/zh/devices/fuxi-unixnu.md",
+      "docs/zh/devices/index.md",
+      "docs/zh/devices/infiniti.md",
+      "docs/zh/devices/j606f.md",
+      "docs/zh/devices/kebab-stevedang67889.md",
+      "docs/zh/devices/madrid.md",
+      "docs/zh/devices/models/infiniti.md",
+      "docs/zh/devices/models/opd2512.md",
+      "docs/zh/devices/models/pandora.md",
+      "docs/zh/devices/models/wuji.md",
+      "docs/zh/devices/nuwa-pubglite55.md",
+      "docs/zh/devices/nuwa.md",
+      "docs/zh/devices/nx729j-celebrative.md",
+      "docs/zh/devices/opd2512.md",
+      "docs/zh/devices/pandora-lifengfeng05-code.md",
+      "docs/zh/devices/peridot-cheesemashiro.md",
+      "docs/zh/devices/pjh110.md",
+      "docs/zh/devices/rothko-ikun514.md",
+      "docs/zh/devices/uke-zz324.md",
+      "docs/zh/devices/wuji-k1ym.md"
+    ],
+    "myendless1/UniXNU": [
+      "drivers/GopFramebuffer",
+      "drivers/NativeMetal",
+      "kits/ArmSmmu4K",
+      "scripts/build-boot-runtime.py",
+      "scripts/build-native-metal-plugin.py"
+    ]
+  },
+  "commits": {
+    "UniXNU/ArmSmmu4K": "1ed0093b003d6f90cbd2f93f01f2c27cb4afeaec",
+    "UniXNU/GopFramebuffer": "bef225b7055784c64dfe45be32a65a6fa9a50c04",
+    "UniXNU/NativeMetal": "53e5a785e897978dbbd2f6cfc839520ea3b910ad",
+    "UniXNU/UniXNU": "c06ca3c49d1a3e18144421c80aa4386181f73b8c",
+    "myendless1/UniXNU": "324387f44c2f580043a719cf342329ec154811bc"
+  },
+  "components": {
+    "ArmSmmu4K": {
+      "changes": [
+        "ArmSmmu4KLive.c",
+        "ArmSmmu4KLive.h",
+        "test_live.c",
+        "test_program.c"
+      ],
+      "comparison": "https://github.com/UniXNU/ArmSmmu4K/compare/caa70b01196ddc4c19f464076478aece48e1e389...1ed0093b003d6f90cbd2f93f01f2c27cb4afeaec",
+      "new": "1ed0093b003d6f90cbd2f93f01f2c27cb4afeaec",
+      "old": "caa70b01196ddc4c19f464076478aece48e1e389",
+      "selected_texts": [
+        "LICENSE",
+        "ArmSmmu4KLive.c",
+        "ArmSmmu4KLive.h"
+      ]
+    },
+    "GopFramebuffer": {
+      "changes": [
+        "NativeLegacyDisplay.cpp"
+      ],
+      "comparison": "https://github.com/UniXNU/GopFramebuffer/compare/e70e4541cecadf244c7518a02c61aac7d0250f8c...bef225b7055784c64dfe45be32a65a6fa9a50c04",
+      "new": "bef225b7055784c64dfe45be32a65a6fa9a50c04",
+      "old": "e70e4541cecadf244c7518a02c61aac7d0250f8c",
+      "selected_texts": [
+        "LICENSE",
+        "NativeLegacyDisplay.cpp"
+      ]
+    },
+    "NativeMetal": {
+      "changes": [
+        "cpp/pm4-a740/src/emitter.cpp",
+        "cpp/pm4-a740/src/sysmem_3d.cpp"
+      ],
+      "comparison": "https://github.com/UniXNU/NativeMetal/compare/4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9...53e5a785e897978dbbd2f6cfc839520ea3b910ad",
+      "new": "53e5a785e897978dbbd2f6cfc839520ea3b910ad",
+      "old": "4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9",
+      "selected_texts": [
+        "LICENSE",
+        "README.md"
+      ]
+    }
+  },
+  "device_verified": false,
+  "index_sha256": {
+    "heads.json": "ac0051b88c3c0e0e38558b1813ee4846c1e8f8835ef906cef1f490d079944f04",
+    "submodules.json": "71656e11cb69a3ee6bd293896e2e1640a857ccc93a7f42a721bcf7f5b48ee76b"
+  },
+  "jinghu_unchanged": true,
+  "main_profile": "macos-27.3-26C5035r",
+  "new_sources_executed": false,
+  "original_locks_modified": false,
+  "primary_count": 9,
+  "selected_texts": 14,
+  "status": "host-verified",
+  "tip_time": "2026-12-29 07:16:46 UTC"
+}

@@ -1,0 +1,43 @@
+{
+  "bank2_claimed_bytes": 0,
+  "boot_authorized": false,
+  "candidate": "324387f44c2f580043a719cf342329ec154811bc",
+  "compiled": false,
+  "device_verified": false,
+  "dma_authorized": false,
+  "files": {
+    "ArmSmmu4KLive.c": {
+      "blob": "eff36106b78450415f8654f30bd794950df41dd9",
+      "sha256": "535db88814deee36b38cf92a258a2e18f15d96c5bcffddaede046f67365a72fa"
+    },
+    "ArmSmmu4KLive.h": {
+      "blob": "1171102905b33bc953f1d95018f07fb821710a8f",
+      "sha256": "fe97ba73733d7442d7dd07a5c1a78423f730769bac0b31e2b9627c85b13bbbaa"
+    }
+  },
+  "hardware_capacity_bytes": null,
+  "hardware_queue_mode": null,
+  "hardware_read_bytes": null,
+  "hardware_smmu_state": null,
+  "hardware_subpages": null,
+  "hardware_transport": false,
+  "issued_commands": 0,
+  "issued_mappings": 0,
+  "kit": "1ed0093b003d6f90cbd2f93f01f2c27cb4afeaec",
+  "media_accessed": false,
+  "pa_widths": [
+    32,
+    36,
+    40,
+    42,
+    44,
+    48
+  ],
+  "physical_partition": null,
+  "runtime_free_bytes": null,
+  "smmu_programmed": false,
+  "status": "source-only",
+  "storage_writes": 0,
+  "subpage_bytes": 4096,
+  "xnu_owned_bytes": null
+}

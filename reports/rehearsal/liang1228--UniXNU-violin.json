@@ -1,0 +1,22 @@
+{
+  "availability": "selected-source",
+  "checked_utc": "2026-12-29T06:12:47+00:00",
+  "compiled": false,
+  "expected_ref": "HEAD",
+  "files": {
+    "scripts/stage9d/build_mali_kmd.py": "2691f58a4333aef5abf01c1f731d242fbaa9357497449563c4ce23d1fcb6e9b9",
+    "scripts/stage9d/build_stage9d_kernel.py": "24f34b1029cbc8ab5837eeecbe1b26015feaba1d3619ee597f15478e43607e89"
+  },
+  "git_blob_ids": {
+    "scripts/stage9d/build_mali_kmd.py": "994ab71bcdb64186702b5ab53a3f03eac3ece262",
+    "scripts/stage9d/build_stage9d_kernel.py": "3656d52bf41e27d3f91a0c23ad878d288a3f10f0"
+  },
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "HTTPS public text and pinned git ls-tree",
+  "remote_resolved": true,
+  "resolved_sha": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+  "slug": "liang1228/UniXNU-violin",
+  "source_obtained": true,
+  "url": "https://github.com/liang1228/UniXNU-violin"
+}

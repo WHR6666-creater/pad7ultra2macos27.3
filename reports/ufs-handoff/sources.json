@@ -1,0 +1,41 @@
+{
+  "board_declaration": {
+    "esi-enabled": 1,
+    "mcq-enabled": 1,
+    "mcq-nr-hwq": 16,
+    "mcq-q-depth": 64
+  },
+  "boot_authorized": false,
+  "compiled": false,
+  "current_commit": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+  "device_verified": false,
+  "dma_authorized": false,
+  "dts_path": "xring-dts/O1/soc/O1_ufs.dtsi",
+  "dts_sha256": "eb8ab64a1740ac0698934fa278df6104a293e93f13e1f62fd6c97c2d0cb4c918",
+  "hardware_capacity_bytes": null,
+  "hardware_mode_inferred": false,
+  "hardware_queue_mode": null,
+  "hardware_read_bytes": null,
+  "hardware_transport": false,
+  "issued_commands": 0,
+  "media_accessed": false,
+  "micode_commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+  "old_commit": "4dccb88119fe24788c847506da57f095996b7e79",
+  "physical_partition": null,
+  "runtime_free_bytes": null,
+  "status": "source-only",
+  "storage_writes": 0,
+  "ufs": {
+    "Silicon/Xring/O1Pkg/Drivers/O1UfsDxe/O1UfsDxe.c": {
+      "blob": "40480fff63b2e50b40ff3014d7eb9971cdff5e91",
+      "matches_new_tree": true,
+      "sha256": "fb62477bc545768344788b4878fabaa896beb2bb8fe3288ae4c8e53cc21d6616"
+    },
+    "Silicon/Xring/O1Pkg/Drivers/O1UfsDxe/O1UfsTransport.h": {
+      "blob": "78e5835db2956b48794ab0c9b3317d29712dbbbd",
+      "matches_new_tree": true,
+      "sha256": "d9f20498bdbd76fd8f578308e8ddbf404413a277626e414127671c809dad3d6d"
+    }
+  },
+  "xnu_owned_bytes": null
+}

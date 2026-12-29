@@ -1,0 +1,13 @@
+{
+  "kind": "synthetic",
+  "board": "O80",
+  "mode": {
+    "base": 17179869184,
+    "size": 28311552,
+    "width": 3200,
+    "height": 2136,
+    "pixels_per_line": 3264,
+    "format": 1,
+    "rotation": 0
+  }
+}

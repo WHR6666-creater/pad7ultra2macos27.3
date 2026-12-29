@@ -1,0 +1,735 @@
+{
+  "board_manifest_sha256": "e70d6665593b918a3ef154c0046da9561e579bc50c1dfe382f31ecd5802e0bed",
+  "bootable": false,
+  "compiler": {
+    "archive_sha256": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e",
+    "clang": "clang version 22.1.8",
+    "file_sha256": "8d6f248cdb0fc2ecd5e17c5282ef3f8a4b614beac12e6d27d12462cde59fe56b",
+    "signature_verified": true,
+    "source": "https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip",
+    "zig": "0.17.1"
+  },
+  "compiler_defines": [
+    "KERNEL=1",
+    "KERNEL_PRIVATE=1",
+    "XNU_KERNEL_PRIVATE=1"
+  ],
+  "device_verified": false,
+  "hardware_abi_verified": false,
+  "license": "APSL-2.0",
+  "linked_kernel": false,
+  "per_target_objects": 8,
+  "platform_config": null,
+  "profile": {
+    "build": "26C62",
+    "candidate": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+    "deployment": "27.0",
+    "os": "macOS 27.3",
+    "script_sha256": "22330b49e5c9e5d36f22a5779bc5a19ec177b2796fba56d373863b43e409765e",
+    "sdk_available": false,
+    "source_sha256": "d4a0e22076ff315028c8e7be3862dc46b152e8ff60782f93f4ae5b405aaed1a0",
+    "target_os": "macosx",
+    "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+    "xnu_version": "12377.121.6"
+  },
+  "ran_arm_code": false,
+  "revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+  "scope": "isolated assembly and data units",
+  "sources": {
+    "APPLE_LICENSE": "e5881019d8766c1e88a5fe1dbca4ba40c78011d41fcb18f6e9f50df60182685b",
+    "bsd/kern/kern_sysctl.c": "e9afd60d06752d2eaa7fada1316f293c342c3666f54d3c7e94d82d5ab55c851a",
+    "bsd/libkern/memchr.c": "bd454fcb236374f1f3870c7069537e0e4a4c5a1e641ae88cb307997fc197a81d",
+    "bsd/vm/vm_unix.c": "822a007542978158ddc0ad13ed8d8a2bcaef35cbb61a03dbd8a01625b9776861",
+    "iokit/Kernel/IOMemoryDescriptor.cpp": "8b8e747e24d5750230bc81d497884ad1b881ecc701ab6e8fd249757b062ab7d3",
+    "libkern/stack_protector.c": "dc25705d2ccd77ec4f79eca8e9280b8683f8b4f0c15c526991836725186d40bd",
+    "osfmk/arm/arch.h": "9c6c2b16a06afddccc63421fb96e0ba9a444051ba4c9e3a3249e1dfa27bc38cc",
+    "osfmk/arm/arm_init.c": "14006b33b9b508d3579010ec2d3427c3d9255b8d59917cfa8b7826d3b71c60c0",
+    "osfmk/arm/pmap/pmap.c": "90312d444fae75ef692106aa0ce755bfcf046395fe39d0c8bda72077d2adb9f0",
+    "osfmk/arm/pmap/pmap.h": "90eb47769ca63b300cb4f589c6121a2bb1553c0f704b10c5af2e042cc4d8bc55",
+    "osfmk/arm64/Makefile": "ffaf654c2695c600ee4963f8547d40de1377ed24119fe8b15cbc1cfa7e9160e4",
+    "osfmk/arm64/WKdmCompress_16k.s": "061521e820878ae13845a597198d7608d34d81712e3f77d04c399ad38734973a",
+    "osfmk/arm64/WKdmCompress_4k.s": "574ee335d205842727f548d7a879d99130a7204884a38f20433f4aebabbc2142",
+    "osfmk/arm64/WKdmData.s": "d6da8adeefce43bf8e86d87a0cbb27f265ddbb4b67491805510b4583b4ab15a1",
+    "osfmk/arm64/WKdmDecompress_16k.s": "3668e5fa61c9445421f8c0a2f0a504b33c11bb3305e29949e5d43de445d51347",
+    "osfmk/arm64/WKdmDecompress_4k.s": "cfa648e24e424a21ae26294464ff3f4b3610b476e96b2c660d6dab5911c72abe",
+    "osfmk/arm64/asm.h": "1e9ee0b423048c19b0d1d11877f3537bc25643ade1a873751f382e0973c29fb1",
+    "osfmk/arm64/bcopy.s": "36ed84c4ccdbb30760fad09980574d61c06eefbd4ba71b580d347c26118bff29",
+    "osfmk/arm64/bzero.s": "fcb0ce5fb274fd15688451621cd5b360c34771a6dbd4e1a9a17d52cd376cf51b",
+    "osfmk/arm64/machine_routines.c": "a1eb04ef6e17b597fbfedc41ff84558dcda18768fdb4f59f0dda242f9267800e",
+    "osfmk/arm64/memcmp_zero.s": "eae92aba6e2b93a9ff0c59342b20b197dbfcefa21c070ab60d5980668949662a",
+    "osfmk/arm64/proc_reg.h": "fcbead4162ad09d0f51be9ce88e5f2d6d89e89e58934975ee1aa23e506485055",
+    "osfmk/arm64/sleh.c": "4eeb208fb2510bfdc0338d1a1d7d2d702fe9eb65d332eea388720ef6574375d1",
+    "osfmk/arm64/sptm/pmap/pmap.c": "6b84a52d8a387f51f9cb8db1952fc10ef89c93bb2a7daa919bf38c7d6315b8fe",
+    "osfmk/arm64/start.s": "a5c1a95b087f62f9e548bed7a0274cf420af1d69bfd656c1481d629093e2b07a",
+    "osfmk/arm64/strncmp.s": "3836f98d86d973c5ef9f6f13a7a5ea92a4d3c37bcd08ce1f3e7df2ad92461ada",
+    "osfmk/device/subrs.c": "c55d1d3cc3a6cdabf73b681d12dbb61e2951a6c486e0c550ae686279387cc1e1",
+    "osfmk/kern/host.c": "e3c3b51ca1810af00565eb1d759750a8cb861735e70752708938852e07d4b4fd",
+    "osfmk/kern/kalloc.h": "e35c4a659309664b788505d43954a4e4156936fc4a34d9b7165f2e729cc5c321",
+    "osfmk/mach/arm/thread_status.h": "60434026c659eebe0137ad2dd6536637e7330cf355958f580afe95bc34a82e95",
+    "osfmk/mach/arm/vm_param.h": "26187787a868e33b75c2a5e5e289166ccf442589eac163f7d3e18954bfcf5d36",
+    "osfmk/mach/arm/vm_types.h": "b2deb6cfadc2972a42f698b1822393d240f96c1f91426f4f087e0cffc367225d",
+    "osfmk/mach/host_info.h": "cd4868e7151b298ae314225d4d53d2e9e01849902e3c098f12947252a7d9fa26",
+    "osfmk/mach/machine.h": "75117a186aa6a2683690b487c1ce19b52b3151340dd5301877d46bbe832a11c5",
+    "osfmk/mach/vm_param.h": "a239321abc0bcdf480bfb7210fcfa58676e035f4c15eec6e6d9f284698e837cb",
+    "osfmk/mach/vm_statistics.h": "47bc5404b7d21b27a6a6b30c8f94c9c21bf217bcc8d167f27f3a3f8c85be384f",
+    "osfmk/mach/vm_types.h": "78229ab12fce5873e9b92618d7762554b17e255bde1e8b51fe72e2c8dd95c0f3",
+    "osfmk/machine/asm.h": "ecc782e9936550ddc2bf42dcbf3295b964ffe73da3f76cf2ecfecb24df9cff67",
+    "osfmk/vm/pmap.h": "a9841f9ce3edf182c43f3205095a19221d5d17089a044166184951b6ba014c08",
+    "osfmk/vm/vm_resident.c": "5817d68cf69ce32a8deb2a4bb5eb365e4a4cab57f5ba28e09653c63af5c337b2",
+    "pexpert/arm/pe_identify_machine.c": "f7a7bbd1d9102b538abf548715f7bd5f86c1ac90ef6473fb4f09c2659cd8a74d",
+    "pexpert/gen/device_tree.c": "8dccf6192ddaf4c77e504912a44883447a2eae23e3c7f149e0b0997042903614",
+    "pexpert/pexpert/arm/boot.h": "2d7894d2dec88a382fb1a164982a67bbebedd60b064a53eedfc4218ad3dd1715",
+    "pexpert/pexpert/arm/consistent_debug.h": "b3fec17406455918e4b836e9f02d6329d8b39b89ea9ffb2709eba99f3fdf02a8",
+    "pexpert/pexpert/arm/protos.h": "b667af4a892e4ac96c76039a0e0771aa55c4ae80e6d065d4e11c36dedbf082cd",
+    "pexpert/pexpert/arm64/board_config.h": "147ea1c2e2e23b7844dcebe3ae099f1443505997acb8063da309827b2fb299be",
+    "pexpert/pexpert/arm64/boot.h": "479a74f100116358a0e425d8deefc62c5bcbee72e49e69721c9e2d9c53465cd3",
+    "pexpert/pexpert/boot.h": "3273a124a1b743e7bf53252e5a2ce158aa63090a25467d6b95e8024a39e3aa4b",
+    "pexpert/pexpert/device_tree.h": "4778156e16addc5cd631be849e6cb72c2eed7c6de6346e3638e5e5756a31e37c"
+  },
+  "status": "host-verified",
+  "system_image": false,
+  "targets": [
+    {
+      "arch": "arm64",
+      "archive": "build/xnu-units/arm64/libXnuMemorySubset.a",
+      "archive_sha256": "c462fca84da2b09ad858a731ebf6c8d1c3c9056664c3dbaee88e0168dbc1ed27",
+      "board_archive_sha256": "3306210fb99c92e5d21155af51d5138e850fd72fba76e2f56ea22b775497d7d2",
+      "diagnostics": {
+        "diagnostic": "osfmk/arm64/proc_reg.h: processor not supported",
+        "included_in_library": false,
+        "private_kernel": "blocked",
+        "public_only": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 776,
+          "defined": [
+            "_strncmp"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "d1effd944baef05f54dc188b8443f6e3fa9b770ff30346d7acdcdf3af8d566d0",
+          "subtype": "0x0",
+          "text_bytes": 412
+        }
+      },
+      "external_after_name_matching": [
+        "___stack_chk_fail",
+        "___stack_chk_guard"
+      ],
+      "names_only": {
+        "_bzero": "bzero.o",
+        "_memcpy": "bcopy.o"
+      },
+      "objects": {
+        "WKdmCompress_16k.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1408,
+          "defined": [
+            "_WKdm_compress_16k"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable"
+          ],
+          "sha256": "1ea11321a2621b907abd1e657e6cc4492296e116e6d70bbf84d24efc146230a2",
+          "source": "osfmk/arm64/WKdmCompress_16k.s",
+          "source_sha256": "061521e820878ae13845a597198d7608d34d81712e3f77d04c399ad38734973a",
+          "subtype": "0x0",
+          "text_bytes": 956
+        },
+        "WKdmCompress_4k.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1408,
+          "defined": [
+            "_WKdm_compress_4k"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable"
+          ],
+          "sha256": "74108f03fc3c2ce7c9930a53b43eebd2e43ba12077ff45fbe6a16fd497bfbd82",
+          "source": "osfmk/arm64/WKdmCompress_4k.s",
+          "source_sha256": "574ee335d205842727f548d7a879d99130a7204884a38f20433f4aebabbc2142",
+          "subtype": "0x0",
+          "text_bytes": 956
+        },
+        "WKdmData.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 944,
+          "defined": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "85641b5fdd248833efcb04bc6df10e5fb1d3222f5c71464dcdd3123dbeacce81",
+          "source": "osfmk/arm64/WKdmData.s",
+          "source_sha256": "d6da8adeefce43bf8e86d87a0cbb27f265ddbb4b67491805510b4583b4ab15a1",
+          "subtype": "0x0",
+          "text_bytes": 0
+        },
+        "WKdmDecompress_16k.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1256,
+          "defined": [
+            "_WKdm_decompress_16k"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "sha256": "a1275f59b9f7470c14ca437448545da0ae9a556968d2bd27c832471fc10e7118",
+          "source": "osfmk/arm64/WKdmDecompress_16k.s",
+          "source_sha256": "3668e5fa61c9445421f8c0a2f0a504b33c11bb3305e29949e5d43de445d51347",
+          "subtype": "0x0",
+          "text_bytes": 696
+        },
+        "WKdmDecompress_4k.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1240,
+          "defined": [
+            "_WKdm_decompress_4k"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "sha256": "9d1e93dece52b98d7c6fce543ecb28615dc6d407e4a1e1b914c923c6bc99f7a4",
+          "source": "osfmk/arm64/WKdmDecompress_4k.s",
+          "source_sha256": "cfa648e24e424a21ae26294464ff3f4b3610b476e96b2c660d6dab5911c72abe",
+          "subtype": "0x0",
+          "text_bytes": 680
+        },
+        "bcopy.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 880,
+          "defined": [
+            "_bcopy",
+            "_memcpy",
+            "_memmove",
+            "_ovbcopy"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "f1f299845ad100a2ab0dff17eb8ac2d4ab707a71c85717d20e9373c71c3b1f6b",
+          "source": "osfmk/arm64/bcopy.s",
+          "source_sha256": "36ed84c4ccdbb30760fad09980574d61c06eefbd4ba71b580d347c26118bff29",
+          "subtype": "0x0",
+          "text_bytes": 444
+        },
+        "bzero.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 752,
+          "defined": [
+            "___bzero",
+            "_bzero",
+            "_memset",
+            "_secure_memset"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "9cd42175a8b3a3ae6fedc31257a5b0b01105b8d28137aff324cebe9c0511b515",
+          "source": "osfmk/arm64/bzero.s",
+          "source_sha256": "fcb0ce5fb274fd15688451621cd5b360c34771a6dbd4e1a9a17d52cd376cf51b",
+          "subtype": "0x0",
+          "text_bytes": 324
+        },
+        "memcmp_zero.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 584,
+          "defined": [
+            "_memcmp_zero_ptr_aligned"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "37ef6cb6eebc7ff03cd034fc8d9703974f10d5e4b97994fe5d72b3b1d8c31875",
+          "source": "osfmk/arm64/memcmp_zero.s",
+          "source_sha256": "eae92aba6e2b93a9ff0c59342b20b197dbfcefa21c070ab60d5980668949662a",
+          "subtype": "0x0",
+          "text_bytes": 204
+        }
+      },
+      "target": "arm64-apple-macos27.3"
+    },
+    {
+      "arch": "arm64e",
+      "archive": "build/xnu-units/arm64e/libXnuMemorySubset.a",
+      "archive_sha256": "99e337b3c31240579ad95ee0bb0c700e257215ad180b45ccd3687b26ad9670eb",
+      "board_archive_sha256": "bbd03bc21ad56f260e661b23ac4c04af23f3126f103a130f212f3aef1b4358cd",
+      "diagnostics": {
+        "diagnostic": "osfmk/arm64/proc_reg.h: processor not supported",
+        "included_in_library": false,
+        "private_kernel": "blocked",
+        "public_only": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 776,
+          "defined": [
+            "_strncmp"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "3834cf085760c9dd6bb2f7ea2acf12c576766e8158b724b8ddac80f330951431",
+          "subtype": "0x80000002",
+          "text_bytes": 412
+        }
+      },
+      "external_after_name_matching": [
+        "___stack_chk_fail",
+        "___stack_chk_guard"
+      ],
+      "names_only": {
+        "_bzero": "bzero.o",
+        "_memcpy": "bcopy.o"
+      },
+      "objects": {
+        "WKdmCompress_16k.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1408,
+          "defined": [
+            "_WKdm_compress_16k"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable"
+          ],
+          "sha256": "672dfeeb6a1e9e75f4ccf968ec38725ebf953004fac09b5c202ad237d650bf02",
+          "source": "osfmk/arm64/WKdmCompress_16k.s",
+          "source_sha256": "061521e820878ae13845a597198d7608d34d81712e3f77d04c399ad38734973a",
+          "subtype": "0x80000002",
+          "text_bytes": 956
+        },
+        "WKdmCompress_4k.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1408,
+          "defined": [
+            "_WKdm_compress_4k"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable"
+          ],
+          "sha256": "bd2a8c0c7548454d2f6ff1b8cf48b0ff87f48dae7f7c6511c06a380fa71e1768",
+          "source": "osfmk/arm64/WKdmCompress_4k.s",
+          "source_sha256": "574ee335d205842727f548d7a879d99130a7204884a38f20433f4aebabbc2142",
+          "subtype": "0x80000002",
+          "text_bytes": 956
+        },
+        "WKdmData.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 944,
+          "defined": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "27e2a9ecfeb279b5b5b8218a47039f65e590306677764e210665f6c008669729",
+          "source": "osfmk/arm64/WKdmData.s",
+          "source_sha256": "d6da8adeefce43bf8e86d87a0cbb27f265ddbb4b67491805510b4583b4ab15a1",
+          "subtype": "0x80000002",
+          "text_bytes": 0
+        },
+        "WKdmDecompress_16k.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1256,
+          "defined": [
+            "_WKdm_decompress_16k"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "sha256": "03730577a4a0bceb3e2766b82468efd8c3326ee6e40220026bd1b6700d99d3ee",
+          "source": "osfmk/arm64/WKdmDecompress_16k.s",
+          "source_sha256": "3668e5fa61c9445421f8c0a2f0a504b33c11bb3305e29949e5d43de445d51347",
+          "subtype": "0x80000002",
+          "text_bytes": 696
+        },
+        "WKdmDecompress_4k.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1240,
+          "defined": [
+            "_WKdm_decompress_4k"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "sha256": "0572f9fac5bec9e6c199df256595a8dc89e5433d55a82655334a160b6702b13e",
+          "source": "osfmk/arm64/WKdmDecompress_4k.s",
+          "source_sha256": "cfa648e24e424a21ae26294464ff3f4b3610b476e96b2c660d6dab5911c72abe",
+          "subtype": "0x80000002",
+          "text_bytes": 680
+        },
+        "bcopy.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 880,
+          "defined": [
+            "_bcopy",
+            "_memcpy",
+            "_memmove",
+            "_ovbcopy"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "0f57f1c380b195b7f6191a1475b40bd3212e20c4e6b116a3a0f0941cb7fe1a60",
+          "source": "osfmk/arm64/bcopy.s",
+          "source_sha256": "36ed84c4ccdbb30760fad09980574d61c06eefbd4ba71b580d347c26118bff29",
+          "subtype": "0x80000002",
+          "text_bytes": 448
+        },
+        "bzero.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 768,
+          "defined": [
+            "___bzero",
+            "_bzero",
+            "_memset",
+            "_secure_memset"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "05b397ce939049607c4007a077064e4d4808d00c083c220dd3dcf340e48223fa",
+          "source": "osfmk/arm64/bzero.s",
+          "source_sha256": "fcb0ce5fb274fd15688451621cd5b360c34771a6dbd4e1a9a17d52cd376cf51b",
+          "subtype": "0x80000002",
+          "text_bytes": 344
+        },
+        "memcmp_zero.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 584,
+          "defined": [
+            "_memcmp_zero_ptr_aligned"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "c89e2d22dced631f5bed201844edcb9a348ee843c4f81e330532413d83ad1aee",
+          "source": "osfmk/arm64/memcmp_zero.s",
+          "source_sha256": "eae92aba6e2b93a9ff0c59342b20b197dbfcefa21c070ab60d5980668949662a",
+          "subtype": "0x80000002",
+          "text_bytes": 208
+        }
+      },
+      "target": "arm64e-apple-macos27.3"
+    },
+    {
+      "arch": "arm64e-profile",
+      "archive": "build/xnu-units/arm64e-profile/libXnuMemorySubset.a",
+      "archive_sha256": "6fb60283bc05bc0ae5d43e6c2d1f6393cc1ea04a87810ceb4a71e3fd231c42d1",
+      "board_archive_sha256": "19865667598ebdf85975e3446d8c375cfe1c54db5726a182a1874f28609cbe07",
+      "diagnostics": {
+        "diagnostic": "osfmk/arm64/proc_reg.h: processor not supported",
+        "included_in_library": false,
+        "private_kernel": "blocked",
+        "public_only": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 776,
+          "defined": [
+            "_strncmp"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "60c399fe7b8357d0112b3b2d24f2f696e39ab489d5e68be74154b062c2edc0a8",
+          "subtype": "0x80000002",
+          "text_bytes": 412
+        }
+      },
+      "external_after_name_matching": [
+        "___stack_chk_fail",
+        "___stack_chk_guard"
+      ],
+      "names_only": {
+        "_bzero": "bzero.o",
+        "_memcpy": "bcopy.o"
+      },
+      "objects": {
+        "WKdmCompress_16k.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 1408,
+          "defined": [
+            "_WKdm_compress_16k"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable"
+          ],
+          "sha256": "887cca2782b72bdebe4b491c6b10e929f079b63ab1a93481bb3f6c1ace4f38f1",
+          "source": "osfmk/arm64/WKdmCompress_16k.s",
+          "source_sha256": "061521e820878ae13845a597198d7608d34d81712e3f77d04c399ad38734973a",
+          "subtype": "0x80000002",
+          "text_bytes": 956
+        },
+        "WKdmCompress_4k.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 1408,
+          "defined": [
+            "_WKdm_compress_4k"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable"
+          ],
+          "sha256": "c2e2eef6d474d0f8fb416e620a390e60edc3f697b2e780ab6e4e00be591851c2",
+          "source": "osfmk/arm64/WKdmCompress_4k.s",
+          "source_sha256": "574ee335d205842727f548d7a879d99130a7204884a38f20433f4aebabbc2142",
+          "subtype": "0x80000002",
+          "text_bytes": 956
+        },
+        "WKdmData.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 944,
+          "defined": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "7bf4fa8e650712b7ad386ca32abe34ce05362007b59eff58f713b7bacaa92ce3",
+          "source": "osfmk/arm64/WKdmData.s",
+          "source_sha256": "d6da8adeefce43bf8e86d87a0cbb27f265ddbb4b67491805510b4583b4ab15a1",
+          "subtype": "0x80000002",
+          "text_bytes": 0
+        },
+        "WKdmDecompress_16k.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 1256,
+          "defined": [
+            "_WKdm_decompress_16k"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "sha256": "cd52ef9253495c349f1f8604ff7611fef5387e7708aa6b93b8aecba8ca0a71f9",
+          "source": "osfmk/arm64/WKdmDecompress_16k.s",
+          "source_sha256": "3668e5fa61c9445421f8c0a2f0a504b33c11bb3305e29949e5d43de445d51347",
+          "subtype": "0x80000002",
+          "text_bytes": 696
+        },
+        "WKdmDecompress_4k.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 1240,
+          "defined": [
+            "_WKdm_decompress_4k"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_hashLookupTable",
+            "_table_10bits",
+            "_table_2bits",
+            "_table_4bits"
+          ],
+          "sha256": "0a9819b99b696ac03cbc6ad9d4c9e98f1f899ee4c84df681b5ffe4098ba919a1",
+          "source": "osfmk/arm64/WKdmDecompress_4k.s",
+          "source_sha256": "cfa648e24e424a21ae26294464ff3f4b3610b476e96b2c660d6dab5911c72abe",
+          "subtype": "0x80000002",
+          "text_bytes": 680
+        },
+        "bcopy.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 880,
+          "defined": [
+            "_bcopy",
+            "_memcpy",
+            "_memmove",
+            "_ovbcopy"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "7354b06ec86da7873ff9c13bdd8a82f5ecb4d2a3b65681c87cafe5a0d5b85857",
+          "source": "osfmk/arm64/bcopy.s",
+          "source_sha256": "36ed84c4ccdbb30760fad09980574d61c06eefbd4ba71b580d347c26118bff29",
+          "subtype": "0x80000002",
+          "text_bytes": 448
+        },
+        "bzero.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 768,
+          "defined": [
+            "___bzero",
+            "_bzero",
+            "_memset",
+            "_secure_memset"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "7af6c670fee15406d7da279a48f0062e78387c2acb5df0ab8aebee620f8d3cf1",
+          "source": "osfmk/arm64/bzero.s",
+          "source_sha256": "fcb0ce5fb274fd15688451621cd5b360c34771a6dbd4e1a9a17d52cd376cf51b",
+          "subtype": "0x80000002",
+          "text_bytes": 344
+        },
+        "memcmp_zero.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 584,
+          "defined": [
+            "_memcmp_zero_ptr_aligned"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "d1b078f85efb9fad308298c800c72f2b94e8ded1506819af39d351ecc3043cc9",
+          "source": "osfmk/arm64/memcmp_zero.s",
+          "source_sha256": "eae92aba6e2b93a9ff0c59342b20b197dbfcefa21c070ab60d5980668949662a",
+          "subtype": "0x80000002",
+          "text_bytes": 208
+        }
+      },
+      "target": "arm64e-apple-ios27.0"
+    }
+  ]
+}

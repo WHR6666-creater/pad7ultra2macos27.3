@@ -1,0 +1,34 @@
+{
+  "availability": "selected-source",
+  "checked_utc": "2026-12-29T06:44:27+00:00",
+  "compiled": false,
+  "expected_ref": "parent:feeds.toml",
+  "files": {
+    "drivers/ArmCpu/ArmCpu.cpp": "8db5a35b10253cb2b55cf11bd9a4992523b2a368a4742625f100e727603d563c",
+    "drivers/ArmCpu/LICENSE": "9e18e2c43ae4e51da2d11fd777b5b11056476d6ba395e5e2270467dbf02d0adf",
+    "drivers/XringPerf/XringMaliCsfPerf120V26b.cpp": "be83c0e658cedd574ae60f9c742d20bed0338f7c0fde855a71720907eb9307f7",
+    "drivers/XringPerf/include/P6MaliSeedSyncCore.h": "8c84404f232d706e39c89105483f7b7cdaab6a6b16a8a498716310684f35a23f",
+    "patches/xnu/01-xring-o1-smp-mpidr-mask.patch": "3e028cc4f686af750be8f62e9eafa218e8d787b73fd8a40d6b66f9a2931cb82b",
+    "patches/xnu/02-xring-o1-max-cpus-10.patch": "df3bf4cd23a83d297c49cc04ed40f05082b722464cb73575a04723570019f03c",
+    "patches/xnu/04-xring-o1-timebase-24mhz.patch": "79f2da2b6a8c00a442a42e9650ea491e8c98c08566780d34912bf7a23c572533",
+    "patches/xnu/05-xring-o1-pmap-wc-and-sh-inner.patch": "25d422905af513e772f79beb679513d44c4785e6f4a46cb28d5b886326558858"
+  },
+  "git_blob_ids": {
+    "drivers/ArmCpu/ArmCpu.cpp": "220ea448f164838b0ce747771b976d12f87a34a0",
+    "drivers/ArmCpu/LICENSE": "6110342d021ed71bc40e6ecbc098376de546cd9d",
+    "drivers/XringPerf/XringMaliCsfPerf120V26b.cpp": "7a53fc745a6382baac4c37a242e5f49a49b2dc10",
+    "drivers/XringPerf/include/P6MaliSeedSyncCore.h": "f4a9823ac91c2b7be29d7eab95471b2e34241025",
+    "patches/xnu/01-xring-o1-smp-mpidr-mask.patch": "9a39f48c882857752d4ace285f045efeebc21536",
+    "patches/xnu/02-xring-o1-max-cpus-10.patch": "d4a7f4086a77221d15b519843e65ef707c50dddf",
+    "patches/xnu/04-xring-o1-timebase-24mhz.patch": "098c8bbd0f67f8883fa1b326a5bcb79376b1760d",
+    "patches/xnu/05-xring-o1-pmap-wc-and-sh-inner.patch": "1da16a4527b2dd3e01733f7ccd84b0b0b2a7892a"
+  },
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "HTTPS public text and pinned git ls-tree",
+  "remote_resolved": true,
+  "resolved_sha": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+  "slug": "liang1228/UniXNU-xring-o1-common",
+  "source_obtained": true,
+  "url": "https://github.com/liang1228/UniXNU-xring-o1-common"
+}

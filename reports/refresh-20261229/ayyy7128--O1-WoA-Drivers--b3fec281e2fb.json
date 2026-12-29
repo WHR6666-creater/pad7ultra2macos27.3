@@ -1,0 +1,30 @@
+{
+  "availability": "selected-source",
+  "blob_ids": {
+    "drivers/audio/o1audio_portcls.h": "cca3fb3d4d048e5737c88b0e1a75c5e8a6e2def1",
+    "drivers/audio/o1audio_smartpa.h": "9bfa3d5271a2e1525543ca1ce528ed84a09be681",
+    "drivers/battery/o1batt.c": "647db27d01dd463c25281a577ef03452f8abffd5",
+    "drivers/battery/o1batt_core.h": "73a84e44161d963ccda7b894d0f33e3a119ddb6c",
+    "drivers/rtc_thermal/o1rtctherm_core.h": "4ee532f58a8ef0b20c61eea51230a11cd1dbc9b0"
+  },
+  "checked_utc": "2026-12-29T04:00:00+00:00",
+  "compiled": false,
+  "errors": {},
+  "expected_ref": "P0 fixed 2026-12-27",
+  "files": {
+    "drivers/audio/o1audio_portcls.h": "ef5f32e2c2c4f6cc9e3d504841308e761eb5ef76f861a02ff5692a339d4a686d",
+    "drivers/audio/o1audio_smartpa.h": "94d7b65eaff771379a5f8c67ee93ed1f1519baaecd5093392579338b5a79d5e7",
+    "drivers/battery/o1batt.c": "a56af16c3e6bddca5262c2c0074b1d3a3fbf738c40b9810ceca5b7504facb531",
+    "drivers/battery/o1batt_core.h": "90473a81a9f46112a96d16283c8b5fe04d8cabb0a2bcdb8c173cf10dd625e156",
+    "drivers/rtc_thermal/o1rtctherm_core.h": "1d111d9482e006f00ae04bf4c6a03030df9136c10710d0c038f7e4ce55f75a8f"
+  },
+  "gitlinks": {},
+  "license": "MIT",
+  "local_modifications": false,
+  "method": "anonymous HTTPS blobless tree, git ls-tree, raw text, Git blob + SHA-256",
+  "remote_resolved": true,
+  "resolved_sha": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+  "slug": "ayyy7128/O1-WoA-Drivers",
+  "source_obtained": true,
+  "url": "https://github.com/ayyy7128/O1-WoA-Drivers"
+}

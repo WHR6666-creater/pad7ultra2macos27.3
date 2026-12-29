@@ -1,0 +1,36 @@
+{
+  "actual_base_tree": null,
+  "actual_entry_hob": null,
+  "actual_initrd_bytes": null,
+  "actual_ramdisk_published": null,
+  "actual_table_installed": null,
+  "authorized_increment_bytes": 0,
+  "bootable": false,
+  "compiled_upstream": false,
+  "consumer": "entry-argument-hob",
+  "device_verified": false,
+  "files": {
+    "Silicon/Xring/O1Pkg/Drivers/O1FdtDxe/O1FdtDxe.c": {
+      "blob": "80a502a9a0a6697045554e83e777bbfdca04daa7",
+      "revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+      "sha256": "6d7c010b370afff8f052531258f87995a5306440ae667a496bb804289e8aac2c",
+      "slug": "ayyy7128/Mu-XringO1"
+    },
+    "Silicon/Xring/O1Pkg/Include/O1DynamicRam.h": {
+      "blob": "e7d245d9457390d161783651f67f2d733d1bf0eb",
+      "revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+      "sha256": "46ec3d2471bb413e69e8efb176585ae523a9cb552d597b4b6dc1009f1c75f319",
+      "slug": "ayyy7128/Mu-XringO1"
+    },
+    "package/UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.c": {
+      "blob": "fb997cedf15c6d9957dd0a5dc0f698dc69000e45",
+      "revision": "71222d64edd2abc26488368adf49898a08c5b0ed",
+      "sha256": "22398430f7fc3509dc04f2c30b86249de54868158498980590428f5965fbb919",
+      "slug": "UniXNU/UniXNU"
+    }
+  },
+  "hob_emitted": false,
+  "media_accessed": false,
+  "provider": "standard-configuration-table",
+  "status": "source-only"
+}

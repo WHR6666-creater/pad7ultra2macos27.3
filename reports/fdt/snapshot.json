@@ -1,0 +1,154 @@
+{
+  "board": "O80",
+  "build": "26C62",
+  "capture_id": "offline-example-01",
+  "device": "jinghu",
+  "exclude": [
+    {
+      "end": 33555975,
+      "reason": "live-dtb",
+      "source": "metadata:dtb",
+      "start": 33554432
+    },
+    {
+      "end": 33558528,
+      "reason": "efi:boot-data",
+      "source": "efi:4:0x8",
+      "start": 33554432
+    },
+    {
+      "end": 33558912,
+      "reason": "live-efi",
+      "source": "metadata:efi",
+      "start": 33558528
+    },
+    {
+      "end": 33566719,
+      "reason": "memreserve",
+      "source": "dt:reserve-map",
+      "start": 33562624
+    },
+    {
+      "end": 33570816,
+      "reason": "TEE+no-map+reserved-memory",
+      "source": "dt:/reserved-memory/tee-memory@2003000",
+      "start": 33566720
+    },
+    {
+      "end": 33579008,
+      "reason": "CMA+DMA+linux,cma-default+reserved-memory+reusable",
+      "source": "dt:/reserved-memory/cma@2004000",
+      "start": 33570816
+    },
+    {
+      "end": 33587200,
+      "reason": "dynamic+DMA+reserved-memory+reusable",
+      "source": "dt:/reserved-memory/graphics",
+      "start": 33579008
+    },
+    {
+      "end": 33595392,
+      "reason": "framebuffer",
+      "source": "dt:/chosen/framebuffer@2008000",
+      "start": 33587200
+    },
+    {
+      "end": 33599488,
+      "reason": "unknown-physical-reg",
+      "source": "dt:/unknown@200a000",
+      "start": 33595392
+    },
+    {
+      "end": 33603584,
+      "reason": "loader",
+      "source": "metadata:live",
+      "start": 33599488
+    },
+    {
+      "end": 5905592320,
+      "reason": "initrd",
+      "source": "dt:/chosen",
+      "start": 5905584128
+    },
+    {
+      "end": 5905625088,
+      "reason": "firmware",
+      "source": "dt:/bus@0/firmware@0",
+      "start": 5905620992
+    },
+    {
+      "end": 5905686528,
+      "reason": "efi:runtime-data+runtime",
+      "source": "efi:6:0x8000000000000008",
+      "start": 5905678336
+    },
+    {
+      "end": 5905690624,
+      "reason": "efi:conventional+runtime",
+      "source": "efi:7:0x8000000000000008",
+      "start": 5905686528
+    },
+    {
+      "end": 5905694720,
+      "reason": "efi:unknown",
+      "source": "efi:2147488308:0x8",
+      "start": 5905690624
+    }
+  ],
+  "firmware": "SYNTHETIC-FW1",
+  "installed_bytes": 12884901888,
+  "kind": "synthetic",
+  "page_size": 4096,
+  "ram": [
+    {
+      "bank": "Bank0",
+      "end": 34603008,
+      "source": "dt:/memory@2000000",
+      "start": 33554432
+    },
+    {
+      "bank": "Bank1",
+      "end": 5907677184,
+      "source": "dt:/memory@2000000",
+      "start": 5905580032
+    },
+    {
+      "bank": "Bank2",
+      "end": 36525047808,
+      "source": "dt:/memory@2000000",
+      "start": 36523999232
+    }
+  ],
+  "schema_version": 1,
+  "source": "offline-example",
+  "windows": [
+    {
+      "attributes": 8,
+      "end": 34603008,
+      "owner": "conventional",
+      "source": "efi:7:0x8",
+      "start": 33558528
+    },
+    {
+      "attributes": 8,
+      "end": 5905678336,
+      "owner": "conventional",
+      "source": "efi:7:0x8",
+      "start": 5905580032
+    },
+    {
+      "attributes": 8,
+      "end": 5907677184,
+      "owner": "conventional",
+      "source": "efi:7:0x8",
+      "start": 5905694720
+    },
+    {
+      "attributes": 8,
+      "end": 36525047808,
+      "owner": "conventional",
+      "source": "efi:7:0x8",
+      "start": 36523999232
+    }
+  ]
+}

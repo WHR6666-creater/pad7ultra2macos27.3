@@ -1,0 +1,95 @@
+{
+  "method": "GitHub public repository and branch commit metadata via connector",
+  "checked_utc": "2026-12-29 07:16:46 UTC",
+  "rows": [
+    {
+      "repo": "MiCode/Xiaomi_Kernel_OpenSource",
+      "comparison": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "branch": "dijun-v-oss",
+      "current": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "match": true,
+      "link": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/commit/0b426219a9a24b56c1593ebc84edb8a3f3b897b0"
+    },
+    {
+      "repo": "UniXNU/DarwinBoot",
+      "comparison": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "branch": "main",
+      "current": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "match": true,
+      "link": "https://github.com/UniXNU/DarwinBoot/commit/e27fa7b0708023282b7bc9850e2b913efe96b51c"
+    },
+    {
+      "repo": "UniXNU/UniXNU",
+      "comparison": "71222d64edd2abc26488368adf49898a08c5b0ed",
+      "branch": "main",
+      "current": "c06ca3c49d1a3e18144421c80aa4386181f73b8c",
+      "match": false,
+      "link": "https://github.com/UniXNU/UniXNU/commit/c06ca3c49d1a3e18144421c80aa4386181f73b8c"
+    },
+    {
+      "repo": "ayyy7128/Mu-XringO1",
+      "comparison": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+      "branch": "main",
+      "current": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+      "match": true,
+      "link": "https://github.com/ayyy7128/Mu-XringO1/commit/d2056215c99dee6fc2facd9a0a2dd2490889603b"
+    },
+    {
+      "repo": "ayyy7128/O1-WoA-Drivers",
+      "comparison": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "branch": "main",
+      "current": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "match": true,
+      "link": "https://github.com/ayyy7128/O1-WoA-Drivers/commit/b3fec281e2fbdb24ae8d24b7b5734ba7933235fc"
+    },
+    {
+      "repo": "ayyy7128/jinghu-linux",
+      "comparison": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "branch": "main",
+      "current": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "match": true,
+      "link": "https://github.com/ayyy7128/jinghu-linux/commit/592599bcb171bcc1840cb4dfe0aa0816c29fdad2"
+    },
+    {
+      "repo": "liang1228/UniXNU-violin",
+      "comparison": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+      "branch": "main",
+      "current": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+      "match": true,
+      "link": "https://github.com/liang1228/UniXNU-violin/commit/a098e1f93b9424e20e7449a4d91c9d0248af3c5b"
+    },
+    {
+      "repo": "liang1228/UniXNU-xring-o1-common",
+      "comparison": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "branch": "main",
+      "current": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "match": true,
+      "link": "https://github.com/liang1228/UniXNU-xring-o1-common/commit/42939304126d8d211d0a5f234c2f0ec7cd6487be"
+    },
+    {
+      "repo": "yzddmr6/onepluspad-2pro-macos",
+      "comparison": "c19de4b5e850b762a1ce3d471b4d2b8133ddfad8",
+      "branch": "main",
+      "current": "c19de4b5e850b762a1ce3d471b4d2b8133ddfad8",
+      "match": true,
+      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/commit/c19de4b5e850b762a1ce3d471b4d2b8133ddfad8"
+    },
+    {
+      "repo": "yanghoalin/UniXNU-jinghu",
+      "comparison": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
+      "branch": "main",
+      "current": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
+      "match": true,
+      "link": "https://github.com/yanghoalin/UniXNU-jinghu/commit/8fd49e15ecb4f781c9b8ce299a19310d1e54d314"
+    },
+    {
+      "repo": "myendless1/UniXNU",
+      "comparison": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+      "branch": "feat/macos-27.3-26C62",
+      "current": "324387f44c2f580043a719cf342329ec154811bc",
+      "match": false,
+      "link": "https://github.com/myendless1/UniXNU/commit/324387f44c2f580043a719cf342329ec154811bc"
+    }
+  ],
+  "primary": 9
+}

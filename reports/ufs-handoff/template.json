@@ -1,0 +1,24 @@
+{
+  "boot_authorized": false,
+  "device_verified": false,
+  "dma_authorized": false,
+  "hardware_capacity_bytes": null,
+  "hardware_queue_mode": null,
+  "hardware_read_bytes": null,
+  "hardware_transport": false,
+  "issued_commands": 0,
+  "kind": "template",
+  "media_accessed": false,
+  "physical_partition": null,
+  "reasons": [
+    "E_NO_HANDOFF",
+    "E_NO_CAPACITY_LOG",
+    "E_NO_SLICE",
+    "E_NO_TRANSLATION",
+    "E_NO_COMPLETION_LOG"
+  ],
+  "runtime_free_bytes": null,
+  "status": "blocked",
+  "storage_writes": 0,
+  "xnu_owned_bytes": null
+}

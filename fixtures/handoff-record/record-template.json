@@ -1,0 +1,27 @@
+{
+  "schema": "jinghu-ody-v1",
+  "identity": {
+    "board": "O80",
+    "device": "jinghu",
+    "os": "macOS 27.3",
+    "build": "26C62",
+    "installed_bytes": 12884901888,
+    "storage_gb": 512,
+    "mu_revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+    "kind": "capture",
+    "firmware": null,
+    "mu_image_sha256": null,
+    "capture_id": null,
+    "boot_id": null,
+    "page_size": null
+  },
+  "files": {
+    "snapshot.json": null,
+    "live.dtb": null,
+    "efi.bin": null,
+    "odynram1.bin": null,
+    "trace.json": null,
+    "xnu.json": null,
+    "free.json": null
+  }
+}

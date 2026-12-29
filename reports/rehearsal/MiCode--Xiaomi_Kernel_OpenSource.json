@@ -1,0 +1,28 @@
+{
+  "availability": "selected-source",
+  "checked_utc": "2026-12-29T06:41:30+00:00",
+  "compiled": false,
+  "expected_ref": "refs/heads/dijun-v-oss",
+  "files": {
+    "xiaomi-modules/touch_driver/o80/Kbuild": "96105a5e6a87235c1adbec1c155423dfaf7ae0efb8649eb13556dfca92d0bb1d",
+    "xiaomi-modules/touch_driver/o80/goodix_brl_hw.c": "ed6301227492180f2b38a651d02e13562685f4c4a8d7c770cbaa8843dc934efe",
+    "xiaomi-modules/touch_driver/o80/goodix_brl_spi.c": "e89ad80cc7b754a2708d222e40b6bac23a47b18e98e20080667b32ac77ea5de2",
+    "xiaomi-modules/touch_driver/o80/goodix_ts_core.c": "84f8081f01e7067e2f4dcce5d1e183e081c486d5786652407bc42913b6413fa2",
+    "xiaomi-modules/touch_driver/o80/goodix_ts_core.h": "12900a417ab486c17497b30857e20e707c2fff8c8e899a06c4fe9910bf4d67f1"
+  },
+  "git_blob_ids": {
+    "xiaomi-modules/touch_driver/o80/Kbuild": "ddc6dd700e592154061ee96689449d215cada731",
+    "xiaomi-modules/touch_driver/o80/goodix_brl_hw.c": "e49526eaa25f6339924797b73077ce19d3d326ce",
+    "xiaomi-modules/touch_driver/o80/goodix_brl_spi.c": "b8cbf39fe4e8ac63dfe171b8cc820b380e49add0",
+    "xiaomi-modules/touch_driver/o80/goodix_ts_core.c": "f85d681ab8106bdc16d2421cc3246dfa6f68a10a",
+    "xiaomi-modules/touch_driver/o80/goodix_ts_core.h": "08ecfc54deca2f336c1070686936166cb5ecf54a"
+  },
+  "license": "unknown",
+  "local_modifications": false,
+  "method": "HTTPS public text and pinned git ls-tree",
+  "remote_resolved": true,
+  "resolved_sha": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+  "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+  "source_obtained": true,
+  "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource"
+}

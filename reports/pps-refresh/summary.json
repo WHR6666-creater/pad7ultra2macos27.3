@@ -1,0 +1,43 @@
+{
+  "attempts": [],
+  "blocked": [
+    "no_device_record"
+  ],
+  "device_verified": false,
+  "format": "decoded-sop-spr-ready-v1",
+  "hardware_commands": 0,
+  "input_sha256": "ea47d068d1e7dc9ca460b0e614a4616efdd2776d3dd16611ddcd1d868eef77d2",
+  "kind": "template",
+  "measured_battery_mw": null,
+  "measured_input_mw": null,
+  "model": "HW-200500C02",
+  "packets_transmitted": 0,
+  "port": "USB-C",
+  "power_policy_changed": false,
+  "record_valid": true,
+  "schema_version": 1,
+  "sink_max_ns": 10000000000,
+  "source_range_ns": [
+    12000000000,
+    15000000000
+  ],
+  "source_timeout_cause": null,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "timer_reference": "USB-PD-R3.0-v2.0-ECN-2020",
+  "verified_5v_contract": null,
+  "verified_65w_pd": null,
+  "verified_65w_pps": null,
+  "verified_pps_persistence": null,
+  "verified_protocol": null
+}

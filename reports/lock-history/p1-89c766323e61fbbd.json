@@ -1,0 +1,63 @@
+[
+  {
+    "annotated_tag_sha": null,
+    "checked_utc": "2026-12-27T05:21:48+00:00",
+    "compiled": false,
+    "expected_ref": "HEAD",
+    "files": {
+      "libfdt/fdt.c": "4584a6f6ea4bf9f9578d71f9c93c430eb155ed403821ee4a7554e4066967ad1e",
+      "libfdt/fdt.h": "f1762a7e8de699e4c2dde3f39b2c1bee7380e8a13017036f7096b688efa059d4",
+      "libfdt/fdt_check.c": "e2ff8eefeaca7bc3499a1af4fde07cea3f8b00526c7d87acca08bc8f7a8f2b69",
+      "libfdt/fdt_ro.c": "fee3147e4a21811f855e553f2e9d7dc4eadc1c51c32345c9926449f68831d117",
+      "libfdt/libfdt.h": "8d3dae9430681e8809f949431afda745af36c32308acae39b67fc14f0fae92e3",
+      "libfdt/libfdt_env.h": "687b9e736f5e5b26812dc3e01609ba3a90c902442cd6f9446030a1f093a0f911",
+      "libfdt/libfdt_internal.h": "8a126e8b84169b6272657f54f98e6c05ffd29e33e2eec45a9c37038f19529c93"
+    },
+    "local_modifications": false,
+    "method": "anonymous HTTPS",
+    "path_errors": {},
+    "resolved_sha": "81891f1efd3abd9b2eeba0d3ad6afc4424767351",
+    "slug": "dgibson/dtc",
+    "source_obtained": true,
+    "url": "https://github.com/dgibson/dtc"
+  },
+  {
+    "annotated_tag_sha": null,
+    "checked_utc": "2026-12-27T05:21:48+00:00",
+    "compiled": false,
+    "expected_ref": "violin:feeds",
+    "files": {
+      "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b",
+      "README.md": "06ae37bcf5b2c7b37a0108b62ae80e9451eea2e0a2bf29584f9e494e99039e7d"
+    },
+    "local_modifications": false,
+    "method": "anonymous HTTPS",
+    "path_errors": {},
+    "resolved_sha": "a353fdb9656be66bffd669381cb12099e7bcc1c0",
+    "slug": "liang1228/NativeMaliMetal",
+    "source_obtained": false,
+    "url": "https://github.com/liang1228/NativeMaliMetal"
+  },
+  {
+    "annotated_tag_sha": "9b6e7590204b89788e28b137ddfc897bb1292d8b",
+    "checked_utc": "2026-12-27T05:21:51+00:00",
+    "compiled": false,
+    "expected_ref": "refs/tags/xnu-12377.121.6",
+    "files": {
+      "osfmk/arm/pmap/pmap_data.c": "61bbb66c764c2559d4d535e03b8addb95d6c9a255d78c60bb8764db48175a8fb",
+      "osfmk/arm/pmap/pmap_data.h": "54e95609345758ef01e64b7cff7ec88bc63c45ea3eab277035e25b40b76de6b6",
+      "osfmk/arm64/arm_vm_init.c": "9e17da181e72144d27df4ce256988226bfef0e41c0744fc9ef6466f0844c2a32",
+      "osfmk/arm64/proc_reg.h": "fcbead4162ad09d0f51be9ce88e5f2d6d89e89e58934975ee1aa23e506485055",
+      "osfmk/vm/vm_page.h": "619b00b1834dd87e9fdd9c0658cc35b8a273933b8ce3ba006ad5b867c3cfc902"
+    },
+    "local_modifications": false,
+    "method": "anonymous HTTPS",
+    "path_errors": {
+      "osfmk/arm64/pmap.h": "curl: (22) The requested URL returned error: 404"
+    },
+    "resolved_sha": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+    "slug": "apple-oss-distributions/xnu",
+    "source_obtained": true,
+    "url": "https://github.com/apple-oss-distributions/xnu"
+  }
+]

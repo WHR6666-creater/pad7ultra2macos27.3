@@ -1,0 +1,200 @@
+[
+  {
+    "axes": "x-col-y-reversed-row",
+    "batches": [
+      {
+        "active": 0,
+        "events": [],
+        "height": 2136,
+        "sequence": 4,
+        "width": 3200
+      },
+      {
+        "active": 1,
+        "events": [
+          {
+            "area": 2,
+            "id": 1,
+            "phase": "down",
+            "touching": true,
+            "x": 277,
+            "x_absolute": 5675,
+            "y": 2050,
+            "y_absolute": 62926
+          }
+        ],
+        "height": 2136,
+        "sequence": 5,
+        "width": 3200
+      },
+      {
+        "active": 2,
+        "events": [
+          {
+            "area": 2,
+            "id": 1,
+            "phase": "hold",
+            "touching": true,
+            "x": 277,
+            "x_absolute": 5675,
+            "y": 2050,
+            "y_absolute": 62926
+          },
+          {
+            "area": 2,
+            "id": 2,
+            "phase": "down",
+            "touching": true,
+            "x": 1258,
+            "x_absolute": 25772,
+            "y": 214,
+            "y_absolute": 6569
+          }
+        ],
+        "height": 2136,
+        "sequence": 6,
+        "width": 3200
+      },
+      {
+        "active": 0,
+        "events": [
+          {
+            "area": 2,
+            "id": 1,
+            "phase": "up",
+            "touching": false,
+            "x": 277,
+            "x_absolute": 5675,
+            "y": 2050,
+            "y_absolute": 62926
+          },
+          {
+            "area": 2,
+            "id": 2,
+            "phase": "up",
+            "touching": false,
+            "x": 1258,
+            "x_absolute": 25772,
+            "y": 214,
+            "y_absolute": 6569
+          }
+        ],
+        "height": 2136,
+        "sequence": 7,
+        "width": 3200
+      }
+    ],
+    "board": "O80",
+    "darwin_hid_live": false,
+    "device_verified": false,
+    "format": "residual-u16-51x76-v1",
+    "frame_sum_checked": false,
+    "kind": "synthetic",
+    "matrix_offsets": [
+      186
+    ],
+    "quiet_frames": 3,
+    "raw_format": "linux-thp-field-le-v1",
+    "sensor": "GT7997F",
+    "status": "evaluated"
+  },
+  {
+    "axes": "x-col-y-reversed-row",
+    "batches": [
+      {
+        "active": 0,
+        "events": [],
+        "height": 2136,
+        "sequence": 4,
+        "width": 3200
+      },
+      {
+        "active": 1,
+        "events": [
+          {
+            "area": 2,
+            "id": 1,
+            "phase": "down",
+            "touching": true,
+            "x": 277,
+            "x_absolute": 5675,
+            "y": 2050,
+            "y_absolute": 62926
+          }
+        ],
+        "height": 2136,
+        "sequence": 5,
+        "width": 3200
+      },
+      {
+        "active": 2,
+        "events": [
+          {
+            "area": 2,
+            "id": 1,
+            "phase": "hold",
+            "touching": true,
+            "x": 277,
+            "x_absolute": 5675,
+            "y": 2050,
+            "y_absolute": 62926
+          },
+          {
+            "area": 2,
+            "id": 2,
+            "phase": "down",
+            "touching": true,
+            "x": 1258,
+            "x_absolute": 25772,
+            "y": 214,
+            "y_absolute": 6569
+          }
+        ],
+        "height": 2136,
+        "sequence": 6,
+        "width": 3200
+      },
+      {
+        "active": 0,
+        "events": [
+          {
+            "area": 2,
+            "id": 1,
+            "phase": "up",
+            "touching": false,
+            "x": 277,
+            "x_absolute": 5675,
+            "y": 2050,
+            "y_absolute": 62926
+          },
+          {
+            "area": 2,
+            "id": 2,
+            "phase": "up",
+            "touching": false,
+            "x": 1258,
+            "x_absolute": 25772,
+            "y": 214,
+            "y_absolute": 6569
+          }
+        ],
+        "height": 2136,
+        "sequence": 7,
+        "width": 3200
+      }
+    ],
+    "board": "O80",
+    "darwin_hid_live": false,
+    "device_verified": false,
+    "format": "residual-u16-51x76-v1",
+    "frame_sum_checked": true,
+    "kind": "synthetic",
+    "matrix_offsets": [
+      198
+    ],
+    "quiet_frames": 3,
+    "raw_format": "woa-full-tlv-le-v1",
+    "sensor": "GT7997F",
+    "status": "evaluated"
+  }
+]

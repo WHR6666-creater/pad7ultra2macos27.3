@@ -1,0 +1,93 @@
+{
+  "board": "O80",
+  "darwin_hid_live": false,
+  "device_verified": false,
+  "format": "wn8030-rx68-subset-v1",
+  "kind": "synthetic",
+  "records": [
+    {
+      "events": [
+        {
+          "code": 4,
+          "kind": "key",
+          "phase": "down"
+        },
+        {
+          "code": 1,
+          "kind": "modifier",
+          "phase": "down"
+        }
+      ],
+      "linked": true,
+      "status": "active"
+    },
+    {
+      "events": [],
+      "linked": true,
+      "status": "active"
+    },
+    {
+      "events": [
+        {
+          "code": 4,
+          "kind": "key",
+          "phase": "up"
+        },
+        {
+          "code": 1,
+          "kind": "modifier",
+          "phase": "up"
+        },
+        {
+          "id": 3,
+          "kind": "pad",
+          "phase": "down",
+          "pressure": 24,
+          "x": 640,
+          "y": 920
+        }
+      ],
+      "linked": true,
+      "status": "active"
+    },
+    {
+      "events": [
+        {
+          "id": 3,
+          "kind": "pad",
+          "phase": "up"
+        }
+      ],
+      "linked": false,
+      "status": "inactive"
+    },
+    {
+      "events": [],
+      "linked": false,
+      "status": "inactive"
+    },
+    {
+      "events": [
+        {
+          "code": 4,
+          "kind": "key",
+          "phase": "down"
+        }
+      ],
+      "linked": true,
+      "status": "active"
+    },
+    {
+      "events": [
+        {
+          "code": 4,
+          "kind": "key",
+          "phase": "up"
+        }
+      ],
+      "linked": false,
+      "status": "inactive"
+    }
+  ],
+  "status": "evaluated"
+}

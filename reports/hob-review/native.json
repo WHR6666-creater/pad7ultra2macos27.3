@@ -1,0 +1,23 @@
+{
+  "actual_base_tree": null,
+  "actual_entry_hob": null,
+  "actual_initrd_bytes": null,
+  "actual_ramdisk_published": null,
+  "actual_table_installed": null,
+  "authorized_increment_bytes": 0,
+  "bootable": false,
+  "comparisons": {
+    "accepted": 1024,
+    "differences": 0,
+    "null_controls": 2,
+    "rejected": 1089,
+    "total_calls": 2115
+  },
+  "compiled_upstream": false,
+  "device_verified": false,
+  "executed_target_code": false,
+  "hob_emitted": false,
+  "media_accessed": false,
+  "receipt_cases": 16,
+  "status": "synthetic-only"
+}

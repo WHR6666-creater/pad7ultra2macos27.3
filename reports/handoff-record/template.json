@@ -1,0 +1,25 @@
+{
+  "authorized_increment_bytes": 0,
+  "boot_authorized": false,
+  "device_verified": false,
+  "handoff_candidate_bytes": null,
+  "kind": "template",
+  "provenance_proven": false,
+  "reasons": [
+    "E_NO_CAPTURE",
+    "E_NO_XNU",
+    "E_NO_FREE_COUNTER"
+  ],
+  "required_files": [
+    "snapshot.json",
+    "live.dtb",
+    "efi.bin",
+    "odynram1.bin",
+    "trace.json",
+    "xnu.json",
+    "free.json"
+  ],
+  "runtime_free_bytes": null,
+  "status": "blocked",
+  "xnu_owned_bytes": null
+}

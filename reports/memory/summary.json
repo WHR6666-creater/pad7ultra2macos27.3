@@ -1,0 +1,274 @@
+{
+  "blocked": [
+    "同次交接与固件所有权未实机核实",
+    "缺少 XNU 接管与运行统计",
+    "Bank2 无可核实交接授权，全部隔离"
+  ],
+  "board": "O80",
+  "build": "26C62",
+  "declared_ram_bytes": 11202387968,
+  "device": "jinghu",
+  "device_verified": false,
+  "dropped_outside_ram": [],
+  "dropped_without_permission": [
+    {
+      "bytes": 1073741824,
+      "end": "0x840000000",
+      "start": "0x800000000"
+    }
+  ],
+  "exclusions_in_intersection": [
+    {
+      "bytes": 134217728,
+      "end": "0x10c000000",
+      "start": "0x104000000"
+    }
+  ],
+  "firmware": "historical-synthetic-v1",
+  "input_page_size": 4096,
+  "installed_bytes": 12884901888,
+  "kind": "synthetic",
+  "pages": {
+    "16384": {
+      "alignment_loss_bytes": 8192,
+      "banks": {
+        "Bank0": {
+          "bytes": 1605828608,
+          "ranges": [
+            {
+              "bytes": 247463936,
+              "end": "0x20000000",
+              "start": "0x11400000"
+            },
+            {
+              "bytes": 327680000,
+              "end": "0x5dc80000",
+              "start": "0x4a400000"
+            },
+            {
+              "bytes": 712966144,
+              "end": "0xa0000000",
+              "start": "0x75810000"
+            },
+            {
+              "bytes": 317718528,
+              "end": "0xb4000000",
+              "start": "0xa1100000"
+            }
+          ]
+        },
+        "Bank1": {
+          "bytes": 8388591616,
+          "ranges": [
+            {
+              "bytes": 8388591616,
+              "end": "0x2ffffc000",
+              "start": "0x10c000000"
+            }
+          ]
+        },
+        "Bank2": {
+          "bytes": 0,
+          "ranges": []
+        }
+      },
+      "deficit_bytes": {
+        "10": 742998016,
+        "11": 1816739840
+      },
+      "handoff_candidate_bytes": 9994420224
+    },
+    "4096": {
+      "alignment_loss_bytes": 0,
+      "banks": {
+        "Bank0": {
+          "bytes": 1605828608,
+          "ranges": [
+            {
+              "bytes": 247463936,
+              "end": "0x20000000",
+              "start": "0x11400000"
+            },
+            {
+              "bytes": 327680000,
+              "end": "0x5dc80000",
+              "start": "0x4a400000"
+            },
+            {
+              "bytes": 712966144,
+              "end": "0xa0000000",
+              "start": "0x75810000"
+            },
+            {
+              "bytes": 317718528,
+              "end": "0xb4000000",
+              "start": "0xa1100000"
+            }
+          ]
+        },
+        "Bank1": {
+          "bytes": 8388599808,
+          "ranges": [
+            {
+              "bytes": 8388599808,
+              "end": "0x2ffffe000",
+              "start": "0x10c000000"
+            }
+          ]
+        },
+        "Bank2": {
+          "bytes": 0,
+          "ranges": []
+        }
+      },
+      "deficit_bytes": {
+        "10": 742989824,
+        "11": 1816731648
+      },
+      "handoff_candidate_bytes": 9994428416
+    }
+  },
+  "pre_alignment_bytes": 9994428416,
+  "reasons": [],
+  "records": [
+    {
+      "bank": "Bank0",
+      "end": "0x20000000",
+      "group": "ram",
+      "source": "historical fixture",
+      "start": "0x11400000"
+    },
+    {
+      "end": "0x20000000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "synthetic permit",
+      "start": "0x11400000"
+    },
+    {
+      "bank": "Bank0",
+      "end": "0x5dc80000",
+      "group": "ram",
+      "source": "historical fixture",
+      "start": "0x4a400000"
+    },
+    {
+      "end": "0x5dc80000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "synthetic permit",
+      "start": "0x4a400000"
+    },
+    {
+      "bank": "Bank0",
+      "end": "0xa0000000",
+      "group": "ram",
+      "source": "historical fixture",
+      "start": "0x75810000"
+    },
+    {
+      "end": "0xa0000000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "synthetic permit",
+      "start": "0x75810000"
+    },
+    {
+      "bank": "Bank0",
+      "end": "0xb4000000",
+      "group": "ram",
+      "source": "historical fixture",
+      "start": "0xa1100000"
+    },
+    {
+      "end": "0xb4000000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "synthetic permit",
+      "start": "0xa1100000"
+    },
+    {
+      "end": "0x10c000000",
+      "group": "exclude",
+      "reason": "DXE 堆尚无释放证据",
+      "source": "historical fixture",
+      "start": "0x104000000"
+    },
+    {
+      "bank": "Bank1",
+      "end": "0x10c000000",
+      "group": "ram",
+      "source": "historical fixture",
+      "start": "0x104000000"
+    },
+    {
+      "end": "0x10c000000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "synthetic permit",
+      "start": "0x104000000"
+    },
+    {
+      "bank": "Bank1",
+      "end": "0x2ffffe000",
+      "group": "ram",
+      "source": "historical fixture",
+      "start": "0x10c000000"
+    },
+    {
+      "end": "0x2ffffe000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "synthetic permit",
+      "start": "0x10c000000"
+    },
+    {
+      "bank": "Bank2",
+      "end": "0x840000000",
+      "group": "ram",
+      "reason": "Bank2 未证实所有权",
+      "source": "synthetic ownership negative",
+      "start": "0x800000000"
+    },
+    {
+      "end": "0x840000000",
+      "group": "windows",
+      "owner": "unknown",
+      "reason": "未许可类型、受限属性或运行时服务 unknown",
+      "source": "synthetic unknown bank",
+      "start": "0x800000000"
+    }
+  ],
+  "runtime_free_bytes": null,
+  "source": "O80 手工回归布局",
+  "static_ranges": [
+    {
+      "bytes": 247463936,
+      "end": "0x20000000",
+      "start": "0x11400000"
+    },
+    {
+      "bytes": 327680000,
+      "end": "0x5dc80000",
+      "start": "0x4a400000"
+    },
+    {
+      "bytes": 712966144,
+      "end": "0xa0000000",
+      "start": "0x75810000"
+    },
+    {
+      "bytes": 317718528,
+      "end": "0xb4000000",
+      "start": "0xa1100000"
+    },
+    {
+      "bytes": 8522817536,
+      "end": "0x2ffffe000",
+      "start": "0x104000000"
+    }
+  ],
+  "static_union_bytes": 10128646144,
+  "status": "evaluated",
+  "xnu_owned_bytes": null
+}

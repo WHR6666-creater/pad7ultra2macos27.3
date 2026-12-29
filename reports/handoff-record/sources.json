@@ -1,0 +1,20 @@
+{
+  "authorized_increment_bytes": 0,
+  "boot_authorized": false,
+  "compiled": false,
+  "device_verified": false,
+  "handoff_candidate_bytes": null,
+  "material": {
+    "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c": "c382bdbd1e1c9bf5d31b3b316b430c32346ed2ec85e9755ea8fdc38d785df3aa",
+    "Silicon/Xring/O1Pkg/Drivers/O1FdtDxe/O1FdtDxe.c": "6d7c010b370afff8f052531258f87995a5306440ae667a496bb804289e8aac2c",
+    "Silicon/Xring/O1Pkg/Include/O1DynamicRam.h": "46ec3d2471bb413e69e8efb176585ae523a9cb552d597b4b6dc1009f1c75f319"
+  },
+  "mu_revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+  "old_ceiling_revision": "4dccb88119fe24788c847506da57f095996b7e79",
+  "provenance_proven": false,
+  "runtime_free_bytes": null,
+  "source_lock_verified": true,
+  "static_ceiling_digest": "092027cf0a69c71db2b09ec8508dc529a0273208fdd23bfde6de45059894e478",
+  "status": "source-only",
+  "xnu_owned_bytes": null
+}

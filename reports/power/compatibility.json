@@ -1,0 +1,381 @@
+{
+  "accepted_protocols": [
+    "pd_fixed",
+    "pps"
+  ],
+  "adapter": "HW-200500C02",
+  "device": {
+    "at_least_one_repeated_65w_point": false,
+    "at_least_one_repeated_positive_trace": false,
+    "blocked": [
+      "no_real_records",
+      "o80_charging_policy_unverified"
+    ],
+    "board_compatible": null,
+    "device_verified": false,
+    "kind": "template",
+    "measured_65w": null,
+    "protection_policy": "oem_unchanged",
+    "protocols": {
+      "pd_fixed": {
+        "measured_continuous_65w": null,
+        "nominal_60w": 0,
+        "nominal_65w": 0,
+        "positive": 0,
+        "records": 0,
+        "repeated_65w": false,
+        "repeated_positive": false
+      },
+      "pps": {
+        "measured_continuous_65w": null,
+        "nominal_60w": 0,
+        "nominal_65w": 0,
+        "positive": 0,
+        "records": 0,
+        "repeated_65w": false,
+        "repeated_positive": false
+      }
+    },
+    "sample_traces": [],
+    "scope": "record review only",
+    "status": "blocked",
+    "verified_60w": null,
+    "verified_protocol": null
+  },
+  "device_verified": false,
+  "fixture_sha256": "3d7e41365508f20acfd63e2ce3b2eb06a062330463829751123339422131f344",
+  "hardware_control": false,
+  "host_profiles": [
+    {
+      "contract_mw": 10000,
+      "ma": 2000,
+      "measured_input_mw": null,
+      "mv": 5000,
+      "protocol": "pd_fixed",
+      "static_shared_5v": true,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 15000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 5000,
+      "protocol": "pd_fixed",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 10000,
+      "ma": 2000,
+      "measured_input_mw": null,
+      "mv": 5000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 15000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 5000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 16250,
+      "ma": 3250,
+      "measured_input_mw": null,
+      "mv": 5000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": false,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 27000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 9000,
+      "protocol": "pd_fixed",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 27000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 9000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 29250,
+      "ma": 3250,
+      "measured_input_mw": null,
+      "mv": 9000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": false,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 36000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 12000,
+      "protocol": "pd_fixed",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 36000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 12000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 39000,
+      "ma": 3250,
+      "measured_input_mw": null,
+      "mv": 12000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": false,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 45000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 15000,
+      "protocol": "pd_fixed",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 45000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 15000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 48750,
+      "ma": 3250,
+      "measured_input_mw": null,
+      "mv": 15000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": false,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 60000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 20000,
+      "protocol": "pd_fixed",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 65000,
+      "ma": 3250,
+      "measured_input_mw": null,
+      "mv": 20000,
+      "protocol": "pd_fixed",
+      "static_shared_5v": false,
+      "test_3a": false,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 60000,
+      "ma": 3000,
+      "measured_input_mw": null,
+      "mv": 20000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": true,
+      "test_5a": true,
+      "verified_on_board": null
+    },
+    {
+      "contract_mw": 65000,
+      "ma": 3250,
+      "measured_input_mw": null,
+      "mv": 20000,
+      "protocol": "pps",
+      "static_shared_5v": false,
+      "test_3a": false,
+      "test_5a": true,
+      "verified_on_board": null
+    }
+  ],
+  "kind": "host-matrix",
+  "marked_5a_points": 18,
+  "minimum_compatible_protocols": 1,
+  "profile_counts": {
+    "pd_fixed": 7,
+    "pps": 11
+  },
+  "source": "https://www.chongdiantou.com/archives/352093.html",
+  "synthetic": {
+    "at_least_one_repeated_65w_point": false,
+    "at_least_one_repeated_positive_trace": true,
+    "blocked": [
+      "no_real_records",
+      "o80_charging_policy_unverified"
+    ],
+    "board_compatible": null,
+    "device_verified": false,
+    "kind": "synthetic",
+    "measured_65w": null,
+    "protection_policy": "oem_unchanged",
+    "protocols": {
+      "pd_fixed": {
+        "measured_continuous_65w": null,
+        "nominal_60w": 1,
+        "nominal_65w": 1,
+        "positive": 3,
+        "records": 3,
+        "repeated_65w": false,
+        "repeated_positive": true
+      },
+      "pps": {
+        "measured_continuous_65w": null,
+        "nominal_60w": 1,
+        "nominal_65w": 1,
+        "positive": 2,
+        "records": 2,
+        "repeated_65w": false,
+        "repeated_positive": true
+      }
+    },
+    "sample_traces": [
+      {
+        "capture_id": "sim-010",
+        "conflicts": [],
+        "consistent_net_charge": true,
+        "duration_ms": 60000,
+        "mean_usb_w": 8.1,
+        "net_battery_uj": 102000000,
+        "observed_ma": 2000,
+        "observed_mv": 5000,
+        "point_class": "5V_2A",
+        "protocol": "pd_fixed",
+        "reported_limit_mw": 10000,
+        "sop_checked": true
+      },
+      {
+        "capture_id": "sim-060",
+        "conflicts": [],
+        "consistent_net_charge": true,
+        "duration_ms": 60000,
+        "mean_usb_w": 11.0,
+        "net_battery_uj": 30000000,
+        "observed_ma": 3000,
+        "observed_mv": 20000,
+        "point_class": "60W",
+        "protocol": "pd_fixed",
+        "reported_limit_mw": 60000,
+        "sop_checked": true
+      },
+      {
+        "capture_id": "sim-065",
+        "conflicts": [],
+        "consistent_net_charge": true,
+        "duration_ms": 60000,
+        "mean_usb_w": 11.0,
+        "net_battery_uj": 30000000,
+        "observed_ma": 3250,
+        "observed_mv": 20000,
+        "point_class": "65W",
+        "protocol": "pd_fixed",
+        "reported_limit_mw": 65000,
+        "sop_checked": true
+      },
+      {
+        "capture_id": "sim-061",
+        "conflicts": [],
+        "consistent_net_charge": true,
+        "duration_ms": 60000,
+        "mean_usb_w": 11.0,
+        "net_battery_uj": 30000000,
+        "observed_ma": 3000,
+        "observed_mv": 20000,
+        "point_class": "60W",
+        "protocol": "pps",
+        "reported_limit_mw": 60000,
+        "sop_checked": true
+      },
+      {
+        "capture_id": "sim-002",
+        "conflicts": [],
+        "consistent_net_charge": true,
+        "duration_ms": 60000,
+        "mean_usb_w": 11.0,
+        "net_battery_uj": 30000000,
+        "observed_ma": 3250,
+        "observed_mv": 20000,
+        "point_class": "65W",
+        "protocol": "pps",
+        "reported_limit_mw": 65000,
+        "sop_checked": true
+      }
+    ],
+    "scope": "record review only",
+    "status": "blocked",
+    "verified_60w": null,
+    "verified_protocol": null
+  },
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "three_amp_points": 12,
+  "twelve_volt_five_amp_supported_by_pd_pps": false,
+  "twelve_volt_fixed_ma": 3000,
+  "twelve_volt_pps_ma": 3250,
+  "verified_minimum": null
+}

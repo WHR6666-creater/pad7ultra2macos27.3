@@ -1,0 +1,41 @@
+{
+  "apple_analysis_only": [
+    "arm64-apple-darwin",
+    "arm64e-apple-darwin"
+  ],
+  "atomic_rejection_checks": true,
+  "batch_classifications": 5184,
+  "comparisons": 1512,
+  "device_verified": false,
+  "files": {
+    "drivers/graphics/JinghuMaliBridge.c": "341effea7199dde46530c57d9d5378bae8b35db5b774ad08a38574082e79a1d6",
+    "drivers/graphics/JinghuMaliBridge.h": "a748e9053bc8454a0dba3662523743abf70325238e5124c5217d2177d826f859",
+    "fixtures/mali-bridge/dual-queue.json": "b6125d335d9f05bb6a4c54df874addc43d6d3a8da89deb9c9fd1001a4b932fef",
+    "tests/native/mali_bridge_replay.c": "b1756adf2bb4d3eccc4527dd51a021cb5f8bdb196324240399359bd9289475b9",
+    "tools/mali_bridge.py": "ad7beae5c57dcab56151d464c8f1c16c3ed90a3aea97d3e47db03c39e107f556",
+    "tools/mali_bridge_native.py": "61a8d6b469de7ac311e9aff7a223f51badc80d7928a3ebef15abfef7dcd98974"
+  },
+  "generated_valid_timelines": 128,
+  "hardware_transactions": 0,
+  "input_mutations": 0,
+  "kind": "synthetic",
+  "metal_available": null,
+  "outcomes": {
+    "aliases": 6,
+    "coherency": 50,
+    "command": 36,
+    "fence": 10,
+    "incomplete": 28,
+    "invalid": 54,
+    "layout": 778,
+    "ok": 182,
+    "order": 247,
+    "range": 23,
+    "resource": 90,
+    "unsupported": 8
+  },
+  "physical_display_confirmations": null,
+  "reference_mismatches": 0,
+  "seed": 260062,
+  "status": "host-verified"
+}

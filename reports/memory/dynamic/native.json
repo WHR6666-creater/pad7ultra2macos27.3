@@ -1,0 +1,343 @@
+{
+  "authorized_increment_bytes": 0,
+  "compiler": "MSVC x64 C11 /W4 /WX",
+  "device_verified": false,
+  "handoff_candidate_bytes": null,
+  "independent_binding_rejections": 13,
+  "legal_random_trees": 128,
+  "page_differentials": 280,
+  "public": {
+    "authorization": "none; summary only, no matching live FDT or EFI ownership",
+    "compatible": "XiaoMi,Xring_o1-o80-pad",
+    "device_verified": false,
+    "dynamic_requests_bytes": 850395136,
+    "existing_capture_identity_matches": false,
+    "files": {
+      "board.toml": "fe2393ac944c139df7c07d65c32e547bacc3fceff4ab5b8834cbdea42fd938e4",
+      "docs/inspection.md": "74810acebf5f18349d196f1deaf9ce70655bfa8904119ca4d4f52c0d5efc4b6d",
+      "fixtures/o80.json": "7ee217947bdd5fc59d685e48bdd282674f1dbe3764a468e6defec477a69dc674",
+      "target.toml": "bb773f5c0e3eea1b0e30eb30b1b7af3e03f0eb60c45a5d92435e62b63920c276",
+      "tools/ram.py": "99a291d7958b3ab90eef34299c318463e30e30528d62a327dc43c43cb1876238"
+    },
+    "firmware": "OS4.0.6.0.XOXCNXM",
+    "handoff_candidate_bytes": null,
+    "micode_static_reg": {
+      "banks": [
+        {
+          "bytes": 3221225472,
+          "end": "0xc0000000",
+          "start": "0x0"
+        },
+        {
+          "bytes": 4294967296,
+          "end": "0x200000000",
+          "start": "0x100000000"
+        },
+        {
+          "bytes": 1073741824,
+          "end": "0x840000000",
+          "start": "0x800000000"
+        }
+      ],
+      "files": {
+        "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_memory.dtsi": "a7c46118c06e21eef3c5835eee98747b7b05fbac117467f5130c9a32794f9e97",
+        "xring-dts/O1/soc/O1_basic.dts": "1aaa88c8c460d99bf5d93439bb3956f263bee84d691b155b96d93d6f166e8133"
+      },
+      "high_bank_matches": true,
+      "o80_memory_overlay_empty": true,
+      "ranges_match_public_summary": true,
+      "sha": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "static_bytes": 8589934592
+    },
+    "model": "XiaoMi Xring_o1 O80 PAD",
+    "old_source_comparison": {
+      "authorized_increment_bytes": 0,
+      "ceiling_overlap_bytes": 0,
+      "counterfactual_all_gaps_heap_xhee_no_bank2": {
+        "16384": {
+          "authorized_increment_bytes": 0,
+          "bytes": 10735730688,
+          "deficit_bytes": {
+            "10": 1687552,
+            "11": 1075429376
+          }
+        },
+        "4096": {
+          "authorized_increment_bytes": 0,
+          "bytes": 10735759360,
+          "deficit_bytes": {
+            "10": 1658880,
+            "11": 1075400704
+          }
+        }
+      },
+      "display_new_only": [
+        {
+          "bytes": 69206016,
+          "end": "0x34200000",
+          "start": "0x30000000"
+        }
+      ],
+      "display_old_only": [
+        {
+          "bytes": 69206016,
+          "end": "0x24200000",
+          "start": "0x20000000"
+        }
+      ],
+      "dynamic_records_matching": 10,
+      "identical_fixed_intervals": 24,
+      "total_fixed_intervals": 26,
+      "xhee_old_only": [
+        {
+          "bytes": 25165824,
+          "end": "0x75810000",
+          "start": "0x74010000"
+        }
+      ]
+    },
+    "reported_android_gib": 11.289543151855469,
+    "reported_android_kib": 11837944,
+    "reported_android_page": 4096,
+    "runtime_free_bytes": null,
+    "sample_owned_bytes": 3221225472,
+    "sample_window": [
+      {
+        "bytes": 3758096384,
+        "end": "0x1f0000000",
+        "start": "0x110000000"
+      }
+    ],
+    "samples": {
+      "cut-12": {
+        "blocked_reasons": [
+          "dynamic_reservation"
+        ],
+        "main_length_bytes": 3690987520,
+        "mu_end": "0x1e8000000",
+        "outside_sample_bytes": 134217728,
+        "passed_target_geometry": true,
+        "raw_bank1_bytes": 8589934592,
+        "total_ram_bytes": 12884901888,
+        "unresolved_owners_blocked": true
+      },
+      "static-8": {
+        "blocked_reasons": [
+          "E_12G_GEOMETRY"
+        ],
+        "main_length_bytes": 4093632512,
+        "mu_end": "0x1ffffe000",
+        "outside_sample_bytes": 0,
+        "passed_target_geometry": false,
+        "raw_bank1_bytes": 4294967296,
+        "total_ram_bytes": 8589934592,
+        "unresolved_owners_blocked": true
+      },
+      "synthetic-12": {
+        "blocked_reasons": [
+          "dynamic_reservation"
+        ],
+        "main_length_bytes": 8388599808,
+        "mu_end": "0x2ffffe000",
+        "outside_sample_bytes": 0,
+        "passed_target_geometry": true,
+        "raw_bank1_bytes": 8589934592,
+        "total_ram_bytes": 12884901888,
+        "unresolved_owners_blocked": true
+      }
+    },
+    "sha": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
+    "slug": "yanghoalin/UniXNU-jinghu",
+    "source_example": true,
+    "source_os_profile": "macos-27.3-26C5035r",
+    "status": "summary-comparison-only",
+    "touching_requests": {
+      "xring_heap_cpa": 268435456,
+      "xring_heap_drm": 79691776,
+      "xring_isp_faceid": 251658240,
+      "xring_pvm": 4194304,
+      "xring_tui_display": 62914560,
+      "xring_tui_font": 20971520
+    },
+    "touching_requests_bytes": 687865856,
+    "xnu_owned_bytes": null
+  },
+  "random_seed": 80512,
+  "runtime_free_bytes": null,
+  "samples": {
+    "bank0-memreserve": {
+      "dtb_sha256": "820a7596e250dad1567545c146ccc19f4408ae183df9d029661e223452d4a72e",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2ffffe000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "bank2-high": {
+      "dtb_sha256": "16f67295756aa4fa22d5d8bb6caf9e4c6f946842a74fe96a29d296d4b4c00292",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2ffffe000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "earliest-of-two": {
+      "dtb_sha256": "43afc7afad8dc058d4aacb547b6cfcffaa455c22213a124d0c977f2f8f6c29bf",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2e0000000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "early-hole": {
+      "dtb_sha256": "0250012d3ddb93d2a38b3b084e067772115b483e0a486d7a1e5118eddf96c4b8",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2e0000000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "final-dma": {
+      "dtb_sha256": "3cc3f0f98e7bc3b567b5e95eecaf6b349763cb4e477b3de9244b655b2ddbf823",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2ffffe000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "guard-only": {
+      "dtb_sha256": "127b2311083ae3c038a5e7b4677ca523259e1116a53d970ea6af76cb87337500",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2ffffe000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "last-page": {
+      "dtb_sha256": "ff995b072b49ad282c8ddff8defe35f87f7c6964241dd06a991225a1a20bbe42",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2ffffe000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "mixed": {
+      "dtb_sha256": "7372002091fa6f798a6af481fdb4934c9dcbfa4f7e407f00edf0e9c4796de4d5",
+      "efi_sha256": "0f9589ca41212c80beb8b62a2f5c7164aaf59d4256038290b5ab7fcfabb8510f",
+      "mu_end": "0x2e0000000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "public-window-cut": {
+      "dtb_sha256": "80c9a75264fa2ff144efca8f0168c7fc3915591b4d49b2709a7ce4b532135939",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x1e8000000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "reserve-map-only": {
+      "dtb_sha256": "979df759ab2f141506a8fe91caaec717b691a462f44c6c4774816ea6bf06075c",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2ffffe000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "rounded": {
+      "dtb_sha256": "6e731e8a65c750f21e3e1279036384d0acc20e882fbe12a824fe629ebebaca91",
+      "efi_sha256": "1d28349bbc519d285ca9a1f6f2ff4a5a9cc0cdb88ffa7a5ca071c4e42478cacc",
+      "mu_end": "0x2fbfff000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    },
+    "runtime-efi": {
+      "dtb_sha256": "127b2311083ae3c038a5e7b4677ca523259e1116a53d970ea6af76cb87337500",
+      "efi_sha256": "0f9589ca41212c80beb8b62a2f5c7164aaf59d4256038290b5ab7fcfabb8510f",
+      "mu_end": "0x2ffffe000",
+      "raw_bank1_bytes": 8589934592,
+      "total_ram_bytes": 12884901888
+    }
+  },
+  "scope": "synthetic-only",
+  "source": {
+    "bank2_cut_comment_only": "0x805648000",
+    "compiled_functions": [
+      "O1ReadBe32",
+      "O1ReadBe64",
+      "O1StrEq",
+      "O1StrStartsWith",
+      "O1ParseRamFromFdt"
+    ],
+    "files": {
+      "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c": "c382bdbd1e1c9bf5d31b3b316b430c32346ed2ec85e9755ea8fdc38d785df3aa",
+      "Platforms/Xiaomi/jinghuPkg/Library/SmBiosTableLib/SmBiosTableLib.c": "fa715d261adebcbb08f9614457b99aa177ab5ff498700fee0f32dbeef8f25ec3",
+      "Silicon/Xring/O1Pkg/Include/O1DynamicRam.h": "46ec3d2471bb413e69e8efb176585ae523a9cb552d597b4b6dc1009f1c75f319"
+    },
+    "guard_bytes": 8192,
+    "inventory": {
+      "absent_from_type19": [
+        {
+          "bytes": 3221225472,
+          "end": "0xc0000000",
+          "start": "0x0"
+        },
+        {
+          "bytes": 1073741824,
+          "end": "0x840000000",
+          "start": "0x800000000"
+        }
+      ],
+      "aliasing_established": false,
+      "bank2_authorized_bytes": 0,
+      "bank2_included_bytes": 1073741824,
+      "declared_banks": [
+        {
+          "bytes": 3221225472,
+          "end": "0xc0000000",
+          "start": "0x0"
+        },
+        {
+          "bytes": 8589934592,
+          "end": "0x300000000",
+          "start": "0x100000000"
+        },
+        {
+          "bytes": 1073741824,
+          "end": "0x840000000",
+          "start": "0x800000000"
+        }
+      ],
+      "declared_bytes": 12884901888,
+      "hidden_ram_established": false,
+      "low_two_bytes": 11811160064,
+      "outside_declared_banks": [
+        {
+          "bytes": 1073741824,
+          "end": "0x100000000",
+          "start": "0xc0000000"
+        },
+        {
+          "bytes": 21474836480,
+          "end": "0x800000000",
+          "start": "0x300000000"
+        }
+      ],
+      "physical_envelope_bytes": 35433480192,
+      "remap_established": false,
+      "type19_authoritative": false,
+      "type19_only": [
+        {
+          "bytes": 4294967296,
+          "end": "0x400000000",
+          "start": "0x300000000"
+        }
+      ],
+      "type19_synthetic_12g": [
+        {
+          "bytes": 12884901888,
+          "end": "0x400000000",
+          "start": "0x100000000"
+        }
+      ]
+    },
+    "sha": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+    "slug": "ayyy7128/Mu-XringO1",
+    "subset_sha256": "b013554575a1a2b4e591fe4c34fa3e2289d9ca8dac57cd9e3759c79a6fc69184",
+    "unchanged_static_rows": 26
+  },
+  "status": "host-verified",
+  "xnu_owned_bytes": null
+}

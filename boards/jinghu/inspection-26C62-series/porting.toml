@@ -1,0 +1,189 @@
+schema_version = 1
+
+[device]
+name = "jinghu"
+soc = "XRING O1"
+os_profile = "macos-27.3-26C62"
+summary = "O80 12+512 的 26C62 配置解析样例。仅 host 检查，禁止封包。"
+
+[[area]]
+id = "configuration"
+status = "implemented"
+components = ["XnuPrelink"]
+paths = ["board.toml","feeds.toml","configs/*","patches/xnu/series"]
+inputs = ["26C62 系统配置、玄戒公共层与本板示例"]
+configuration = ["完整 profile 名称，按架构、板级选择的 SoC 子集和 OS 显式排列清单"]
+procedure = ["只读核对配置片段顺序和三个补丁清单"]
+findings = ["本板没有通用内核配置回退项"]
+completion = ["完整选择器唯一命中 26C62 且示例板保护仍生效"]
+limits = ["主机只核验配置"]
+next_action = ["核查正式版的组件 ABI 与制品清单"]
+evidence = [{kind = "source", reference = "board.toml", result = "映射仅针对 macos-27.3-26C62，example 保持为真。"}]
+
+[[area]]
+id = "firmware"
+status = "planned"
+components = ["DarwinBoot"]
+paths = ["board.toml"]
+inputs = ["O80 EFI 终图和 LiveFDT"]
+configuration = ["未指定固件入口"]
+procedure = ["核对同次启动的两份记录"]
+findings = ["示例不携带固件"]
+completion = ["全部活跃分配得到保留"]
+limits = ["尚无设备记录"]
+next_action = ["准备只读记录的完整性检查"]
+evidence = []
+
+[[area]]
+id = "cpu"
+status = "planned"
+components = ["ArmCpu"]
+paths = ["configs/*"]
+inputs = ["架构页大小和 defconfig"]
+configuration = ["默认继承架构页，16 KiB 仅用于独立的优先级对照"]
+procedure = ["核对开关优先级"]
+findings = ["两种页大小不能互作运行时结论"]
+completion = ["明确页大小和所有内核组件的一致性"]
+limits = ["尚未构建目标内核"]
+next_action = ["核查各层页大小约束"]
+evidence = []
+
+[[area]]
+id = "memory"
+status = "planned"
+components = ["ArmDTPlatform"]
+paths = ["dts/jinghu.dts"]
+inputs = ["DRAM 所有权和固件排除范围"]
+configuration = ["不声明任何物理内存"]
+procedure = ["比较固件许可与排除区"]
+findings = ["设备树仅记录板级身份"]
+completion = ["XNU 接管量与逐区间记录匹配"]
+limits = ["Bank0 和 Bank2 均未授权"]
+next_action = ["保留高位负例并检查映射边界"]
+evidence = []
+
+[[area]]
+id = "storage"
+status = "planned"
+components = []
+paths = ["board.toml"]
+inputs = ["UFS 与分区布局记录"]
+configuration = ["未给出 LUN 和分区边界"]
+procedure = ["核对同机固件记录"]
+findings = ["没有可写存储配置"]
+completion = ["控制器与分区边界可验证"]
+limits = ["没有板级 UFS 证据"]
+next_action = ["完善离线边界负例"]
+evidence = []
+
+[[area]]
+id = "display"
+status = "planned"
+components = ["GopFramebuffer"]
+paths = ["board.toml"]
+inputs = ["O80 GOP 参数"]
+configuration = ["只列候选组件"]
+procedure = ["核对宽高与 stride"]
+findings = ["没有默认帧缓冲地址"]
+completion = ["目标格式和边界一致"]
+limits = ["刷新率未知"]
+next_action = ["使用离线帧缓冲记录复验"]
+evidence = []
+
+[[area]]
+id = "input"
+status = "planned"
+components = []
+paths = ["dts/jinghu.dts"]
+inputs = ["Goodix GT7997F 的帧记录"]
+configuration = ["不配置总线地址"]
+procedure = ["检查触点和旋转方向"]
+findings = ["未引入其他机型控制器"]
+completion = ["触点序列可重放"]
+limits = ["缺目标板帧"]
+next_action = ["复核输入边界"]
+evidence = []
+
+[[area]]
+id = "gpu"
+status = "planned"
+components = []
+paths = ["board.toml"]
+inputs = ["Mali 驱动与系统 ABI"]
+configuration = ["不启用图形加速"]
+procedure = ["比较内核接口和用户态声明"]
+findings = ["第三方摘要不证明兼容性"]
+completion = ["目标板与目标系统 ABI 一致"]
+limits = ["没有运行时证据"]
+next_action = ["核对图形接口版本"]
+evidence = []
+
+[[area]]
+id = "network"
+status = "planned"
+components = []
+paths = ["board.toml"]
+inputs = ["本板无线器件依据"]
+configuration = ["不选择无线驱动"]
+procedure = ["比对设备标识"]
+findings = ["未移入 sheng 的蓝牙组件"]
+completion = ["板级器件和接口逐项匹配"]
+limits = ["缺系统侧记录"]
+next_action = ["区分无线和蓝牙依赖"]
+evidence = []
+
+[[area]]
+id = "audio"
+status = "planned"
+components = []
+paths = ["dts/jinghu.dts"]
+inputs = ["O80 编解码器与功放资料"]
+configuration = ["未声明音频路由"]
+procedure = ["检查时钟与路由依赖"]
+findings = ["身份设备树没有音频节点"]
+completion = ["设备拓扑有目标板来源"]
+limits = ["尚未验证时钟"]
+next_action = ["核对公开板级时钟资料"]
+evidence = []
+
+[[area]]
+id = "power"
+status = "planned"
+components = []
+paths = ["board.toml"]
+inputs = ["热管理与充电协商记录"]
+configuration = ["不启用充电写操作"]
+procedure = ["只检查已有遥测"]
+findings = ["样例不设置功率目标"]
+completion = ["具有同机协商及热状态数据"]
+limits = ["无实测功耗"]
+next_action = ["完善只读记录校验"]
+evidence = []
+
+[[area]]
+id = "packaging"
+status = "planned"
+components = []
+paths = ["board.toml"]
+inputs = ["正式版输入清单"]
+configuration = ["示例标志始终为真"]
+procedure = ["检查拒绝未完成设备的路径"]
+findings = ["仅查配置映射"]
+completion = ["示例禁止生成包"]
+limits = ["未核验系统输入"]
+next_action = ["独立验证构建号和 ABI"]
+evidence = []
+
+[[area]]
+id = "diagnostics"
+status = "planned"
+components = []
+paths = ["configs/*","board.toml"]
+inputs = ["主机解析结果"]
+configuration = ["不记录个人路径"]
+procedure = ["对比正常和损坏输入"]
+findings = ["拒绝混用测试版"]
+completion = ["离线复核可重复"]
+limits = ["不等同设备启动"]
+next_action = ["保留可复现的负例"]
+evidence = []

@@ -1,0 +1,2 @@
+# Inspection only. Keep the explicit XRING O1 subset separate from either full upstream series.
+soc:patches/xnu/05-xring-o1-pmap-wc-and-sh-inner.patch

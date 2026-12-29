@@ -1,0 +1,17 @@
+{
+  "kind": "synthetic",
+  "board": "O80",
+  "device": "jinghu",
+  "sensor": "GT7997F",
+  "format": "residual-u16-51x76-v1",
+  "tuning": {"rotation": 0, "threshold": 100, "min_area": 2, "max_area": 36, "max_jump_px": 180},
+  "frames": [
+    {"sequence": 1, "samples": []},
+    {"sequence": 2, "samples": [[10, 2, 66], [20, 3, 200]]},
+    {"sequence": 3, "samples": [[19, 29, 150], [19, 30, 250]]},
+    {"sequence": 4, "samples": [[20, 30, 200], [20, 31, 200], [3, 70, 220], [4, 70, 220]]},
+    {"sequence": 5, "samples": [[20, 30, 200], [20, 31, 200], [3, 70, 220], [4, 70, 220]]},
+    {"sequence": 6, "samples": [[4, 71, 220], [5, 71, 220]]},
+    {"sequence": 7, "samples": []}
+  ]
+}

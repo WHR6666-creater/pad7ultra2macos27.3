@@ -1,0 +1,85 @@
+{
+  "actual_device_bytes": null,
+  "actual_free_bytes": null,
+  "authorized_increment_bytes": 0,
+  "bank2_claimed_bytes": 0,
+  "bootable": false,
+  "bound_replays": 24,
+  "cases": {
+    "16384-early-auto": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "16384-early-config": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "16384-late-config": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "16384-partial": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "4096-early-auto": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "4096-early-config": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "4096-late-config": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    },
+    "4096-partial": {
+      "original_digest_matched": true,
+      "positions": 3,
+      "projection_bytes": 868,
+      "synthetic_tree_bytes": 32768
+    }
+  },
+  "darwin_compiled": false,
+  "darwin_revision": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+  "darwin_text_sha256": "c69b5d21d7e0d837b1a74bd9c22ac71d473d4edf66b2e2cdb28a7784dc5a8ceb",
+  "device_access": false,
+  "device_verified": false,
+  "differences": 0,
+  "executed_target_code": false,
+  "field_orders": 720,
+  "full_kernel_compiled": false,
+  "full_trees_saved": 0,
+  "host": "windows-x64-msvc",
+  "provenance_proven": false,
+  "selected_sha256": {
+    "pexpert/gen/device_tree.c": "ff211250bec267345d54c2909953ea3f68d0b26f788fa60f2601664f037ab6db",
+    "pexpert/pexpert/device_tree.h": "391d01cd096c5e08f75eeab02ea39d129e6ef58f9095804e0b2257749dc9c468"
+  },
+  "status": "synthetic-only",
+  "synthetic_only": true,
+  "unrelated_values_exported": 0,
+  "valid_comparisons": 744,
+  "verified_values": 4464,
+  "xnu_files": {
+    "APPLE_LICENSE": "e5881019d8766c1e88a5fe1dbca4ba40c78011d41fcb18f6e9f50df60182685b",
+    "pexpert/gen/device_tree.c": "8dccf6192ddaf4c77e504912a44883447a2eae23e3c7f149e0b0997042903614",
+    "pexpert/pexpert/device_tree.h": "4778156e16addc5cd631be849e6cb72c2eed7c6de6346e3638e5e5756a31e37c"
+  },
+  "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+}

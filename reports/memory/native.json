@@ -1,0 +1,35 @@
+{
+  "status": "host-verified",
+  "device_verified": false,
+  "compiler": "MSVC C11 /W4 /WX x64",
+  "sweep_random": 2000,
+  "sweep_negative": 9,
+  "sweep_fixtures": [
+    {
+      "source": "fixtures/o80-synthetic.json",
+      "page": 4096,
+      "bytes": 9994428416
+    },
+    {
+      "source": "fixtures/o80-synthetic.json",
+      "page": 16384,
+      "bytes": 9994420224
+    },
+    {
+      "source": "reports/fdt/snapshot.json",
+      "page": 4096,
+      "bytes": 3067904
+    },
+    {
+      "source": "reports/fdt/snapshot.json",
+      "page": 16384,
+      "bytes": 3047424
+    }
+  ],
+  "darwin_comparisons": 300,
+  "darwin_header_commit": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+  "negative_bank2_loader_lists": 1073741824,
+  "darwin_high_span_cap": 17179869184,
+  "kernel_adopted_bytes": null,
+  "scope": "header functions only"
+}

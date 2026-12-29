@@ -1,0 +1,41 @@
+# PPS 周期与退档的依据
+
+USB PD 3.0 v2.0 + ECNs 的计时、协商示例与状态机为人工核对的公开规范。未将规范 PDF 加入本地锁。Linux 源码只作静态参考，不能据此推断 O80 的充电控制器策略。
+
+- [计时起点与停止条件](https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB_5F00_PD_5F00_R3_5F00_0-V2.0-20190829-_2B00_-ECNs-2020_2D00_02_2D00_07.pdf#page=198)
+- [表 6-61](https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB_5F00_PD_5F00_R3_5F00_0-V2.0-20190829-_2B00_-ECNs-2020_2D00_02_2D00_07.pdf#page=200)
+- [图 8-7](https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB_5F00_PD_5F00_R3_5F00_0-V2.0-20190829-_2B00_-ECNs-2020_2D00_02_2D00_07.pdf#page=339)
+- [接收端状态机](https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/USB_5F00_PD_5F00_R3_5F00_0-V2.0-20190829-_2B00_-ECNs-2020_2D00_02_2D00_07.pdf#page=501)
+
+## 已核对文件摘要与 Git 对象编号的 Linux 位置
+
+- [保存能力项](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3598)
+- [供电就绪](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3807)
+- [供电存在状态](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3810)
+- [拒绝](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3850)
+- [等待](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3851)
+- [不支持](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3852)
+- [恢复先前电压记录](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3869)
+- [回到接收就绪](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3879)
+- [接受](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3953)
+- [进入电源过渡](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L3968)
+- [重传处理](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L4236)
+- [从已存能力中选择](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L4602)
+- [PPS 能力匹配](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L4836)
+- [PPS 协商状态](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L5945)
+- [接收能力变更后的回退路径](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L5962)
+- [就绪前提](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L7705)
+- [已有 PPS 的后续协商](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L7711)
+- [退出 PPS 的路径](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/drivers/usb/typec/tcpm/tcpm.c#L7833)
+- [接受类型](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L19)
+- [拒绝类型](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L20)
+- [供电就绪类型](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L22)
+- [等待类型](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L28)
+- [不支持类型](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L31)
+- [查询类型](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L35)
+- [请求类型](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L46)
+- [版本字段](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L82)
+- [三位编号](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/pd.h#L89)
+- [标准 SOP](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/tcpm.h#L43)
+- [接收接口](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/tcpm.h#L184)
+- [硬复位通知](https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/include/linux/usb/tcpm.h#L189)

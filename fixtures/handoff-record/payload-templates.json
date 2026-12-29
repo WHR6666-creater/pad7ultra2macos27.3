@@ -1,0 +1,272 @@
+{
+  "kind": "template",
+  "documents": {
+    "snapshot.json": {
+      "kind": "capture",
+      "device": "jinghu",
+      "board": "O80",
+      "firmware": null,
+      "capture_id": null,
+      "boot_id": null,
+      "schema_version": 1,
+      "build": "26C62",
+      "source": "mu-final-map",
+      "page_size": null,
+      "installed_bytes": 12884901888,
+      "compatible": "XiaoMi,Franklin1-o80-pad",
+      "expected_firmware": null,
+      "dynamic_revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+      "bank_by_reg": {
+        "/memory@0": [
+          "Bank0",
+          "Bank1",
+          "Bank2"
+        ]
+      },
+      "dtb": {
+        "kind": "capture",
+        "device": "jinghu",
+        "board": "O80",
+        "firmware": null,
+        "capture_id": null,
+        "boot_id": null,
+        "start": null,
+        "sha256": null
+      },
+      "efi": {
+        "kind": "capture",
+        "device": "jinghu",
+        "board": "O80",
+        "firmware": null,
+        "capture_id": null,
+        "boot_id": null,
+        "start": null,
+        "sha256": null,
+        "descriptor_size": null,
+        "descriptor_version": 1,
+        "byteorder": "little",
+        "map_key": null
+      },
+      "live_complete": null,
+      "live": [
+        {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null,
+          "owner": "kernel"
+        },
+        {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null,
+          "owner": "loader"
+        },
+        {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null,
+          "owner": "display"
+        },
+        {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null,
+          "owner": "firmware"
+        }
+      ],
+      "dynamic": {
+        "/reserved-memory/rsv_mem_wifi_mcu_emi": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/rsv_mem_wifi_reserve": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/rsv_mem_wifi_page_pool": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/xring_npu_dym_run": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/xring_pvm": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/xring_isp_faceid": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/xring_tui_display": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/xring_tui_font": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/xring_heap_cpa": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        },
+        "/reserved-memory/xring_heap_drm": {
+          "source": "mu-final-map",
+          "capture_id": null,
+          "boot_id": null,
+          "firmware": null,
+          "start": null,
+          "size": null
+        }
+      }
+    },
+    "trace.json": {
+      "identity": {
+        "board": "O80",
+        "device": "jinghu",
+        "os": "macOS 27.3",
+        "build": "26C62",
+        "installed_bytes": 12884901888,
+        "storage_gb": 512,
+        "mu_revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+        "kind": "capture",
+        "firmware": null,
+        "mu_image_sha256": null,
+        "capture_id": null,
+        "boot_id": null,
+        "page_size": null
+      },
+      "source": "mu-execution-log",
+      "snapshot_sha256": null,
+      "wire_sha256": null,
+      "prepi": {
+        "monotonic_ns": null,
+        "mu_image_sha256": null,
+        "dtb_sha256": null,
+        "mode": null,
+        "cache_hit": null,
+        "default_used": null,
+        "parse_ok": null,
+        "bank1_end": null,
+        "total_bytes": null,
+        "bank1_raw": null
+      },
+      "dxe": {
+        "monotonic_ns": null,
+        "dtb_sha256": null,
+        "copy_start": null,
+        "installed": null
+      },
+      "final_efi": {
+        "monotonic_ns": null,
+        "efi_sha256": null,
+        "map_key": null,
+        "exit_boot_services": null
+      }
+    },
+    "xnu.json": {
+      "identity": {
+        "board": "O80",
+        "device": "jinghu",
+        "os": "macOS 27.3",
+        "build": "26C62",
+        "installed_bytes": 12884901888,
+        "storage_gb": 512,
+        "mu_revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+        "kind": "capture",
+        "firmware": null,
+        "mu_image_sha256": null,
+        "capture_id": null,
+        "boot_id": null,
+        "page_size": null
+      },
+      "source": "xnu-managed-physical-pages",
+      "monotonic_ns": null,
+      "page_bytes": null,
+      "handoff_sha256": null,
+      "complete": null,
+      "managed_pages": null,
+      "managed_bytes": null,
+      "ranges": [
+        {
+          "bank": null,
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "free.json": {
+      "identity": {
+        "board": "O80",
+        "device": "jinghu",
+        "os": "macOS 27.3",
+        "build": "26C62",
+        "installed_bytes": 12884901888,
+        "storage_gb": 512,
+        "mu_revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+        "kind": "capture",
+        "firmware": null,
+        "mu_image_sha256": null,
+        "capture_id": null,
+        "boot_id": null,
+        "page_size": null
+      },
+      "source": "xnu-free-pages",
+      "monotonic_ns": null,
+      "page_bytes": null,
+      "xnu_sha256": null,
+      "managed_pages": null,
+      "free_pages": null,
+      "free_bytes": null
+    }
+  }
+}

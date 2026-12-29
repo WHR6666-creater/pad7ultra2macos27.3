@@ -1,0 +1,79 @@
+{
+  "actual_presented_frames": null,
+  "blocked": [
+    "o80.kmd_variant_unknown",
+    "o80.live_cache_and_display_unverified",
+    "26C62.Metal_IOKit_ABI_unverified"
+  ],
+  "device_verified": false,
+  "display_hz": null,
+  "hardware_transactions": 0,
+  "kind": "synthetic",
+  "metal_available": null,
+  "replay": {
+    "abi_compatibility": "blocked",
+    "actual_presented_frames": null,
+    "device_verified": false,
+    "display_hz": null,
+    "gpu_acceleration": null,
+    "hardware_transactions": 0,
+    "kind": "synthetic",
+    "metrics": {
+      "closed": 1,
+      "completed_queues": 2,
+      "discarded": 0,
+      "failed_ends": 0,
+      "present_calls": 1,
+      "presentation_requests": 1,
+      "steps": 27,
+      "submits": 2,
+      "successful_ends": 1,
+      "synthetic_acks": 1,
+      "timeouts": 1
+    },
+    "reason": "ok"
+  },
+  "source": {
+    "active_o80_kernel_variant": null,
+    "discarded_sync_return_sites": {
+      "sync_dirty_aliases": 5,
+      "sync_written_aliases": 3
+    },
+    "perf_source_contracts": {
+      "25": {
+        "maximum_count": 32,
+        "role": "writable_non_scanout"
+      },
+      "26": {
+        "maximum_count": 64,
+        "role": "non_scanout_dirty"
+      }
+    },
+    "reference_source_scope": "violin iPadOS 27.0.1",
+    "runtime_checks_24_result": false,
+    "runtime_skips_empty_23": true,
+    "source_routes_differ": true,
+    "source_sha256": {
+      "liang1228/NativeMaliMetal/a353fdb9656be66bffd669381cb12099e7bcc1c0/objc/NativeMaliMetalV2/NativeMaliMetalV2.mm": "5241a656922b38c6ec02509075af295001de1c33267ce902d42816de7e422588",
+      "liang1228/NativeMaliMetal/a353fdb9656be66bffd669381cb12099e7bcc1c0/runner-ios/include/xring_mali_transport.hpp": "80500148ef29ba7215cbc0c0b7e4a8a020e00eb4e391c440f8841fa612703139",
+      "liang1228/NativeMaliMetal/a353fdb9656be66bffd669381cb12099e7bcc1c0/runtime/include/nm_mali_runtime.hpp": "3329d826590f556e523a38272319b8938abf7e09c03645c571c3b056ccecaadd",
+      "liang1228/NativeMaliMetal/a353fdb9656be66bffd669381cb12099e7bcc1c0/runtime/include/nm_mali_xring_backend.hpp": "59a1f8773c7a5e943c678c9314d87f9648bec1160e803fd3be46161b8f4bf1b1",
+      "liang1228/NativeMaliMetal/a353fdb9656be66bffd669381cb12099e7bcc1c0/runtime/src/nm_mali_runtime.cpp": "85834f8817fafa4423f47db3a276e6b373fe7ea81e86bfe86f7542d3fb9ff1b2",
+      "liang1228/NativeMaliMetal/a353fdb9656be66bffd669381cb12099e7bcc1c0/runtime/tests/test_nm_mali_runtime.cpp": "1782d33dca50c52c5ecca8f559d7aa6d2e9524d9c5569ec018caec392f4c1d6f",
+      "liang1228/UniXNU-violin/a098e1f93b9424e20e7449a4d91c9d0248af3c5b/feeds.toml": "fe9ada41c80208b008dd9748af26dc5ad19331d7e018c041b0b757df75a5fd52",
+      "liang1228/UniXNU-violin/a098e1f93b9424e20e7449a4d91c9d0248af3c5b/porting.toml": "fa2e2fd85a7eee994c57a075b08d93b64e4af46cc1c0019e6aae3ef60f61a183",
+      "liang1228/UniXNU-violin/a098e1f93b9424e20e7449a4d91c9d0248af3c5b/scripts/stage9d/build_mali_kmd.py": "2691f58a4333aef5abf01c1f731d242fbaa9357497449563c4ce23d1fcb6e9b9",
+      "liang1228/UniXNU-violin/a098e1f93b9424e20e7449a4d91c9d0248af3c5b/scripts/stage9d/build_stage9d_kernel.py": "24f34b1029cbc8ab5837eeecbe1b26015feaba1d3619ee597f15478e43607e89",
+      "liang1228/UniXNU-xring-o1-common/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringMaliCsf/XringMaliCsf.cpp": "3101d7fc69d220810ab94e1407956544d5caae2192b23664608e77fcd6df7b68",
+      "liang1228/UniXNU-xring-o1-common/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringMaliCsf/XringMaliCsfABI.h": "ec3e3dd5e5ff97cf523e11a7dd3eed47294738337ce4b75e647c04c321d0fe47",
+      "liang1228/UniXNU-xring-o1-common/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringPerf/XringMaliCsfPerf120V26b.cpp": "be83c0e658cedd574ae60f9c742d20bed0338f7c0fde855a71720907eb9307f7",
+      "liang1228/UniXNU-xring-o1-common/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringPerf/include/P6MaliSeedSyncCore.h": "8c84404f232d706e39c89105483f7b7cdaab6a6b16a8a498716310684f35a23f"
+    },
+    "source_status": "host-verified",
+    "stage9d_explicit_kmd": "drivers/XringMaliCsf/XringMaliCsf.cpp",
+    "standard_kernel_alias_extensions": [],
+    "timed_presentation_parameters_consumed": false,
+    "violin_porting_gpu_input": "drivers/XringPerf/XringMaliCsfPerf120V26b.cpp"
+  },
+  "status": "host-verified"
+}

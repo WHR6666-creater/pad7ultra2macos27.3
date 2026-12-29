@@ -1,0 +1,258 @@
+{
+  "authorized_increment_bytes": 0,
+  "boot_authorized": false,
+  "cases": {
+    "16384-early-full": {
+      "accounting": {
+        "candidate_minus_managed_bytes": 4530307072,
+        "free_bytes": 134217728,
+        "free_deficit_bytes": {
+          "10": 10603200512,
+          "11": 11676942336
+        },
+        "free_pages": 8192,
+        "managed_by_bank": {
+          "Bank0": 67108864,
+          "Bank1": 1073741824,
+          "Bank2": 0
+        },
+        "managed_bytes": 1140850688,
+        "managed_deficit_bytes": {
+          "10": 9596567552,
+          "11": 10670309376
+        },
+        "managed_pages": 69632,
+        "nonfree_pages": 61440
+      },
+      "bank_bytes": {
+        "Bank0": 1443299328,
+        "Bank1": 4227858432,
+        "Bank2": 0
+      },
+      "candidate_bytes": 5671157760,
+      "declared_bytes": 12884901888,
+      "deficit_bytes": {
+        "10": 5066260480,
+        "11": 6140002304
+      },
+      "efi_conventional_intersection_bytes": 5900795904,
+      "located_pool_count": 10,
+      "page_totals": {
+        "16384": 5671157760,
+        "4096": 5671157760
+      },
+      "raw_bank1_bytes": 8589934592
+    },
+    "16384-early-handoff": {
+      "bank_bytes": {
+        "Bank0": 1443299328,
+        "Bank1": 4227858432,
+        "Bank2": 0
+      },
+      "candidate_bytes": 5671157760,
+      "declared_bytes": 12884901888,
+      "deficit_bytes": {
+        "10": 5066260480,
+        "11": 6140002304
+      },
+      "efi_conventional_intersection_bytes": 5900795904,
+      "located_pool_count": 10,
+      "page_totals": {
+        "16384": 5671157760,
+        "4096": 5671157760
+      },
+      "raw_bank1_bytes": 8589934592
+    },
+    "16384-late-full": {
+      "accounting": {
+        "candidate_minus_managed_bytes": 7936065536,
+        "free_bytes": 134217728,
+        "free_deficit_bytes": {
+          "10": 10603200512,
+          "11": 11676942336
+        },
+        "free_pages": 8192,
+        "managed_by_bank": {
+          "Bank0": 67108864,
+          "Bank1": 1073741824,
+          "Bank2": 0
+        },
+        "managed_bytes": 1140850688,
+        "managed_deficit_bytes": {
+          "10": 9596567552,
+          "11": 10670309376
+        },
+        "managed_pages": 69632,
+        "nonfree_pages": 61440
+      },
+      "bank_bytes": {
+        "Bank0": 1443299328,
+        "Bank1": 7633616896,
+        "Bank2": 0
+      },
+      "candidate_bytes": 9076916224,
+      "declared_bytes": 12884901888,
+      "deficit_bytes": {
+        "10": 1660502016,
+        "11": 2734243840
+      },
+      "efi_conventional_intersection_bytes": 9994428416,
+      "located_pool_count": 10,
+      "page_totals": {
+        "16384": 9076916224,
+        "4096": 9076924416
+      },
+      "raw_bank1_bytes": 8589934592
+    },
+    "16384-late-handoff": {
+      "bank_bytes": {
+        "Bank0": 1443299328,
+        "Bank1": 7633616896,
+        "Bank2": 0
+      },
+      "candidate_bytes": 9076916224,
+      "declared_bytes": 12884901888,
+      "deficit_bytes": {
+        "10": 1660502016,
+        "11": 2734243840
+      },
+      "efi_conventional_intersection_bytes": 9994428416,
+      "located_pool_count": 10,
+      "page_totals": {
+        "16384": 9076916224,
+        "4096": 9076924416
+      },
+      "raw_bank1_bytes": 8589934592
+    },
+    "4096-early-full": {
+      "accounting": {
+        "candidate_minus_managed_bytes": 4530307072,
+        "free_bytes": 134217728,
+        "free_deficit_bytes": {
+          "10": 10603200512,
+          "11": 11676942336
+        },
+        "free_pages": 32768,
+        "managed_by_bank": {
+          "Bank0": 67108864,
+          "Bank1": 1073741824,
+          "Bank2": 0
+        },
+        "managed_bytes": 1140850688,
+        "managed_deficit_bytes": {
+          "10": 9596567552,
+          "11": 10670309376
+        },
+        "managed_pages": 278528,
+        "nonfree_pages": 245760
+      },
+      "bank_bytes": {
+        "Bank0": 1443299328,
+        "Bank1": 4227858432,
+        "Bank2": 0
+      },
+      "candidate_bytes": 5671157760,
+      "declared_bytes": 12884901888,
+      "deficit_bytes": {
+        "10": 5066260480,
+        "11": 6140002304
+      },
+      "efi_conventional_intersection_bytes": 5900795904,
+      "located_pool_count": 10,
+      "page_totals": {
+        "16384": 5671157760,
+        "4096": 5671157760
+      },
+      "raw_bank1_bytes": 8589934592
+    },
+    "4096-early-handoff": {
+      "bank_bytes": {
+        "Bank0": 1443299328,
+        "Bank1": 4227858432,
+        "Bank2": 0
+      },
+      "candidate_bytes": 5671157760,
+      "declared_bytes": 12884901888,
+      "deficit_bytes": {
+        "10": 5066260480,
+        "11": 6140002304
+      },
+      "efi_conventional_intersection_bytes": 5900795904,
+      "located_pool_count": 10,
+      "page_totals": {
+        "16384": 5671157760,
+        "4096": 5671157760
+      },
+      "raw_bank1_bytes": 8589934592
+    },
+    "4096-late-full": {
+      "accounting": {
+        "candidate_minus_managed_bytes": 7936073728,
+        "free_bytes": 134217728,
+        "free_deficit_bytes": {
+          "10": 10603200512,
+          "11": 11676942336
+        },
+        "free_pages": 32768,
+        "managed_by_bank": {
+          "Bank0": 67108864,
+          "Bank1": 1073741824,
+          "Bank2": 0
+        },
+        "managed_bytes": 1140850688,
+        "managed_deficit_bytes": {
+          "10": 9596567552,
+          "11": 10670309376
+        },
+        "managed_pages": 278528,
+        "nonfree_pages": 245760
+      },
+      "bank_bytes": {
+        "Bank0": 1443299328,
+        "Bank1": 7633625088,
+        "Bank2": 0
+      },
+      "candidate_bytes": 9076924416,
+      "declared_bytes": 12884901888,
+      "deficit_bytes": {
+        "10": 1660493824,
+        "11": 2734235648
+      },
+      "efi_conventional_intersection_bytes": 9994428416,
+      "located_pool_count": 10,
+      "page_totals": {
+        "16384": 9076916224,
+        "4096": 9076924416
+      },
+      "raw_bank1_bytes": 8589934592
+    },
+    "4096-late-handoff": {
+      "bank_bytes": {
+        "Bank0": 1443299328,
+        "Bank1": 7633625088,
+        "Bank2": 0
+      },
+      "candidate_bytes": 9076924416,
+      "declared_bytes": 12884901888,
+      "deficit_bytes": {
+        "10": 1660493824,
+        "11": 2734235648
+      },
+      "efi_conventional_intersection_bytes": 9994428416,
+      "located_pool_count": 10,
+      "page_totals": {
+        "16384": 9076916224,
+        "4096": 9076924416
+      },
+      "raw_bank1_bytes": 8589934592
+    }
+  },
+  "device_verified": false,
+  "handoff_candidate_bytes": null,
+  "kind": "synthetic",
+  "loss_model": "all ten pools located; illustrative kernel and free subsets only",
+  "provenance_proven": false,
+  "runtime_free_bytes": null,
+  "status": "synthetic-only",
+  "xnu_owned_bytes": null
+}

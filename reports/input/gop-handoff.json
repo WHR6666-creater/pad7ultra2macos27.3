@@ -1,0 +1,32 @@
+{
+  "board": "O80",
+  "device_verified": false,
+  "exclude": [
+    {
+      "end": 580988928,
+      "reason": "framebuffer",
+      "source": "GOP.FrameBufferBase+Size",
+      "start": 553648128
+    }
+  ],
+  "kind": "synthetic",
+  "layout": {
+    "end_exclusive": 580988928,
+    "logical_height": 2136,
+    "logical_width": 3200,
+    "pitch_bytes": 12800,
+    "required_bytes": 27340800
+  },
+  "logical_format": "BGRX8",
+  "map_authorized": false,
+  "page_sizes_checked": [
+    4096,
+    16384
+  ],
+  "refresh_hz": null,
+  "rotation": 0,
+  "scanout_after_exit_boot_services": null,
+  "source": "O80 same-capture RAM + GOP consistency",
+  "status": "evaluated",
+  "window_server": null
+}

@@ -1,0 +1,25 @@
+{
+  "board": "O80",
+  "device_verified": false,
+  "exclude": [
+    {
+      "end": 17208180736,
+      "reason": "framebuffer",
+      "source": "GOP.FrameBufferBase+Size",
+      "start": 17179869184
+    }
+  ],
+  "kind": "synthetic",
+  "layout": {
+    "end_exclusive": 17208180736,
+    "logical_height": 2136,
+    "logical_width": 3200,
+    "pitch_bytes": 13056,
+    "required_bytes": 27887616
+  },
+  "logical_format": "BGRX8",
+  "map_authorized": false,
+  "refresh_hz": null,
+  "rotation": 0,
+  "status": "evaluated"
+}

@@ -1,0 +1,31 @@
+{
+  "config": {
+    "schema_version": 1, "kind": "synthetic", "board": "O80", "device": "jinghu", "build": "26C62",
+    "proofs": ["rail","clk32k","pcie","endpoint","uart_mode","dma_translation","wake_wifi","wake_bt","sleep_contract"],
+    "dma": {
+      "descriptor": {"bank":"Bank0","owner":"wifi","lease":"exclusive-resolved","pa":65536,"bus":1048576,"size":4096},
+      "payload": {"bank":"Bank1","owner":"wifi","lease":"exclusive-resolved","pa":4295032832,"bus":1052672,"size":8192},
+      "emi": {"bank":"Bank0","owner":"wifi","lease":"exclusive-resolved","pa":69632,"bus":1060864,"size":16384}
+    }
+  },
+  "events": [
+    {"op":"start","client":"wifi"},
+    {"op":"start","client":"bt","expect":"start.busy"},
+    {"op":"ready","client":"wifi","ticket":1},
+    {"op":"start","client":"bt"},
+    {"op":"ready","client":"bt","ticket":2},
+    {"op":"reset","client":"bt","ticket":2,"expect":"reset.peer_active"},
+    {"op":"submit","client":"wifi","ticket":1,"length":1024,"published":true},
+    {"op":"quiesce","expect":"dma.busy"},
+    {"op":"complete","client":"wifi","ticket":3,"synchronized":true},
+    {"op":"arm","client":"wifi","ticket":1},
+    {"op":"arm","client":"bt","ticket":2},
+    {"op":"quiesce"},
+    {"op":"sleep","ticket":4,"idle":true,"firmware_owns":true},
+    {"op":"wake","client":"bt","ticket":4},
+    {"op":"resume","ticket":4,"host_owns":true,"links_ok":true},
+    {"op":"stop","client":"wifi","ticket":1,"expect":"power.peer_active"},
+    {"op":"stop","client":"bt","ticket":2},
+    {"op":"stop","client":"wifi","ticket":1}
+  ]
+}

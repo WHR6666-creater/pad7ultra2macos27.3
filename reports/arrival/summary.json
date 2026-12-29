@@ -1,0 +1,55 @@
+{
+  "accessory_labels_present": [],
+  "bank2_increment_bytes": 0,
+  "bootable": false,
+  "charging_protocol": null,
+  "day_average_w": null,
+  "device_accessed": false,
+  "device_verified": false,
+  "expansion_counted": false,
+  "html_sha256": "df37007db0c636f101bf150e54636efb8b8c5e46f2632a7a8f2f4e61c6192a4b",
+  "kernel_managed_bytes": null,
+  "kind": "manual",
+  "measured_watts": null,
+  "metal_verified": false,
+  "mismatch": [],
+  "missing": [
+    "product",
+    "physical_ram_gb",
+    "storage_gb",
+    "hyperos_build"
+  ],
+  "needs_board_evidence": true,
+  "observed_build_format": false,
+  "permission_granted": false,
+  "power_limit_w": null,
+  "runtime_free_bytes": null,
+  "scope": "retail-labels-only",
+  "static_memory_by_page": {
+    "16384": {
+      "bank_bytes": [
+        1605828608,
+        8388591616,
+        0
+      ],
+      "binary_gib": "9.30802917",
+      "decimal_gb": "9.994420",
+      "static_shortfall_10_gib": 742998016,
+      "static_shortfall_11_gib": 1816739840,
+      "total_bytes": 9994420224
+    },
+    "4096": {
+      "bank_bytes": [
+        1605828608,
+        8388599808,
+        0
+      ],
+      "binary_gib": "9.30803680",
+      "decimal_gb": "9.994428",
+      "static_shortfall_10_gib": 742989824,
+      "static_shortfall_11_gib": 1816731648,
+      "total_bytes": 9994428416
+    }
+  },
+  "status": "incomplete"
+}

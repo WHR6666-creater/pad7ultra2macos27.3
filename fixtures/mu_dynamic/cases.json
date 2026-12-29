@@ -1,0 +1,14 @@
+[
+  {"name":"guard-only"},
+  {"name":"bank0-memreserve","low_memreserve":true},
+  {"name":"bank2-high","high_reserved":true},
+  {"name":"last-page","from_bank1_end":[[4096,4096]]},
+  {"name":"rounded","from_bank1_end":[[67112960,1048576]]},
+  {"name":"early-hole","from_bank1_end":[[536870912,16777216]]},
+  {"name":"earliest-of-two","from_bank1_end":[[134217728,2097152],[536870912,16777216]]},
+  {"name":"public-window-cut","from_bank1_end":[[4697620480,2097152]]},
+  {"name":"reserve-map-only","main_memreserve":true},
+  {"name":"final-dma","dma":true},
+  {"name":"runtime-efi","runtime":true},
+  {"name":"mixed","dma":true,"runtime":true,"high_reserved":true,"low_memreserve":true,"main_memreserve":true,"from_bank1_end":[[536870912,16777216]]}
+]

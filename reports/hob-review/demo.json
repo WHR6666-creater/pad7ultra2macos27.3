@@ -1,0 +1,148 @@
+{
+  "actual_base_tree": null,
+  "actual_entry_hob": null,
+  "actual_initrd_bytes": null,
+  "actual_ramdisk_published": null,
+  "actual_table_installed": null,
+  "authorized_increment_bytes": 0,
+  "bootable": false,
+  "device_verified": false,
+  "examples": {
+    "16384-Bank0-early-aligned": {
+      "fdt_bytes": 3002,
+      "last_sector": 31,
+      "padding_bytes": 0,
+      "rounded_bytes": 16384,
+      "sector_count": 32,
+      "source_bytes": 16384
+    },
+    "16384-Bank0-early-tail": {
+      "fdt_bytes": 3002,
+      "last_sector": 32,
+      "padding_bytes": 493,
+      "rounded_bytes": 16896,
+      "sector_count": 33,
+      "source_bytes": 16403
+    },
+    "16384-Bank0-late-aligned": {
+      "fdt_bytes": 3122,
+      "last_sector": 31,
+      "padding_bytes": 0,
+      "rounded_bytes": 16384,
+      "sector_count": 32,
+      "source_bytes": 16384
+    },
+    "16384-Bank0-late-tail": {
+      "fdt_bytes": 3122,
+      "last_sector": 32,
+      "padding_bytes": 493,
+      "rounded_bytes": 16896,
+      "sector_count": 33,
+      "source_bytes": 16403
+    },
+    "16384-Bank1-early-aligned": {
+      "fdt_bytes": 3002,
+      "last_sector": 31,
+      "padding_bytes": 0,
+      "rounded_bytes": 16384,
+      "sector_count": 32,
+      "source_bytes": 16384
+    },
+    "16384-Bank1-early-tail": {
+      "fdt_bytes": 3002,
+      "last_sector": 32,
+      "padding_bytes": 493,
+      "rounded_bytes": 16896,
+      "sector_count": 33,
+      "source_bytes": 16403
+    },
+    "16384-Bank1-late-aligned": {
+      "fdt_bytes": 3122,
+      "last_sector": 31,
+      "padding_bytes": 0,
+      "rounded_bytes": 16384,
+      "sector_count": 32,
+      "source_bytes": 16384
+    },
+    "16384-Bank1-late-tail": {
+      "fdt_bytes": 3122,
+      "last_sector": 32,
+      "padding_bytes": 493,
+      "rounded_bytes": 16896,
+      "sector_count": 33,
+      "source_bytes": 16403
+    },
+    "4096-Bank0-early-aligned": {
+      "fdt_bytes": 3002,
+      "last_sector": 7,
+      "padding_bytes": 0,
+      "rounded_bytes": 4096,
+      "sector_count": 8,
+      "source_bytes": 4096
+    },
+    "4096-Bank0-early-tail": {
+      "fdt_bytes": 3002,
+      "last_sector": 8,
+      "padding_bytes": 493,
+      "rounded_bytes": 4608,
+      "sector_count": 9,
+      "source_bytes": 4115
+    },
+    "4096-Bank0-late-aligned": {
+      "fdt_bytes": 3122,
+      "last_sector": 7,
+      "padding_bytes": 0,
+      "rounded_bytes": 4096,
+      "sector_count": 8,
+      "source_bytes": 4096
+    },
+    "4096-Bank0-late-tail": {
+      "fdt_bytes": 3122,
+      "last_sector": 8,
+      "padding_bytes": 493,
+      "rounded_bytes": 4608,
+      "sector_count": 9,
+      "source_bytes": 4115
+    },
+    "4096-Bank1-early-aligned": {
+      "fdt_bytes": 3002,
+      "last_sector": 7,
+      "padding_bytes": 0,
+      "rounded_bytes": 4096,
+      "sector_count": 8,
+      "source_bytes": 4096
+    },
+    "4096-Bank1-early-tail": {
+      "fdt_bytes": 3002,
+      "last_sector": 8,
+      "padding_bytes": 493,
+      "rounded_bytes": 4608,
+      "sector_count": 9,
+      "source_bytes": 4115
+    },
+    "4096-Bank1-late-aligned": {
+      "fdt_bytes": 3122,
+      "last_sector": 7,
+      "padding_bytes": 0,
+      "rounded_bytes": 4096,
+      "sector_count": 8,
+      "source_bytes": 4096
+    },
+    "4096-Bank1-late-tail": {
+      "fdt_bytes": 3122,
+      "last_sector": 8,
+      "padding_bytes": 493,
+      "rounded_bytes": 4608,
+      "sector_count": 9,
+      "source_bytes": 4115
+    }
+  },
+  "hob_emitted": false,
+  "media_accessed": false,
+  "negative_controls": [
+    "E_HOB_ENTRY",
+    "E_HOB_SOURCE",
+    "E_HOB_ALTERNATE"
+  ],
+  "status": "synthetic-only"
+}

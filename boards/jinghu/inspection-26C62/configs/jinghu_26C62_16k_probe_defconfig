@@ -1,0 +1,2 @@
+# Page selection test input only. No package mapping selects this file.
+CONFIG_XNU_ARM64_16K_PAGES=y

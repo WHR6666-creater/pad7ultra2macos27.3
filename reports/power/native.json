@@ -1,0 +1,87 @@
+{
+  "cases": 14408,
+  "counts": {
+    "conflict": 5973,
+    "consistent": 5124,
+    "invalid": 3311
+  },
+  "device_verified": false,
+  "envelope": {
+    "actual_pdp_mw": null,
+    "assumptions": {
+      "marked_five_amp": {
+        "assumed_pdp_mw": 65000,
+        "blocked": 30941,
+        "cable_ma": 5000,
+        "marker_5a": true,
+        "within_test_envelope": 57159
+      },
+      "missing_marker": {
+        "assumed_pdp_mw": 65000,
+        "blocked": 35240,
+        "cable_ma": 5000,
+        "marker_5a": false,
+        "within_test_envelope": 52860
+      },
+      "three_amp": {
+        "assumed_pdp_mw": 60000,
+        "blocked": 35340,
+        "cable_ma": 3000,
+        "marker_5a": false,
+        "within_test_envelope": 52760
+      },
+      "unknown_cable": {
+        "assumed_pdp_mw": 65000,
+        "blocked": 88100,
+        "cable_ma": 0,
+        "marker_5a": false,
+        "within_test_envelope": 0
+      }
+    },
+    "comparisons": 352400,
+    "current_points": 100,
+    "device_verified": false,
+    "hardware_commands": 0,
+    "kind": "synthetic",
+    "native_comparison": true,
+    "voltage_points": 881
+  },
+  "events": {
+    "accepted_points_3a": 12,
+    "accepted_points_5a": 18,
+    "events": 2021,
+    "mutated_offer_sets": 768,
+    "negative_events": 489,
+    "rejected_points_3a": 6,
+    "state_event_pairs": 104
+  },
+  "kind": "synthetic",
+  "msvc_cpp_consumer": true,
+  "null_input_checks": 2,
+  "requests": {
+    "common_5v_checks": 5,
+    "device_verified": false,
+    "matching_request_variants": 25,
+    "rejected_variants": 160,
+    "synthetic": true
+  },
+  "seed": 134631424,
+  "sop": {
+    "accepted": 715,
+    "comparisons": 3240,
+    "named": 18,
+    "null_checks": 2,
+    "rejected": 2525,
+    "seed": 5255296
+  },
+  "source_sha256": {
+    "drivers/power/JinghuCharge.c": "61a5b24bf9377e768614c8606f8966e59c94c126c15d54c79665aa71a1483977",
+    "drivers/power/JinghuCharge.h": "ed2d6d2b6128e6e2cf3f7db4064034f1d0bb642873d8c8fdd173acae4a634125",
+    "drivers/power/JinghuPdCapture.c": "4121951735e0cb31e7b278a0b133bab2be3ae766ced7d8be93f00c187878d027",
+    "drivers/power/JinghuPdCapture.h": "8c08d51c0236a3d74664bbbe698359538f09f80b9e66114ea98ba9565aa71d0a",
+    "drivers/power/JinghuPps.c": "7d35be6995489ea7755c8abd4a8bd75391741e2625905552b5da4cbd7d483340",
+    "drivers/power/JinghuPps.h": "398f126c639a9c193793b4b9e545f6eecf5bc33c2b027559f380f649d837b211",
+    "tests/native/power_consumer.cpp": "99d3cf20a616abc278ddb55cf140a023ce8329c33aea2d7dc8af18a12fe3e27e",
+    "tools/power_build.cmd": "987c5761d07e6f06df5ee993f560d89aafd6469eb5ce52932f3b289e2ea44f14"
+  }
+}

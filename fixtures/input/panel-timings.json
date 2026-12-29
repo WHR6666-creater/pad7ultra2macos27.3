@@ -1,0 +1,88 @@
+{
+  "board": "O80",
+  "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+  "device_verified": false,
+  "measured_refresh_hz": null,
+  "repo": "MiCode/Xiaomi_Kernel_OpenSource",
+  "root": "xring-dts/O1",
+  "selected_on_device": null,
+  "selection": {
+    "0x00": "p1",
+    "0x10": "p1",
+    "0x11": "p1",
+    "0x40": "p2",
+    "0x41": "p2",
+    "0x50": "p2",
+    "0x80": "p3",
+    "0x81": "p3",
+    "0xC0": "p3"
+  },
+  "selector": "overlay/product/pad/pad_o80/o80_pad_display_overlay.dtsi",
+  "selector_sha256": "ba0b5e7cea478831c39a9fac18b5b5402c430f828822ae2bea9abd43f0859598",
+  "status": "static-source",
+  "variants": {
+    "p1": {
+      "file": "panel/dsi_panel_o80_42_02_0a_p1_dualdsi_dsc_cmd.dtsi",
+      "sha256": "3414dd92b9672824b853efc97562afe76d323c3043bbd67d1754bffdf9170d5b",
+      "timings": {
+        "120": {
+          "frame-rate": 120,
+          "line": 69,
+          "te-rate": 120
+        },
+        "60": {
+          "frame-rate": 60,
+          "line": 147,
+          "te-rate": 60
+        },
+        "90": {
+          "frame-rate": 90,
+          "line": 108,
+          "te-rate": 90
+        }
+      }
+    },
+    "p2": {
+      "file": "panel/dsi_panel_o80_42_02_0a_p2_dualdsi_dsc_cmd.dtsi",
+      "sha256": "11dfbe6fafeefa8eaeb14c20b1f1966a8fa292b5f283d0c678f76767a33d3a7c",
+      "timings": {
+        "120": {
+          "frame-rate": 120,
+          "line": 68,
+          "te-rate": 120
+        },
+        "60": {
+          "frame-rate": 60,
+          "line": 182,
+          "te-rate": 60
+        },
+        "90": {
+          "frame-rate": 90,
+          "line": 126,
+          "te-rate": 90
+        }
+      }
+    },
+    "p3": {
+      "file": "panel/dsi_panel_o80_42_02_0a_p3_dualdsi_dsc_cmd.dtsi",
+      "sha256": "5f4ac3c1381d5909a0d9564129c262350c5eca71a1303c8f96a21d101db1e051",
+      "timings": {
+        "120": {
+          "frame-rate": 120,
+          "line": 70,
+          "te-rate": 120
+        },
+        "60": {
+          "frame-rate": 60,
+          "line": 196,
+          "te-rate": 120
+        },
+        "90": {
+          "frame-rate": 90,
+          "line": 133,
+          "te-rate": 90
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "availability": "selected-source",
+  "blob_ids": {
+    ".gitmodules": "200427650f634639241f1dd44aa6c43f41c80326",
+    "LICENSE": "f63d2a6e4c80c3bf8d44b047458468289927593d",
+    "board.toml": "73d0f01fee6248bb931cf2e47186698c6210ebf8"
+  },
+  "checked_utc": "2026-12-29T04:00:01+00:00",
+  "compiled": false,
+  "errors": {},
+  "expected_ref": "refs/heads/feat/macos-27.3-26C62",
+  "files": {
+    ".gitmodules": "7b4c7bf00faebf038721a7294655132ea8712b3976aee8fb3cae38fb461087bd",
+    "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b",
+    "board.toml": "b02514d8c8fd679f57990eab7fb94402a5b7520009553a57b025205c28e46616"
+  },
+  "gitlinks": {
+    "drivers/Ath12kWifi": "072036efc6d957977610ec90c48bb31d6dea143d",
+    "drivers/QcaBluetooth": "c5d4b3061b930b7a04be6116d2bb34b3e5844249",
+    "drivers/QcomCamera": "e84684dd850a3c9e4bd5dd3c1ed680af861c92af",
+    "drivers/QcomDwc3": "61dec8a73bf578217fca406339cb4948a5466fa8",
+    "drivers/QcomIris": "ae65ff8bc3c41d44fc8f839f4406689580fc13d9",
+    "drivers/ShengHidInput": "c80867c5d303da2bf05a7fa20ab07bc31a267bfe",
+    "drivers/ShengNovatekTouch": "3a7a0be1334fbebaea5081400e2d5481de4a26b4",
+    "drivers/ShengPreflight": "9cfc8d2c8d77f2008ba228fa6eff83d2c7ab7fd2",
+    "drivers/ShengUfs": "d9cdb02ce0f9a601224612cbbc791dc71c101801"
+  },
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "anonymous HTTPS blobless tree, git ls-tree, raw text, Git blob + SHA-256",
+  "remote_resolved": true,
+  "resolved_sha": "d826b1de9a32c31aec90f060b6983eaa5e3aa622",
+  "slug": "myendless1/UniXNU-sheng",
+  "source_obtained": true,
+  "url": "https://github.com/myendless1/UniXNU-sheng"
+}

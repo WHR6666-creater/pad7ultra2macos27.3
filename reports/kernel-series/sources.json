@@ -1,0 +1,154 @@
+{
+  "blocked": [
+    "example_only",
+    "full_patch_plan_not_applied",
+    "header_set_not_approved",
+    "cluster_mapping_unverified",
+    "timebase_ownership_unverified",
+    "unverified_26C62_components",
+    "no_target_boot"
+  ],
+  "bootable": false,
+  "build_scripts_executed": false,
+  "candidate": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+  "cpu": {
+    "candidate_clock_requires_explicit_input_for_scaling": true,
+    "conditional_ratio_for_38_4_to_24": [
+      5,
+      8
+    ],
+    "driver_slots": 16,
+    "early_affinity_bits_in_projection": 24,
+    "exact_hunk_checks": {
+      "affinity": {
+        "compatible": true,
+        "matched": 3
+      },
+      "base": {
+        "compatible": true,
+        "matched": 1
+      },
+      "clock": {
+        "compatible": true,
+        "matched": 8
+      },
+      "macos_after_soc04": {
+        "compatible": false,
+        "file": "osfmk/arm64/machine_routines.c",
+        "matched_before_conflict": 0,
+        "reason": "context_missing"
+      },
+      "page": {
+        "compatible": true,
+        "matched": 1
+      },
+      "ratio": {
+        "compatible": true,
+        "matched": 5
+      },
+      "soc01_after_arch": {
+        "compatible": true,
+        "matched": 1
+      },
+      "soc02_after_arch": {
+        "compatible": false,
+        "file": "pexpert/pexpert/arm64/board_config.h",
+        "matched_before_conflict": 0,
+        "reason": "context_missing"
+      },
+      "soc04_after_arch": {
+        "compatible": true,
+        "matched": 8
+      },
+      "user_clock": {
+        "compatible": true,
+        "matched": 1
+      }
+    },
+    "examined_files_only": [
+      "pexpert/pexpert/arm64/board_config.h",
+      "osfmk/arm64/start.s",
+      "osfmk/arm64/machine_routines.c",
+      "pexpert/arm/pe_identify_machine.c"
+    ],
+    "fast_path_matches_o80_assumption": false,
+    "full_series_applied": false,
+    "generated_architecture_headers": false,
+    "header_set_approved_for_compilation": false,
+    "logical_cluster_layout_verified": false,
+    "max_cpus_in_projection": 16,
+    "observed_o80_counter_hz": null,
+    "physical_clusters_in_source": 4,
+    "platform_max_cpu_clusters_in_projection": 2,
+    "selected_cpu_hunks": 19,
+    "soc04_auto_scale_on_38_4_mhz": true,
+    "userspace_fast_path_ratio": [
+      5,
+      4
+    ]
+  },
+  "device_verified": false,
+  "example": true,
+  "native_target": "blocked",
+  "parser_replayed": false,
+  "patches_written": 0,
+  "platform": {
+    "darwin_source": "25.5.0",
+    "entrypoint": "scripts/build-xnu-4k-baseline.sh",
+    "installhdrs_sdk": "macosx",
+    "kernel_architecture": "arm64e",
+    "kernel_deployment": "27.0",
+    "kernel_sdk_default": "iphoneos",
+    "machine_configuration": "BCM2837",
+    "os_target": "macosx",
+    "runtime_abi_verified": false,
+    "selected_hardware_page_size": null,
+    "supports_page_modes": [
+      4096,
+      16384
+    ],
+    "target_macro": "XNU_TARGET_OS_OSX",
+    "userspace_build": "26C62",
+    "userspace_version": "27.3",
+    "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+    "xnu_version": "12377.121.6"
+  },
+  "sample_sha256": {
+    "board.toml": "4d95a7439c65e2a06f6b0003558aced43888af2b906be816b06ff5ae3da2124f",
+    "configs/jinghu_26C62_series_defconfig": "05f726f9c1eb149252438c2c2e25cdc5fcc2a7aeeb2fb1155a572257a56004f9",
+    "dts/jinghu.dts": "d80172c2abca0c5d0b9601c9d38c4fec90e75c22f3c9a895e8b397ed96069f5d",
+    "feeds.toml": "06f8bc18d89597068b65fb077cd5bfa7e946bcb3ca9ea85512b8333286830e9f",
+    "patches/xnu/series": "15c619b11318213c0efa426bb7bd597677280273997b8bb0f01750f7ef386d3c",
+    "porting.toml": "04d3381d4dac7b05066084fc303f804b157d0544b91e98c7920b9a282af9ba2f"
+  },
+  "series": {
+    "cached_bodies": 31,
+    "counts": {
+      "arch": 90,
+      "os": 81,
+      "soc": 1
+    },
+    "cpu_positions_one_based": {
+      "affinity": 90,
+      "base": 1,
+      "clock": 118,
+      "page": 77,
+      "ratio": 129,
+      "user_clock": 136
+    },
+    "full_plan_verified": false,
+    "missing_bodies": 141,
+    "order_sha256": "fb180cec44d833875c19d16a0fafa91ee55bf9e84b9aaef12c7464a3f382a28c",
+    "soc05_touched_files": {
+      "osfmk/arm/pmap/pmap.c": 3,
+      "osfmk/arm64/proc_reg.h": 2
+    },
+    "subset_matches_public_jinghu": true,
+    "unfiltered_soc_total": 181,
+    "unique_index_entries": 172
+  },
+  "soc": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+  "source_checked": true,
+  "status": "host-verified",
+  "xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+}

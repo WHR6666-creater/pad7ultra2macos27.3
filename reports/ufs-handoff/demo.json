@@ -1,0 +1,245 @@
+{
+  "boot_authorized": false,
+  "checks": {
+    "16384-full-Bank0-legacy-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-full-Bank0-legacy-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-full-Bank0-mcq-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-full-Bank0-mcq-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-full-Bank1-legacy-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-full-Bank1-legacy-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-full-Bank1-mcq-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-full-Bank1-mcq-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-handoff-Bank0-legacy-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-handoff-Bank0-legacy-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-handoff-Bank0-mcq-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-handoff-Bank0-mcq-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-handoff-Bank1-legacy-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-handoff-Bank1-legacy-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-handoff-Bank1-mcq-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "16384-handoff-Bank1-mcq-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 5,
+      "protected_bytes": 114688,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-full-Bank0-legacy-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-full-Bank0-legacy-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-full-Bank0-mcq-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-full-Bank0-mcq-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-full-Bank1-legacy-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-full-Bank1-legacy-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-full-Bank1-mcq-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-full-Bank1-mcq-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-handoff-Bank0-legacy-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-handoff-Bank0-legacy-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-handoff-Bank0-mcq-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-handoff-Bank0-mcq-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-handoff-Bank1-legacy-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-handoff-Bank1-legacy-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-handoff-Bank1-mcq-direct": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    },
+    "4096-handoff-Bank1-mcq-translated": {
+      "capacity_bytes": 268435456,
+      "map_pages": 17,
+      "protected_bytes": 77824,
+      "read_bytes": 151552,
+      "read_count": 3
+    }
+  },
+  "detached_only": true,
+  "device_verified": false,
+  "dma_authorized": false,
+  "example_count": 32,
+  "hardware_capacity_bytes": null,
+  "hardware_queue_mode": null,
+  "hardware_read_bytes": null,
+  "hardware_transport": false,
+  "issued_commands": 0,
+  "kind": "synthetic",
+  "media_accessed": false,
+  "physical_partition": null,
+  "runtime_free_bytes": null,
+  "status": "synthetic-only",
+  "storage_writes": 0,
+  "xnu_owned_bytes": null
+}

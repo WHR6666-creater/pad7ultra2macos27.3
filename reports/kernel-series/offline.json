@@ -1,0 +1,31 @@
+{
+  "blocked": [
+    "example_only",
+    "full_patch_plan_not_applied",
+    "header_set_not_approved",
+    "cluster_mapping_unverified",
+    "timebase_ownership_unverified",
+    "unverified_26C62_components",
+    "no_target_boot"
+  ],
+  "bootable": false,
+  "build_scripts_executed": false,
+  "candidate": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+  "device_verified": false,
+  "example": true,
+  "native_target": "blocked",
+  "parser_replayed": false,
+  "patches_written": 0,
+  "sample_sha256": {
+    "board.toml": "4d95a7439c65e2a06f6b0003558aced43888af2b906be816b06ff5ae3da2124f",
+    "configs/jinghu_26C62_series_defconfig": "05f726f9c1eb149252438c2c2e25cdc5fcc2a7aeeb2fb1155a572257a56004f9",
+    "dts/jinghu.dts": "d80172c2abca0c5d0b9601c9d38c4fec90e75c22f3c9a895e8b397ed96069f5d",
+    "feeds.toml": "06f8bc18d89597068b65fb077cd5bfa7e946bcb3ca9ea85512b8333286830e9f",
+    "patches/xnu/series": "15c619b11318213c0efa426bb7bd597677280273997b8bb0f01750f7ef386d3c",
+    "porting.toml": "04d3381d4dac7b05066084fc303f804b157d0544b91e98c7920b9a282af9ba2f"
+  },
+  "soc": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+  "source_checked": false,
+  "status": "local-inspection",
+  "xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+}

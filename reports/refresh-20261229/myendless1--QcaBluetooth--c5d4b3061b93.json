@@ -1,0 +1,22 @@
+{
+  "availability": "selected-source",
+  "blob_ids": {
+    "LICENSE": "ea8e93dc44bc462a2be34e484432cf2b9ec88527"
+  },
+  "checked_utc": "2026-12-29T04:00:01+00:00",
+  "compiled": false,
+  "errors": {},
+  "expected_ref": "refs/heads/feat/macos-27.3-26C62",
+  "files": {
+    "LICENSE": "8780e78a1a737e127f25a65f6d95269bffd36158dc261114de7859b490bfc5aa"
+  },
+  "gitlinks": {},
+  "license": "GPL-2.0 (license file, per-path terms not inferred)",
+  "local_modifications": false,
+  "method": "anonymous HTTPS blobless tree, git ls-tree, raw text, Git blob + SHA-256",
+  "remote_resolved": true,
+  "resolved_sha": "c5d4b3061b930b7a04be6116d2bb34b3e5844249",
+  "slug": "myendless1/QcaBluetooth",
+  "source_obtained": true,
+  "url": "https://github.com/myendless1/QcaBluetooth"
+}

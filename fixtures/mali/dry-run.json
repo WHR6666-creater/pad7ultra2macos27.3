@@ -1,0 +1,16 @@
+{
+  "kind": "synthetic",
+  "board": "O80",
+  "build": "26C62",
+  "messages": [
+    {"selector": 1, "input": 0, "output": 184, "abi": 2, "max_subqueues": 4},
+    {"selector": 14, "input": 48, "output": 32, "subqueues": 2},
+    {"selector": 19, "input": 16, "output": 24},
+    {"selector": 23, "input": 32, "output": 0, "command": 7, "alias_count": 2, "reserved": 0},
+    {"selector": 16, "input": 32, "output": 16, "subqueue": 0, "flags": 1},
+    {"selector": 16, "input": 32, "output": 16, "subqueue": 1, "flags": 1},
+    {"selector": 24, "input": 16, "output": 0, "command": 7, "gpu_status": 4, "reserved": 0},
+    {"selector": 20, "input": 8, "output": 0},
+    {"selector": 15, "input": 8, "output": 0}
+  ]
+}

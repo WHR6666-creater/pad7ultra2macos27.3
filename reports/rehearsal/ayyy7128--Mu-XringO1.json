@@ -1,0 +1,20 @@
+{
+  "availability": "selected-source",
+  "checked_utc": "2026-12-29T06:19:15+00:00",
+  "compiled": false,
+  "expected_ref": "HEAD @ 2026-12-29T03:39Z",
+  "files": {
+    "Silicon/Xring/O1Pkg/O1Pkg.dsc.inc": "c1237b7cddfb5a3af133a37a733324b1ed9af764adb39c116d47d807136c314c"
+  },
+  "git_blob_ids": {
+    "Silicon/Xring/O1Pkg/O1Pkg.dsc.inc": "ea1e875d4629c39ebbbca2837df1971be111fc65"
+  },
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "HTTPS public text and pinned git ls-tree",
+  "remote_resolved": true,
+  "resolved_sha": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+  "slug": "ayyy7128/Mu-XringO1",
+  "source_obtained": true,
+  "url": "https://github.com/ayyy7128/Mu-XringO1"
+}

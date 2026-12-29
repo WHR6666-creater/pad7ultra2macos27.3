@@ -1,0 +1,42 @@
+{
+  "artifact_product_build_version": null,
+  "artifact_product_version": null,
+  "blocked": [
+    "example.enabled",
+    "board.mmio_and_live_handoff_absent",
+    "artifacts.product_version_unverified",
+    "artifacts.product_build_version_unverified",
+    "runtime.o80_build_absent",
+    "abi.o80_kernel_and_userland_unverified",
+    "components.unbuilt",
+    "target.page_size_unverified",
+    "target.boot_unverified"
+  ],
+  "board": "jinghu",
+  "bootable": false,
+  "configuration": "checked",
+  "device_verified": false,
+  "example": true,
+  "matching_external_digest_declarations": 10,
+  "mode": "offline-metadata",
+  "native_target": "blocked",
+  "os_build": "26C62",
+  "os_profile": "macos-27.3-26C62",
+  "os_version": "27.3",
+  "package_mapping": "jinghu_26C62_inspection_defconfig",
+  "profile_abi_entries": 0,
+  "ram_gib": 12,
+  "sample_sha256": {
+    "board.toml": "afea934b57793a4965404a8de54f4125de59d6c24020fa867571879c6f66c20f",
+    "configs/jinghu_26C62_16k_probe_defconfig": "802401183a1646802ffd64c694d0cd933d91886020cb10abae549604873aa5ed",
+    "configs/jinghu_26C62_inspection_defconfig": "05f726f9c1eb149252438c2c2e25cdc5fcc2a7aeeb2fb1155a572257a56004f9",
+    "dts/jinghu.dts": "d80172c2abca0c5d0b9601c9d38c4fec90e75c22f3c9a895e8b397ed96069f5d",
+    "feeds.toml": "06f8bc18d89597068b65fb077cd5bfa7e946bcb3ca9ea85512b8333286830e9f",
+    "porting.toml": "7a4008d50908af7e74523a4044ab03d66f189cf44fed24e26de7cf81f07be455"
+  },
+  "schema_parser_executed": false,
+  "soc": "XRING O1",
+  "source_commit": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+  "storage_gb": 512,
+  "target_abi_verified": false
+}

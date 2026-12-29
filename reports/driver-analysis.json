@@ -1,0 +1,41 @@
+{
+  "consumer_cpp": {
+    "tests/native/power_consumer.cpp": "99d3cf20a616abc278ddb55cf140a023ce8329c33aea2d7dc8af18a12fe3e27e"
+  },
+  "status": "host-verified",
+  "scope": "clang-tidy freestanding; compiler builtin types and C prototypes",
+  "sdk": null,
+  "linked": false,
+  "device_verified": false,
+  "targets": [
+    "arm64-apple-darwin",
+    "arm64e-apple-darwin"
+  ],
+  "checks": "-*,clang-analyzer-core.*,clang-analyzer-deadcode.*,clang-analyzer-unix.*,clang-analyzer-security.*,bugprone-sizeof-expression,bugprone-integer-division,bugprone-signed-char-misuse",
+  "files": {
+    "drivers/audio/JinghuPCM.c": "c274e25c726d0716278cee01a306678ef70c66cc2cca62b898cae09a85282f7e",
+    "drivers/display/JinghuGop.c": "dae67bcb11976718d760e8ee7a907527fbfe79c72b71efc37d53c3be0ef75350",
+    "drivers/display/JinghuScan.c": "7c4abe01a00b7440845e3cb0eb02a9c66e2f742ca0deccda6c4f7f6ab5948846",
+    "drivers/graphics/JinghuMaliBridge.c": "341effea7199dde46530c57d9d5378bae8b35db5b774ad08a38574082e79a1d6",
+    "drivers/handoff/JinghuBoot.c": "c4dfb4807caa39b1b04c0d44bba19630a65e453a2e6381c97b564a3e8b2ecfdf",
+    "drivers/handoff/JinghuCpuBoot.c": "ae89c6d419d19aa41f865e5987b7267a6b7d8eff9354722ec8bb5dd974924b1b",
+    "drivers/handoff/JinghuDynamic.c": "6cb0c9917185d607f1544f320a48cb350f6e40cf635467a5c85873707f55cc41",
+    "drivers/handoff/JinghuHob.c": "a2014eee11dcf039d0662faa1d5c37c6c1b604c80c8374e49af5d152ae943041",
+    "drivers/handoff/JinghuMemory.c": "f9f9c8553868de591103b60dace035277b1d3264d57adba4437133d64ea0bc98",
+    "drivers/handoff/JinghuOutside.c": "e24af78ce850661aeae8243be8916aa5e1a49ebb76b618067e14a791bb2c6129",
+    "drivers/handoff/JinghuPlatform.c": "e76e4990e768d13291fdbc0168b4e5673c9efc5ca515f1648a7013c5df7002e9",
+    "drivers/handoff/JinghuSpan.c": "a3a97ba4ee9de3ff2da72af989b4dc7b560ec3e040d2b6fc8f7c4f1e22174bcc",
+    "drivers/input/JinghuDigitizer.c": "1059751724d93d7aba4dbbb9dba8ab05d39036c9ff877bf3eed5f1c825d0ca3d",
+    "drivers/input/JinghuHid.c": "e28cc3eb58e92b3d88a2629f7dd61f36d04f16a6ac1cc07e62e1ecb4a46c0a6a",
+    "drivers/input/JinghuPogo.c": "0fd80ce4aaf9f92c23d8cf058e3fd306c5380e15bbb71ab16af822d1316d2e23",
+    "drivers/input/JinghuRaw.c": "df00e138749562330feaa6b0b5e868c8057626c336c46b41bc7eecde46102024",
+    "drivers/input/JinghuThp.c": "ba7e369f610dfaf549980bb85d3713718d8e0fcdf5aa65ef3a217b9b1b58084c",
+    "drivers/power/JinghuCharge.c": "61a5b24bf9377e768614c8606f8966e59c94c126c15d54c79665aa71a1483977",
+    "drivers/power/JinghuPdCapture.c": "4121951735e0cb31e7b278a0b133bab2be3ae766ced7d8be93f00c187878d027",
+    "drivers/power/JinghuPdSession.c": "fd7545eba79451bd665561785f28240096bb816b1bb78f2ca3b1e4c80c5d2c32",
+    "drivers/power/JinghuPps.c": "7d35be6995489ea7755c8abd4a8bd75391741e2625905552b5da4cbd7d483340",
+    "drivers/radio/JinghuRadio.c": "b82b93ba6e5cc7e83db75e47deaf20bc7fd8a43b645bb774992dce8562f14248",
+    "drivers/storage/JinghuUfs.c": "f9a19ca59c5699a0fab6ddb96087f8d1bff2798a19a161026fc2972b3641899c",
+    "drivers/storage/JinghuUfsHandoff.c": "38cbc8175b288eac3c8ef624fc773ca6655f39913d2f20b91fa1d5d9dc5b680b"
+  }
+}

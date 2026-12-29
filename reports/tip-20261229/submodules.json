@@ -1,0 +1,142 @@
+{
+  "GopFramebuffer": {
+    "last": {
+      "msg": "fix(display): guard raw MDP MMIO accesses with DisplayMmioGuard (#21)",
+      "date": "2026-12-29T04:35:50Z"
+    },
+    "compare": {
+      "repository_full_name": "UniXNU/GopFramebuffer",
+      "base": "e70e4541cecadf244c7518a02c61aac7d0250f8c",
+      "head": "bef225b7055784c64dfe45be32a65a6fa9a50c04",
+      "status": "ahead",
+      "ahead_by": 1,
+      "behind_by": 0,
+      "total_commits": 1,
+      "too_large": null,
+      "base_commit": {
+        "sha": "e70e4541cecadf244c7518a02c61aac7d0250f8c",
+        "url": "https://api.github.com/repos/UniXNU/GopFramebuffer/commits/e70e4541cecadf244c7518a02c61aac7d0250f8c",
+        "html_url": "https://github.com/UniXNU/GopFramebuffer/commit/e70e4541cecadf244c7518a02c61aac7d0250f8c"
+      },
+      "merge_base_commit": {
+        "sha": "e70e4541cecadf244c7518a02c61aac7d0250f8c",
+        "url": "https://api.github.com/repos/UniXNU/GopFramebuffer/commits/e70e4541cecadf244c7518a02c61aac7d0250f8c",
+        "html_url": "https://github.com/UniXNU/GopFramebuffer/commit/e70e4541cecadf244c7518a02c61aac7d0250f8c"
+      },
+      "files": [
+        {
+          "filename": "NativeLegacyDisplay.cpp",
+          "status": "modified",
+          "additions": 53,
+          "deletions": 9,
+          "changes": 62,
+          "previous_filename": null
+        }
+      ]
+    }
+  },
+  "NativeMetal": {
+    "last": {
+      "msg": "fix(pm4-a740): skip LRZ on sub-16x16 depth attachments in GMEM and SYSMEM",
+      "date": "2026-12-29T04:35:53Z"
+    },
+    "compare": {
+      "repository_full_name": "UniXNU/NativeMetal",
+      "base": "4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9",
+      "head": "53e5a785e897978dbbd2f6cfc839520ea3b910ad",
+      "status": "ahead",
+      "ahead_by": 1,
+      "behind_by": 0,
+      "total_commits": 1,
+      "too_large": null,
+      "base_commit": {
+        "sha": "4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9",
+        "url": "https://api.github.com/repos/UniXNU/NativeMetal/commits/4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9",
+        "html_url": "https://github.com/UniXNU/NativeMetal/commit/4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9"
+      },
+      "merge_base_commit": {
+        "sha": "4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9",
+        "url": "https://api.github.com/repos/UniXNU/NativeMetal/commits/4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9",
+        "html_url": "https://github.com/UniXNU/NativeMetal/commit/4e179c0a32cd1b8ac79e2e3c5f3e533c741a26c9"
+      },
+      "files": [
+        {
+          "filename": "cpp/pm4-a740/src/emitter.cpp",
+          "status": "modified",
+          "additions": 2,
+          "deletions": 0,
+          "changes": 2,
+          "previous_filename": null
+        },
+        {
+          "filename": "cpp/pm4-a740/src/sysmem_3d.cpp",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 1,
+          "changes": 2,
+          "previous_filename": null
+        }
+      ]
+    }
+  },
+  "ArmSmmu4K": {
+    "last": {
+      "msg": "Merge branch 'codex/upstream-sync-20261219' into codex/latest-upstream-20261219",
+      "date": "2026-12-19T11:16:17Z"
+    },
+    "compare": {
+      "repository_full_name": "UniXNU/ArmSmmu4K",
+      "base": "caa70b01196ddc4c19f464076478aece48e1e389",
+      "head": "1ed0093b003d6f90cbd2f93f01f2c27cb4afeaec",
+      "status": "ahead",
+      "ahead_by": 3,
+      "behind_by": 0,
+      "total_commits": 3,
+      "too_large": null,
+      "base_commit": {
+        "sha": "caa70b01196ddc4c19f464076478aece48e1e389",
+        "url": "https://api.github.com/repos/UniXNU/ArmSmmu4K/commits/caa70b01196ddc4c19f464076478aece48e1e389",
+        "html_url": "https://github.com/UniXNU/ArmSmmu4K/commit/caa70b01196ddc4c19f464076478aece48e1e389"
+      },
+      "merge_base_commit": {
+        "sha": "caa70b01196ddc4c19f464076478aece48e1e389",
+        "url": "https://api.github.com/repos/UniXNU/ArmSmmu4K/commits/caa70b01196ddc4c19f464076478aece48e1e389",
+        "html_url": "https://github.com/UniXNU/ArmSmmu4K/commit/caa70b01196ddc4c19f464076478aece48e1e389"
+      },
+      "files": [
+        {
+          "filename": "ArmSmmu4KLive.c",
+          "status": "modified",
+          "additions": 104,
+          "deletions": 23,
+          "changes": 127,
+          "previous_filename": null
+        },
+        {
+          "filename": "ArmSmmu4KLive.h",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 0,
+          "changes": 3,
+          "previous_filename": null
+        },
+        {
+          "filename": "test_live.c",
+          "status": "modified",
+          "additions": 73,
+          "deletions": 2,
+          "changes": 75,
+          "previous_filename": null
+        },
+        {
+          "filename": "test_program.c",
+          "status": "modified",
+          "additions": 24,
+          "deletions": 1,
+          "changes": 25,
+          "previous_filename": null
+        }
+      ]
+    }
+  }
+}

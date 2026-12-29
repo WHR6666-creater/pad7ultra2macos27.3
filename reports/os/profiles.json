@@ -1,0 +1,131 @@
+{
+  "blocked": [
+    "abi.review_required",
+    "artifact.not_supplied",
+    "board.inspection_only",
+    "ipsw.target_not_confirmed",
+    "profile.abi_evidence_missing"
+  ],
+  "device_verified": false,
+  "inputs_sha256": {
+    "boards/jinghu/board.toml": "eeffdef702983e4f6e1fbeeed2f5ba3fd9604b3d378e3851d2bcb10f62d66873",
+    "boards/jinghu/feeds.toml": "06f8bc18d89597068b65fb077cd5bfa7e946bcb3ca9ea85512b8333286830e9f",
+    "refs/UniXNU/UniXNU/988d8affbe863b62a4101cef5164b8acfd1e555e/profiles/arch/arm64e/profile.toml": "32407d50a9d202e80783ac6bb78cb33a37379688fce916fe07e4d063691e7ef8",
+    "refs/UniXNU/UniXNU/988d8affbe863b62a4101cef5164b8acfd1e555e/profiles/os/macos-27.3-26C5035r/profile.toml": "6b1c6b053d768fb5a7d992f713fe115195f7d6cc4eb6bb922802fe423bfbbe80",
+    "refs/liang1228/UniXNU-violin/a098e1f93b9424e20e7449a4d91c9d0248af3c5b/board.toml": "ea65140abf0f10227aab43d1d70d366d543d27dc15f841a732f71129147ab7f3",
+    "refs/liang1228/UniXNU-violin/a098e1f93b9424e20e7449a4d91c9d0248af3c5b/feeds.toml": "fe9ada41c80208b008dd9748af26dc5ad19331d7e018c041b0b757df75a5fd52",
+    "refs/liang1228/UniXNU-xring-o1-common/42939304126d8d211d0a5f234c2f0ec7cd6487be/soc.toml": "48f614c4df653a9894d63b4c19b31544687af306bdf4bd4e0743a2cd4c5a04b0",
+    "refs/yzddmr6/onepluspad-2pro-macos/8ba1bacd308cd8c9f370867ffa0f331450a854c4/pins/apple.lock.toml": "d6d87b52ff8486d8d5e3685541ad8ecca816429d59c3a2a332f7ec381a140599",
+    "refs/yzddmr6/onepluspad-2pro-macos/8ba1bacd308cd8c9f370867ffa0f331450a854c4/pins/kernel.lock.toml": "3f3635915a080e53fd4c661d41e811ca64d4c4fb58fc19cb22f36285aea14385",
+    "refs/yzddmr6/onepluspad-2pro-macos/c5dee36fa8637bc6b558168fc0609f5ae8750547/pins/apple.lock.toml": "7ada408aaf8681346d6fdca7086d80ed91a5f07374a3ab07a466524c9d486618",
+    "refs/yzddmr6/onepluspad-2pro-macos/c5dee36fa8637bc6b558168fc0609f5ae8750547/pins/kernel.lock.toml": "3f3635915a080e53fd4c661d41e811ca64d4c4fb58fc19cb22f36285aea14385"
+  },
+  "macos_profiles": [
+    "macos-27.3-26C5035r"
+  ],
+  "schema_version": 1,
+  "selector": "macos-27",
+  "source_pins": {
+    "UniXNU/UniXNU@HEAD": "988d8affbe863b62a4101cef5164b8acfd1e555e",
+    "liang1228/UniXNU-violin@HEAD": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+    "liang1228/UniXNU-xring-o1-common@parent:feeds.toml": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+    "yzddmr6/onepluspad-2pro-macos@refs/tags/v0.15.0": "c5dee36fa8637bc6b558168fc0609f5ae8750547",
+    "yzddmr6/onepluspad-2pro-macos@refs/tags/v0.17.0": "8ba1bacd308cd8c9f370867ffa0f331450a854c4"
+  },
+  "status": "blocked",
+  "versions": {
+    "jinghu": {
+      "arch.page_size": 4096,
+      "base_profile_build": "26C5035r",
+      "blocked": [
+        "board.inspection_only",
+        "ipsw.target_not_confirmed",
+        "profile.abi_evidence_missing"
+      ],
+      "board.example": true,
+      "board.name": "jinghu",
+      "component_source_pins": {
+        "ArmCpu": "3c8744fc103254033712706f8c45d31d4e386a72",
+        "ArmDTPlatform": "8491e9868afb0571385a875a9c1a4cb3f0dadd18",
+        "DarwinBoot": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+        "GopFramebuffer": "94af491449d34c9bfea33aedc6fbd6008250aa8c"
+      },
+      "components.include": [
+        "ArmDTPlatform",
+        "ArmCpu",
+        "DarwinBoot",
+        "GopFramebuffer"
+      ],
+      "default_profile": "macos-27.3-26C5035r",
+      "ipsw.build": "26C5035r",
+      "ipsw.version": "27.3",
+      "kernel.defconfig": "jinghu_macos_defconfig",
+      "kernel.prelink.kernelcache_sha256": "d1003b5143ffd88439b4d45b6017f587171cfe6855660bed05370a2ea5db9fe9",
+      "os.abi_entries": 0,
+      "os.arch": "arm64e",
+      "os.darwin": "25.5.0",
+      "os.name": "macos-27.3-26C5035r",
+      "os.target": "macosx",
+      "os.xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "os.xnu_version": "12377.121.6",
+      "payload.runtime.build": null,
+      "profile_name_preserved_after_build_change": false,
+      "selected_profile": "macos-27.3-26C5035r"
+    },
+    "v0.15.0": {
+      "build": "26C62",
+      "product": "macOS 27.3",
+      "role": "comparison-only",
+      "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "xnu_version": "xnu-12377.121.6"
+    },
+    "v0.17.0": {
+      "build": "26C91",
+      "product": "macOS 27.3.1",
+      "role": "comparison-only",
+      "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "xnu_version": "xnu-12377.121.6"
+    },
+    "violin": {
+      "arch.page_size": 4096,
+      "base_profile_build": "26C5035r",
+      "blocked": [
+        "ipsw.target_not_confirmed",
+        "profile.abi_evidence_missing"
+      ],
+      "board.example": false,
+      "board.name": "violin",
+      "component_source_pins": {
+        "AppleKeyStoreState": "2051df32d057e101848fee7ed94020df1ddce129",
+        "ArmCpu": "3c8744fc103254033712706f8c45d31d4e386a72",
+        "ArmDTPlatform": "8491e9868afb0571385a875a9c1a4cb3f0dadd18",
+        "DarwinBoot": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+        "GopFramebuffer": "94af491449d34c9bfea33aedc6fbd6008250aa8c",
+        "XnuPrelink": "0ac4483f0ae82dda136c6fb831e43ddeb7924c30"
+      },
+      "components.include": [
+        "ArmDTPlatform",
+        "ArmCpu",
+        "XnuPrelink",
+        "DarwinBoot",
+        "GopFramebuffer",
+        "AppleKeyStoreState"
+      ],
+      "default_profile": "ipados-27.0.1-24A446",
+      "ipsw.build": "26C5035r",
+      "ipsw.version": "27.3",
+      "kernel.defconfig": "violin_macos_defconfig",
+      "kernel.prelink.kernelcache_sha256": "d1003b5143ffd88439b4d45b6017f587171cfe6855660bed05370a2ea5db9fe9",
+      "os.abi_entries": 0,
+      "os.arch": "arm64e",
+      "os.darwin": "25.5.0",
+      "os.name": "macos-27.3-26C5035r",
+      "os.target": "macosx",
+      "os.xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "os.xnu_version": "12377.121.6",
+      "payload.runtime.build": null,
+      "profile_name_preserved_after_build_change": false,
+      "selected_profile": "macos-27.3-26C5035r"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "checked_utc": "2026-12-29T07:19:08+00:00",
+  "compiled": false,
+  "files": {
+    "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b",
+    "README.md": "1f6a95772530c445e4362151c7e96dad7e143a5d797f21cca2ef620a798c11df"
+  },
+  "git_blob_ids": {
+    "LICENSE": "f63d2a6e4c80c3bf8d44b047458468289927593d",
+    "README.md": "d0cc36342349ac57f5a0b8c480e78e995c4cdf4c"
+  },
+  "license_file": "LICENSE",
+  "local_modifications": false,
+  "method": "selected HTTPS text with git tree IDs",
+  "resolved_sha": "53e5a785e897978dbbd2f6cfc839520ea3b910ad",
+  "slug": "UniXNU/NativeMetal",
+  "url": "https://github.com/UniXNU/NativeMetal"
+}

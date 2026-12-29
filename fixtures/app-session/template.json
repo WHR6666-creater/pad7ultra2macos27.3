@@ -1,0 +1,32 @@
+{
+  "app_sha256": {
+    "chatgpt": null,
+    "clash": null,
+    "cli": null,
+    "desktop": null,
+    "pdf": null,
+    "word": null
+  },
+  "assets_sha256": {
+    "pdf": "f81da98e190fead201765a6547403eb7b1d0f0a9fbdd848c933550ef90478c62",
+    "word": "df58bbe77a02f86efafab36637596724104d5f550639ba85b521b91fd30d71da",
+    "workspace": "87662767cad04e49bb38dcc1bef25d44e2c5abcf025e6b608f82bcc4598efd5a"
+  },
+  "firmware_sha256": null,
+  "kind": "template",
+  "protection_policy": "oem_unchanged",
+  "rounds": [],
+  "schema": "jinghu-app-session-v1",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "unit_tag": null
+}

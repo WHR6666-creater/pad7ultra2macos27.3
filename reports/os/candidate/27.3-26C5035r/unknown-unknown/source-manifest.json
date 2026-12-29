@@ -1,0 +1,27 @@
+{
+  "abi": null,
+  "arch": "arm64e",
+  "board": "O80",
+  "device": "jinghu",
+  "kind": "candidate",
+  "profile": "macos-27.3-26C5035r",
+  "requested_os": "macos-27",
+  "required_components": [
+    "ArmDTPlatform",
+    "ArmCpu",
+    "DarwinBoot",
+    "GopFramebuffer"
+  ],
+  "resolved": {
+    "ProductBuildVersion": "26C5035r",
+    "ProductVersion": "27.3"
+  },
+  "schema_version": 1,
+  "source_blocked": [
+    "abi.review_required",
+    "artifact.not_supplied",
+    "board.inspection_only",
+    "ipsw.target_not_confirmed",
+    "profile.abi_evidence_missing"
+  ]
+}

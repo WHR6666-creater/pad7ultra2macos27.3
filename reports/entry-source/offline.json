@@ -1,0 +1,25 @@
+{
+  "block_protocol_published": null,
+  "blocked": [
+    "actual_base_revision_unknown",
+    "final_module_selection_unknown",
+    "entry_hob_producer_unverified",
+    "same_boot_evidence_missing",
+    "sources_not_checked"
+  ],
+  "device_accessed": false,
+  "device_verified": false,
+  "entry_hob_observed": false,
+  "revisions": {
+    "Project-Silicium/Mu-Silicium": "afbb34fc538b63ded6b767e644f800c55313e854",
+    "UniXNU/UniXNU": "71222d64edd2abc26488368adf49898a08c5b0ed",
+    "ayyy7128/Mu-XringO1": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+    "microsoft/mu_basecore": "e6a6ed8c952a8562f220365c5a45259b2b105657"
+  },
+  "same_fdt_proven": false,
+  "same_firmware_identity": null,
+  "source_checked": false,
+  "status": "offline-self-check",
+  "target_ready": false,
+  "upstream_code_executed": false
+}

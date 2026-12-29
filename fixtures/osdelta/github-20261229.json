@@ -1,0 +1,385 @@
+{
+  "added_patches": {
+    "host-vm-stats-count-ratelimit.patch": "4689419ea9fd19f4f2c2f26d2a2776784b8c449d",
+    "macos-shared-region-size.patch": "4d8be19adef95a6176a338276a01053e56890906",
+    "macos-swapin-io-priority.patch": "6b3f68abf84b557ce5bf23310fe0ba39e8cd73db",
+    "memwired-booter-size-accounting.patch": "1a4f42a8a633fdfaf62b3a517be5c291cfba9e0c"
+  },
+  "adoption_after_exclusion": true,
+  "beta_profile_blobs": {
+    "baseline": "9fd2f063654170dd4654e814e6c825e373941175",
+    "candidate": "9fd2f063654170dd4654e814e6c825e373941175",
+    "upstream": "9fd2f063654170dd4654e814e6c825e373941175"
+  },
+  "changed_main_gitlinks": [
+    "drivers/Adreno740",
+    "drivers/AppleKeyStoreState",
+    "drivers/GopFramebuffer",
+    "drivers/NativeMetal"
+  ],
+  "components": {
+    "baseline": {
+      "drivers/ArmCpu": "3c8744fc103254033712706f8c45d31d4e386a72",
+      "drivers/ArmDTPlatform": "8491e9868afb0571385a875a9c1a4cb3f0dadd18",
+      "drivers/DarwinBoot": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "drivers/GopFramebuffer": "94af491449d34c9bfea33aedc6fbd6008250aa8c",
+      "kits/XnuPrelink": "0ac4483f0ae82dda136c6fb831e43ddeb7924c30"
+    },
+    "candidate": {
+      "drivers/ArmCpu": "13a27d44b1693cfe9073af6ab6264f8a307eccf7",
+      "drivers/ArmDTPlatform": "8491e9868afb0571385a875a9c1a4cb3f0dadd18",
+      "drivers/DarwinBoot": "28bf7aead2e1aa5db8433c58db5d3c9bad8bc71d",
+      "drivers/GopFramebuffer": "e70e4541cecadf244c7518a02c61aac7d0250f8c",
+      "kits/XnuPrelink": "a16e1e59edf494ceb82bf96279b5aa942d7d89e2"
+    },
+    "upstream": {
+      "drivers/ArmCpu": "3c8744fc103254033712706f8c45d31d4e386a72",
+      "drivers/ArmDTPlatform": "8491e9868afb0571385a875a9c1a4cb3f0dadd18",
+      "drivers/DarwinBoot": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "drivers/GopFramebuffer": "9c23b508716d5aef18e2cbc319fcb7c8c1e00444",
+      "kits/XnuPrelink": "0ac4483f0ae82dda136c6fb831e43ddeb7924c30"
+    }
+  },
+  "indexed_support": {
+    "bluetooth": {
+      "tools/native_macos27_26c62.py": "6d2b9350eb04e1227e4697a999b99781343b9d3d"
+    },
+    "candidate": {
+      "scripts/data/ioaccelerator-base-abi-26C62.json": "5376eed2f721446b4f8507f0dbecea41b0f93e82"
+    },
+    "prelink": {
+      "fixtures/fileset-26C62-symbols.json": "e27e3bbcf50c94829c72e2b99bfad0b0adbd3037"
+    },
+    "sheng": {
+      "scripts/hid-device-26C62.json": "69f451ed6110ebcafd6b5a56314cf86a40409955",
+      "scripts/hid-event-service-26C62.json": "d28816f054ca34fb45c34df57f3c332742b9be40",
+      "scripts/legacy-display-26C62.json": "d9a6d31cf98e7f18c306df88a740766f70b3083a",
+      "scripts/net-ether-26C62.json": "f8de458a6c7c90819db8116aa16dbd74ecb0d8ba",
+      "scripts/software-aes-26C62.json": "cdeea6296fae0c1da146b51c1a15aa22eaaeb239",
+      "scripts/usb-uvc-26C62.json": "0f55165cc33a53cecbb360b22988f8ec20bf73b1",
+      "scripts/usb-xdci-26C62.json": "c85b83bbba72d16f611489d7c4b3e40f97173e67",
+      "scripts/usb-xhci-26C62.json": "6cd5106332423facba4bb0a18ba4897df7e37ba1"
+    }
+  },
+  "issue_board": {
+    "default": "ipados-27.0.1-24A446",
+    "defconfig_26C62": "sheng_macos_defconfig",
+    "example": null,
+    "name": "sheng",
+    "page_size": 16384,
+    "runtime_build": "26C62",
+    "soc": "SM8550"
+  },
+  "local_board": {
+    "default": "macos-27.3-26C5035r",
+    "defconfig_26C62": null,
+    "example": true,
+    "name": "jinghu",
+    "page_size": null,
+    "soc": "XRING O1"
+  },
+  "local_dry_run": {
+    "candidate": {
+      "arch.page_size": 4096,
+      "base_profile_build": "26C62",
+      "blocked": [
+        "board.inspection_only",
+        "profile.abi_evidence_missing"
+      ],
+      "board.example": true,
+      "board.name": "jinghu",
+      "components.include": [
+        "ArmDTPlatform",
+        "ArmCpu",
+        "DarwinBoot",
+        "GopFramebuffer"
+      ],
+      "default_profile": "macos-27.3-26C5035r",
+      "ipsw.build": "26C62",
+      "ipsw.version": "27.3",
+      "kernel.defconfig": "jinghu_macos_defconfig",
+      "kernel.prelink.kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e",
+      "os.abi_entries": 0,
+      "os.arch": "arm64e",
+      "os.darwin": "25.5.0",
+      "os.name": "macos-27.3-26C62",
+      "os.target": "macosx",
+      "os.xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "os.xnu_version": "12377.121.6",
+      "payload.runtime.build": null,
+      "profile_name_preserved_after_build_change": false,
+      "selected_profile": "macos-27.3-26C62"
+    },
+    "upstream": {
+      "arch.page_size": 4096,
+      "base_profile_build": "26C5035r",
+      "blocked": [
+        "board.inspection_only",
+        "ipsw.target_not_confirmed",
+        "profile.abi_evidence_missing"
+      ],
+      "board.example": true,
+      "board.name": "jinghu",
+      "components.include": [
+        "ArmDTPlatform",
+        "ArmCpu",
+        "DarwinBoot",
+        "GopFramebuffer"
+      ],
+      "default_profile": "macos-27.3-26C5035r",
+      "ipsw.build": "26C5035r",
+      "ipsw.version": "27.3",
+      "kernel.defconfig": "jinghu_macos_defconfig",
+      "kernel.prelink.kernelcache_sha256": "d1003b5143ffd88439b4d45b6017f587171cfe6855660bed05370a2ea5db9fe9",
+      "os.abi_entries": 0,
+      "os.arch": "arm64e",
+      "os.darwin": "25.5.0",
+      "os.name": "macos-27.3-26C5035r",
+      "os.target": "macosx",
+      "os.xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "os.xnu_version": "12377.121.6",
+      "payload.runtime.build": null,
+      "profile_name_preserved_after_build_change": false,
+      "selected_profile": "macos-27.3-26C5035r"
+    }
+  },
+  "main_changed_paths": 212,
+  "memory_patches": {
+    "baseline": {
+      "window-memory-excluded-ranges.patch": "9c62e90d503f183e67b7613509344add97c3445a",
+      "window-outside-memory-adoption.patch": "4839d70767387f2bf211ef26ea28ca0f34d2e0ba"
+    },
+    "candidate": {
+      "window-memory-excluded-ranges.patch": "9c62e90d503f183e67b7613509344add97c3445a",
+      "window-outside-memory-adoption.patch": "4839d70767387f2bf211ef26ea28ca0f34d2e0ba"
+    },
+    "upstream": {
+      "window-memory-excluded-ranges.patch": "9c62e90d503f183e67b7613509344add97c3445a",
+      "window-outside-memory-adoption.patch": "4839d70767387f2bf211ef26ea28ca0f34d2e0ba"
+    }
+  },
+  "modules": {
+    "bluetooth": {
+      "gitlink": "c5d4b3061b930b7a04be6116d2bb34b3e5844249",
+      "url": "https://github.com/UniXNU/QcaBluetooth.git"
+    },
+    "prelink": {
+      "gitlink": "a16e1e59edf494ceb82bf96279b5aa942d7d89e2",
+      "url": "https://github.com/UniXNU/XnuPrelink.git"
+    }
+  },
+  "pins": {
+    "baseline": {
+      "commit": "988d8affbe863b62a4101cef5164b8acfd1e555e",
+      "repository": "UniXNU/UniXNU"
+    },
+    "bluetooth": {
+      "commit": "c5d4b3061b930b7a04be6116d2bb34b3e5844249",
+      "repository": "myendless1/QcaBluetooth"
+    },
+    "candidate": {
+      "commit": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+      "repository": "myendless1/UniXNU"
+    },
+    "jinghu": {
+      "commit": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
+      "repository": "yanghoalin/UniXNU-jinghu"
+    },
+    "prelink": {
+      "commit": "a16e1e59edf494ceb82bf96279b5aa942d7d89e2",
+      "repository": "myendless1/XnuPrelink"
+    },
+    "sheng": {
+      "commit": "d826b1de9a32c31aec90f060b6983eaa5e3aa622",
+      "repository": "myendless1/UniXNU-sheng"
+    },
+    "soc": {
+      "commit": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "repository": "liang1228/UniXNU-xring-o1-common"
+    },
+    "upstream": {
+      "commit": "71222d64edd2abc26488368adf49898a08c5b0ed",
+      "repository": "UniXNU/UniXNU"
+    }
+  },
+  "profile_names": {
+    "baseline": [
+      "macos-27.3-26C5035r"
+    ],
+    "candidate": [
+      "macos-27.3-26C5035r",
+      "macos-27.3-26C62"
+    ],
+    "upstream": [
+      "macos-27.3-26C5035r"
+    ]
+  },
+  "profiles": {
+    "candidate": {
+      "abi_entries": 0,
+      "arch": "arm64e",
+      "build": "26C62",
+      "darwin": "25.5.0",
+      "digests": {
+        "app_image_sha256": "39d84bfdfb7ed778ee7e9b3340a20b2dbfe4bb4c9c092d47d0f5ffa9931b479e",
+        "kernelcache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e",
+        "os_image_sha256": "09751f838c922bc2fcd0f96263691e4e65935b12cc21255aabd0ed82421cc6db",
+        "systemos_image_sha256": "f256a51d353572172d90366446f569b75ea23dd31b61453a086154e588c4a97c"
+      },
+      "locator_basename": "UniversalMac_27.3_26C62_Restore.ipsw",
+      "name": "macos-27.3-26C62",
+      "product": "Mac17,11",
+      "target": "macosx",
+      "version": "27.3",
+      "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "xnu_version": "12377.121.6"
+    },
+    "upstream": {
+      "abi_entries": 0,
+      "arch": "arm64e",
+      "build": "26C5035r",
+      "darwin": "25.5.0",
+      "digests": {
+        "app_image_sha256": "797bb1e07e354e80e75d3be2658d8f586b343dbdc05cb93cb880e772ab0d23d1",
+        "kernelcache_sha256": "d1003b5143ffd88439b4d45b6017f587171cfe6855660bed05370a2ea5db9fe9",
+        "os_image_sha256": "40d8282eb8650da9b4d7437a981764c48d47ee4bdc5b8b362248f25ecbce0e70",
+        "systemos_image_sha256": "14330ed990fe7022114b10718f4defe3049d49b6e5d52fd3ac71a487541cd1f3"
+      },
+      "locator_basename": "UniversalMac_27.3_26C5035r_Restore.ipsw",
+      "name": "macos-27.3-26C5035r",
+      "product": "Mac17,11",
+      "target": "macosx",
+      "version": "27.3",
+      "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+      "xnu_version": "12377.121.6"
+    }
+  },
+  "public_jinghu": {
+    "board": {
+      "default": "macos-27.3-26C5035r",
+      "defconfig_26C62": null,
+      "example": true,
+      "name": "jinghu",
+      "page_size": 16384,
+      "soc": "XRING O1"
+    },
+    "device": {
+      "codename": "jinghu",
+      "ram_gib": 12,
+      "storage_gb": 512
+    },
+    "directory": {
+      "name": "jinghu",
+      "os_profile": "macos-27.3-26C5035r",
+      "repository": "yanghoalin/UniXNU-jinghu",
+      "revision": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
+      "soc": "XRING O1"
+    },
+    "firmware": "OS4.0.6.0.XOXCNXM",
+    "pinned_main": "ef97191f9624513d043f72de91f778d8e3f4f3d3",
+    "record_profile": "macos-27.3-26C5035r",
+    "reported_android_memtotal_kib": 11837944,
+    "verification": {
+      "boot_tested": false,
+      "live_memory_map_checked": false,
+      "partition_layout_checked": false
+    }
+  },
+  "resolver_blobs": {
+    "candidate": "6532790259b085ea0fbc65c4bc8dbbac4566a5ea",
+    "upstream": "6532790259b085ea0fbc65c4bc8dbbac4566a5ea"
+  },
+  "selected_text": {
+    "candidate": {
+      ".gitmodules": {
+        "blob": "3ea6a22b50937edad8481c9ef8b177bb3c02e3d6",
+        "sha256": "9b3b3a33bc0983b6feff4ce1d3416408d52cf7b752e341080209e98382fde8aa"
+      },
+      "profiles/os/macos-27.3-26C62/patches/xnu-12377/host-vm-stats-count-ratelimit.patch": {
+        "blob": "4689419ea9fd19f4f2c2f26d2a2776784b8c449d",
+        "sha256": "a81b43cc2cd3e6b927e23dc4141211ba63c963f31700a73fdbf83d1143f96c95"
+      },
+      "profiles/os/macos-27.3-26C62/patches/xnu-12377/macos-shared-region-size.patch": {
+        "blob": "4d8be19adef95a6176a338276a01053e56890906",
+        "sha256": "8aa1567d533273ffc9eb8bbaa803a328c6bc1569434cecba25a2468aa6558ffc"
+      },
+      "profiles/os/macos-27.3-26C62/patches/xnu-12377/macos-swapin-io-priority.patch": {
+        "blob": "6b3f68abf84b557ce5bf23310fe0ba39e8cd73db",
+        "sha256": "bc6ba20ad7ab9a60ce6b220ea42ac3fe42cb38f3b7ada5eceb88066bd48a7ff8"
+      },
+      "profiles/os/macos-27.3-26C62/patches/xnu-12377/memwired-booter-size-accounting.patch": {
+        "blob": "1a4f42a8a633fdfaf62b3a517be5c291cfba9e0c",
+        "sha256": "77290ec06193538cbb4d3d552abaff4a2dffd19a4fd72e13597edabed97a24c1"
+      },
+      "profiles/os/macos-27.3-26C62/patches/xnu-12377/window-outside-memory-adoption.patch": {
+        "blob": "4839d70767387f2bf211ef26ea28ca0f34d2e0ba",
+        "sha256": "9496b5b0f92c93e55a00f878a8619e8f5ec9839dc82be71408bc3e408cf36f53"
+      },
+      "profiles/os/macos-27.3-26C62/patches/xnu/series": {
+        "blob": "34ae56a3ff3670cb50cb38fd2da9d537984f392e",
+        "sha256": "991c73a06a353043d93539457211df13b95ecb27c35512c0a57af82832c660fb"
+      },
+      "profiles/os/macos-27.3-26C62/profile.toml": {
+        "blob": "9344bef1b1004b16097ccdebd89f607015c7e850",
+        "sha256": "d4a0e22076ff315028c8e7be3862dc46b152e8ff60782f93f4ae5b405aaed1a0"
+      }
+    },
+    "jinghu": {
+      "board.toml": {
+        "blob": "c7287926f274a7f818178b2de45960cd8b69d447",
+        "sha256": "fe2393ac944c139df7c07d65c32e547bacc3fceff4ab5b8834cbdea42fd938e4"
+      },
+      "feeds.toml": {
+        "blob": "4b6c41d8574f6bf102ec518b2658d7169bdf525e",
+        "sha256": "06f8bc18d89597068b65fb077cd5bfa7e946bcb3ca9ea85512b8333286830e9f"
+      },
+      "sources.json": {
+        "blob": "367f655bb2f503beebe02807b1b76a1d88ee19e1",
+        "sha256": "eaa9dca3185ebfa39e72ed8adebe61d10646ce29330610650678c3371eb76e52"
+      },
+      "target.toml": {
+        "blob": "0c47b07a0c8e1217803a267c7951ebc01001a04b",
+        "sha256": "bb773f5c0e3eea1b0e30eb30b1b7af3e03f0eb60c45a5d92435e62b63920c276"
+      }
+    },
+    "sheng": {
+      ".gitmodules": {
+        "blob": "200427650f634639241f1dd44aa6c43f41c80326",
+        "sha256": "7b4c7bf00faebf038721a7294655132ea8712b3976aee8fb3cae38fb461087bd"
+      },
+      "board.toml": {
+        "blob": "73d0f01fee6248bb931cf2e47186698c6210ebf8",
+        "sha256": "b02514d8c8fd679f57990eab7fb94402a5b7520009553a57b025205c28e46616"
+      }
+    },
+    "soc": {
+      "soc.toml": {
+        "blob": "af4afe827028db9b7c1fa89281a584364a926820",
+        "sha256": "48f614c4df653a9894d63b4c19b31544687af306bdf4bd4e0743a2cd4c5a04b0"
+      }
+    },
+    "upstream": {
+      "devices.toml": {
+        "blob": "7b0c17ee5e592b01e48528ae56a4fea1ead62d41",
+        "sha256": "5725a2cd547f899eb4d85d29da29e6b955980215020f87b0a0fdf8decbd84839"
+      },
+      "docs/.vitepress/device-records/jinghu.toml": {
+        "blob": "3d79fad15dbd629bf804082d81a295834c813816",
+        "sha256": "5ea50135ad259521e2a1de7297b594c5674ac1ddfffdabd01129c1cb224f9dc3"
+      },
+      "profiles/arch/arm64e/profile.toml": {
+        "blob": "15e8fd96fdfe873bc6799e092f3e6ffca9292154",
+        "sha256": "32407d50a9d202e80783ac6bb78cb33a37379688fce916fe07e4d063691e7ef8"
+      },
+      "profiles/os/macos-27.3-26C5035r/patches/xnu/series": {
+        "blob": "5427a9199590807bc830ad7b5aa5047bade769be",
+        "sha256": "47372e2d471b4a05de9bc248b59f354692a7f41795aba1b2ddf7d961c6496b0e"
+      },
+      "profiles/os/macos-27.3-26C5035r/profile.toml": {
+        "blob": "9fd2f063654170dd4654e814e6c825e373941175",
+        "sha256": "6b1c6b053d768fb5a7d992f713fe115195f7d6cc4eb6bb922802fe423bfbbe80"
+      }
+    }
+  },
+  "series_preserves_order": true
+}

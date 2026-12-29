@@ -1,0 +1,38 @@
+{
+  "apple_sdk": null,
+  "counts": {
+    "cover_steps": 40,
+    "gop": 1,
+    "hid_events": 45,
+    "series": 15,
+    "touch_batches": 610,
+    "touch_init": 6
+  },
+  "device_verified": false,
+  "extra_series": {
+    "matched": 739,
+    "rejected": 468
+  },
+  "fixture_sha256": "c5cd3f4fa2b8a667ed9425dd0e7e17ec9a75f49ee8ef994e269dabbaf41537b3",
+  "kind": "synthetic",
+  "linked_for_apple": false,
+  "null_input_cases": 2,
+  "seed": 134291552,
+  "sources": {
+    "drivers/display/JinghuGop.c": "dae67bcb11976718d760e8ee7a907527fbfe79c72b71efc37d53c3be0ef75350",
+    "drivers/display/JinghuGop.h": "fa10f15d4dbee63f7ad6f80c31566c82a2fc568508fc4566fdb0b7e1eed04841",
+    "drivers/display/JinghuScan.c": "7c4abe01a00b7440845e3cb0eb02a9c66e2f742ca0deccda6c4f7f6ab5948846",
+    "drivers/display/JinghuScan.h": "af465c7a9dec6a6fc62a4b428574149e25ea170713c9f094af93e020a408ccd9",
+    "drivers/input/JinghuHid.c": "e28cc3eb58e92b3d88a2629f7dd61f36d04f16a6ac1cc07e62e1ecb4a46c0a6a",
+    "drivers/input/JinghuHid.h": "533fe195c023491624a96deaaab1547a08be8fd5b0a25a7255b9d24306c36cf5",
+    "drivers/input/JinghuPogo.c": "0fd80ce4aaf9f92c23d8cf058e3fd306c5380e15bbb71ab16af822d1316d2e23",
+    "drivers/input/JinghuPogo.h": "61ac553e46d06c4441651f93e81a7ab7cd315bc593d5aebcde06a424282043fe",
+    "drivers/input/JinghuThp.c": "ba7e369f610dfaf549980bb85d3713718d8e0fcdf5aa65ef3a217b9b1b58084c",
+    "drivers/input/JinghuThp.h": "187727aabc68ddbc4359748291340d71d98b13c316d1078f068cdf6349f38584"
+  },
+  "status": "host-verified",
+  "targets_static_only": [
+    "arm64-apple-darwin",
+    "arm64e-apple-darwin"
+  ]
+}

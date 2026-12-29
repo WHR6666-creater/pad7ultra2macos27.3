@@ -1,0 +1,26 @@
+{
+  "availability": "selected-source",
+  "checked_utc": "2026-12-29T06:12:49+00:00",
+  "compiled": false,
+  "expected_ref": "violin:feeds",
+  "files": {
+    "objc/NativeMaliMetalV2/NativeMaliMetalV2.mm": "5241a656922b38c6ec02509075af295001de1c33267ce902d42816de7e422588",
+    "runtime/include/nm_mali_runtime.hpp": "3329d826590f556e523a38272319b8938abf7e09c03645c571c3b056ccecaadd",
+    "runtime/src/nm_mali_runtime.cpp": "85834f8817fafa4423f47db3a276e6b373fe7ea81e86bfe86f7542d3fb9ff1b2",
+    "runtime/tests/test_nm_mali_runtime.cpp": "1782d33dca50c52c5ecca8f559d7aa6d2e9524d9c5569ec018caec392f4c1d6f"
+  },
+  "git_blob_ids": {
+    "objc/NativeMaliMetalV2/NativeMaliMetalV2.mm": "f59e7dd2c7d9b0766bb79d1709beb89f6ca84c80",
+    "runtime/include/nm_mali_runtime.hpp": "59cfaf93047cd45b6d09575087123f17255e526f",
+    "runtime/src/nm_mali_runtime.cpp": "6858d52f285ffc0770aba86e3715dc1818ae0e48",
+    "runtime/tests/test_nm_mali_runtime.cpp": "62cd2a8b0e931e98697f84a43db7540d1e6f9dc8"
+  },
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "HTTPS public text and pinned git ls-tree",
+  "remote_resolved": true,
+  "resolved_sha": "a353fdb9656be66bffd669381cb12099e7bcc1c0",
+  "slug": "liang1228/NativeMaliMetal",
+  "source_obtained": true,
+  "url": "https://github.com/liang1228/NativeMaliMetal"
+}

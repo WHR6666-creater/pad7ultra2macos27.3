@@ -1,0 +1,949 @@
+{
+  "device_verified": false,
+  "with_sources": true,
+  "checks": [
+    {
+      "command": "python tools/catalog.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python fixtures/fdt/make_fixture.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/jinghu_memory.py --input fixtures/o80-synthetic.json --out reports/memory",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/jinghu_memory.py --input fixtures/o80-damaged.json --out reports/memory/negative",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/jinghu_fdt.py --meta fixtures/fdt/synthetic.json --dtb fixtures/fdt/synthetic.dtb --efi fixtures/fdt/synthetic.efi.bin --out reports/fdt",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/bank_budget.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/span_bounds.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/memory_lab.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/board.py --offline",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/board.py --offline --require-boot",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/input_demo.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/gop.py --input fixtures/input/gop-synthetic.json --out reports/input/gop.json",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/gop_handoff.py --input fixtures/input/gop-handoff.json --out reports/input/gop-handoff.json",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/input_replay.py --input fixtures/input/gt7997f-synthetic.json --out reports/input/gt7997f.json",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/input_pogo.py --input fixtures/input/pogo-synthetic.json --out reports/input/pogo.json",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/acceptance.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/arrival.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/arrival.py --require-boot",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/arrival.py --input fixtures/arrival/arrival.json",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/handoff_record.py --demo",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/handoff_record.py --template",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/entry_source.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/hob_review.py --demo",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/table_route.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/fdt_policy.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/boot_session.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/boot_session.py --require-device",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/ufs_handoff.py --demo",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/ufs_handoff.py --template",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/dma_coverage.py --demo",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/adt_projection.py --demo",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/digitizer.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/cpu_boot.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/cpu_boot.py --require-device",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/kernel_series.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/kernel_memory.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/vm_display.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/kernel_gitcheck.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/mali_bridge.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/mali_bridge.py --require-device",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/desk_replay_fixture.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/desk_replay.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/desk_replay.py --input fixtures/desk-replay/synthetic.json --out reports/desk-replay/synthetic",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/goodix_delta.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/radio_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pd_session.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pd_session.py --input fixtures/pd-session/synthetic.json --out reports/pd-session/synthetic",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_refresh.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_refresh.py --synthetic",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/app_session.py --check-assets",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/app_session.py --demo",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/mu_dynamic.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/ram_pressure.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/osdelta.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/osdelta.py --require-target",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/release_dry.py --report",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/release_dry.py --require-target",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/energy_audit.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/energy_audit.py --input fixtures/energy/synthetic.json --out reports/energy/synthetic",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_audit.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_audit.py --input fixtures/power/synthetic-pps.json --out reports/power/synthetic",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/charge_paths.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pd_capture.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_audit.py --input fixtures/power/synthetic-fixed-5v.json --out reports/power/synthetic-fixed-5v",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_audit.py --input fixtures/power/synthetic-fixed-60.json --out reports/power/synthetic-fixed-60",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_audit.py --input fixtures/power/synthetic-fixed-65.json --out reports/power/synthetic-fixed-65",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_audit.py --input fixtures/power/synthetic-pps-60.json --out reports/power/synthetic-pps-60",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/o80_audio.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/sleep_audit.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/sleep_audit.py --input fixtures/sleep/synthetic.json --energy fixtures/sleep/energy-synthetic.json --out reports/sleep/synthetic",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/os_gate.py --input fixtures/os/synthetic-manifest.json --system-version fixtures/os/synthetic-SystemVersion.plist --abi fixtures/os/synthetic-abi.json",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/verify_sources.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/refresh_20261229.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/osdelta.py --check-cache --report",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python -I -B -X utf8 tools/release_dry.py --reviewed --report",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python -I -B -X utf8 tools/release_dry.py --reviewed --require-target",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/source_memory.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/window.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/o80_platform.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/board.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/linked_replay.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/gop_panels.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/radio_replay.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/mali_abi.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/erhai_replay.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/memory_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/platform_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/ufs_host.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/fdt_oracle.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/input_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/input_analyze.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/mu_dynamic_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/o80_power.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/power_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/o80_audio_sources.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/o80_audio_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/analyze_drivers.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/ram_pressure.py --native",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/rehearsal_sources.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/tip_review.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/uefi_sources.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/entry_source.py --sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/entry_source.py --sources --require-target",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/hob_review.py --check-sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/hob_review_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/dtc_project_sources.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/dtc_project.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/dtc_project_check.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/handoff_record.py --check-sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/ufs_handoff.py --check-sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/ufs_handoff_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/dma_coverage.py --check-sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/digitizer_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/boot_table_oracle.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/adt_projection_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/xnu_window_oracle.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/outside_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/cpu_boot.py --sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/cpu_boot_native.py --analyze",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/mali_bridge.py --sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/mali_bridge_native.py --analyze",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/desk_replay_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/goodix_delta_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/radio_native_sources.py --check-cache",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/radio_native_host.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pd_session_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/pps_refresh_sources.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/kernel_series.py --sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python -I -B -X utf8 tools/kernel_series.py --reviewed",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python -I -B -X utf8 tools/kernel_series.py --reviewed --require-target",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/kernel_memory.py --sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/vm_display.py --sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/vm_display.py --sources --require-target",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/kernel_memory.py --sources --require-clean",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/kernel_gitcheck.py --git-check",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/kernel_gitcheck.py --git-check --require-clean",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/arm_objects.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/uefi_objects.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/bank_budget.py --sources",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/host_board.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/boot_session_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/table_route_native.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/fdt_policy.py --native",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/span_bounds.py --native",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/board_matrix.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/arm_replay.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/xnu_objects.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/xnu_objects.py --require-kernel",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python tools/repeat_build.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python -I -B -X utf8 tools/check_format.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/os_profile.py --os macos-27.3-26C62",
+      "expected": 3,
+      "actual": 3,
+      "ok": true
+    },
+    {
+      "command": "python tools/os_profile.py --os macos-27",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "expected": 0,
+      "actual": 0,
+      "ok": true,
+      "total": 1006,
+      "passed": 1006,
+      "failed": 0,
+      "skipped": 0,
+      "dtc_comparison": true,
+      "skipped_cases": []
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "expected": 0,
+      "actual": 0,
+      "ok": true,
+      "total": 1006,
+      "passed": 1006,
+      "failed": 0,
+      "skipped": 0,
+      "dtc_comparison": true,
+      "skipped_cases": [],
+      "workspace": "clean copy without refs or build outputs"
+    }
+  ],
+  "dtc_binary_sha256": "a2a37cb9cd2f2cad7541c6d117a37210c7687844d61a9a35b95fa39debb3382a",
+  "input_files": 407,
+  "input_sha256": "d1a3faccbfcfa5c4540d3c5f81ea83318721de41234a813be3cf6070d73ba46e",
+  "inputs_changed": [],
+  "ok": true,
+  "completed_utc": "2026-12-29T09:22:57+00:00"
+}

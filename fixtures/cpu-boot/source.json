@@ -1,0 +1,88 @@
+{
+  "capacity_dmips_mhz": [
+    362,
+    362,
+    532,
+    532,
+    532,
+    532,
+    532,
+    532,
+    558,
+    558
+  ],
+  "clusters": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9
+    ]
+  ],
+  "common_counter_hz": 38400000,
+  "gic": {
+    "distributor": [
+      3955228672,
+      65536
+    ],
+    "redistributors": [
+      3955752960,
+      2621440
+    ],
+    "stride": 262144
+  },
+  "kind": "source-only",
+  "method": "smc",
+  "mpidr": [
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1280,
+    1536,
+    1792,
+    2048,
+    2304
+  ],
+  "observed_o80_hz": null,
+  "patch_scaled_mach_hz": 24000000,
+  "ppi": [
+    13,
+    14,
+    11,
+    10
+  ],
+  "source_revisions": {
+    "MiCode/Xiaomi_Kernel_OpenSource": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+    "ayyy7128/Mu-XringO1": "4dccb88119fe24788c847506da57f095996b7e79",
+    "liang1228/UniXNU-xring-o1-common": "42939304126d8d211d0a5f234c2f0ec7cd6487be"
+  },
+  "supplemental_sha256": {
+    "Silicon/Xring/O1Pkg/O1Pkg.dsc.inc": "c1237b7cddfb5a3af133a37a733324b1ed9af764adb39c116d47d807136c314c",
+    "drivers/ArmCpu/ArmCpu.cpp": "8db5a35b10253cb2b55cf11bd9a4992523b2a368a4742625f100e727603d563c",
+    "drivers/ArmCpu/LICENSE": "9e18e2c43ae4e51da2d11fd777b5b11056476d6ba395e5e2270467dbf02d0adf",
+    "patches/xnu/01-xring-o1-smp-mpidr-mask.patch": "3e028cc4f686af750be8f62e9eafa218e8d787b73fd8a40d6b66f9a2931cb82b",
+    "patches/xnu/02-xring-o1-max-cpus-10.patch": "df3bf4cd23a83d297c49cc04ed40f05082b722464cb73575a04723570019f03c",
+    "patches/xnu/04-xring-o1-timebase-24mhz.patch": "79f2da2b6a8c00a442a42e9650ea491e8c98c08566780d34912bf7a23c572533"
+  },
+  "timer_intid": [
+    29,
+    30,
+    27,
+    26
+  ],
+  "uefi_refresh": "d2056215c99dee6fc2facd9a0a2dd2490889603b"
+}

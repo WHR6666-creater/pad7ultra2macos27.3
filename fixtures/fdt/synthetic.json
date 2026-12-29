@@ -1,0 +1,57 @@
+{
+  "bank_by_reg": {
+    "/memory@2000000": [
+      "Bank0",
+      "Bank1",
+      "Bank2"
+    ]
+  },
+  "board": "O80",
+  "build": "26C62",
+  "capture_id": "offline-example-01",
+  "compatible": "synthetic,jinghu-o80",
+  "device": "jinghu",
+  "dtb": {
+    "board": "O80",
+    "capture_id": "offline-example-01",
+    "device": "jinghu",
+    "firmware": "SYNTHETIC-FW1",
+    "kind": "synthetic",
+    "sha256": "bd000d907d114f12d3b78c71f38b141068bd3f843534cba3f6b485cf8174ae59",
+    "start": 33554432
+  },
+  "dynamic": {
+    "/reserved-memory/graphics": {
+      "capture_id": "offline-example-01",
+      "firmware": "SYNTHETIC-FW1",
+      "size": 8192,
+      "source": "offline-example",
+      "start": 33579008
+    }
+  },
+  "efi": {
+    "board": "O80",
+    "byteorder": "little",
+    "capture_id": "offline-example-01",
+    "descriptor_size": 48,
+    "descriptor_version": 1,
+    "device": "jinghu",
+    "firmware": "SYNTHETIC-FW1",
+    "kind": "synthetic",
+    "sha256": "92771b639cf659fe17662ae8a0d00b7b856d28541238ea0b6d2e20a2a6831100",
+    "start": 33558528
+  },
+  "firmware": "SYNTHETIC-FW1",
+  "installed_bytes": 12884901888,
+  "kind": "synthetic",
+  "live": [
+    {
+      "owner": "loader",
+      "size": 4096,
+      "start": 33599488
+    }
+  ],
+  "page_size": 4096,
+  "schema_version": 1,
+  "source": "offline-example"
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": 128,
+  "boot_authorized": false,
+  "compiler": "MSVC C11 x64 /W4 /WX",
+  "device_verified": false,
+  "dma_authorized": false,
+  "hardware_capacity_bytes": null,
+  "hardware_queue_mode": null,
+  "hardware_read_bytes": null,
+  "hardware_transport": false,
+  "issued_commands": 0,
+  "kind": "synthetic",
+  "media_accessed": false,
+  "physical_partition": null,
+  "rejected": 322,
+  "runtime_free_bytes": null,
+  "seed": 805124,
+  "source_sha256": {
+    "drivers/storage/JinghuUfsHandoff.c": "38cbc8175b288eac3c8ef624fc773ca6655f39913d2f20b91fa1d5d9dc5b680b",
+    "drivers/storage/JinghuUfsHandoff.h": "1efd82399263b801058c078151b12ca3cee5ce5b45ab91559579d163c20d0573"
+  },
+  "status": "host-only",
+  "storage_writes": 0,
+  "xnu_owned_bytes": null
+}

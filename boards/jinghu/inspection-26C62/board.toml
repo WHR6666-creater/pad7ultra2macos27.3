@@ -1,0 +1,20 @@
+schema_version = 2
+
+[board]
+example = true
+name = "jinghu"
+kit = "jinghu"
+soc = "XRING O1"
+soc_source = "xring-o1"
+description = "O80 12+512, 26C62 host parser inspection only"
+os_profile = "macos-27.3-26C62"
+
+[components]
+include = ["ArmDTPlatform", "ArmCpu", "DarwinBoot", "GopFramebuffer", "XnuPrelink"]
+
+[device_tree]
+source = "device:dts/jinghu.dts"
+
+# No kernel.defconfig fallback. The OS-specific selector must supply the name.
+[package.defconfig]
+"macos-27.3-26C62" = "jinghu_26C62_inspection_defconfig"

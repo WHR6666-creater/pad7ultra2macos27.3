@@ -1,0 +1,606 @@
+{
+  "blocked": [
+    "no_device_evidence"
+  ],
+  "device_verified": false,
+  "input_sha256": "20411d7cbc1ffafdc4916b455955212e888f9062f4a4f7ae712d225fa8c37dcc",
+  "kind": "synthetic",
+  "protection_policy": "oem_unchanged",
+  "record_valid": true,
+  "schema_version": 1,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "trace_summaries": [
+    {
+      "adapter": "unplugged",
+      "battery_only_mean_w": 3.7,
+      "capture_id": "sim-001",
+      "channels": {
+        "battery_charge": {
+          "energy_uj": 0,
+          "energy_wh": 0.0,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            0,
+            15000
+          ],
+          "largest_interval_mean_w": 0.0,
+          "max_interval_ms": 15000,
+          "mean_w": 0.0,
+          "windows_seconds": {
+            "300": {
+              "max_window": {
+                "end_ms": 300000,
+                "energy_uj": 0,
+                "mean_w": 0.0,
+                "start_ms": 0
+              },
+              "unavailable": null
+            },
+            "60": {
+              "max_window": {
+                "end_ms": 60000,
+                "energy_uj": 0,
+                "mean_w": 0.0,
+                "start_ms": 0
+              },
+              "unavailable": null
+            },
+            "600": {
+              "max_window": {
+                "end_ms": 600000,
+                "energy_uj": 0,
+                "mean_w": 0.0,
+                "start_ms": 0
+              },
+              "unavailable": null
+            }
+          }
+        },
+        "battery_discharge": {
+          "energy_uj": 2220000000,
+          "energy_wh": 0.616666666667,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            290000,
+            300000
+          ],
+          "largest_interval_mean_w": 17.0,
+          "max_interval_ms": 15000,
+          "mean_w": 3.7,
+          "windows_seconds": {
+            "300": {
+              "max_window": {
+                "end_ms": 300000,
+                "energy_uj": 1170000000,
+                "mean_w": 3.9,
+                "start_ms": 0
+              },
+              "unavailable": null
+            },
+            "60": {
+              "max_window": {
+                "end_ms": 300000,
+                "energy_uj": 330000000,
+                "mean_w": 5.5,
+                "start_ms": 240000
+              },
+              "unavailable": null
+            },
+            "600": {
+              "max_window": {
+                "end_ms": 600000,
+                "energy_uj": 2220000000,
+                "mean_w": 3.7,
+                "start_ms": 0
+              },
+              "unavailable": null
+            }
+          }
+        },
+        "soc_rail": {
+          "energy_uj": 1140000000,
+          "energy_wh": 0.316666666667,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            290000,
+            300000
+          ],
+          "largest_interval_mean_w": 12.0,
+          "max_interval_ms": 15000,
+          "mean_w": 1.9,
+          "windows_seconds": {
+            "300": {
+              "max_window": {
+                "end_ms": 300000,
+                "energy_uj": 615000000,
+                "mean_w": 2.05,
+                "start_ms": 0
+              },
+              "unavailable": null
+            },
+            "60": {
+              "max_window": {
+                "end_ms": 300000,
+                "energy_uj": 195000000,
+                "mean_w": 3.25,
+                "start_ms": 240000
+              },
+              "unavailable": null
+            },
+            "600": {
+              "max_window": {
+                "end_ms": 600000,
+                "energy_uj": 1140000000,
+                "mean_w": 1.9,
+                "start_ms": 0
+              },
+              "unavailable": null
+            }
+          }
+        },
+        "usb_input": null
+      },
+      "conditions": {
+        "ambient_mC": 25000,
+        "bluetooth": true,
+        "brightness_nits": 150,
+        "keyboard_cover": true,
+        "network_mode": "none",
+        "picture_level_permille": 500,
+        "present_millifps": 24000,
+        "refresh_millihz": 60000,
+        "wifi": true
+      },
+      "duration_ms": 600000,
+      "initial_final_charge_permille": [
+        500,
+        500
+      ],
+      "interval_count": 50,
+      "limit_reason_ms": {
+        "unknown": 600000
+      },
+      "negotiated_limit_mW": null,
+      "protocol": "none",
+      "reported_soc_limits_mW": [],
+      "sleep_residency_ms": 0,
+      "soc_scope": "partial",
+      "temperature_ranges_mC": {
+        "battery": {
+          "range": [
+            30000,
+            30000
+          ],
+          "samples": 50
+        },
+        "soc": {
+          "range": [
+            42000,
+            42000
+          ],
+          "samples": 50
+        }
+      },
+      "verified_power_wall_w": null,
+      "workload": "word"
+    },
+    {
+      "adapter": "xiaomi_120",
+      "battery_only_mean_w": null,
+      "capture_id": "sim-002",
+      "channels": {
+        "battery_charge": {
+          "energy_uj": 60000000,
+          "energy_wh": 0.016666666667,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            45000,
+            60000
+          ],
+          "largest_interval_mean_w": 3.0,
+          "max_interval_ms": 15000,
+          "mean_w": 1.0,
+          "windows_seconds": {
+            "300": {
+              "max_window": null,
+              "unavailable": "too_short"
+            },
+            "60": {
+              "max_window": {
+                "end_ms": 60000,
+                "energy_uj": 60000000,
+                "mean_w": 1.0,
+                "start_ms": 0
+              },
+              "unavailable": null
+            },
+            "600": {
+              "max_window": null,
+              "unavailable": "too_short"
+            }
+          }
+        },
+        "battery_discharge": {
+          "energy_uj": 30000000,
+          "energy_wh": 0.008333333333,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            15000,
+            30000
+          ],
+          "largest_interval_mean_w": 2.0,
+          "max_interval_ms": 15000,
+          "mean_w": 0.5,
+          "windows_seconds": {
+            "300": {
+              "max_window": null,
+              "unavailable": "too_short"
+            },
+            "60": {
+              "max_window": {
+                "end_ms": 60000,
+                "energy_uj": 30000000,
+                "mean_w": 0.5,
+                "start_ms": 0
+              },
+              "unavailable": null
+            },
+            "600": {
+              "max_window": null,
+              "unavailable": "too_short"
+            }
+          }
+        },
+        "soc_rail": {
+          "energy_uj": 450000000,
+          "energy_wh": 0.125,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            15000,
+            30000
+          ],
+          "largest_interval_mean_w": 10.0,
+          "max_interval_ms": 15000,
+          "mean_w": 7.5,
+          "windows_seconds": {
+            "300": {
+              "max_window": null,
+              "unavailable": "too_short"
+            },
+            "60": {
+              "max_window": {
+                "end_ms": 60000,
+                "energy_uj": 450000000,
+                "mean_w": 7.5,
+                "start_ms": 0
+              },
+              "unavailable": null
+            },
+            "600": {
+              "max_window": null,
+              "unavailable": "too_short"
+            }
+          }
+        },
+        "usb_input": {
+          "energy_uj": 660000000,
+          "energy_wh": 0.183333333333,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            0,
+            15000
+          ],
+          "largest_interval_mean_w": 12.0,
+          "max_interval_ms": 15000,
+          "mean_w": 11.0,
+          "windows_seconds": {
+            "300": {
+              "max_window": null,
+              "unavailable": "too_short"
+            },
+            "60": {
+              "max_window": {
+                "end_ms": 60000,
+                "energy_uj": 660000000,
+                "mean_w": 11.0,
+                "start_ms": 0
+              },
+              "unavailable": null
+            },
+            "600": {
+              "max_window": null,
+              "unavailable": "too_short"
+            }
+          }
+        }
+      },
+      "conditions": {
+        "ambient_mC": 25000,
+        "bluetooth": true,
+        "brightness_nits": 200,
+        "keyboard_cover": true,
+        "network_mode": "none",
+        "picture_level_permille": 500,
+        "present_millifps": 60000,
+        "refresh_millihz": 120000,
+        "wifi": true
+      },
+      "duration_ms": 60000,
+      "initial_final_charge_permille": [
+        500,
+        500
+      ],
+      "interval_count": 4,
+      "limit_reason_ms": {
+        "none": 30000,
+        "package_power": 15000,
+        "thermal": 15000
+      },
+      "negotiated_limit_mW": null,
+      "protocol": "unknown",
+      "reported_soc_limits_mW": [
+        7000,
+        10000
+      ],
+      "sleep_residency_ms": 0,
+      "soc_scope": "package",
+      "temperature_ranges_mC": {
+        "battery": {
+          "range": [
+            30000,
+            30000
+          ],
+          "samples": 4
+        },
+        "soc": {
+          "range": [
+            42000,
+            42000
+          ],
+          "samples": 4
+        }
+      },
+      "verified_power_wall_w": null,
+      "workload": "steady_load"
+    },
+    {
+      "adapter": "unplugged",
+      "battery_only_mean_w": 0.5,
+      "capture_id": "sim-003",
+      "channels": {
+        "battery_charge": {
+          "energy_uj": 0,
+          "energy_wh": 0.0,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            0,
+            300000
+          ],
+          "largest_interval_mean_w": 0.0,
+          "max_interval_ms": 300000,
+          "mean_w": 0.0,
+          "windows_seconds": {
+            "300": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            },
+            "60": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            },
+            "600": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            }
+          }
+        },
+        "battery_discharge": {
+          "energy_uj": 300000000,
+          "energy_wh": 0.083333333333,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            0,
+            300000
+          ],
+          "largest_interval_mean_w": 0.5,
+          "max_interval_ms": 300000,
+          "mean_w": 0.5,
+          "windows_seconds": {
+            "300": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            },
+            "60": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            },
+            "600": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            }
+          }
+        },
+        "soc_rail": null,
+        "usb_input": null
+      },
+      "conditions": {
+        "ambient_mC": 25000,
+        "bluetooth": false,
+        "brightness_nits": 0,
+        "keyboard_cover": false,
+        "network_mode": "none",
+        "picture_level_permille": 0,
+        "present_millifps": 0,
+        "refresh_millihz": 0,
+        "wifi": false
+      },
+      "duration_ms": 600000,
+      "initial_final_charge_permille": [
+        500,
+        500
+      ],
+      "interval_count": 2,
+      "limit_reason_ms": {
+        "unknown": 600000
+      },
+      "negotiated_limit_mW": null,
+      "protocol": "none",
+      "reported_soc_limits_mW": [],
+      "sleep_residency_ms": 0,
+      "soc_scope": null,
+      "temperature_ranges_mC": {
+        "battery": {
+          "range": [
+            30000,
+            30000
+          ],
+          "samples": 2
+        },
+        "soc": null
+      },
+      "verified_power_wall_w": null,
+      "workload": "screen_off"
+    },
+    {
+      "adapter": "unplugged",
+      "battery_only_mean_w": 0.05,
+      "capture_id": "sim-004",
+      "channels": {
+        "battery_charge": {
+          "energy_uj": 0,
+          "energy_wh": 0.0,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            0,
+            300000
+          ],
+          "largest_interval_mean_w": 0.0,
+          "max_interval_ms": 300000,
+          "mean_w": 0.0,
+          "windows_seconds": {
+            "300": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            },
+            "60": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            },
+            "600": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            }
+          }
+        },
+        "battery_discharge": {
+          "energy_uj": 30000000,
+          "energy_wh": 0.008333333333,
+          "instantaneous_peak_w": null,
+          "largest_interval_bounds_ms": [
+            0,
+            300000
+          ],
+          "largest_interval_mean_w": 0.05,
+          "max_interval_ms": 300000,
+          "mean_w": 0.05,
+          "windows_seconds": {
+            "300": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            },
+            "60": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            },
+            "600": {
+              "max_window": null,
+              "unavailable": "coarse_bins"
+            }
+          }
+        },
+        "soc_rail": null,
+        "usb_input": null
+      },
+      "conditions": {
+        "ambient_mC": 25000,
+        "bluetooth": false,
+        "brightness_nits": 0,
+        "keyboard_cover": false,
+        "network_mode": "none",
+        "picture_level_permille": 0,
+        "present_millifps": 0,
+        "refresh_millihz": 0,
+        "wifi": false
+      },
+      "duration_ms": 600000,
+      "initial_final_charge_permille": [
+        500,
+        500
+      ],
+      "interval_count": 2,
+      "limit_reason_ms": {
+        "unknown": 600000
+      },
+      "negotiated_limit_mW": null,
+      "protocol": "none",
+      "reported_soc_limits_mW": [],
+      "sleep_residency_ms": 600000,
+      "soc_scope": null,
+      "temperature_ranges_mC": {
+        "battery": {
+          "range": [
+            30000,
+            30000
+          ],
+          "samples": 2
+        },
+        "soc": null
+      },
+      "verified_power_wall_w": null,
+      "workload": "deep_sleep"
+    }
+  ],
+  "unit_budget": {
+    "kind": "arithmetic_only",
+    "mean_w_for_target_h": {
+      "10": 0.1,
+      "12": 0.083333333,
+      "4": 0.25,
+      "6": 0.166666667,
+      "8": 0.125
+    },
+    "minutes_at_constant_w": {
+      "1": 60.0,
+      "2": 30.0,
+      "4": 15.0,
+      "6": 10.0,
+      "8": 7.5
+    },
+    "usable_energy_wh": 1
+  },
+  "verified_daily_w": {
+    "chatgpt": null,
+    "codex_cli": null,
+    "codex_desktop": null,
+    "deep_sleep": null,
+    "desktop_idle": null,
+    "pdf": null,
+    "screen_off": null,
+    "steady_load": null,
+    "video": null,
+    "word": null
+  },
+  "verified_power_wall_w": null,
+  "verified_runtime_h": null
+}

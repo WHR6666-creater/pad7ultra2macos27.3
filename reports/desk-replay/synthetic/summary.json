@@ -1,0 +1,751 @@
+{
+  "blocked": [
+    "no_device_evidence"
+  ],
+  "darwin_hid_live": false,
+  "device_verified": false,
+  "epochs": [
+    {
+      "application": {
+        "application": "word",
+        "compared_points": 1,
+        "coordinate_differences": 0,
+        "delta_x_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "delta_y_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "events_without_receipt": 9,
+        "input_to_first_linked_scan_ns": {
+          "max": 21333333,
+          "median": 15333333,
+          "min": 14666667,
+          "n": 4,
+          "p95": 21333333
+        },
+        "input_to_receipt_ns": {
+          "max": 1000000,
+          "median": 1000000,
+          "min": 1000000,
+          "n": 4,
+          "p95": 1000000
+        },
+        "max_axis_error_px": 0,
+        "receipts": 4,
+        "referenced_not_scanned": 0,
+        "sources": {
+          "cover": 3,
+          "touch": 1
+        }
+      },
+      "display": {
+        "before_first_scan_id": 0,
+        "complete_gpu_correlations": false,
+        "expected_te_hz": 120,
+        "identical_timestamps": false,
+        "matched_gpu_completions": 0,
+        "mode_hz": 60,
+        "pending_after_last_id": 0,
+        "physical_timing_match": true,
+        "presentation_millihz": 60000,
+        "reported_compositor": "software",
+        "scan": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 16666667,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 60000,
+          "repeated_frames": 0,
+          "samples": 61
+        },
+        "scan_source": "dpu_scanout",
+        "skipped_presentations": 0,
+        "submitted": 61,
+        "tagged_scanned": 61,
+        "te": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        },
+        "te_timing_match": true,
+        "trace_supports_120_unique": false,
+        "unique_each_scan": true,
+        "unresolved_between_scans": null,
+        "variant": "p3"
+      },
+      "epoch": 1,
+      "input": {
+        "clean_at_boundary": true,
+        "connections": 2,
+        "cover_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 340000000,
+          "longest_interval_ns": 324000000,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 17647,
+          "repeated_frames": 0,
+          "samples": 7
+        },
+        "desktop_px": [
+          1600,
+          1068
+        ],
+        "forced_releases": {
+          "cover_boundary": 1,
+          "cover_link_loss": 1,
+          "touch_boundary": 1
+        },
+        "ignored_while_unlinked": 1,
+        "logical_events": 13,
+        "max_hid_roundtrip_px": 0,
+        "phases": {
+          "key_down": 3,
+          "key_up": 2,
+          "touch_down": 3,
+          "touch_hold": 2,
+          "touch_move": 1,
+          "touch_up": 2
+        },
+        "physical_px": [
+          3200,
+          2136
+        ],
+        "rotation": 0,
+        "touch_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        }
+      },
+      "transition": "start"
+    },
+    {
+      "application": {
+        "application": "pdf",
+        "compared_points": 1,
+        "coordinate_differences": 0,
+        "delta_x_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "delta_y_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "events_without_receipt": 9,
+        "input_to_first_linked_scan_ns": {
+          "max": 14666667,
+          "median": 8000000,
+          "min": 7000000,
+          "n": 3,
+          "p95": 14666667
+        },
+        "input_to_receipt_ns": {
+          "max": 1000000,
+          "median": 1000000,
+          "min": 1000000,
+          "n": 4,
+          "p95": 1000000
+        },
+        "max_axis_error_px": 0,
+        "receipts": 4,
+        "referenced_not_scanned": 1,
+        "sources": {
+          "cover": 3,
+          "touch": 1
+        }
+      },
+      "display": {
+        "before_first_scan_id": 0,
+        "complete_gpu_correlations": true,
+        "expected_te_hz": 120,
+        "identical_timestamps": false,
+        "matched_gpu_completions": 120,
+        "mode_hz": 120,
+        "pending_after_last_id": 0,
+        "physical_timing_match": true,
+        "presentation_millihz": 119000,
+        "reported_compositor": "g925",
+        "scan": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 1,
+          "samples": 121
+        },
+        "scan_source": "dpu_scanout",
+        "skipped_presentations": 1,
+        "submitted": 121,
+        "tagged_scanned": 120,
+        "te": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        },
+        "te_timing_match": true,
+        "trace_supports_120_unique": false,
+        "unique_each_scan": false,
+        "unresolved_between_scans": null,
+        "variant": "p3"
+      },
+      "epoch": 2,
+      "input": {
+        "clean_at_boundary": true,
+        "connections": 2,
+        "cover_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 340000000,
+          "longest_interval_ns": 324000000,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 17647,
+          "repeated_frames": 0,
+          "samples": 7
+        },
+        "desktop_px": [
+          3200,
+          2136
+        ],
+        "forced_releases": {
+          "cover_boundary": 1,
+          "cover_link_loss": 1,
+          "touch_boundary": 1
+        },
+        "ignored_while_unlinked": 1,
+        "logical_events": 13,
+        "max_hid_roundtrip_px": 0,
+        "phases": {
+          "key_down": 3,
+          "key_up": 2,
+          "touch_down": 3,
+          "touch_hold": 2,
+          "touch_move": 1,
+          "touch_up": 2
+        },
+        "physical_px": [
+          3200,
+          2136
+        ],
+        "rotation": 0,
+        "touch_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        }
+      },
+      "transition": "mode_switch"
+    },
+    {
+      "application": {
+        "application": "chatgpt",
+        "compared_points": 1,
+        "coordinate_differences": 1,
+        "delta_x_px": {
+          "max": -1,
+          "median": -1,
+          "min": -1,
+          "n": 1,
+          "p95": -1
+        },
+        "delta_y_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "events_without_receipt": 9,
+        "input_to_first_linked_scan_ns": {
+          "max": 14666667,
+          "median": 8000000,
+          "min": 7000000,
+          "n": 4,
+          "p95": 14666667
+        },
+        "input_to_receipt_ns": {
+          "max": 1000000,
+          "median": 1000000,
+          "min": 1000000,
+          "n": 4,
+          "p95": 1000000
+        },
+        "max_axis_error_px": 1,
+        "receipts": 4,
+        "referenced_not_scanned": 0,
+        "sources": {
+          "cover": 3,
+          "touch": 1
+        }
+      },
+      "display": {
+        "before_first_scan_id": 0,
+        "complete_gpu_correlations": true,
+        "expected_te_hz": 120,
+        "identical_timestamps": false,
+        "matched_gpu_completions": 121,
+        "mode_hz": 120,
+        "pending_after_last_id": 0,
+        "physical_timing_match": true,
+        "presentation_millihz": 120000,
+        "reported_compositor": "g925",
+        "scan": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        },
+        "scan_source": "dpu_scanout",
+        "skipped_presentations": 0,
+        "submitted": 121,
+        "tagged_scanned": 121,
+        "te": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        },
+        "te_timing_match": true,
+        "trace_supports_120_unique": true,
+        "unique_each_scan": true,
+        "unresolved_between_scans": null,
+        "variant": "p3"
+      },
+      "epoch": 3,
+      "input": {
+        "clean_at_boundary": true,
+        "connections": 2,
+        "cover_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 340000000,
+          "longest_interval_ns": 324000000,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 17647,
+          "repeated_frames": 0,
+          "samples": 7
+        },
+        "desktop_px": [
+          1068,
+          1600
+        ],
+        "forced_releases": {
+          "cover_boundary": 1,
+          "cover_link_loss": 1,
+          "touch_boundary": 1
+        },
+        "ignored_while_unlinked": 1,
+        "logical_events": 13,
+        "max_hid_roundtrip_px": 0,
+        "phases": {
+          "key_down": 3,
+          "key_up": 2,
+          "touch_down": 3,
+          "touch_hold": 2,
+          "touch_move": 1,
+          "touch_up": 2
+        },
+        "physical_px": [
+          2136,
+          3200
+        ],
+        "rotation": 90,
+        "touch_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        }
+      },
+      "transition": "rotate"
+    },
+    {
+      "application": {
+        "application": "codex_desktop",
+        "compared_points": 1,
+        "coordinate_differences": 0,
+        "delta_x_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "delta_y_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "events_without_receipt": 7,
+        "input_to_first_linked_scan_ns": {
+          "max": 21333333,
+          "median": 16333334,
+          "min": 15333333,
+          "n": 3,
+          "p95": 21333333
+        },
+        "input_to_receipt_ns": {
+          "max": 1000000,
+          "median": 1000000,
+          "min": 1000000,
+          "n": 3,
+          "p95": 1000000
+        },
+        "max_axis_error_px": 0,
+        "receipts": 3,
+        "referenced_not_scanned": 0,
+        "sources": {
+          "cover": 2,
+          "touch": 1
+        }
+      },
+      "display": {
+        "before_first_scan_id": 0,
+        "complete_gpu_correlations": true,
+        "expected_te_hz": 120,
+        "identical_timestamps": false,
+        "matched_gpu_completions": 61,
+        "mode_hz": 120,
+        "pending_after_last_id": 0,
+        "physical_timing_match": true,
+        "presentation_millihz": 60000,
+        "reported_compositor": "g925",
+        "scan": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 60,
+          "samples": 121
+        },
+        "scan_source": "dpu_scanout",
+        "skipped_presentations": 0,
+        "submitted": 61,
+        "tagged_scanned": 61,
+        "te": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        },
+        "te_timing_match": true,
+        "trace_supports_120_unique": false,
+        "unique_each_scan": false,
+        "unresolved_between_scans": null,
+        "variant": "p3"
+      },
+      "epoch": 4,
+      "input": {
+        "clean_at_boundary": true,
+        "connections": 1,
+        "cover_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 340000000,
+          "longest_interval_ns": 324000000,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 17647,
+          "repeated_frames": 0,
+          "samples": 7
+        },
+        "desktop_px": [
+          2136,
+          3200
+        ],
+        "forced_releases": {
+          "cover_boundary": 1,
+          "touch_boundary": 1,
+          "touch_gap": 1
+        },
+        "ignored_while_unlinked": 3,
+        "logical_events": 10,
+        "max_hid_roundtrip_px": 0,
+        "phases": {
+          "key_down": 2,
+          "key_up": 1,
+          "touch_down": 4,
+          "touch_hold": 1,
+          "touch_up": 2
+        },
+        "physical_px": [
+          2136,
+          3200
+        ],
+        "rotation": 270,
+        "touch_reports": {
+          "cadence_match": false,
+          "duplicates": 1,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 16666667,
+          "missing": 1,
+          "off_period": 0,
+          "rate_millihz": 119000,
+          "repeated_frames": 0,
+          "samples": 120
+        }
+      },
+      "transition": "resume"
+    },
+    {
+      "application": {
+        "application": "desktop",
+        "compared_points": 1,
+        "coordinate_differences": 0,
+        "delta_x_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "delta_y_px": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1,
+          "p95": 0
+        },
+        "events_without_receipt": 9,
+        "input_to_first_linked_scan_ns": {
+          "max": 14666667,
+          "median": 8000000,
+          "min": 7000000,
+          "n": 4,
+          "p95": 14666667
+        },
+        "input_to_receipt_ns": {
+          "max": 1000000,
+          "median": 1000000,
+          "min": 1000000,
+          "n": 4,
+          "p95": 1000000
+        },
+        "max_axis_error_px": 0,
+        "receipts": 4,
+        "referenced_not_scanned": 0,
+        "sources": {
+          "cover": 3,
+          "touch": 1
+        }
+      },
+      "display": {
+        "before_first_scan_id": 0,
+        "complete_gpu_correlations": true,
+        "expected_te_hz": 120,
+        "identical_timestamps": false,
+        "matched_gpu_completions": 120,
+        "mode_hz": 120,
+        "pending_after_last_id": 0,
+        "physical_timing_match": false,
+        "presentation_millihz": null,
+        "reported_compositor": "g925",
+        "scan": {
+          "cadence_match": false,
+          "duplicates": 1,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 16666666,
+          "missing": 1,
+          "off_period": 1,
+          "rate_millihz": 119000,
+          "repeated_frames": 0,
+          "samples": 120
+        },
+        "scan_source": "dpu_scanout",
+        "skipped_presentations": null,
+        "submitted": 121,
+        "tagged_scanned": 120,
+        "te": {
+          "cadence_match": true,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        },
+        "te_timing_match": true,
+        "trace_supports_120_unique": false,
+        "unique_each_scan": false,
+        "unresolved_between_scans": 1,
+        "variant": "p3"
+      },
+      "epoch": 5,
+      "input": {
+        "clean_at_boundary": true,
+        "connections": 2,
+        "cover_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 340000000,
+          "longest_interval_ns": 324000000,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 17647,
+          "repeated_frames": 0,
+          "samples": 7
+        },
+        "desktop_px": [
+          3200,
+          2136
+        ],
+        "forced_releases": {
+          "cover_boundary": 1,
+          "cover_link_loss": 1,
+          "touch_boundary": 1
+        },
+        "ignored_while_unlinked": 1,
+        "logical_events": 13,
+        "max_hid_roundtrip_px": 0,
+        "phases": {
+          "key_down": 3,
+          "key_up": 2,
+          "touch_down": 3,
+          "touch_hold": 2,
+          "touch_move": 1,
+          "touch_up": 2
+        },
+        "physical_px": [
+          3200,
+          2136
+        ],
+        "rotation": 180,
+        "touch_reports": {
+          "cadence_match": false,
+          "duplicates": 0,
+          "elapsed_ns": 1000000000,
+          "longest_interval_ns": 8333334,
+          "missing": 0,
+          "off_period": 0,
+          "rate_millihz": 120000,
+          "repeated_frames": 0,
+          "samples": 121
+        }
+      },
+      "transition": "rotate"
+    }
+  ],
+  "handoff": {
+    "format": "BGRX8",
+    "gop_visibility_recorded": true,
+    "layout": {
+      "end_exclusive": 580988928,
+      "logical_height": 2136,
+      "logical_width": 3200,
+      "pitch_bytes": 12800,
+      "required_bytes": 27340800
+    },
+    "map_authorized": false,
+    "memory_crosscheck": "consistent",
+    "page_sizes": [
+      4096,
+      16384
+    ],
+    "windowserver_recorded": true
+  },
+  "input_sha256": "c5cd3f4fa2b8a667ed9425dd0e7e17ec9a75f49ee8ef994e269dabbaf41537b3",
+  "kind": "synthetic",
+  "map_authorized": false,
+  "record_valid": true,
+  "schema_version": 1,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "verified": {
+    "app_input": null,
+    "cover": null,
+    "gop_visible": null,
+    "gpu_composition": null,
+    "oled_native": null,
+    "resume": null,
+    "scan_120": null,
+    "scan_60": null,
+    "touch": null,
+    "unique_120": null,
+    "windowserver": null
+  }
+}

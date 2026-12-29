@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "synthetic",
+  "board": "O80",
+  "device": "jinghu",
+  "firmware": "historical-synthetic-v1",
+  "build": "26C62",
+  "source": "O80 手工回归布局",
+  "page_size": 4096,
+  "installed_bytes": 12884901888,
+  "ram": [
+    {
+      "start": "0x11400000",
+      "end": "0x20000000",
+      "bank": "Bank0",
+      "source": "historical fixture"
+    },
+    {
+      "start": "0x4A400000",
+      "end": "0x5DC80000",
+      "bank": "Bank0",
+      "source": "historical fixture"
+    },
+    {
+      "start": "0x75810000",
+      "end": "0xA0000000",
+      "bank": "Bank0",
+      "source": "historical fixture"
+    },
+    {
+      "start": "0xA1100000",
+      "end": "0xB4000000",
+      "bank": "Bank0",
+      "source": "historical fixture"
+    },
+    {
+      "start": "0x104000000",
+      "end": "0x10C000000",
+      "bank": "Bank1",
+      "source": "historical fixture"
+    },
+    {
+      "start": "0x10C000000",
+      "end": "0x2FFFFE000",
+      "bank": "Bank1",
+      "source": "historical fixture"
+    },
+    {
+      "start": "0x800000000",
+      "end": "0x840000000",
+      "bank": "Bank2",
+      "source": "synthetic ownership negative"
+    }
+  ],
+  "windows": [
+    {
+      "start": "0x11400000",
+      "end": "0x20000000",
+      "owner": "conventional",
+      "source": "synthetic permit"
+    },
+    {
+      "start": "0x4A400000",
+      "end": "0x5DC80000",
+      "owner": "conventional",
+      "source": "synthetic permit"
+    },
+    {
+      "start": "0x75810000",
+      "end": "0xA0000000",
+      "owner": "conventional",
+      "source": "synthetic permit"
+    },
+    {
+      "start": "0xA1100000",
+      "end": "0xB4000000",
+      "owner": "conventional",
+      "source": "synthetic permit"
+    },
+    {
+      "start": "0x104000000",
+      "end": "0x10C000000",
+      "owner": "conventional",
+      "source": "synthetic permit"
+    },
+    {
+      "start": "0x10C000000",
+      "end": "0x2FFFFE000",
+      "owner": "conventional",
+      "source": "synthetic permit"
+    },
+    {
+      "start": "0x800000000",
+      "end": "0x840000000",
+      "owner": "unknown",
+      "source": "synthetic unknown bank"
+    }
+  ],
+  "exclude": [
+    {
+      "start": "0x104000000",
+      "end": "0x10C000000",
+      "source": "historical fixture",
+      "reason": "DXE 堆尚无释放证据"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "bank_authorizations": [],
+  "blocked": [
+    "unexamined_series_entries",
+    "missing_build_and_abi",
+    "no_live_memory_handoff",
+    "no_device_validation",
+    "sources_not_checked"
+  ],
+  "bootable": false,
+  "device_accessed": false,
+  "device_verified": false,
+  "full_series_verified": false,
+  "generated_patches": 0,
+  "kernel_built": false,
+  "native_target": "blocked",
+  "profile": "macos-27.3-26C62",
+  "schema": 1,
+  "source_checked": false,
+  "status": "synthetic",
+  "synthetic_anchor": {
+    "consistent": true,
+    "events": [
+      {
+        "candidate_lines": [
+          1,
+          3
+        ],
+        "declared_after": 3,
+        "declared_before": 3,
+        "exact_hits": 2,
+        "file": "example",
+        "header_delta_error": 0,
+        "hunk": 1,
+        "net_lines": 0,
+        "patch_line": 3,
+        "shift_from_header": 0,
+        "state": "repeated_at_dual_anchor"
+      }
+    ],
+    "fingerprints_matched": 1
+  },
+  "synthetic_width_cases": [
+    {
+      "page_bytes": 4096,
+      "ppnum_at_4_gib": 1048576,
+      "synthetic_examples": [
+        {
+          "loss": false,
+          "ppnum": 1048575,
+          "shift_then_widen_bytes": 4294963200,
+          "widen_then_shift_bytes": 4294963200
+        },
+        {
+          "loss": true,
+          "ppnum": 1048576,
+          "shift_then_widen_bytes": 0,
+          "widen_then_shift_bytes": 4294967296
+        },
+        {
+          "loss": true,
+          "ppnum": 1048577,
+          "shift_then_widen_bytes": 4096,
+          "widen_then_shift_bytes": 4294971392
+        },
+        {
+          "loss": true,
+          "ppnum": 4294967295,
+          "shift_then_widen_bytes": 4294963200,
+          "widen_then_shift_bytes": 17592186040320
+        }
+      ]
+    },
+    {
+      "page_bytes": 16384,
+      "ppnum_at_4_gib": 262144,
+      "synthetic_examples": [
+        {
+          "loss": false,
+          "ppnum": 262143,
+          "shift_then_widen_bytes": 4294950912,
+          "widen_then_shift_bytes": 4294950912
+        },
+        {
+          "loss": true,
+          "ppnum": 262144,
+          "shift_then_widen_bytes": 0,
+          "widen_then_shift_bytes": 4294967296
+        },
+        {
+          "loss": true,
+          "ppnum": 262145,
+          "shift_then_widen_bytes": 16384,
+          "widen_then_shift_bytes": 4294983680
+        },
+        {
+          "loss": true,
+          "ppnum": 4294967295,
+          "shift_then_widen_bytes": 4294950912,
+          "widen_then_shift_bytes": 70368744161280
+        }
+      ]
+    }
+  ],
+  "usable_gib": null
+}

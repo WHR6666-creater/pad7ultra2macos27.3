@@ -1,0 +1,2092 @@
+{
+  "bootable": false,
+  "compiled_full_kernel": false,
+  "compiler": {
+    "archive_sha256": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e",
+    "clang": "clang version 22.1.8",
+    "file_sha256": "8d6f248cdb0fc2ecd5e17c5282ef3f8a4b614beac12e6d27d12462cde59fe56b",
+    "signature_verified": true,
+    "source": "https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip",
+    "zig": "0.17.1"
+  },
+  "device_verified": false,
+  "headers": {
+    "drivers/audio/JinghuPCM.h": "bc10bb79f1f74859bc147d51ce8f9d0f32f9355d5a4282ff393407649037e3eb",
+    "drivers/display/JinghuGop.h": "fa10f15d4dbee63f7ad6f80c31566c82a2fc568508fc4566fdb0b7e1eed04841",
+    "drivers/display/JinghuScan.h": "af465c7a9dec6a6fc62a4b428574149e25ea170713c9f094af93e020a408ccd9",
+    "drivers/graphics/JinghuMaliBridge.h": "a748e9053bc8454a0dba3662523743abf70325238e5124c5217d2177d826f859",
+    "drivers/handoff/JinghuBoot.h": "1692394685beb79c006857bf18187a185a68585190642c5620afb4ec7205323f",
+    "drivers/handoff/JinghuCpuBoot.h": "868e1c38d9760366f5b20f006c883fd39f9d95cf1d0d1b270e8816a3681d958b",
+    "drivers/handoff/JinghuDynamic.h": "67a3e91d5436689cf150da55be7b8d31199733d0eb8d8582507752e90dcea93a",
+    "drivers/handoff/JinghuHob.h": "6d3e0bc2e6469be3368e9ddc07faa9106f527529f9a46071f56e89d752fbcdd7",
+    "drivers/handoff/JinghuMemory.h": "eaf7962ad780dbc369850b9fb9fd142982c746efe16a641f6919e660b3f05eb8",
+    "drivers/handoff/JinghuOutside.h": "d8eae40a0b302a990997a405f21af85c5ece4c0d1d1470b4f069c0ff6d824ff5",
+    "drivers/handoff/JinghuPlatform.h": "560093882dda6967f8497af0d075d86643d987b4d9d46319aceaa3e957f672bf",
+    "drivers/handoff/JinghuSpan.h": "2fb8711b066ed50de70b5ce0b3c51614ec966ab3846f761ee2b918812a88d17f",
+    "drivers/input/JinghuDigitizer.h": "5f9b56cf0afbdc8568b739a3f8f6cc29f2a039d242cba427e8bf4c6c509163b2",
+    "drivers/input/JinghuHid.h": "533fe195c023491624a96deaaab1547a08be8fd5b0a25a7255b9d24306c36cf5",
+    "drivers/input/JinghuPogo.h": "61ac553e46d06c4441651f93e81a7ab7cd315bc593d5aebcde06a424282043fe",
+    "drivers/input/JinghuRaw.h": "b231b0b7ff942d9dd5ff29a0145b64e5906b0c6bd7a3b2c2edf326291ebb1dfb",
+    "drivers/input/JinghuThp.h": "187727aabc68ddbc4359748291340d71d98b13c316d1078f068cdf6349f38584",
+    "drivers/power/JinghuCharge.h": "ed2d6d2b6128e6e2cf3f7db4064034f1d0bb642873d8c8fdd173acae4a634125",
+    "drivers/power/JinghuPdCapture.h": "8c08d51c0236a3d74664bbbe698359538f09f80b9e66114ea98ba9565aa71d0a",
+    "drivers/power/JinghuPdSession.h": "4dcf269c36d7767eafe2eb01a9351e4b3f394cb78c6acf3076b3ec8dd7c769e9",
+    "drivers/power/JinghuPps.h": "398f126c639a9c193793b4b9e545f6eecf5bc33c2b027559f380f649d837b211",
+    "drivers/radio/JinghuRadio.h": "639b9dacf7f16daf9491d0b41b25bae815278aedc72c475556ccc31841107459",
+    "drivers/storage/JinghuUfs.h": "da61feccc7a86e95705cf3987a45f7ba8b3a67d4fc3b4c4191a619c4054ec505",
+    "drivers/storage/JinghuUfsHandoff.h": "1efd82399263b801058c078151b12ca3cee5ce5b45ab91559579d163c20d0573"
+  },
+  "layout_test_sha256": "c5f6fa422d08eed3f10d56a8d3fd3df7c58a5aa863366c8f32c4b43227fa508d",
+  "linked_xnu": false,
+  "power_test_sha256": "99d3cf20a616abc278ddb55cf140a023ce8329c33aea2d7dc8af18a12fe3e27e",
+  "profile": {
+    "build": "26C62",
+    "candidate": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+    "deployment": "27.0",
+    "os": "macOS 27.3",
+    "script_sha256": "22330b49e5c9e5d36f22a5779bc5a19ec177b2796fba56d373863b43e409765e",
+    "sdk_available": false,
+    "source_sha256": "d4a0e22076ff315028c8e7be3862dc46b152e8ff60782f93f4ae5b405aaed1a0",
+    "target_os": "macosx",
+    "xnu_revision": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+    "xnu_version": "12377.121.6"
+  },
+  "public_type_adapters": {
+    "Base.h": "378069539045bb5ad27f820f00d14b278872c863ad0ce0267ab7adf8b8911706",
+    "mach/mach_types.h": "4939582739abf703c8a109623c1d61760b28ed26ce4d76dc2d1ee393d1cd63e3",
+    "mach/vm_types.h": "be0fc1dc8e1c8ddff2b9c3ce2e5e5f836c15e4cb5626ffd41d8693a7b7130ef9",
+    "string.h": "e2aeb5e2a9a741251471c52c7680d0f459cd84ba5f679d6b89263e96c5c310c6",
+    "sys/appleapiopts.h": "a35cd9093248a7bba2fad2b529a20ecb7db21912cc5e5489e2d2cd5e8baf7121",
+    "sys/cdefs.h": "f17440075eaa40e3d696892d98f12e0eead346578f83cb31965c667c8d784e2b"
+  },
+  "scope": "board objects and public header layout, no kernel linkage",
+  "sdk": null,
+  "status": "host-verified",
+  "targets": [
+    {
+      "arch": "arm64",
+      "archive": "build/arm-board/arm64/libJinghuBoard.a",
+      "archive_sha256": "3306210fb99c92e5d21155af51d5138e850fd72fba76e2f56ea22b775497d7d2",
+      "boot_layout": {
+        "abi": {
+          "actual": 1144,
+          "align": 8,
+          "command": 108,
+          "command_bytes": 1024,
+          "flags": 1136,
+          "machine": 88,
+          "node_size": 8,
+          "physical": 16,
+          "property_size": 36,
+          "range_size": 16,
+          "revision": 0,
+          "size": 1152,
+          "top": 32,
+          "tree_length": 104,
+          "tree_va": 96,
+          "version": 2,
+          "video": 40,
+          "virtual": 8,
+          "window": 24
+        },
+        "arch": "arm64",
+        "bytes": 552,
+        "defined": [
+          "_jh_abi_evidence"
+        ],
+        "deployment": {
+          "min_os": "27.3",
+          "platform": 1,
+          "sdk_field": 0
+        },
+        "imports": [],
+        "sha256": "6bb0c790f612bb63b56394fba1efe10b263179bb12acf87e430a13e918523c1d",
+        "subtype": "0x0",
+        "text_bytes": 0
+      },
+      "consumer_source_sha256": "88264a3f7571d1ad199da4f3f8921b5a1a73bf3e86628fbd70fd797345c9720b",
+      "cpp_consumer": {
+        "abi": null,
+        "arch": "arm64",
+        "bytes": 3888,
+        "defined": [
+          "_jh_consumer_count"
+        ],
+        "deployment": {
+          "min_os": "27.3",
+          "platform": 1,
+          "sdk_field": 0
+        },
+        "imports": [
+          "_jh_boot_review",
+          "_jh_charge_event",
+          "_jh_contract_check",
+          "_jh_cpu_affinity",
+          "_jh_cpu_boot_check",
+          "_jh_cpu_counter_to_mach",
+          "_jh_cpu_delay_to_counter",
+          "_jh_digitizer_decode",
+          "_jh_digitizer_descriptor",
+          "_jh_digitizer_feature",
+          "_jh_digitizer_pad",
+          "_jh_digitizer_touch",
+          "_jh_dynamic_validate",
+          "_jh_fixed5_overlap",
+          "_jh_gop_validate",
+          "_jh_hid_encode",
+          "_jh_hob_review",
+          "_jh_log_read",
+          "_jh_outside_account",
+          "_jh_pcm_replay",
+          "_jh_pd_capture",
+          "_jh_pd_session_step",
+          "_jh_plan",
+          "_jh_platform_check",
+          "_jh_pogo_drop",
+          "_jh_pogo_frame",
+          "_jh_power_decode",
+          "_jh_pps_check",
+          "_jh_radio_decode",
+          "_jh_radio_init",
+          "_jh_radio_step",
+          "_jh_radio_uart_issues",
+          "_jh_raw_decode",
+          "_jh_raw_filter",
+          "_jh_scan_series",
+          "_jh_span_bound",
+          "_jh_table_review",
+          "_jh_thp_frame",
+          "_jh_thp_init",
+          "_jh_ufs_complete",
+          "_jh_ufs_handoff_check",
+          "_jh_ufs_next",
+          "_jh_ufs_open",
+          "_jhmb_alias_contract",
+          "_jhmb_finish",
+          "_jhmb_step"
+        ],
+        "sha256": "4320202726b4ef4404e2223198da2c380bd07509250f0696628181451f360d4b",
+        "subtype": "0x0",
+        "text_bytes": 8
+      },
+      "definitions": 46,
+      "external": [
+        "___stack_chk_fail",
+        "___stack_chk_guard",
+        "_bzero",
+        "_memcpy"
+      ],
+      "member_count": 24,
+      "missing_xnu_builtins": [
+        "__builtin_xnu_type_signature",
+        "__builtin_xnu_type_summary",
+        "__builtin_xnu_types_compatible"
+      ],
+      "objects": {
+        "JinghuBoot.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 5480,
+          "defined": [
+            "_jh_boot_review"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_gop_validate"
+          ],
+          "sha256": "2675f27fd783bfe65207bef2f8c775e165256f3570fbe95e385f036e0dbce2bf",
+          "source": "drivers/handoff/JinghuBoot.c",
+          "source_sha256": "c4dfb4807caa39b1b04c0d44bba19630a65e453a2e6381c97b564a3e8b2ecfdf",
+          "subtype": "0x0",
+          "text_bytes": 4612
+        },
+        "JinghuCharge.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 2472,
+          "defined": [
+            "_jh_charge_event"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_contract_check",
+            "_jh_power_decode"
+          ],
+          "sha256": "a338be1781cb02fa68c7a760cb7d23afd9985226f1a4ca3928ed252d917d3dde",
+          "source": "drivers/power/JinghuCharge.c",
+          "source_sha256": "61a5b24bf9377e768614c8606f8966e59c94c126c15d54c79665aa71a1483977",
+          "subtype": "0x0",
+          "text_bytes": 1660
+        },
+        "JinghuCpuBoot.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 4928,
+          "defined": [
+            "_jh_cpu_affinity",
+            "_jh_cpu_boot_check",
+            "_jh_cpu_counter_to_mach",
+            "_jh_cpu_delay_to_counter"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_jh_platform_check"
+          ],
+          "sha256": "b86c8bfc5cefa22aedc68f9f201d5e7823fba595d07a1710c98af33070b650cf",
+          "source": "drivers/handoff/JinghuCpuBoot.c",
+          "source_sha256": "ae89c6d419d19aa41f865e5987b7267a6b7d8eff9354722ec8bb5dd974924b1b",
+          "subtype": "0x0",
+          "text_bytes": 4048
+        },
+        "JinghuDigitizer.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 6336,
+          "defined": [
+            "_jh_digitizer_decode",
+            "_jh_digitizer_descriptor",
+            "_jh_digitizer_feature",
+            "_jh_digitizer_pad",
+            "_jh_digitizer_touch"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "c3354bde98ce70da2d31b8104a774447216c90819b9d5eab58658510651cf2d3",
+          "source": "drivers/input/JinghuDigitizer.c",
+          "source_sha256": "1059751724d93d7aba4dbbb9dba8ab05d39036c9ff877bf3eed5f1c825d0ca3d",
+          "subtype": "0x0",
+          "text_bytes": 4564
+        },
+        "JinghuDynamic.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1080,
+          "defined": [
+            "_jh_dynamic_validate"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "7ef4e731cedcdfd76cc98c9c150a9ab92fc8aaf1e47bdf2b072f0ccc675d078f",
+          "source": "drivers/handoff/JinghuDynamic.c",
+          "source_sha256": "6cb0c9917185d607f1544f320a48cb350f6e40cf635467a5c85873707f55cc41",
+          "subtype": "0x0",
+          "text_bytes": 648
+        },
+        "JinghuGop.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 640,
+          "defined": [
+            "_jh_gop_validate"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "8a7d66d718211b594c49a5f8f4c805ef06de1f03095e0f2563a830c35387a514",
+          "source": "drivers/display/JinghuGop.c",
+          "source_sha256": "dae67bcb11976718d760e8ee7a907527fbfe79c72b71efc37d53c3be0ef75350",
+          "subtype": "0x0",
+          "text_bytes": 268
+        },
+        "JinghuHid.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 848,
+          "defined": [
+            "_jh_hid_encode"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "17f40f4aa516dbf2aeb87a209d5afad8490ad40eb0d2a61e0ec6b57dd4c83148",
+          "source": "drivers/input/JinghuHid.c",
+          "source_sha256": "e28cc3eb58e92b3d88a2629f7dd61f36d04f16a6ac1cc07e62e1ecb4a46c0a6a",
+          "subtype": "0x0",
+          "text_bytes": 408
+        },
+        "JinghuHob.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 5664,
+          "defined": [
+            "_jh_hob_review",
+            "_jh_table_review"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard"
+          ],
+          "sha256": "32302ece638834476faa46aee2f7bcdeec5ee0c595b8d55a780a6ee825491455",
+          "source": "drivers/handoff/JinghuHob.c",
+          "source_sha256": "a2014eee11dcf039d0662faa1d5c37c6c1b604c80c8374e49af5d152ae943041",
+          "subtype": "0x0",
+          "text_bytes": 4744
+        },
+        "JinghuMaliBridge.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 3336,
+          "defined": [
+            "_jhmb_alias_contract",
+            "_jhmb_finish",
+            "_jhmb_step"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "8ae69005cad000a9727fe505288e7da0a81b0b07b0ea0e5092f117d9d4822f89",
+          "source": "drivers/graphics/JinghuMaliBridge.c",
+          "source_sha256": "341effea7199dde46530c57d9d5378bae8b35db5b774ad08a38574082e79a1d6",
+          "subtype": "0x0",
+          "text_bytes": 2280
+        },
+        "JinghuMemory.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1352,
+          "defined": [
+            "_jh_plan"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "aee5491a4498825449d07473530829929914f6de1c54ef0b293c0f987c988ec2",
+          "source": "drivers/handoff/JinghuMemory.c",
+          "source_sha256": "f9f9c8553868de591103b60dace035277b1d3264d57adba4437133d64ea0bc98",
+          "subtype": "0x0",
+          "text_bytes": 992
+        },
+        "JinghuOutside.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 2064,
+          "defined": [
+            "_jh_outside_account"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "9533794b98c07a64252d9d3b35fb42bedd2005bd3408ac29eee3362d4d9b7977",
+          "source": "drivers/handoff/JinghuOutside.c",
+          "source_sha256": "e24af78ce850661aeae8243be8916aa5e1a49ebb76b618067e14a791bb2c6129",
+          "subtype": "0x0",
+          "text_bytes": 1472
+        },
+        "JinghuPCM.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1584,
+          "defined": [
+            "_jh_pcm_replay"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "3273c383dca2a4b6cfa26a3f6acca16e3bda8a7b125f567e2c59aa78e8135723",
+          "source": "drivers/audio/JinghuPCM.c",
+          "source_sha256": "c274e25c726d0716278cee01a306678ef70c66cc2cca62b898cae09a85282f7e",
+          "subtype": "0x0",
+          "text_bytes": 1108
+        },
+        "JinghuPdCapture.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1664,
+          "defined": [
+            "_jh_pd_capture"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_charge_event",
+            "_jh_power_decode"
+          ],
+          "sha256": "71d8752fc58dae3e4dda5f71ad853e550caa1fbd792a147f41fc5f060ea31cef",
+          "source": "drivers/power/JinghuPdCapture.c",
+          "source_sha256": "4121951735e0cb31e7b278a0b133bab2be3ae766ced7d8be93f00c187878d027",
+          "subtype": "0x0",
+          "text_bytes": 1204
+        },
+        "JinghuPdSession.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 2752,
+          "defined": [
+            "_jh_pd_session_step"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_charge_event",
+            "_jh_pd_capture",
+            "_memcpy"
+          ],
+          "sha256": "52f5247dbc0ebbfdfc953aea7bb39cd4112066965ecb2a469b735393742fe368",
+          "source": "drivers/power/JinghuPdSession.c",
+          "source_sha256": "fd7545eba79451bd665561785f28240096bb816b1bb78f2ca3b1e4c80c5d2c32",
+          "subtype": "0x0",
+          "text_bytes": 2152
+        },
+        "JinghuPlatform.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 1328,
+          "defined": [
+            "_jh_log_read",
+            "_jh_platform_check"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "618e75ada4e36511235960a1b96764ad3b611c5db64d4a6a891a3dcb9188cd26",
+          "source": "drivers/handoff/JinghuPlatform.c",
+          "source_sha256": "e76e4990e768d13291fdbc0168b4e5673c9efc5ca515f1648a7013c5df7002e9",
+          "subtype": "0x0",
+          "text_bytes": 928
+        },
+        "JinghuPogo.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 2552,
+          "defined": [
+            "_jh_pogo_drop",
+            "_jh_pogo_frame"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "79a7095dbfa34b0d8536173ddbfcff17e07a7ded1403eec99b215b0e998c038a",
+          "source": "drivers/input/JinghuPogo.c",
+          "source_sha256": "0fd80ce4aaf9f92c23d8cf058e3fd306c5380e15bbb71ab16af822d1316d2e23",
+          "subtype": "0x0",
+          "text_bytes": 1896
+        },
+        "JinghuPps.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 2576,
+          "defined": [
+            "_jh_contract_check",
+            "_jh_fixed5_overlap",
+            "_jh_power_decode",
+            "_jh_pps_check"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "5c38ce03f297df31137e28f002f1f2627b9e6982f96eeb3aa305c1d21c1de9f1",
+          "source": "drivers/power/JinghuPps.c",
+          "source_sha256": "7d35be6995489ea7755c8abd4a8bd75391741e2625905552b5da4cbd7d483340",
+          "subtype": "0x0",
+          "text_bytes": 2092
+        },
+        "JinghuRadio.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 4560,
+          "defined": [
+            "_jh_radio_decode",
+            "_jh_radio_init",
+            "_jh_radio_step",
+            "_jh_radio_uart_issues"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard"
+          ],
+          "sha256": "7bdf09d1e1e8cdc0af1154e8f11420d88fb047148d673ffc3b135cc285efba4c",
+          "source": "drivers/radio/JinghuRadio.c",
+          "source_sha256": "b82b93ba6e5cc7e83db75e47deaf20bc7fd8a43b645bb774992dce8562f14248",
+          "subtype": "0x0",
+          "text_bytes": 3812
+        },
+        "JinghuRaw.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 2336,
+          "defined": [
+            "_jh_raw_decode",
+            "_jh_raw_filter"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero"
+          ],
+          "sha256": "2affb9a68d0ac06d8416e33ade23f09308b25c6803853894fe71d9ff79bf9216",
+          "source": "drivers/input/JinghuRaw.c",
+          "source_sha256": "df00e138749562330feaa6b0b5e868c8057626c336c46b41bc7eecde46102024",
+          "subtype": "0x0",
+          "text_bytes": 1748
+        },
+        "JinghuScan.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 976,
+          "defined": [
+            "_jh_scan_series"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "fa09617b4f2d35cc625f1c8663be130765fa40538a8cee3025912d5f93f2b275",
+          "source": "drivers/display/JinghuScan.c",
+          "source_sha256": "7c4abe01a00b7440845e3cb0eb02a9c66e2f742ca0deccda6c4f7f6ab5948846",
+          "subtype": "0x0",
+          "text_bytes": 608
+        },
+        "JinghuSpan.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 760,
+          "defined": [
+            "_jh_span_bound"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "6e6ac76168f033d373208d23ff3e0a380e18a60bbc962a33304d31a705cc7b68",
+          "source": "drivers/handoff/JinghuSpan.c",
+          "source_sha256": "a3a97ba4ee9de3ff2da72af989b4dc7b560ec3e040d2b6fc8f7c4f1e22174bcc",
+          "subtype": "0x0",
+          "text_bytes": 392
+        },
+        "JinghuThp.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 5656,
+          "defined": [
+            "_jh_thp_frame",
+            "_jh_thp_init"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "ba197dc806ec14a55f5ecd0e7cd3ceabc6a074651e2d10b3cbcc289378ef99ba",
+          "source": "drivers/input/JinghuThp.c",
+          "source_sha256": "ba7e369f610dfaf549980bb85d3713718d8e0fcdf5aa65ef3a217b9b1b58084c",
+          "subtype": "0x0",
+          "text_bytes": 4908
+        },
+        "JinghuUfs.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 2376,
+          "defined": [
+            "_jh_ufs_complete",
+            "_jh_ufs_next",
+            "_jh_ufs_open"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "d6d9599957581f148a1e1366e9acff4e8cadbd01c33482dd93907e195ee40721",
+          "source": "drivers/storage/JinghuUfs.c",
+          "source_sha256": "f9a19ca59c5699a0fab6ddb96087f8d1bff2798a19a161026fc2972b3641899c",
+          "subtype": "0x0",
+          "text_bytes": 1912
+        },
+        "JinghuUfsHandoff.o": {
+          "abi": null,
+          "arch": "arm64",
+          "bytes": 3272,
+          "defined": [
+            "_jh_ufs_handoff_check"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "463c82556595dfd5135bc749325611c8a4fb0f97b3b60766b809db8543545241",
+          "source": "drivers/storage/JinghuUfsHandoff.c",
+          "source_sha256": "38cbc8175b288eac3c8ef624fc773ca6655f39913d2f20b91fa1d5d9dc5b680b",
+          "subtype": "0x0",
+          "text_bytes": 2764
+        }
+      },
+      "power_consumer": {
+        "abi": null,
+        "arch": "arm64",
+        "bytes": 1240,
+        "defined": [
+          "__Z4mainv"
+        ],
+        "deployment": {
+          "min_os": "27.3",
+          "platform": 1,
+          "sdk_field": 0
+        },
+        "imports": [
+          "_jh_charge_event",
+          "_jh_contract_check",
+          "_jh_fixed5_overlap",
+          "_jh_pd_capture",
+          "_jh_power_decode",
+          "_jh_pps_check"
+        ],
+        "sha256": "ee4491e348349e33b27e262238095ac71e740630d39465cf104dd06b43dd39e5",
+        "subtype": "0x0",
+        "text_bytes": 460
+      },
+      "target": "arm64-apple-macos27.3",
+      "xnu_builtins": {
+        "__builtin_xnu_type_signature": false,
+        "__builtin_xnu_type_summary": false,
+        "__builtin_xnu_types_compatible": false
+      }
+    },
+    {
+      "arch": "arm64e",
+      "archive": "build/arm-board/arm64e/libJinghuBoard.a",
+      "archive_sha256": "bbd03bc21ad56f260e661b23ac4c04af23f3126f103a130f212f3aef1b4358cd",
+      "boot_layout": {
+        "abi": {
+          "actual": 1144,
+          "align": 8,
+          "command": 108,
+          "command_bytes": 1024,
+          "flags": 1136,
+          "machine": 88,
+          "node_size": 8,
+          "physical": 16,
+          "property_size": 36,
+          "range_size": 16,
+          "revision": 0,
+          "size": 1152,
+          "top": 32,
+          "tree_length": 104,
+          "tree_va": 96,
+          "version": 2,
+          "video": 40,
+          "virtual": 8,
+          "window": 24
+        },
+        "arch": "arm64e",
+        "bytes": 552,
+        "defined": [
+          "_jh_abi_evidence"
+        ],
+        "deployment": {
+          "min_os": "27.3",
+          "platform": 1,
+          "sdk_field": 0
+        },
+        "imports": [],
+        "sha256": "35ed1e9a2b8712a105498421c374b7c1bab2b9db906a16768477cbc171569ff1",
+        "subtype": "0x80000002",
+        "text_bytes": 0
+      },
+      "consumer_source_sha256": "88264a3f7571d1ad199da4f3f8921b5a1a73bf3e86628fbd70fd797345c9720b",
+      "cpp_consumer": {
+        "abi": null,
+        "arch": "arm64e",
+        "bytes": 3888,
+        "defined": [
+          "_jh_consumer_count"
+        ],
+        "deployment": {
+          "min_os": "27.3",
+          "platform": 1,
+          "sdk_field": 0
+        },
+        "imports": [
+          "_jh_boot_review",
+          "_jh_charge_event",
+          "_jh_contract_check",
+          "_jh_cpu_affinity",
+          "_jh_cpu_boot_check",
+          "_jh_cpu_counter_to_mach",
+          "_jh_cpu_delay_to_counter",
+          "_jh_digitizer_decode",
+          "_jh_digitizer_descriptor",
+          "_jh_digitizer_feature",
+          "_jh_digitizer_pad",
+          "_jh_digitizer_touch",
+          "_jh_dynamic_validate",
+          "_jh_fixed5_overlap",
+          "_jh_gop_validate",
+          "_jh_hid_encode",
+          "_jh_hob_review",
+          "_jh_log_read",
+          "_jh_outside_account",
+          "_jh_pcm_replay",
+          "_jh_pd_capture",
+          "_jh_pd_session_step",
+          "_jh_plan",
+          "_jh_platform_check",
+          "_jh_pogo_drop",
+          "_jh_pogo_frame",
+          "_jh_power_decode",
+          "_jh_pps_check",
+          "_jh_radio_decode",
+          "_jh_radio_init",
+          "_jh_radio_step",
+          "_jh_radio_uart_issues",
+          "_jh_raw_decode",
+          "_jh_raw_filter",
+          "_jh_scan_series",
+          "_jh_span_bound",
+          "_jh_table_review",
+          "_jh_thp_frame",
+          "_jh_thp_init",
+          "_jh_ufs_complete",
+          "_jh_ufs_handoff_check",
+          "_jh_ufs_next",
+          "_jh_ufs_open",
+          "_jhmb_alias_contract",
+          "_jhmb_finish",
+          "_jhmb_step"
+        ],
+        "sha256": "29ba5649737fa9e631fe5f02405aa9b5297d8ab5ebaebb4b3fabbe03f0c5cb74",
+        "subtype": "0x80000002",
+        "text_bytes": 8
+      },
+      "definitions": 46,
+      "external": [
+        "___stack_chk_fail",
+        "___stack_chk_guard",
+        "_bzero",
+        "_memcpy"
+      ],
+      "member_count": 24,
+      "missing_xnu_builtins": [
+        "__builtin_xnu_type_signature",
+        "__builtin_xnu_type_summary",
+        "__builtin_xnu_types_compatible"
+      ],
+      "objects": {
+        "JinghuBoot.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 5480,
+          "defined": [
+            "_jh_boot_review"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_gop_validate"
+          ],
+          "sha256": "4fd32f3bb77289410948f72946b6dc115ab9502baad9e433c86ac79ab36c54e5",
+          "source": "drivers/handoff/JinghuBoot.c",
+          "source_sha256": "c4dfb4807caa39b1b04c0d44bba19630a65e453a2e6381c97b564a3e8b2ecfdf",
+          "subtype": "0x80000002",
+          "text_bytes": 4616
+        },
+        "JinghuCharge.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 2480,
+          "defined": [
+            "_jh_charge_event"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_contract_check",
+            "_jh_power_decode"
+          ],
+          "sha256": "ba23356a2104bbbd5e00f043ce950d40a17dc59ee62b14f66086e9b5e67cd003",
+          "source": "drivers/power/JinghuCharge.c",
+          "source_sha256": "61a5b24bf9377e768614c8606f8966e59c94c126c15d54c79665aa71a1483977",
+          "subtype": "0x80000002",
+          "text_bytes": 1668
+        },
+        "JinghuCpuBoot.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 4936,
+          "defined": [
+            "_jh_cpu_affinity",
+            "_jh_cpu_boot_check",
+            "_jh_cpu_counter_to_mach",
+            "_jh_cpu_delay_to_counter"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_jh_platform_check"
+          ],
+          "sha256": "76f941cbaf8d9ae3ea170f14286e9e72b8f7958f80249dd5bbe26c5b453638b8",
+          "source": "drivers/handoff/JinghuCpuBoot.c",
+          "source_sha256": "ae89c6d419d19aa41f865e5987b7267a6b7d8eff9354722ec8bb5dd974924b1b",
+          "subtype": "0x80000002",
+          "text_bytes": 4052
+        },
+        "JinghuDigitizer.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 6360,
+          "defined": [
+            "_jh_digitizer_decode",
+            "_jh_digitizer_descriptor",
+            "_jh_digitizer_feature",
+            "_jh_digitizer_pad",
+            "_jh_digitizer_touch"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "89166720f8eca6ad35375eaaa0a1760568a440e778927717a7132e14c05aa36c",
+          "source": "drivers/input/JinghuDigitizer.c",
+          "source_sha256": "1059751724d93d7aba4dbbb9dba8ab05d39036c9ff877bf3eed5f1c825d0ca3d",
+          "subtype": "0x80000002",
+          "text_bytes": 4584
+        },
+        "JinghuDynamic.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1088,
+          "defined": [
+            "_jh_dynamic_validate"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "3f27cdb2e6ab1b2f2389a8c3f5c11ccc7c7a9d69cef3dae7f9754d41df8ef08b",
+          "source": "drivers/handoff/JinghuDynamic.c",
+          "source_sha256": "6cb0c9917185d607f1544f320a48cb350f6e40cf635467a5c85873707f55cc41",
+          "subtype": "0x80000002",
+          "text_bytes": 652
+        },
+        "JinghuGop.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 640,
+          "defined": [
+            "_jh_gop_validate"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "8d0eba39135070288c5acb56d49ef99446399ebe792ba79f5f3576938cfac409",
+          "source": "drivers/display/JinghuGop.c",
+          "source_sha256": "dae67bcb11976718d760e8ee7a907527fbfe79c72b71efc37d53c3be0ef75350",
+          "subtype": "0x80000002",
+          "text_bytes": 268
+        },
+        "JinghuHid.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 856,
+          "defined": [
+            "_jh_hid_encode"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "cac3e4888d25dd2f987769481aec6fd1a9c1b4bb3d8e7718fd13914d1ee9ce18",
+          "source": "drivers/input/JinghuHid.c",
+          "source_sha256": "e28cc3eb58e92b3d88a2629f7dd61f36d04f16a6ac1cc07e62e1ecb4a46c0a6a",
+          "subtype": "0x80000002",
+          "text_bytes": 412
+        },
+        "JinghuHob.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 5672,
+          "defined": [
+            "_jh_hob_review",
+            "_jh_table_review"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard"
+          ],
+          "sha256": "cfd1b8fdbd0956a47fc86173d8a0a1b32df04dc6703d5dab58f67b2b308c4049",
+          "source": "drivers/handoff/JinghuHob.c",
+          "source_sha256": "a2014eee11dcf039d0662faa1d5c37c6c1b604c80c8374e49af5d152ae943041",
+          "subtype": "0x80000002",
+          "text_bytes": 4756
+        },
+        "JinghuMaliBridge.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 3336,
+          "defined": [
+            "_jhmb_alias_contract",
+            "_jhmb_finish",
+            "_jhmb_step"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "3674960f582e5582380d88eeff2d3b7260af39fceddf24ed4b4ff470c9ebdc9d",
+          "source": "drivers/graphics/JinghuMaliBridge.c",
+          "source_sha256": "341effea7199dde46530c57d9d5378bae8b35db5b774ad08a38574082e79a1d6",
+          "subtype": "0x80000002",
+          "text_bytes": 2284
+        },
+        "JinghuMemory.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1352,
+          "defined": [
+            "_jh_plan"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "b41c4f68cce8db9333861a04160447157a5004e956657ef2d9e49aeb4aa2b44b",
+          "source": "drivers/handoff/JinghuMemory.c",
+          "source_sha256": "f9f9c8553868de591103b60dace035277b1d3264d57adba4437133d64ea0bc98",
+          "subtype": "0x80000002",
+          "text_bytes": 992
+        },
+        "JinghuOutside.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 2072,
+          "defined": [
+            "_jh_outside_account"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "fa226b1e844d0593ccef4520a7b9a9c41d471e7d8a0517bba95a5ff5eae9db2b",
+          "source": "drivers/handoff/JinghuOutside.c",
+          "source_sha256": "e24af78ce850661aeae8243be8916aa5e1a49ebb76b618067e14a791bb2c6129",
+          "subtype": "0x80000002",
+          "text_bytes": 1476
+        },
+        "JinghuPCM.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1584,
+          "defined": [
+            "_jh_pcm_replay"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "9f9e82ffd9cff50a48e4618bca8ba92fa27b2c998750c283118ebda602acb107",
+          "source": "drivers/audio/JinghuPCM.c",
+          "source_sha256": "c274e25c726d0716278cee01a306678ef70c66cc2cca62b898cae09a85282f7e",
+          "subtype": "0x80000002",
+          "text_bytes": 1112
+        },
+        "JinghuPdCapture.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1664,
+          "defined": [
+            "_jh_pd_capture"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_charge_event",
+            "_jh_power_decode"
+          ],
+          "sha256": "f1d62f66a4f12f35d3148bfc3985cf7c8b4ceaac368d6745fea1998d66c4d6b0",
+          "source": "drivers/power/JinghuPdCapture.c",
+          "source_sha256": "4121951735e0cb31e7b278a0b133bab2be3ae766ced7d8be93f00c187878d027",
+          "subtype": "0x80000002",
+          "text_bytes": 1208
+        },
+        "JinghuPdSession.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 2768,
+          "defined": [
+            "_jh_pd_session_step"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_charge_event",
+            "_jh_pd_capture",
+            "_memcpy"
+          ],
+          "sha256": "c9c086f5798cafbce2d94f744152457be9c77ad5517c3036976726a1fef8a48c",
+          "source": "drivers/power/JinghuPdSession.c",
+          "source_sha256": "fd7545eba79451bd665561785f28240096bb816b1bb78f2ca3b1e4c80c5d2c32",
+          "subtype": "0x80000002",
+          "text_bytes": 2164
+        },
+        "JinghuPlatform.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 1328,
+          "defined": [
+            "_jh_log_read",
+            "_jh_platform_check"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "1c5c9b560d6374214f10485e2d42242cae94a813e0ac58b77f4a95966b3ca983",
+          "source": "drivers/handoff/JinghuPlatform.c",
+          "source_sha256": "e76e4990e768d13291fdbc0168b4e5673c9efc5ca515f1648a7013c5df7002e9",
+          "subtype": "0x80000002",
+          "text_bytes": 928
+        },
+        "JinghuPogo.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 2560,
+          "defined": [
+            "_jh_pogo_drop",
+            "_jh_pogo_frame"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "baabbc43cd133f885d22271b94db261f3ec945b1ee616670b2d652484431154b",
+          "source": "drivers/input/JinghuPogo.c",
+          "source_sha256": "0fd80ce4aaf9f92c23d8cf058e3fd306c5380e15bbb71ab16af822d1316d2e23",
+          "subtype": "0x80000002",
+          "text_bytes": 1900
+        },
+        "JinghuPps.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 2576,
+          "defined": [
+            "_jh_contract_check",
+            "_jh_fixed5_overlap",
+            "_jh_power_decode",
+            "_jh_pps_check"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "4ee3b252ae624bb944306bd6d32028ca0e3e5391a476ee00f875ea665b66708e",
+          "source": "drivers/power/JinghuPps.c",
+          "source_sha256": "7d35be6995489ea7755c8abd4a8bd75391741e2625905552b5da4cbd7d483340",
+          "subtype": "0x80000002",
+          "text_bytes": 2092
+        },
+        "JinghuRadio.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 4568,
+          "defined": [
+            "_jh_radio_decode",
+            "_jh_radio_init",
+            "_jh_radio_step",
+            "_jh_radio_uart_issues"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard"
+          ],
+          "sha256": "e1f4c9802d7030c68c4e7782d2ac064c8b62abd9925c08b1265978b13f715460",
+          "source": "drivers/radio/JinghuRadio.c",
+          "source_sha256": "b82b93ba6e5cc7e83db75e47deaf20bc7fd8a43b645bb774992dce8562f14248",
+          "subtype": "0x80000002",
+          "text_bytes": 3820
+        },
+        "JinghuRaw.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 2336,
+          "defined": [
+            "_jh_raw_decode",
+            "_jh_raw_filter"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero"
+          ],
+          "sha256": "3d4b7026ad0f3bac3f1802c4154b7dcdcedaf9659566f224000747f03415631e",
+          "source": "drivers/input/JinghuRaw.c",
+          "source_sha256": "df00e138749562330feaa6b0b5e868c8057626c336c46b41bc7eecde46102024",
+          "subtype": "0x80000002",
+          "text_bytes": 1752
+        },
+        "JinghuScan.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 976,
+          "defined": [
+            "_jh_scan_series"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "9eac04d745df7b4eb637f3263d933bc3e1f890c9ffea21b67b6710f6c87096ed",
+          "source": "drivers/display/JinghuScan.c",
+          "source_sha256": "7c4abe01a00b7440845e3cb0eb02a9c66e2f742ca0deccda6c4f7f6ab5948846",
+          "subtype": "0x80000002",
+          "text_bytes": 608
+        },
+        "JinghuSpan.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 760,
+          "defined": [
+            "_jh_span_bound"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "f2f034152baefa9a6ece53af3ccf5e60de00888ea7cf0e49567b3a88544d32fd",
+          "source": "drivers/handoff/JinghuSpan.c",
+          "source_sha256": "a3a97ba4ee9de3ff2da72af989b4dc7b560ec3e040d2b6fc8f7c4f1e22174bcc",
+          "subtype": "0x80000002",
+          "text_bytes": 392
+        },
+        "JinghuThp.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 5664,
+          "defined": [
+            "_jh_thp_frame",
+            "_jh_thp_init"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "1fc19306dcc9e4c7e4f7828e9f94529f43dd1f2f85dc640d0d49e3bd45f5b6e8",
+          "source": "drivers/input/JinghuThp.c",
+          "source_sha256": "ba7e369f610dfaf549980bb85d3713718d8e0fcdf5aa65ef3a217b9b1b58084c",
+          "subtype": "0x80000002",
+          "text_bytes": 4920
+        },
+        "JinghuUfs.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 2384,
+          "defined": [
+            "_jh_ufs_complete",
+            "_jh_ufs_next",
+            "_jh_ufs_open"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "48a0268e3ed9300228ceb578f671dd60af07d49e058051890e35de6fed82579a",
+          "source": "drivers/storage/JinghuUfs.c",
+          "source_sha256": "f9a19ca59c5699a0fab6ddb96087f8d1bff2798a19a161026fc2972b3641899c",
+          "subtype": "0x80000002",
+          "text_bytes": 1916
+        },
+        "JinghuUfsHandoff.o": {
+          "abi": null,
+          "arch": "arm64e",
+          "bytes": 3272,
+          "defined": [
+            "_jh_ufs_handoff_check"
+          ],
+          "deployment": {
+            "min_os": "27.3",
+            "platform": 1,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "d6dc00d6fc6a1a1ec167b8fd96bd9ac948ea18d071c50870eda52d135c1f9408",
+          "source": "drivers/storage/JinghuUfsHandoff.c",
+          "source_sha256": "38cbc8175b288eac3c8ef624fc773ca6655f39913d2f20b91fa1d5d9dc5b680b",
+          "subtype": "0x80000002",
+          "text_bytes": 2768
+        }
+      },
+      "power_consumer": {
+        "abi": null,
+        "arch": "arm64e",
+        "bytes": 1248,
+        "defined": [
+          "__Z4mainv"
+        ],
+        "deployment": {
+          "min_os": "27.3",
+          "platform": 1,
+          "sdk_field": 0
+        },
+        "imports": [
+          "_jh_charge_event",
+          "_jh_contract_check",
+          "_jh_fixed5_overlap",
+          "_jh_pd_capture",
+          "_jh_power_decode",
+          "_jh_pps_check"
+        ],
+        "sha256": "038802a5dd856f1bea581d1955c6250098c93186a4513ac53b3d0b6a5de28bf9",
+        "subtype": "0x80000002",
+        "text_bytes": 464
+      },
+      "target": "arm64e-apple-macos27.3",
+      "xnu_builtins": {
+        "__builtin_xnu_type_signature": false,
+        "__builtin_xnu_type_summary": false,
+        "__builtin_xnu_types_compatible": false
+      }
+    },
+    {
+      "arch": "arm64e-profile",
+      "archive": "build/arm-board/arm64e-profile/libJinghuBoard.a",
+      "archive_sha256": "19865667598ebdf85975e3446d8c375cfe1c54db5726a182a1874f28609cbe07",
+      "boot_layout": {
+        "abi": {
+          "actual": 1144,
+          "align": 8,
+          "command": 108,
+          "command_bytes": 1024,
+          "flags": 1136,
+          "machine": 88,
+          "node_size": 8,
+          "physical": 16,
+          "property_size": 36,
+          "range_size": 16,
+          "revision": 0,
+          "size": 1152,
+          "top": 32,
+          "tree_length": 104,
+          "tree_va": 96,
+          "version": 2,
+          "video": 40,
+          "virtual": 8,
+          "window": 24
+        },
+        "arch": "arm64e-profile",
+        "bytes": 552,
+        "defined": [
+          "_jh_abi_evidence"
+        ],
+        "deployment": {
+          "min_os": "27.0",
+          "platform": 2,
+          "sdk_field": 0
+        },
+        "imports": [],
+        "sha256": "e8abac3215867a9959ca9e87b0e81245306e575f0a65c2d0bd0381bf645387e6",
+        "subtype": "0x80000002",
+        "text_bytes": 0
+      },
+      "consumer_source_sha256": "88264a3f7571d1ad199da4f3f8921b5a1a73bf3e86628fbd70fd797345c9720b",
+      "cpp_consumer": {
+        "abi": null,
+        "arch": "arm64e-profile",
+        "bytes": 3888,
+        "defined": [
+          "_jh_consumer_count"
+        ],
+        "deployment": {
+          "min_os": "27.0",
+          "platform": 2,
+          "sdk_field": 0
+        },
+        "imports": [
+          "_jh_boot_review",
+          "_jh_charge_event",
+          "_jh_contract_check",
+          "_jh_cpu_affinity",
+          "_jh_cpu_boot_check",
+          "_jh_cpu_counter_to_mach",
+          "_jh_cpu_delay_to_counter",
+          "_jh_digitizer_decode",
+          "_jh_digitizer_descriptor",
+          "_jh_digitizer_feature",
+          "_jh_digitizer_pad",
+          "_jh_digitizer_touch",
+          "_jh_dynamic_validate",
+          "_jh_fixed5_overlap",
+          "_jh_gop_validate",
+          "_jh_hid_encode",
+          "_jh_hob_review",
+          "_jh_log_read",
+          "_jh_outside_account",
+          "_jh_pcm_replay",
+          "_jh_pd_capture",
+          "_jh_pd_session_step",
+          "_jh_plan",
+          "_jh_platform_check",
+          "_jh_pogo_drop",
+          "_jh_pogo_frame",
+          "_jh_power_decode",
+          "_jh_pps_check",
+          "_jh_radio_decode",
+          "_jh_radio_init",
+          "_jh_radio_step",
+          "_jh_radio_uart_issues",
+          "_jh_raw_decode",
+          "_jh_raw_filter",
+          "_jh_scan_series",
+          "_jh_span_bound",
+          "_jh_table_review",
+          "_jh_thp_frame",
+          "_jh_thp_init",
+          "_jh_ufs_complete",
+          "_jh_ufs_handoff_check",
+          "_jh_ufs_next",
+          "_jh_ufs_open",
+          "_jhmb_alias_contract",
+          "_jhmb_finish",
+          "_jhmb_step"
+        ],
+        "sha256": "e537bfd88a614fc777106ed02ca08c02995aeb797f7c39a0243ee01c69a27da2",
+        "subtype": "0x80000002",
+        "text_bytes": 8
+      },
+      "definitions": 46,
+      "external": [
+        "___stack_chk_fail",
+        "___stack_chk_guard",
+        "_bzero",
+        "_memcpy"
+      ],
+      "member_count": 24,
+      "missing_xnu_builtins": [
+        "__builtin_xnu_type_signature",
+        "__builtin_xnu_type_summary",
+        "__builtin_xnu_types_compatible"
+      ],
+      "objects": {
+        "JinghuBoot.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 5480,
+          "defined": [
+            "_jh_boot_review"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_gop_validate"
+          ],
+          "sha256": "f8a428824d4de3d57e59dc5fbeee9f2034aaf0beb9dbdb44e7a642ae8b020fed",
+          "source": "drivers/handoff/JinghuBoot.c",
+          "source_sha256": "c4dfb4807caa39b1b04c0d44bba19630a65e453a2e6381c97b564a3e8b2ecfdf",
+          "subtype": "0x80000002",
+          "text_bytes": 4616
+        },
+        "JinghuCharge.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 2480,
+          "defined": [
+            "_jh_charge_event"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_contract_check",
+            "_jh_power_decode"
+          ],
+          "sha256": "3304acc12184ab25e4e4026180944ce6299ba8e11dfc138b1e91ed2465aa7d9b",
+          "source": "drivers/power/JinghuCharge.c",
+          "source_sha256": "61a5b24bf9377e768614c8606f8966e59c94c126c15d54c79665aa71a1483977",
+          "subtype": "0x80000002",
+          "text_bytes": 1668
+        },
+        "JinghuCpuBoot.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 4936,
+          "defined": [
+            "_jh_cpu_affinity",
+            "_jh_cpu_boot_check",
+            "_jh_cpu_counter_to_mach",
+            "_jh_cpu_delay_to_counter"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_jh_platform_check"
+          ],
+          "sha256": "3397d90cc727ae869693a570eb2d002848bdda2603ad1973e8263c0976e71033",
+          "source": "drivers/handoff/JinghuCpuBoot.c",
+          "source_sha256": "ae89c6d419d19aa41f865e5987b7267a6b7d8eff9354722ec8bb5dd974924b1b",
+          "subtype": "0x80000002",
+          "text_bytes": 4052
+        },
+        "JinghuDigitizer.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 6360,
+          "defined": [
+            "_jh_digitizer_decode",
+            "_jh_digitizer_descriptor",
+            "_jh_digitizer_feature",
+            "_jh_digitizer_pad",
+            "_jh_digitizer_touch"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "c026f4d9fd57dcf1bcfa689c603a8ba7740cfee3ced774f476f4325c45747bd4",
+          "source": "drivers/input/JinghuDigitizer.c",
+          "source_sha256": "1059751724d93d7aba4dbbb9dba8ab05d39036c9ff877bf3eed5f1c825d0ca3d",
+          "subtype": "0x80000002",
+          "text_bytes": 4584
+        },
+        "JinghuDynamic.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 1088,
+          "defined": [
+            "_jh_dynamic_validate"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "46bd75d122c4fa3257bd81727d641a24fef464ebe7d4d07dd386575032556384",
+          "source": "drivers/handoff/JinghuDynamic.c",
+          "source_sha256": "6cb0c9917185d607f1544f320a48cb350f6e40cf635467a5c85873707f55cc41",
+          "subtype": "0x80000002",
+          "text_bytes": 652
+        },
+        "JinghuGop.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 640,
+          "defined": [
+            "_jh_gop_validate"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "a05b3085e2d50905f1209e89694386849d209599c5c0340c1ee9f6c6cc3c6ae4",
+          "source": "drivers/display/JinghuGop.c",
+          "source_sha256": "dae67bcb11976718d760e8ee7a907527fbfe79c72b71efc37d53c3be0ef75350",
+          "subtype": "0x80000002",
+          "text_bytes": 268
+        },
+        "JinghuHid.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 856,
+          "defined": [
+            "_jh_hid_encode"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "7722882230a31e6c26b362da1d5858209bf84e012bc76fe1443ab0a40497c058",
+          "source": "drivers/input/JinghuHid.c",
+          "source_sha256": "e28cc3eb58e92b3d88a2629f7dd61f36d04f16a6ac1cc07e62e1ecb4a46c0a6a",
+          "subtype": "0x80000002",
+          "text_bytes": 412
+        },
+        "JinghuHob.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 5672,
+          "defined": [
+            "_jh_hob_review",
+            "_jh_table_review"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard"
+          ],
+          "sha256": "b37744b0a92047efa3fea4b548c38d8a43aab9da617daa492613c31aa0c60d2c",
+          "source": "drivers/handoff/JinghuHob.c",
+          "source_sha256": "a2014eee11dcf039d0662faa1d5c37c6c1b604c80c8374e49af5d152ae943041",
+          "subtype": "0x80000002",
+          "text_bytes": 4756
+        },
+        "JinghuMaliBridge.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 3336,
+          "defined": [
+            "_jhmb_alias_contract",
+            "_jhmb_finish",
+            "_jhmb_step"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "f7574c26b7244499e4447bbc927191c156ca34038803adeda308205606b2fe5c",
+          "source": "drivers/graphics/JinghuMaliBridge.c",
+          "source_sha256": "341effea7199dde46530c57d9d5378bae8b35db5b774ad08a38574082e79a1d6",
+          "subtype": "0x80000002",
+          "text_bytes": 2284
+        },
+        "JinghuMemory.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 816,
+          "defined": [
+            "_jh_plan"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "f26b9995670def2c3ba357aa681ee16fb75dd8d375b38ff5bbbb9c12078dd1c0",
+          "source": "drivers/handoff/JinghuMemory.c",
+          "source_sha256": "f9f9c8553868de591103b60dace035277b1d3264d57adba4437133d64ea0bc98",
+          "subtype": "0x80000002",
+          "text_bytes": 456
+        },
+        "JinghuOutside.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 2072,
+          "defined": [
+            "_jh_outside_account"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "2fa03a37594ba29be66794c31ba567c9463f1f0443dc163e8e93b4b525855701",
+          "source": "drivers/handoff/JinghuOutside.c",
+          "source_sha256": "e24af78ce850661aeae8243be8916aa5e1a49ebb76b618067e14a791bb2c6129",
+          "subtype": "0x80000002",
+          "text_bytes": 1476
+        },
+        "JinghuPCM.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 1584,
+          "defined": [
+            "_jh_pcm_replay"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "7c25db94bfb91e62df91527cc9e4039d90b16293aa664bf00ce3f332fd49f904",
+          "source": "drivers/audio/JinghuPCM.c",
+          "source_sha256": "c274e25c726d0716278cee01a306678ef70c66cc2cca62b898cae09a85282f7e",
+          "subtype": "0x80000002",
+          "text_bytes": 1112
+        },
+        "JinghuPdCapture.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 1664,
+          "defined": [
+            "_jh_pd_capture"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_charge_event",
+            "_jh_power_decode"
+          ],
+          "sha256": "dc59e0609226875b6a937a440ad1dcd702d3b5356be30d01d09c83256fc61852",
+          "source": "drivers/power/JinghuPdCapture.c",
+          "source_sha256": "4121951735e0cb31e7b278a0b133bab2be3ae766ced7d8be93f00c187878d027",
+          "subtype": "0x80000002",
+          "text_bytes": 1208
+        },
+        "JinghuPdSession.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 2768,
+          "defined": [
+            "_jh_pd_session_step"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "_jh_charge_event",
+            "_jh_pd_capture",
+            "_memcpy"
+          ],
+          "sha256": "8080ef2d89d9734315c25c49374f059da7002da224a53c9c7ceeb46e48610c3f",
+          "source": "drivers/power/JinghuPdSession.c",
+          "source_sha256": "fd7545eba79451bd665561785f28240096bb816b1bb78f2ca3b1e4c80c5d2c32",
+          "subtype": "0x80000002",
+          "text_bytes": 2164
+        },
+        "JinghuPlatform.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 1112,
+          "defined": [
+            "_jh_log_read",
+            "_jh_platform_check"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "b0af7b43bd98c9ce692ce27aae84bbef548bc951d27baa6fa64bdf738c785ea1",
+          "source": "drivers/handoff/JinghuPlatform.c",
+          "source_sha256": "e76e4990e768d13291fdbc0168b4e5673c9efc5ca515f1648a7013c5df7002e9",
+          "subtype": "0x80000002",
+          "text_bytes": 712
+        },
+        "JinghuPogo.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 2560,
+          "defined": [
+            "_jh_pogo_drop",
+            "_jh_pogo_frame"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "09f0d6ac15a7b55f9b3aa82f753686753610db5f63ab6a86f697b4d9b45ce0c8",
+          "source": "drivers/input/JinghuPogo.c",
+          "source_sha256": "0fd80ce4aaf9f92c23d8cf058e3fd306c5380e15bbb71ab16af822d1316d2e23",
+          "subtype": "0x80000002",
+          "text_bytes": 1900
+        },
+        "JinghuPps.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 2576,
+          "defined": [
+            "_jh_contract_check",
+            "_jh_fixed5_overlap",
+            "_jh_power_decode",
+            "_jh_pps_check"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "f206c1fdc7cae92686dfa36bd648771a405887ba12d0be8c27819de7ae901ea6",
+          "source": "drivers/power/JinghuPps.c",
+          "source_sha256": "7d35be6995489ea7755c8abd4a8bd75391741e2625905552b5da4cbd7d483340",
+          "subtype": "0x80000002",
+          "text_bytes": 2092
+        },
+        "JinghuRadio.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 4568,
+          "defined": [
+            "_jh_radio_decode",
+            "_jh_radio_init",
+            "_jh_radio_step",
+            "_jh_radio_uart_issues"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard"
+          ],
+          "sha256": "13ae9fcebd30aad0af586548bfdd07325c0afd8fed893d9da3c05b75798d3955",
+          "source": "drivers/radio/JinghuRadio.c",
+          "source_sha256": "b82b93ba6e5cc7e83db75e47deaf20bc7fd8a43b645bb774992dce8562f14248",
+          "subtype": "0x80000002",
+          "text_bytes": 3820
+        },
+        "JinghuRaw.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 2144,
+          "defined": [
+            "_jh_raw_decode",
+            "_jh_raw_filter"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero"
+          ],
+          "sha256": "429d5418016a5e432514b21b6c3543136457f520573b887bdaea57a228e94b86",
+          "source": "drivers/input/JinghuRaw.c",
+          "source_sha256": "df00e138749562330feaa6b0b5e868c8057626c336c46b41bc7eecde46102024",
+          "subtype": "0x80000002",
+          "text_bytes": 1560
+        },
+        "JinghuScan.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 976,
+          "defined": [
+            "_jh_scan_series"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "7d4313f7c000926fad96b39927d3cd9bde2561962cee18f6bbcb31ec207f8ffe",
+          "source": "drivers/display/JinghuScan.c",
+          "source_sha256": "7c4abe01a00b7440845e3cb0eb02a9c66e2f742ca0deccda6c4f7f6ab5948846",
+          "subtype": "0x80000002",
+          "text_bytes": 608
+        },
+        "JinghuSpan.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 760,
+          "defined": [
+            "_jh_span_bound"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "deb95fedaa6ef37c2fd89f01a31cd57cdf59c21f92d88645f9366d7e3c2b3391",
+          "source": "drivers/handoff/JinghuSpan.c",
+          "source_sha256": "a3a97ba4ee9de3ff2da72af989b4dc7b560ec3e040d2b6fc8f7c4f1e22174bcc",
+          "subtype": "0x80000002",
+          "text_bytes": 392
+        },
+        "JinghuThp.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 3728,
+          "defined": [
+            "_jh_thp_frame",
+            "_jh_thp_init"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [
+            "___stack_chk_fail",
+            "___stack_chk_guard",
+            "_bzero",
+            "_memcpy"
+          ],
+          "sha256": "d0461006fa45901dc35df26ad20b541f500e7f3a9ba582b0ea307ba3574679ec",
+          "source": "drivers/input/JinghuThp.c",
+          "source_sha256": "ba7e369f610dfaf549980bb85d3713718d8e0fcdf5aa65ef3a217b9b1b58084c",
+          "subtype": "0x80000002",
+          "text_bytes": 2980
+        },
+        "JinghuUfs.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 2384,
+          "defined": [
+            "_jh_ufs_complete",
+            "_jh_ufs_next",
+            "_jh_ufs_open"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "fc9355daade7942bb36643b708f791d3ff6e94667621b8616a32a5f581cbfc4c",
+          "source": "drivers/storage/JinghuUfs.c",
+          "source_sha256": "f9a19ca59c5699a0fab6ddb96087f8d1bff2798a19a161026fc2972b3641899c",
+          "subtype": "0x80000002",
+          "text_bytes": 1916
+        },
+        "JinghuUfsHandoff.o": {
+          "abi": null,
+          "arch": "arm64e-profile",
+          "bytes": 3272,
+          "defined": [
+            "_jh_ufs_handoff_check"
+          ],
+          "deployment": {
+            "min_os": "27.0",
+            "platform": 2,
+            "sdk_field": 0
+          },
+          "imports": [],
+          "sha256": "86c954e1935ad3d0f60fb3df271efeadb890ff8d828eecffe1d213ece33698fa",
+          "source": "drivers/storage/JinghuUfsHandoff.c",
+          "source_sha256": "38cbc8175b288eac3c8ef624fc773ca6655f39913d2f20b91fa1d5d9dc5b680b",
+          "subtype": "0x80000002",
+          "text_bytes": 2768
+        }
+      },
+      "power_consumer": {
+        "abi": null,
+        "arch": "arm64e-profile",
+        "bytes": 1248,
+        "defined": [
+          "__Z4mainv"
+        ],
+        "deployment": {
+          "min_os": "27.0",
+          "platform": 2,
+          "sdk_field": 0
+        },
+        "imports": [
+          "_jh_charge_event",
+          "_jh_contract_check",
+          "_jh_fixed5_overlap",
+          "_jh_pd_capture",
+          "_jh_power_decode",
+          "_jh_pps_check"
+        ],
+        "sha256": "2577a449f292bbd7c3593fb1ca4f413258aaba963604d35e16b50c7850ae42c7",
+        "subtype": "0x80000002",
+        "text_bytes": 464
+      },
+      "target": "arm64e-apple-ios27.0",
+      "xnu_builtins": {
+        "__builtin_xnu_type_signature": false,
+        "__builtin_xnu_type_summary": false,
+        "__builtin_xnu_types_compatible": false
+      }
+    }
+  ]
+}

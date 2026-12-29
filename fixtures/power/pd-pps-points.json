@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "kind": "synthetic",
+  "board": "O80",
+  "sku": "12+512",
+  "build": "26C62",
+  "model": "HW-200500C02",
+  "port": "USB-C",
+  "controller": "read_only",
+  "source_words": [
+    "0x0001912c",
+    "0x0002d12c",
+    "0x0003c12c",
+    "0x0004b12c",
+    "0x00064145",
+    "0xc1a42241"
+  ],
+  "reduced_words": [
+    "0x0001912c",
+    "0x0002d12c",
+    "0x0003c12c",
+    "0x0004b12c",
+    "0x0006412c",
+    "0xc1a4223c"
+  ],
+  "profiles": [
+    {
+      "protocol": "pd_fixed",
+      "mv": 5000,
+      "ma": 2000,
+      "position": 1,
+      "request_word": "0x100320c8"
+    },
+    {
+      "protocol": "pd_fixed",
+      "mv": 5000,
+      "ma": 3000,
+      "position": 1,
+      "request_word": "0x1004b12c"
+    },
+    {
+      "protocol": "pd_fixed",
+      "mv": 9000,
+      "ma": 3000,
+      "position": 2,
+      "request_word": "0x2004b12c"
+    },
+    {
+      "protocol": "pd_fixed",
+      "mv": 12000,
+      "ma": 3000,
+      "position": 3,
+      "request_word": "0x3004b12c"
+    },
+    {
+      "protocol": "pd_fixed",
+      "mv": 15000,
+      "ma": 3000,
+      "position": 4,
+      "request_word": "0x4004b12c"
+    },
+    {
+      "protocol": "pd_fixed",
+      "mv": 20000,
+      "ma": 3000,
+      "position": 5,
+      "request_word": "0x5004b12c"
+    },
+    {
+      "protocol": "pd_fixed",
+      "mv": 20000,
+      "ma": 3250,
+      "position": 5,
+      "request_word": "0x50051545"
+    },
+    {
+      "protocol": "pps",
+      "mv": 5000,
+      "ma": 2000,
+      "position": 6,
+      "request_word": "0x6001f428"
+    },
+    {
+      "protocol": "pps",
+      "mv": 5000,
+      "ma": 3000,
+      "position": 6,
+      "request_word": "0x6001f43c"
+    },
+    {
+      "protocol": "pps",
+      "mv": 5000,
+      "ma": 3250,
+      "position": 6,
+      "request_word": "0x6001f441"
+    },
+    {
+      "protocol": "pps",
+      "mv": 9000,
+      "ma": 3000,
+      "position": 6,
+      "request_word": "0x6003843c"
+    },
+    {
+      "protocol": "pps",
+      "mv": 9000,
+      "ma": 3250,
+      "position": 6,
+      "request_word": "0x60038441"
+    },
+    {
+      "protocol": "pps",
+      "mv": 12000,
+      "ma": 3000,
+      "position": 6,
+      "request_word": "0x6004b03c"
+    },
+    {
+      "protocol": "pps",
+      "mv": 12000,
+      "ma": 3250,
+      "position": 6,
+      "request_word": "0x6004b041"
+    },
+    {
+      "protocol": "pps",
+      "mv": 15000,
+      "ma": 3000,
+      "position": 6,
+      "request_word": "0x6005dc3c"
+    },
+    {
+      "protocol": "pps",
+      "mv": 15000,
+      "ma": 3250,
+      "position": 6,
+      "request_word": "0x6005dc41"
+    },
+    {
+      "protocol": "pps",
+      "mv": 20000,
+      "ma": 3000,
+      "position": 6,
+      "request_word": "0x6007d03c"
+    },
+    {
+      "protocol": "pps",
+      "mv": 20000,
+      "ma": 3250,
+      "position": 6,
+      "request_word": "0x6007d041"
+    }
+  ]
+}

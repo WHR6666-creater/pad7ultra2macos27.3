@@ -1,0 +1,319 @@
+{
+  "actual_offset_bytes": null,
+  "actual_window_bytes": null,
+  "authorized_increment_bytes": 0,
+  "bank2_counted_bytes": 0,
+  "board_dll_sha256": {
+    "clang": "bf88dc4c49182899ab1523c130b8e898058c85519009abebd1df357aae15bdec",
+    "msvc": "e5c5eda024f853c21c930970e67199a76fb9bff45f9231ebb167df7e494eb024"
+  },
+  "bootable": false,
+  "controls": {
+    "accepted": 10,
+    "differences": 0,
+    "null_controls": 2,
+    "rejected": 34
+  },
+  "data": {
+    "automatic_window_bytes": 8388608000,
+    "different_results": 0,
+    "geometries": 8192,
+    "layout_bytes": 134217728,
+    "pages": {
+      "16384": {
+        "aligned": 2048,
+        "misaligned": 0,
+        "possible": 2048,
+        "tables": {
+          "4": {
+            "base_in_dram_count": 1,
+            "largest_prefix_bytes": 0,
+            "largest_reserved_from_table_bytes": 0,
+            "largest_trim_bytes": 33554432,
+            "losses_bytes": {
+              "0": 1,
+              "10469376": 127,
+              "10485760": 1,
+              "12566528": 127,
+              "12582912": 1,
+              "14663680": 127,
+              "14680064": 1,
+              "16760832": 127,
+              "16777216": 1,
+              "18857984": 127,
+              "18874368": 1,
+              "2080768": 127,
+              "20955136": 127,
+              "2097152": 1,
+              "20971520": 1,
+              "23052288": 127,
+              "23068672": 1,
+              "25149440": 127,
+              "25165824": 1,
+              "27246592": 127,
+              "27262976": 1,
+              "29343744": 127,
+              "29360128": 1,
+              "31440896": 127,
+              "31457280": 1,
+              "33538048": 127,
+              "4177920": 127,
+              "4194304": 1,
+              "6275072": 127,
+              "6291456": 1,
+              "8372224": 127,
+              "8388608": 1
+            },
+            "maximum_after_head": {
+              "GB": "9.729130",
+              "GiB": "9.06095886",
+              "bytes": 9729130496,
+              "deficit_to_10GB_bytes": 270869504,
+              "deficit_to_10GiB_bytes": 1008287744,
+              "deficit_to_11GiB_bytes": 2082029568
+            },
+            "maximum_before_head": {
+              "GB": "9.994420",
+              "GiB": "9.30802917",
+              "bytes": 9994420224,
+              "deficit_to_10GB_bytes": 5579776,
+              "deficit_to_10GiB_bytes": 742998016,
+              "deficit_to_11GiB_bytes": 1816739840
+            },
+            "minimum_after_head": {
+              "GB": "9.696117",
+              "GiB": "9.03021240",
+              "bytes": 9696116736,
+              "deficit_to_10GB_bytes": 303883264,
+              "deficit_to_10GiB_bytes": 1041301504,
+              "deficit_to_11GiB_bytes": 2115043328
+            },
+            "minimum_before_head": {
+              "GB": "9.960882",
+              "GiB": "9.27679443",
+              "bytes": 9960882176,
+              "deficit_to_10GB_bytes": 39117824,
+              "deficit_to_10GiB_bytes": 776536064,
+              "deficit_to_11GiB_bytes": 1850277888
+            },
+            "original_low_aperture_rejections": 0
+          },
+          "64": {
+            "base_in_dram_count": 1,
+            "largest_prefix_bytes": 0,
+            "largest_reserved_from_table_bytes": 33488896,
+            "largest_trim_bytes": 33554432,
+            "losses_bytes": {
+              "0": 1,
+              "10469376": 127,
+              "10485760": 1,
+              "12566528": 127,
+              "12582912": 1,
+              "14663680": 127,
+              "14680064": 1,
+              "16760832": 127,
+              "16777216": 1,
+              "18857984": 127,
+              "18874368": 1,
+              "2080768": 127,
+              "20955136": 127,
+              "2097152": 1,
+              "20971520": 1,
+              "23052288": 127,
+              "23068672": 1,
+              "25149440": 127,
+              "25165824": 1,
+              "27246592": 127,
+              "27262976": 1,
+              "29343744": 127,
+              "29360128": 1,
+              "31440896": 127,
+              "31457280": 1,
+              "33538048": 127,
+              "4177920": 127,
+              "4194304": 1,
+              "6275072": 127,
+              "6291456": 1,
+              "8372224": 127,
+              "8388608": 1
+            },
+            "maximum_after_head": {
+              "GB": "9.729130",
+              "GiB": "9.06095886",
+              "bytes": 9729130496,
+              "deficit_to_10GB_bytes": 270869504,
+              "deficit_to_10GiB_bytes": 1008287744,
+              "deficit_to_11GiB_bytes": 2082029568
+            },
+            "maximum_before_head": {
+              "GB": "9.994420",
+              "GiB": "9.30802917",
+              "bytes": 9994420224,
+              "deficit_to_10GB_bytes": 5579776,
+              "deficit_to_10GiB_bytes": 742998016,
+              "deficit_to_11GiB_bytes": 1816739840
+            },
+            "minimum_after_head": {
+              "GB": "9.696117",
+              "GiB": "9.03021240",
+              "bytes": 9696116736,
+              "deficit_to_10GB_bytes": 303883264,
+              "deficit_to_10GiB_bytes": 1041301504,
+              "deficit_to_11GiB_bytes": 2115043328
+            },
+            "minimum_before_head": {
+              "GB": "9.960882",
+              "GiB": "9.27679443",
+              "bytes": 9960882176,
+              "deficit_to_10GB_bytes": 39117824,
+              "deficit_to_10GiB_bytes": 776536064,
+              "deficit_to_11GiB_bytes": 1850277888
+            },
+            "original_low_aperture_rejections": 1984
+          }
+        }
+      },
+      "4096": {
+        "aligned": 2048,
+        "misaligned": 6144,
+        "possible": 8192,
+        "tables": {
+          "4": {
+            "base_in_dram_count": 1,
+            "largest_prefix_bytes": 0,
+            "largest_reserved_from_table_bytes": 0,
+            "largest_trim_bytes": 33554432,
+            "losses_bytes": {
+              "0": 1,
+              "10477568": 127,
+              "10485760": 1,
+              "12574720": 127,
+              "12582912": 1,
+              "14671872": 127,
+              "14680064": 1,
+              "16769024": 127,
+              "16777216": 1,
+              "18866176": 127,
+              "18874368": 1,
+              "2088960": 127,
+              "20963328": 127,
+              "2097152": 1,
+              "20971520": 1,
+              "23060480": 127,
+              "23068672": 1,
+              "25157632": 127,
+              "25165824": 1,
+              "27254784": 127,
+              "27262976": 1,
+              "29351936": 127,
+              "29360128": 1,
+              "31449088": 127,
+              "31457280": 1,
+              "33546240": 127,
+              "4186112": 127,
+              "4194304": 1,
+              "6283264": 127,
+              "6291456": 1,
+              "8380416": 127,
+              "8388608": 1
+            },
+            "maximum_after_head": {
+              "GB": "9.729139",
+              "GiB": "9.06096649",
+              "bytes": 9729138688,
+              "deficit_to_10GB_bytes": 270861312,
+              "deficit_to_10GiB_bytes": 1008279552,
+              "deficit_to_11GiB_bytes": 2082021376
+            },
+            "maximum_before_head": {
+              "GB": "9.994428",
+              "GiB": "9.30803680",
+              "bytes": 9994428416,
+              "deficit_to_10GB_bytes": 5571584,
+              "deficit_to_10GiB_bytes": 742989824,
+              "deficit_to_11GiB_bytes": 1816731648
+            },
+            "minimum_after_head": {
+              "GB": "9.696117",
+              "GiB": "9.03021240",
+              "bytes": 9696116736,
+              "deficit_to_10GB_bytes": 303883264,
+              "deficit_to_10GiB_bytes": 1041301504,
+              "deficit_to_11GiB_bytes": 2115043328
+            },
+            "minimum_before_head": {
+              "GB": "9.960882",
+              "GiB": "9.27679443",
+              "bytes": 9960882176,
+              "deficit_to_10GB_bytes": 39117824,
+              "deficit_to_10GiB_bytes": 776536064,
+              "deficit_to_11GiB_bytes": 1850277888
+            },
+            "original_low_aperture_rejections": 0
+          },
+          "64": {
+            "base_in_dram_count": 1,
+            "largest_prefix_bytes": 31457280,
+            "largest_reserved_from_table_bytes": 2031616,
+            "largest_trim_bytes": 33554432,
+            "losses_bytes": {
+              "0": 16,
+              "2088960": 2032
+            },
+            "maximum_after_head": {
+              "GB": "9.729630",
+              "GiB": "9.06142426",
+              "bytes": 9729630208,
+              "deficit_to_10GB_bytes": 270369792,
+              "deficit_to_10GiB_bytes": 1007788032,
+              "deficit_to_11GiB_bytes": 2081529856
+            },
+            "maximum_before_head": {
+              "GB": "9.994428",
+              "GiB": "9.30803680",
+              "bytes": 9994428416,
+              "deficit_to_10GB_bytes": 5571584,
+              "deficit_to_10GiB_bytes": 742989824,
+              "deficit_to_11GiB_bytes": 1816731648
+            },
+            "minimum_after_head": {
+              "GB": "9.727082",
+              "GiB": "9.05905151",
+              "bytes": 9727082496,
+              "deficit_to_10GB_bytes": 272917504,
+              "deficit_to_10GiB_bytes": 1010335744,
+              "deficit_to_11GiB_bytes": 2084077568
+            },
+            "minimum_before_head": {
+              "GB": "9.992339",
+              "GiB": "9.30609131",
+              "bytes": 9992339456,
+              "deficit_to_10GB_bytes": 7660544,
+              "deficit_to_10GiB_bytes": 745078784,
+              "deficit_to_11GiB_bytes": 1818820608
+            },
+            "original_low_aperture_rejections": 1924
+          }
+        }
+      }
+    },
+    "static_low_bytes": 1605828608
+  },
+  "device_modified": false,
+  "device_verified": false,
+  "handoff_candidate_bytes": null,
+  "header_dll_sha256": "257ec05b626301097c99c8702b478396df27ed9cd0e66546380d57b7ca1b4572",
+  "live_fdt_seen": false,
+  "loader_sha256": "c69b5d21d7e0d837b1a74bd9c22ac71d473d4edf66b2e2cdb28a7784dc5a8ceb",
+  "low_policy_sha256": "9496b5b0f92c93e55a00f878a8619e8f5ec9839dc82be71408bc3e408cf36f53",
+  "maps_emitted": false,
+  "object_sha256": "4b9ca92d7c7e7286edfba4da69d28fe47972e8c56587f744c95d92a8007a9c79",
+  "on_host": [
+    "msvc",
+    "clang"
+  ],
+  "runtime_free_bytes": null,
+  "source_maps_modified": false,
+  "status": "host-verified",
+  "xnu_owned_bytes": null
+}

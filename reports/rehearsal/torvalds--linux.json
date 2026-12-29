@@ -1,0 +1,26 @@
+{
+  "availability": "selected-source",
+  "checked_utc": "2026-12-29T06:58:13+00:00",
+  "compiled": false,
+  "expected_ref": "refs/heads/master",
+  "files": {
+    "COPYING": "fb5a425bd3b3cd6071a3a9aff9909a859e7c1158d54d32e07658398cd67eb6a0",
+    "drivers/usb/typec/tcpm/tcpm.c": "5d49f8375a2439582bdc9bbb55e39075cfc32fa5c4c8f54175a07c70543ebfa9",
+    "include/linux/usb/pd.h": "c844b3db3f0e4f3cf760d68ba3ff96145d73988c8d030aad8c29b2c1e9a88b50",
+    "include/linux/usb/tcpm.h": "95f552f3d435439ebfeb6cfee4ceede1f4dbc9b9f446b9e21634bf1165ade527"
+  },
+  "git_blob_ids": {
+    "COPYING": "a635a38ef9405fdfcfe97f3a435393c1e9cae971",
+    "drivers/usb/typec/tcpm/tcpm.c": "d839695f6f34927f5d6e2c2e794aaee4dd2fea88",
+    "include/linux/usb/pd.h": "914e78f8acfdb49271b1fdbbaa63c5e756364f5c",
+    "include/linux/usb/tcpm.h": "93079450bba01fbf978f80bc18d92ef1119d2e2e"
+  },
+  "license": "GPL-2.0 WITH Linux-syscall-note (individual headers apply)",
+  "local_modifications": false,
+  "method": "GitHub connector commit, per-path blob IDs and HTTPS text",
+  "remote_resolved": true,
+  "resolved_sha": "ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7",
+  "slug": "torvalds/linux",
+  "source_obtained": true,
+  "url": "https://github.com/torvalds/linux"
+}

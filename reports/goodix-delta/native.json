@@ -1,0 +1,176 @@
+{
+  "active_config": null,
+  "active_mode": null,
+  "approved_sha256": {
+    "LICENSE": "72c4682021cf8150fe7a6ebfe7baaa91bf077ec36ff0c6bdf8f20073b197c075",
+    "drivers/Goodix/jh_frame.c": "0de2d0718e6898d9364c105f0d271b0576fe22047e652d87ddcf26b7bcd3c478",
+    "drivers/Goodix/jh_info.c": "475f32e69331d6bc82b0d557232cbdd7ee6080496642dc0db96d97945a3ea575",
+    "drivers/Goodix/jh_internal.h": "ba51d5af24f832179c7f769bd0c3244f68c580b113806d1204660ee77158e0c3",
+    "drivers/Goodix/jh_touch.h": "831d2912beea2744aea84a1631e185b645322486b996f8e73c1c37e58df90aba"
+  },
+  "board_values": {
+    "panel-max-p": 8192,
+    "panel-max-w": 255,
+    "panel-max-x": 21360,
+    "panel-max-y": 32000,
+    "support-super-resolution": 10
+  },
+  "compiled": [
+    "jh_frame.c",
+    "jh_info.c"
+  ],
+  "counts": {
+    "accepted_coordinate": 21,
+    "accepted_header": 9088,
+    "accepted_info": 252,
+    "coordinate_checks": 228944,
+    "local_container_decisions": 10,
+    "local_decoded_matrices": 7752,
+    "memory_views": 6,
+    "native_exact": 20672,
+    "native_one_pixel": 10336,
+    "peer_isolated_contacts": 3876,
+    "rejected_coordinate": 1100,
+    "rejected_header": 56453,
+    "rejected_info": 756,
+    "slot_transitions": 9
+  },
+  "device_verified": false,
+  "firmware_read": false,
+  "fixture_sha256": "6687ca736420b015607da304324450c238ea23a3c8f15ef2f2925369b04310ad",
+  "hardware_commands": 0,
+  "kind": "synthetic",
+  "legacy_bus_conflict": true,
+  "local_driver_sha256": {
+    "drivers/input/JinghuHid.c": "e28cc3eb58e92b3d88a2629f7dd61f36d04f16a6ac1cc07e62e1ecb4a46c0a6a",
+    "drivers/input/JinghuHid.h": "533fe195c023491624a96deaaab1547a08be8fd5b0a25a7255b9d24306c36cf5",
+    "drivers/input/JinghuRaw.c": "df00e138749562330feaa6b0b5e868c8057626c336c46b41bc7eecde46102024",
+    "drivers/input/JinghuRaw.h": "b231b0b7ff942d9dd5ff29a0145b64e5906b0c6bd7a3b2c2edf326291ebb1dfb",
+    "drivers/input/JinghuThp.c": "ba7e369f610dfaf549980bb85d3713718d8e0fcdf5aa65ef3a217b9b1b58084c",
+    "drivers/input/JinghuThp.h": "187727aabc68ddbc4359748291340d71d98b13c316d1078f068cdf6349f38584"
+  },
+  "old_header_ids": [
+    "0x658BD1E7",
+    "0x658CE230"
+  ],
+  "published_fixture_ids": [
+    "0x69236bc0",
+    "0x69236c12"
+  ],
+  "scripts_executed": false,
+  "seed": 127496320,
+  "sources": {
+    "android": {
+      "line": 1539,
+      "sha256": "84f8081f01e7067e2f4dcce5d1e183e081c486d5786652407bc42913b6413fa2",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_ts_core.c#L1539"
+    },
+    "board": {
+      "line": 461,
+      "sha256": "1704aecc24fdaa0b41aa9eb172c19156bb57e32d09f1f31572676395ed0b055f",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_overlay.dtso#L461"
+    },
+    "build": {
+      "line": 13,
+      "sha256": "96105a5e6a87235c1adbec1c155423dfaf7ae0efb8649eb13556dfca92d0bb1d",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/Kbuild#L13"
+    },
+    "bus": {
+      "line": 275,
+      "sha256": "e89ad80cc7b754a2708d222e40b6bac23a47b18e98e20080667b32ac77ea5de2",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_brl_spi.c#L275"
+    },
+    "constants": {
+      "line": 78,
+      "sha256": "12900a417ab486c17497b30857e20e707c2fff8c8e899a06c4fe9910bf4d67f1",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_ts_core.h#L78"
+    },
+    "dts": {
+      "line": 24,
+      "sha256": "93183f1749fe1f051d2fc1b626c6ed83714a3ab6c9daa6ecd5bb31882542f038",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/dts/jinghu.dts#L24"
+    },
+    "finger_release": {
+      "line": 1389,
+      "sha256": "ed6301227492180f2b38a651d02e13562685f4c4a8d7c770cbaa8843dc934efe",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_brl_hw.c#L1389"
+    },
+    "legacy": {
+      "line": 9,
+      "sha256": "77346e3039c204575d204afb6b5d8082243f2b419868681b9eb380c25c372206",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/tools/goodix.py#L9"
+    },
+    "licensing": {
+      "line": 3,
+      "sha256": "6d20afe1842463839f6ce317150c2d0380c49ba7200cb8dd7e800e9c50661cdf",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/THIRD_PARTY.md#L3"
+    },
+    "linux": {
+      "line": 5,
+      "sha256": "35335190bdbbdd4e21c0f71c778a7126230c26a8c53636897b996115defbf722",
+      "url": "https://github.com/ayyy7128/jinghu-linux/blob/592599bcb171bcc1840cb4dfe0aa0816c29fdad2/rootfs-overlay/etc/jinghu-touchd.conf#L5"
+    },
+    "metadata": {
+      "line": 17,
+      "sha256": "475f32e69331d6bc82b0d557232cbdd7ee6080496642dc0db96d97945a3ea575",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/drivers/Goodix/jh_info.c#L17"
+    },
+    "modes": {
+      "line": 1,
+      "sha256": "fa052cca5d44e5bdf9905d1d1c4186ee612b7e283f4a4b394533647a9ec104c2",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/fixtures/goodix.json#L1"
+    },
+    "pen_axis": {
+      "line": 1471,
+      "sha256": "84f8081f01e7067e2f4dcce5d1e183e081c486d5786652407bc42913b6413fa2",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_ts_core.c#L1471"
+    },
+    "pen_release": {
+      "line": 1400,
+      "sha256": "ed6301227492180f2b38a651d02e13562685f4c4a8d7c770cbaa8843dc934efe",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_brl_hw.c#L1400"
+    },
+    "raw_selection": {
+      "line": 4241,
+      "sha256": "84f8081f01e7067e2f4dcce5d1e183e081c486d5786652407bc42913b6413fa2",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_ts_core.c#L4241"
+    },
+    "receiver": {
+      "line": 1266,
+      "sha256": "ed6301227492180f2b38a651d02e13562685f4c4a8d7c770cbaa8843dc934efe",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_brl_hw.c#L1266"
+    },
+    "test_finger": {
+      "line": 1,
+      "sha256": "be2e1f86a35a274849fa7e14d5bb881cdfabc07e3dc37e75a07ff93432330b11",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/tests/touch_test.c#L1"
+    },
+    "test_info": {
+      "line": 1,
+      "sha256": "b739c939c1ebd53a266fc531ad239e80d38cd0c6e0b9a2daffb22ccb467ce615",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/tests/info_test.c#L1"
+    },
+    "tilt": {
+      "line": 1311,
+      "sha256": "ed6301227492180f2b38a651d02e13562685f4c4a8d7c770cbaa8843dc934efe",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xiaomi-modules/touch_driver/o80/goodix_brl_hw.c#L1311"
+    },
+    "transport": {
+      "line": 35,
+      "sha256": "93cf4067c854f306b944e85879a5cecfd5a0ba1c529c134d680cfc6e65d6ddc2",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/drivers/Goodix/jh_spi.c#L35"
+    },
+    "units": {
+      "line": 136,
+      "sha256": "0de2d0718e6898d9364c105f0d271b0576fe22047e652d87ddcf26b7bcd3c478",
+      "url": "https://github.com/yanghoalin/UniXNU-jinghu/blob/8fd49e15ecb4f781c9b8ce299a19310d1e54d314/drivers/Goodix/jh_frame.c#L136"
+    },
+    "windows": {
+      "line": 17,
+      "sha256": "41f224e34576d5f7d5ca309960ad82de42faa78e03dc01259ea707b40fdafa89",
+      "url": "https://github.com/ayyy7128/O1-WoA-Drivers/blob/b3fec281e2fbdb24ae8d24b7b5734ba7933235fc/drivers/touch/goodix_7997f_jinghu/o1touch.c#L17"
+    }
+  },
+  "spi_compiled": false,
+  "status": "host-verified"
+}

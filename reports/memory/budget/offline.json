@@ -1,0 +1,567 @@
+{
+  "android_context": null,
+  "authorized_increment_bytes": 0,
+  "bank2_counted_bytes": 0,
+  "benchmark": "stable near 10 GiB; no numeric pass without real observation",
+  "bootable": false,
+  "device_acceptance": null,
+  "device_verified": false,
+  "handoff_candidate_bytes": null,
+  "host_header_comparisons": 0,
+  "kind": "host-geometry-only",
+  "page_results": {
+    "16384": {
+      "bank0_loss_if_missing": [
+        {
+          "label": "Bank0-1",
+          "portion_bytes": 247463936,
+          "remaining_before_overhead": {
+            "GB": "9.746956",
+            "GiB": "9.07756042",
+            "bytes": 9746956288,
+            "deficit_to_10GB_bytes": 253043712,
+            "deficit_to_10GiB_bytes": 990461952,
+            "deficit_to_11GiB_bytes": 2064203776
+          }
+        },
+        {
+          "label": "Bank0-2",
+          "portion_bytes": 327680000,
+          "remaining_before_overhead": {
+            "GB": "9.666740",
+            "GiB": "9.00285339",
+            "bytes": 9666740224,
+            "deficit_to_10GB_bytes": 333259776,
+            "deficit_to_10GiB_bytes": 1070678016,
+            "deficit_to_11GiB_bytes": 2144419840
+          }
+        },
+        {
+          "label": "Bank0-3",
+          "portion_bytes": 712966144,
+          "remaining_before_overhead": {
+            "GB": "9.281454",
+            "GiB": "8.64402771",
+            "bytes": 9281454080,
+            "deficit_to_10GB_bytes": 718545920,
+            "deficit_to_10GiB_bytes": 1455964160,
+            "deficit_to_11GiB_bytes": 2529705984
+          }
+        },
+        {
+          "label": "Bank0-4",
+          "portion_bytes": 317718528,
+          "remaining_before_overhead": {
+            "GB": "9.676702",
+            "GiB": "9.01213074",
+            "bytes": 9676701696,
+            "deficit_to_10GB_bytes": 323298304,
+            "deficit_to_10GiB_bytes": 1060716544,
+            "deficit_to_11GiB_bytes": 2134458368
+          }
+        }
+      ],
+      "cases": {
+        "base": {
+          "additional_low_filter_bytes": 0,
+          "after_loader_shape": {
+            "GB": "9.994420",
+            "GiB": "9.30802917",
+            "bytes": 9994420224,
+            "deficit_to_10GB_bytes": 5579776,
+            "deficit_to_10GiB_bytes": 742998016,
+            "deficit_to_11GiB_bytes": 1816739840
+          },
+          "arithmetic": {
+            "GB": "9.994420",
+            "GiB": "9.30802917",
+            "bytes": 9994420224,
+            "deficit_to_10GB_bytes": 5579776,
+            "deficit_to_10GiB_bytes": 742998016,
+            "deficit_to_11GiB_bytes": 1816739840
+          },
+          "authorized_increment_bytes": 0,
+          "bank0_after_filter_bytes": 1605828608,
+          "bank1_aligned_bytes": 8388591616,
+          "no_bank2": true,
+          "partial_metadata_bytes": 6820352,
+          "required_low_slots": 4,
+          "slot_sensitivity": {
+            "1": {
+              "lost_to_slots_bytes": 892862464,
+              "retained_bytes": 712966144
+            },
+            "12": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "13": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "16": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "2": {
+              "lost_to_slots_bytes": 565182464,
+              "retained_bytes": 1040646144
+            },
+            "3": {
+              "lost_to_slots_bytes": 247463936,
+              "retained_bytes": 1358364672
+            },
+            "32": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "4": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "64": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "8": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            }
+          },
+          "unaligned_bytes": 8192
+        },
+        "heap_and_gaps": {
+          "additional_low_filter_bytes": 98304,
+          "after_loader_shape": {
+            "GB": "10.710467",
+            "GiB": "9.97489929",
+            "bytes": 10710466560,
+            "deficit_to_10GB_bytes": 0,
+            "deficit_to_10GiB_bytes": 26951680,
+            "deficit_to_11GiB_bytes": 1100693504
+          },
+          "arithmetic": {
+            "GB": "10.710565",
+            "GiB": "9.97499084",
+            "bytes": 10710564864,
+            "deficit_to_10GB_bytes": 0,
+            "deficit_to_10GiB_bytes": 26853376,
+            "deficit_to_11GiB_bytes": 1100595200
+          },
+          "authorized_increment_bytes": 0,
+          "bank0_after_filter_bytes": 2187657216,
+          "bank1_aligned_bytes": 8522809344,
+          "no_bank2": true,
+          "partial_metadata_bytes": 7109632,
+          "required_low_slots": 13,
+          "slot_sensitivity": {
+            "1": {
+              "lost_to_slots_bytes": 1474691072,
+              "retained_bytes": 712966144
+            },
+            "12": {
+              "lost_to_slots_bytes": 2097152,
+              "retained_bytes": 2185560064
+            },
+            "13": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "16": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "2": {
+              "lost_to_slots_bytes": 967507968,
+              "retained_bytes": 1220149248
+            },
+            "3": {
+              "lost_to_slots_bytes": 610795520,
+              "retained_bytes": 1576861696
+            },
+            "32": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "4": {
+              "lost_to_slots_bytes": 275251200,
+              "retained_bytes": 1912406016
+            },
+            "64": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "8": {
+              "lost_to_slots_bytes": 38797312,
+              "retained_bytes": 2148859904
+            }
+          },
+          "unaligned_bytes": 28672
+        },
+        "low_gaps": {
+          "additional_low_filter_bytes": 98304,
+          "after_loader_shape": {
+            "GB": "10.576249",
+            "GiB": "9.84989929",
+            "bytes": 10576248832,
+            "deficit_to_10GB_bytes": 0,
+            "deficit_to_10GiB_bytes": 161169408,
+            "deficit_to_11GiB_bytes": 1234911232
+          },
+          "arithmetic": {
+            "GB": "10.576347",
+            "GiB": "9.84999084",
+            "bytes": 10576347136,
+            "deficit_to_10GB_bytes": 0,
+            "deficit_to_10GiB_bytes": 161071104,
+            "deficit_to_11GiB_bytes": 1234812928
+          },
+          "authorized_increment_bytes": 0,
+          "bank0_after_filter_bytes": 2187657216,
+          "bank1_aligned_bytes": 8388591616,
+          "no_bank2": true,
+          "partial_metadata_bytes": 7027712,
+          "required_low_slots": 13,
+          "slot_sensitivity": {
+            "1": {
+              "lost_to_slots_bytes": 1474691072,
+              "retained_bytes": 712966144
+            },
+            "12": {
+              "lost_to_slots_bytes": 2097152,
+              "retained_bytes": 2185560064
+            },
+            "13": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "16": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "2": {
+              "lost_to_slots_bytes": 967507968,
+              "retained_bytes": 1220149248
+            },
+            "3": {
+              "lost_to_slots_bytes": 610795520,
+              "retained_bytes": 1576861696
+            },
+            "32": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "4": {
+              "lost_to_slots_bytes": 275251200,
+              "retained_bytes": 1912406016
+            },
+            "64": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "8": {
+              "lost_to_slots_bytes": 38797312,
+              "retained_bytes": 2148859904
+            }
+          },
+          "unaligned_bytes": 28672
+        }
+      },
+      "full_low_negative": {
+        "GB": "11.609817",
+        "GiB": "10.81248474",
+        "bytes": 11609817088,
+        "deficit_to_10GB_bytes": 0,
+        "deficit_to_10GiB_bytes": 0,
+        "deficit_to_11GiB_bytes": 201342976
+      },
+      "main_without_low": {
+        "GB": "8.388592",
+        "GiB": "7.81248474",
+        "bytes": 8388591616,
+        "deficit_to_10GB_bytes": 1611408384,
+        "deficit_to_10GiB_bytes": 2348826624,
+        "deficit_to_11GiB_bytes": 3422568448
+      }
+    },
+    "4096": {
+      "bank0_loss_if_missing": [
+        {
+          "label": "Bank0-1",
+          "portion_bytes": 247463936,
+          "remaining_before_overhead": {
+            "GB": "9.746964",
+            "GiB": "9.07756805",
+            "bytes": 9746964480,
+            "deficit_to_10GB_bytes": 253035520,
+            "deficit_to_10GiB_bytes": 990453760,
+            "deficit_to_11GiB_bytes": 2064195584
+          }
+        },
+        {
+          "label": "Bank0-2",
+          "portion_bytes": 327680000,
+          "remaining_before_overhead": {
+            "GB": "9.666748",
+            "GiB": "9.00286102",
+            "bytes": 9666748416,
+            "deficit_to_10GB_bytes": 333251584,
+            "deficit_to_10GiB_bytes": 1070669824,
+            "deficit_to_11GiB_bytes": 2144411648
+          }
+        },
+        {
+          "label": "Bank0-3",
+          "portion_bytes": 712966144,
+          "remaining_before_overhead": {
+            "GB": "9.281462",
+            "GiB": "8.64403534",
+            "bytes": 9281462272,
+            "deficit_to_10GB_bytes": 718537728,
+            "deficit_to_10GiB_bytes": 1455955968,
+            "deficit_to_11GiB_bytes": 2529697792
+          }
+        },
+        {
+          "label": "Bank0-4",
+          "portion_bytes": 317718528,
+          "remaining_before_overhead": {
+            "GB": "9.676710",
+            "GiB": "9.01213837",
+            "bytes": 9676709888,
+            "deficit_to_10GB_bytes": 323290112,
+            "deficit_to_10GiB_bytes": 1060708352,
+            "deficit_to_11GiB_bytes": 2134450176
+          }
+        }
+      ],
+      "cases": {
+        "base": {
+          "additional_low_filter_bytes": 0,
+          "after_loader_shape": {
+            "GB": "9.994428",
+            "GiB": "9.30803680",
+            "bytes": 9994428416,
+            "deficit_to_10GB_bytes": 5571584,
+            "deficit_to_10GiB_bytes": 742989824,
+            "deficit_to_11GiB_bytes": 1816731648
+          },
+          "arithmetic": {
+            "GB": "9.994428",
+            "GiB": "9.30803680",
+            "bytes": 9994428416,
+            "deficit_to_10GB_bytes": 5571584,
+            "deficit_to_10GiB_bytes": 742989824,
+            "deficit_to_11GiB_bytes": 1816731648
+          },
+          "authorized_increment_bytes": 0,
+          "bank0_after_filter_bytes": 1605828608,
+          "bank1_aligned_bytes": 8388599808,
+          "no_bank2": true,
+          "partial_metadata_bytes": 27229568,
+          "required_low_slots": 4,
+          "slot_sensitivity": {
+            "1": {
+              "lost_to_slots_bytes": 892862464,
+              "retained_bytes": 712966144
+            },
+            "12": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "13": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "16": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "2": {
+              "lost_to_slots_bytes": 565182464,
+              "retained_bytes": 1040646144
+            },
+            "3": {
+              "lost_to_slots_bytes": 247463936,
+              "retained_bytes": 1358364672
+            },
+            "32": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "4": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "64": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            },
+            "8": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 1605828608
+            }
+          },
+          "unaligned_bytes": 0
+        },
+        "heap_and_gaps": {
+          "additional_low_filter_bytes": 118784,
+          "after_loader_shape": {
+            "GB": "10.710475",
+            "GiB": "9.97490692",
+            "bytes": 10710474752,
+            "deficit_to_10GB_bytes": 0,
+            "deficit_to_10GiB_bytes": 26943488,
+            "deficit_to_11GiB_bytes": 1100685312
+          },
+          "arithmetic": {
+            "GB": "10.710594",
+            "GiB": "9.97501755",
+            "bytes": 10710593536,
+            "deficit_to_10GB_bytes": 0,
+            "deficit_to_10GiB_bytes": 26824704,
+            "deficit_to_11GiB_bytes": 1100566528
+          },
+          "authorized_increment_bytes": 0,
+          "bank0_after_filter_bytes": 2187657216,
+          "bank1_aligned_bytes": 8522817536,
+          "no_bank2": true,
+          "partial_metadata_bytes": 28397056,
+          "required_low_slots": 13,
+          "slot_sensitivity": {
+            "1": {
+              "lost_to_slots_bytes": 1474691072,
+              "retained_bytes": 712966144
+            },
+            "12": {
+              "lost_to_slots_bytes": 2097152,
+              "retained_bytes": 2185560064
+            },
+            "13": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "16": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "2": {
+              "lost_to_slots_bytes": 967507968,
+              "retained_bytes": 1220149248
+            },
+            "3": {
+              "lost_to_slots_bytes": 610795520,
+              "retained_bytes": 1576861696
+            },
+            "32": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "4": {
+              "lost_to_slots_bytes": 275251200,
+              "retained_bytes": 1912406016
+            },
+            "64": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "8": {
+              "lost_to_slots_bytes": 38797312,
+              "retained_bytes": 2148859904
+            }
+          },
+          "unaligned_bytes": 0
+        },
+        "low_gaps": {
+          "additional_low_filter_bytes": 118784,
+          "after_loader_shape": {
+            "GB": "10.576257",
+            "GiB": "9.84990692",
+            "bytes": 10576257024,
+            "deficit_to_10GB_bytes": 0,
+            "deficit_to_10GiB_bytes": 161161216,
+            "deficit_to_11GiB_bytes": 1234903040
+          },
+          "arithmetic": {
+            "GB": "10.576376",
+            "GiB": "9.85001755",
+            "bytes": 10576375808,
+            "deficit_to_10GB_bytes": 0,
+            "deficit_to_10GiB_bytes": 161042432,
+            "deficit_to_11GiB_bytes": 1234784256
+          },
+          "authorized_increment_bytes": 0,
+          "bank0_after_filter_bytes": 2187657216,
+          "bank1_aligned_bytes": 8388599808,
+          "no_bank2": true,
+          "partial_metadata_bytes": 28069376,
+          "required_low_slots": 13,
+          "slot_sensitivity": {
+            "1": {
+              "lost_to_slots_bytes": 1474691072,
+              "retained_bytes": 712966144
+            },
+            "12": {
+              "lost_to_slots_bytes": 2097152,
+              "retained_bytes": 2185560064
+            },
+            "13": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "16": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "2": {
+              "lost_to_slots_bytes": 967507968,
+              "retained_bytes": 1220149248
+            },
+            "3": {
+              "lost_to_slots_bytes": 610795520,
+              "retained_bytes": 1576861696
+            },
+            "32": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "4": {
+              "lost_to_slots_bytes": 275251200,
+              "retained_bytes": 1912406016
+            },
+            "64": {
+              "lost_to_slots_bytes": 0,
+              "retained_bytes": 2187657216
+            },
+            "8": {
+              "lost_to_slots_bytes": 38797312,
+              "retained_bytes": 2148859904
+            }
+          },
+          "unaligned_bytes": 0
+        }
+      },
+      "full_low_negative": {
+        "GB": "11.609825",
+        "GiB": "10.81249237",
+        "bytes": 11609825280,
+        "deficit_to_10GB_bytes": 0,
+        "deficit_to_10GiB_bytes": 0,
+        "deficit_to_11GiB_bytes": 201334784
+      },
+      "main_without_low": {
+        "GB": "8.388600",
+        "GiB": "7.81249237",
+        "bytes": 8388599808,
+        "deficit_to_10GB_bytes": 1611400192,
+        "deficit_to_10GiB_bytes": 2348818432,
+        "deficit_to_11GiB_bytes": 3422560256
+      }
+    }
+  },
+  "runtime_free_bytes": null,
+  "scope": "no dynamic pools or kernel costs deducted",
+  "static_source": "276dfa796c8addf3cc6fc5cbfd360f87bad34ff221313e28ca4a76e60f4f9a93",
+  "status": "blocked",
+  "xnu_owned_bytes": null
+}

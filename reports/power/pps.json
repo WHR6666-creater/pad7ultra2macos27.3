@@ -1,0 +1,62 @@
+{
+  "blocked": [
+    "no_o80_26C62_observations",
+    "o80_sink_policy_unverified"
+  ],
+  "device_verified": false,
+  "goal": {
+    "model": "HW-200500C02",
+    "nominal_ma": 3250,
+    "nominal_mv": 20000,
+    "nominal_mw": 65000,
+    "port": "USB-C",
+    "protocol": "pd_fixed_or_pps"
+  },
+  "input_sha256": "e1b2ddbe9ab624aa769f4453c627ce830262c9882f96a91383edbaf29558473c",
+  "kind": "template",
+  "protection_policy": "oem_unchanged",
+  "public_source": {
+    "at_20v_3a_mw": 60000,
+    "at_20v_marked_5a_mw": 65000,
+    "battery_mw": null,
+    "board_compatible": null,
+    "cable_5a_verified": null,
+    "evidence": "published_decoder_summary",
+    "fixed_reference_max_ma": {
+      "12000": 3000,
+      "15000": 3000,
+      "20000": 3250,
+      "5000": 3000,
+      "9000": 3000
+    },
+    "has_fixed_60w": true,
+    "has_fixed_65w": true,
+    "matches_65w_pps_coordinates": true,
+    "meets_100w_pps": false,
+    "model": "HW-200500C02",
+    "negotiated_mw": null,
+    "pdp_mw": null,
+    "power_limited_bit": null,
+    "rectangle_ceiling_mw": 68250,
+    "source": "https://www.chongdiantou.com/archives/352093.html",
+    "type_c": "https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019_0.pdf#page=37",
+    "usb_input_mw": null
+  },
+  "record": null,
+  "schema": 1,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "verified_65w_pd": null,
+  "verified_65w_pps": null,
+  "verified_compatible_protocol": null
+}

@@ -1,0 +1,26 @@
+{
+  "device_accessed": false,
+  "full_plan_tested": false,
+  "host_git_invoked": false,
+  "illustration": {
+    "declared_new": 62,
+    "declared_old": 50,
+    "implied_preceding_input_shift": -8,
+    "leading_context": 3,
+    "new_count": 11,
+    "new_if_coordinates_consistent": 63,
+    "observed_context_start": 55,
+    "offset_from_new_hint": -7,
+    "old_count": 6,
+    "prior_net_lines": 13,
+    "strict_delta_error": -1,
+    "trailing_context": 3
+  },
+  "patches_written": 0,
+  "slot_146_verified_by_git": false,
+  "source_checked": false,
+  "status": "synthetic",
+  "strict_subset_consistent": null,
+  "target_ready": false,
+  "upstream_scripts_executed": false
+}

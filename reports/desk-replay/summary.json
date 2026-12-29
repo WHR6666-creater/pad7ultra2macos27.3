@@ -1,0 +1,39 @@
+{
+  "blocked": [
+    "no_device_evidence"
+  ],
+  "darwin_hid_live": false,
+  "device_verified": false,
+  "epochs": [],
+  "handoff": null,
+  "input_sha256": "50bbfe2255f71b58d344cacee279660ab9c7b936585ab9265f048117803fb7a7",
+  "kind": "template",
+  "map_authorized": false,
+  "record_valid": true,
+  "schema_version": 1,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "verified": {
+    "app_input": null,
+    "cover": null,
+    "gop_visible": null,
+    "gpu_composition": null,
+    "oled_native": null,
+    "resume": null,
+    "scan_120": null,
+    "scan_60": null,
+    "touch": null,
+    "unique_120": null,
+    "windowserver": null
+  }
+}

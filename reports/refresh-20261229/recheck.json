@@ -1,0 +1,72 @@
+{
+  "scope": "GitHub public tip recheck, no checkout or changes to original lock",
+  "includes": [
+    "UniXNU/UniXNU",
+    "ayyy7128/Mu-XringO1",
+    "ayyy7128/jinghu-linux",
+    "ayyy7128/O1-WoA-Drivers",
+    "MiCode/Xiaomi_Kernel_OpenSource",
+    "liang1228/UniXNU-violin",
+    "liang1228/UniXNU-xring-o1-common",
+    "UniXNU/DarwinBoot",
+    "yzddmr6/onepluspad-2pro-macos",
+    "yanghoalin/UniXNU-jinghu"
+  ],
+  "as_of": "2026-12-29T04:29Z",
+  "time_saved_utc": "2026-12-29 04:32:55 UTC",
+  "baseline": "reports/refresh-20261229/index.json",
+  "method": "Public GitHub commits GET, per_page=1; default branch except MiCode dijun-v-oss",
+  "tips": {
+    "UniXNU/UniXNU": {
+      "sha": "71222d64edd2abc26488368adf49898a08c5b0ed",
+      "same": true,
+      "commit_utc": "2026-12-28T22:18:15Z"
+    },
+    "ayyy7128/Mu-XringO1": {
+      "sha": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+      "same": true,
+      "commit_utc": "2026-12-27T14:11:28Z"
+    },
+    "ayyy7128/jinghu-linux": {
+      "sha": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "same": true,
+      "commit_utc": "2026-12-26T10:26:02Z"
+    },
+    "ayyy7128/O1-WoA-Drivers": {
+      "sha": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "same": true,
+      "commit_utc": "2026-12-26T11:10:33Z"
+    },
+    "MiCode/Xiaomi_Kernel_OpenSource": {
+      "sha": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "same": true,
+      "commit_utc": "2025-08-16T11:00:47Z"
+    },
+    "liang1228/UniXNU-violin": {
+      "sha": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+      "same": true,
+      "commit_utc": "2026-12-23T16:05:27Z"
+    },
+    "liang1228/UniXNU-xring-o1-common": {
+      "sha": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "same": true,
+      "commit_utc": "2026-12-23T16:04:09Z"
+    },
+    "UniXNU/DarwinBoot": {
+      "sha": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "same": true,
+      "commit_utc": "2026-12-26T20:34:09Z"
+    },
+    "yzddmr6/onepluspad-2pro-macos": {
+      "sha": "c19de4b5e850b762a1ce3d471b4d2b8133ddfad8",
+      "same": true,
+      "commit_utc": "2026-12-28T17:29:50Z"
+    },
+    "yanghoalin/UniXNU-jinghu": {
+      "sha": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
+      "same": true,
+      "commit_utc": "2026-12-27T16:18:54Z"
+    }
+  },
+  "device_verified": false
+}

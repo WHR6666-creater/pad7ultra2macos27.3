@@ -1,0 +1,364 @@
+{
+  "abi": {
+    "actual": 1144,
+    "args": 1152,
+    "attributes": 32,
+    "bgrx": 1,
+    "boolean": 1,
+    "boot_code": 3,
+    "boot_data": 4,
+    "code": 1,
+    "data": 2,
+    "descriptor": 40,
+    "fb_base": 24,
+    "fb_size": 32,
+    "info": 36,
+    "info_ptr": 8,
+    "info_size": 16,
+    "mode": 40,
+    "mode_ptr": 24,
+    "page_bytes": 4096,
+    "pages": 24,
+    "physical": 8,
+    "pixel": 12,
+    "protocol": 32,
+    "ram": 7,
+    "stride": 32,
+    "tree": 96,
+    "uintn": 8,
+    "video": 40,
+    "virtual": 16
+  },
+  "bootable": false,
+  "core": "e6a6ed8c952a8562f220365c5a45259b2b105657",
+  "darwin": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+  "device_verified": false,
+  "firmware_match": null,
+  "header_selection_sha256": "7aad45fd6841ff5b9d20e79e1599b05f710393b146a766158547eb1ad2d0e943",
+  "host_dll_sha256": "257ec05b626301097c99c8702b478396df27ed9cd0e66546380d57b7ca1b4572",
+  "increment_bytes": 0,
+  "input_sha256": {
+    "build/mu_dynamic/MuParserOnly.h": "b013554575a1a2b4e591fe4c34fa3e2289d9ca8dac57cd9e3759c79a6fc69184",
+    "drivers/display/JinghuGop.c": "dae67bcb11976718d760e8ee7a907527fbfe79c72b71efc37d53c3be0ef75350",
+    "drivers/display/JinghuGop.h": "fa10f15d4dbee63f7ad6f80c31566c82a2fc568508fc4566fdb0b7e1eed04841",
+    "drivers/handoff/JinghuBoot.c": "c4dfb4807caa39b1b04c0d44bba19630a65e453a2e6381c97b564a3e8b2ecfdf",
+    "drivers/handoff/JinghuBoot.h": "1692394685beb79c006857bf18187a185a68585190642c5620afb4ec7205323f",
+    "drivers/handoff/JinghuDynamic.c": "6cb0c9917185d607f1544f320a48cb350f6e40cf635467a5c85873707f55cc41",
+    "drivers/handoff/JinghuDynamic.h": "67a3e91d5436689cf150da55be7b8d31199733d0eb8d8582507752e90dcea93a",
+    "drivers/handoff/JinghuHob.c": "a2014eee11dcf039d0662faa1d5c37c6c1b604c80c8374e49af5d152ae943041",
+    "drivers/handoff/JinghuHob.h": "6d3e0bc2e6469be3368e9ddc07faa9106f527529f9a46071f56e89d752fbcdd7",
+    "drivers/handoff/JinghuMemory.c": "f9f9c8553868de591103b60dace035277b1d3264d57adba4437133d64ea0bc98",
+    "drivers/handoff/JinghuMemory.h": "eaf7962ad780dbc369850b9fb9fd142982c746efe16a641f6919e660b3f05eb8",
+    "drivers/handoff/JinghuOutside.c": "e24af78ce850661aeae8243be8916aa5e1a49ebb76b618067e14a791bb2c6129",
+    "drivers/handoff/JinghuOutside.h": "d8eae40a0b302a990997a405f21af85c5ece4c0d1d1470b4f069c0ff6d824ff5",
+    "drivers/handoff/JinghuSpan.c": "a3a97ba4ee9de3ff2da72af989b4dc7b560ec3e040d2b6fc8f7c4f1e22174bcc",
+    "drivers/handoff/JinghuSpan.h": "2fb8711b066ed50de70b5ce0b3c51614ec966ab3846f761ee2b918812a88d17f",
+    "refs/UniXNU/DarwinBoot/e27fa7b0708023282b7bc9850e2b913efe96b51c/DarwinBootPkg/Driver/BootArgs.h": "1d6b172a306bf5d3fc409d22bd7e674d166e5fde92652c4135de5c79f3eddd16",
+    "refs/UniXNU/DarwinBoot/e27fa7b0708023282b7bc9850e2b913efe96b51c/DarwinBootPkg/Driver/BootVideo.h": "8d25e85a166b272a1cbc0a5238288670e2707303f4cd97aef180ebf0c42246c4",
+    "refs/UniXNU/DarwinBoot/e27fa7b0708023282b7bc9850e2b913efe96b51c/DarwinBootPkg/Driver/MemoryWindow.h": "ec76d4de41f54b351142d399372cf916c1585301ae9d36e980f7de22c78cc01a",
+    "refs/UniXNU/DarwinBoot/e27fa7b0708023282b7bc9850e2b913efe96b51c/DarwinBootPkg/Driver/WindowSize.h": "da8adaa7b22d06d8957f8fce0d9fd09d76b2705a5a3066a1165c557debf1c8c6",
+    "refs/yzddmr6/onepluspad-2pro-macos/8ba1bacd308cd8c9f370867ffa0f331450a854c4/boot/darwin/ErhaiMemoryFdt.c": "e769603d0ca42819a3aeb1b0584e14de23b31a2702924b1a44cd4addc5136822",
+    "refs/yzddmr6/onepluspad-2pro-macos/8ba1bacd308cd8c9f370867ffa0f331450a854c4/boot/darwin/ErhaiMemoryFdt.h": "2aee2bb1f2b67adf161625a00cf689aa1e213ad0c5a83a10a33b96f647b58381",
+    "refs/yzddmr6/onepluspad-2pro-macos/c5dee36fa8637bc6b558168fc0609f5ae8750547/boot/darwin/ErhaiMemoryFdt.c": "0fe2f9d76a077ec1003ddc4791431d5b557e6792bf8f624f9859c9ce3b398406",
+    "refs/yzddmr6/onepluspad-2pro-macos/c5dee36fa8637bc6b558168fc0609f5ae8750547/boot/darwin/ErhaiMemoryFdt.h": "bc6563a74e79e01f0b653a73f6b98341cd77569b88ef0def8108b426e033fcad",
+    "tests/native/boot_oracle.c": "fd29511a81062d9ef8242b68dadd01e269e612a9b6b462fadd98b09600be0f79",
+    "tests/native/mu_dynamic_oracle.c": "03ce4a03bfeda0d1acc51079e8815b3c86b18c577374310b66af20ef05df7c4c",
+    "tests/native/uefi_fdt_policy.c": "ebee2a7fe75fd7550ff24b1543b16a58ccb0ea59df1865b8f264783c0e90032f",
+    "tests/native/uefi_local.c": "9b2993d7457d953c55d9fe423275a578e2b5aeec49fdcf0ee2c05bfb2046feb2",
+    "tests/native/uefi_video.c": "4bdfdc1c69693bdad08caf7bfea19dd14a83cf4ea751c77fc68be9aebc88f7a1"
+  },
+  "link_script_sha256": "43ebe742b5ae3c9f5716d7b2b7e47454e7fec154e11766b11816ab46d3c2d756",
+  "mu": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+  "objects": {
+    "JinghuBoot": {
+      "abi": null,
+      "bytes": 6033,
+      "functions": [
+        "jh_boot_review"
+      ],
+      "imports": [
+        "jh_gop_validate"
+      ],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 12,
+      "section_count": 9,
+      "sha256": "41b946289a88022511f9f9563fcaafbc3c066d6e9772ff4c18329483e4ef9190",
+      "sha256_without_timestamp": "67d393e55baa0ea838dd1cb73d60e299ab6f58a62bd29c9762e8f89a4810d7ca",
+      "text_bytes": 4648,
+      "timestamp": 1798536082
+    },
+    "JinghuDynamic": {
+      "abi": null,
+      "bytes": 1314,
+      "functions": [
+        "jh_dynamic_validate"
+      ],
+      "imports": [],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 4,
+      "section_count": 5,
+      "sha256": "90baa543a96919c1b4a102bcbaf2178dde0cfeba8a264ef7d358b5bd2a1e7b23",
+      "sha256_without_timestamp": "d174d3640daad1347316b2cdcbb86968b08b33649d94cd0d9b2c848f3dd73a02",
+      "text_bytes": 664,
+      "timestamp": 1798536082
+    },
+    "JinghuHob": {
+      "abi": null,
+      "bytes": 5745,
+      "functions": [
+        "jh_hob_review",
+        "jh_table_review"
+      ],
+      "imports": [],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 10,
+      "section_count": 6,
+      "sha256": "0e548b50ee369fbfc3a63217e666ac5d8a0704f7403c05a161ee994cd9e1bb32",
+      "sha256_without_timestamp": "47850aa6852782509daffea33d3c8737dee99d83109cb34c114bbcb91404776e",
+      "text_bytes": 4760,
+      "timestamp": 1798536082
+    },
+    "JinghuMemory": {
+      "abi": null,
+      "bytes": 1006,
+      "functions": [
+        "jh_plan"
+      ],
+      "imports": [],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 0,
+      "section_count": 5,
+      "sha256": "a4be5e4636cf1fa51e76216bcc52b9864d22475e41d2f99db5e8ee2be9d7aa9a",
+      "sha256_without_timestamp": "03e65c6c214775312b9e3f3d916196b7a654618da480cee0c310dd10de370c91",
+      "text_bytes": 444,
+      "timestamp": 1798536082
+    },
+    "JinghuOutside": {
+      "abi": null,
+      "bytes": 2271,
+      "functions": [
+        "jh_outside_account"
+      ],
+      "imports": [
+        "memcpy",
+        "memset"
+      ],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 8,
+      "section_count": 5,
+      "sha256": "0b7089eb04d91cc8899f48920a4f8b3bed9155e0708d3014314221927091a790",
+      "sha256_without_timestamp": "5d1ba70d4bc75b67fafd04df2660cd34de5ba396204cc895e6b1b63206952b53",
+      "text_bytes": 1488,
+      "timestamp": 1798536082
+    },
+    "JinghuSpan": {
+      "abi": null,
+      "bytes": 984,
+      "functions": [
+        "jh_span_bound"
+      ],
+      "imports": [],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 0,
+      "section_count": 5,
+      "sha256": "4b9ca92d7c7e7286edfba4da69d28fe47972e8c56587f744c95d92a8007a9c79",
+      "sha256_without_timestamp": "cd2bbb224b9ad5daa152ba082e043a362705655a8e0a3763a9f2a6542f66055a",
+      "text_bytes": 408,
+      "timestamp": 1798536081
+    },
+    "erhai-015": {
+      "abi": null,
+      "bytes": 9098,
+      "functions": [
+        "em_build_fd_plan",
+        "em_parse_fdt",
+        "em_subtract_single"
+      ],
+      "imports": [
+        "__chkstk"
+      ],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 36,
+      "section_count": 12,
+      "sha256": "7bcfb72fd3e7258c29edb1806ed7fd4cd893b65cc7528af2567e1496ecbe30e7",
+      "sha256_without_timestamp": "0883efb657134a0d2d001c89a3008dfbe2e7635175b68a2bce22012c728a2416",
+      "text_bytes": 6836,
+      "timestamp": 1798536082
+    },
+    "erhai-017": {
+      "abi": null,
+      "bytes": 10156,
+      "functions": [
+        "em_build_fd_plan",
+        "em_find_i2c_device",
+        "em_parse_fdt",
+        "em_subtract_single"
+      ],
+      "imports": [
+        "__chkstk"
+      ],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 45,
+      "section_count": 13,
+      "sha256": "f91f8251a1788a39699c88eabae5a2d45b0490a5fe91e6f675f02ebdffb3f87c",
+      "sha256_without_timestamp": "067deb0b859621cc09a36e91f25d1511b27af69580db5ae076d2b230df69897c",
+      "text_bytes": 7604,
+      "timestamp": 1798536082
+    },
+    "fdt_policy": {
+      "abi": null,
+      "bytes": 869,
+      "functions": [
+        "jh_uefi_fdt_policy"
+      ],
+      "imports": [
+        "ZeroMem"
+      ],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 1,
+      "section_count": 5,
+      "sha256": "6eb4880d161f2ec9880fefbb695c74bd9d68ef8ed6cb27f14c5a166973dce7b4",
+      "sha256_without_timestamp": "2b76ca5dffd8e487f7be5a2ce60748ef13bdc4799e28170d400b7dfc2cdaec27",
+      "text_bytes": 260,
+      "timestamp": 1798536081
+    },
+    "gop": {
+      "abi": null,
+      "bytes": 846,
+      "functions": [
+        "jh_gop_validate"
+      ],
+      "imports": [],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 0,
+      "section_count": 5,
+      "sha256": "afa277e457eab66eecc8bcd5aae51fe6c640097b7d3045535cbb91d1c46e7fd6",
+      "sha256_without_timestamp": "b5a7449200faac6ff7a0577b406d8122e44ae4bcb9cf5daf3286dfd8545061e3",
+      "text_bytes": 268,
+      "timestamp": 1798536081
+    },
+    "o1": {
+      "abi": null,
+      "bytes": 3710,
+      "functions": [
+        "mu_dynamic_oracle"
+      ],
+      "imports": [],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 26,
+      "section_count": 10,
+      "sha256": "782736623f18aba69b58cff9c460bfd1e25ade769e542e42c7c6a77967ff057f",
+      "sha256_without_timestamp": "71675f87f28a819ad878549e666b8ca603c13edafef4e5b2bc6934b62dde70c8",
+      "text_bytes": 2176,
+      "timestamp": 1798536082
+    },
+    "video": {
+      "abi": [
+        8,
+        1,
+        40,
+        8,
+        16,
+        24,
+        32,
+        36,
+        12,
+        32,
+        40,
+        8,
+        16,
+        24,
+        32,
+        32,
+        24,
+        1,
+        1,
+        2,
+        3,
+        4,
+        7,
+        4096,
+        1152,
+        40,
+        96,
+        1144
+      ],
+      "bytes": 1160,
+      "functions": [
+        "jh_uefi_table_probe",
+        "jh_uefi_video"
+      ],
+      "imports": [
+        "ZeroMem"
+      ],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 1,
+      "section_count": 6,
+      "sha256": "374208e0d2dbdbb597ee1777c89a0948a092ae2219771eb0e251204f2af2362f",
+      "sha256_without_timestamp": "ae4cd1ec89b631aa049e7cc72d227f223a90a14738cf740710749f3a68651843",
+      "text_bytes": 300,
+      "timestamp": 1798536081
+    },
+    "window": {
+      "abi": null,
+      "bytes": 6080,
+      "functions": [
+        "jh_darwin",
+        "jh_darwin_tables"
+      ],
+      "imports": [
+        "ReadUnaligned64",
+        "WriteUnaligned64",
+        "memset"
+      ],
+      "kind": "COFF-object",
+      "machine": "ARM64",
+      "relocations": 62,
+      "section_count": 5,
+      "sha256": "86f7ae1fadbddf8090560d8e05e1724f5ae5409289a0aeb1f8bbd46d79caba73",
+      "sha256_without_timestamp": "180b8781bc4729b63800dd940038b7d035a2e91b5ac321828519930d4aa6d0e1",
+      "text_bytes": 4568,
+      "timestamp": 1798536081
+    }
+  },
+  "oneplus": [
+    "c5dee36fa8637bc6b558168fc0609f5ae8750547",
+    "8ba1bacd308cd8c9f370867ffa0f331450a854c4"
+  ],
+  "parent": "afbb34fc538b63ded6b767e644f800c55313e854",
+  "reproducible_except_coff_timestamp": 13,
+  "scope": "COFF comparison only",
+  "status": "host-verified",
+  "target": "aarch64-pc-windows-msvc",
+  "target_executed": false,
+  "x64": {
+    "accepted": 1550,
+    "board_with_mode_info": 4128,
+    "invalid": 2079,
+    "mu_trees": 12,
+    "rgbx_only_board": 192,
+    "unexpected_differences": 0,
+    "unsupported": 517,
+    "video_modes": 4146,
+    "window": {
+      "capped_outside": 1384,
+      "compressed_exclusions": 1096,
+      "mismatches": 0,
+      "random_maps": 2000,
+      "session_maps": 24
+    }
+  },
+  "zig_sha256": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e"
+}

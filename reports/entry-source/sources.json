@@ -1,0 +1,681 @@
+{
+  "block_protocol_published": null,
+  "blocked": [
+    "actual_base_revision_unknown",
+    "final_module_selection_unknown",
+    "entry_hob_producer_unverified",
+    "same_boot_evidence_missing"
+  ],
+  "consumer": {
+    "chosen_lengths_independently_allowed": [
+      4,
+      8
+    ],
+    "direct_fdt_table_fallback": false,
+    "entry_primary_input": "mEntryArgHobGuid",
+    "entry_success_proves_block_publication": false,
+    "evidence_lines": {
+      "entry": [
+        326,
+        334,
+        335,
+        337,
+        340,
+        341,
+        344,
+        345,
+        345,
+        345,
+        347,
+        350,
+        352,
+        353
+      ],
+      "publish": [
+        258,
+        259,
+        263,
+        270,
+        279,
+        298,
+        306,
+        313,
+        315,
+        317
+      ],
+      "read": [
+        26,
+        31,
+        32,
+        35
+      ],
+      "source": [
+        212,
+        229,
+        229,
+        230,
+        230,
+        231,
+        232,
+        234,
+        237,
+        238,
+        239,
+        240,
+        242,
+        242,
+        244,
+        245,
+        248,
+        251,
+        253
+      ]
+    },
+    "hob_fdt_pointer_alignment": 4,
+    "mailbox_evaluated_only_after_hob_and_header": true,
+    "missing_entry_hob": "EFI_SUCCESS_without_publish_call",
+    "null_misaligned_or_invalid_fdt": "EFI_SUCCESS_without_publish_call",
+    "packed_needs_decompression_protocol": true,
+    "read_only_block_size": 512,
+    "rounded_length_is_not_reservation_evidence": true,
+    "short_entry_data": "EFI_COMPROMISED_DATA",
+    "source_precedence": [
+      "accepted_packed_mailbox",
+      "chosen_initrd_properties"
+    ]
+  },
+  "device_accessed": false,
+  "device_verified": false,
+  "early_flow": {
+    "cache_can_also_contain_defaults": true,
+    "comparison_success_path": [
+      "BootShim stores incoming x0 in O1 record",
+      "comparison SEC assembly and SecEntry",
+      "PlatformInitialize",
+      "optional display map lookup when MDEPKG_NDEBUG is not defined",
+      "DXE heap lookup invokes GetMemoryMap",
+      "HobConstructor and PrePeiSetHobList",
+      "MemoryPeim reads map again",
+      "conditional resource and allocation HOBs",
+      "conditional memory type information HOB",
+      "stack HOB",
+      "CPU HOB",
+      "PlatformPeim and FV HOB",
+      "library constructors",
+      "decompress FV",
+      "load DXE core"
+    ],
+    "default_pei_explicit_hob": "firmware_volume",
+    "default_sec_hook": "return",
+    "direct_producer_marker_scan": [
+      "shim",
+      "entry",
+      "asminit",
+      "secnull",
+      "peinull",
+      "sec",
+      "helper",
+      "map",
+      "dynamic",
+      "meminit",
+      "o1fdt"
+    ],
+    "entry_assembly_reuses_x0": true,
+    "entry_hob_producer": "not_identified_in_scope",
+    "evidence_lines": {
+      "dynamic": [
+        336,
+        346,
+        350,
+        356,
+        360,
+        361,
+        362,
+        366,
+        367,
+        376,
+        379
+      ],
+      "entry": [
+        15,
+        17,
+        36,
+        38,
+        54,
+        60
+      ],
+      "helper": [
+        5,
+        18,
+        23
+      ],
+      "map": [
+        28,
+        36,
+        58,
+        62,
+        67
+      ],
+      "meminit.main": [
+        104,
+        120,
+        123,
+        128,
+        153,
+        154
+      ],
+      "meminit.types": [
+        86,
+        93,
+        98
+      ],
+      "o1fdt": [
+        14,
+        26,
+        28,
+        31,
+        32,
+        34,
+        37,
+        38,
+        38,
+        39,
+        42,
+        47,
+        48,
+        50
+      ],
+      "peinull": [
+        13,
+        16,
+        18
+      ],
+      "sec.entry": [
+        151,
+        173
+      ],
+      "sec.main": [
+        93,
+        98,
+        100,
+        108,
+        113,
+        116,
+        122,
+        128,
+        134,
+        137,
+        144
+      ],
+      "sec.memory": [
+        55,
+        62,
+        63,
+        76,
+        77,
+        80,
+        86
+      ],
+      "sec.optional": [
+        21,
+        24,
+        29,
+        40,
+        43,
+        51
+      ],
+      "shim": [
+        25,
+        28,
+        33,
+        34,
+        35,
+        39,
+        54,
+        55
+      ]
+    },
+    "fdt_driver": {
+      "allocation": "EfiBootServicesData",
+      "copies_fdt": true,
+      "direct_guid_hob_write_found": false,
+      "publishes": "gFdtTableGuid",
+      "requires_entry_arg_hob": false,
+      "source": "O1 handoff"
+    },
+    "ram_cache_invalidated_by_shim": true,
+    "sec_c_entry_has_no_parameter": true,
+    "shim_and_two_readers_same_record": true,
+    "unresolved": [
+      "earlier_loader",
+      "different_or_patched_SEC",
+      "other_libraries_or_constructors"
+    ]
+  },
+  "entry_hob_observed": false,
+  "hob": {
+    "comparison_dxe_guid_builders": "assert_and_return_null",
+    "distinct_identifiers": true,
+    "evidence_lines": {
+      "base": [
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "base.guid": [
+        219,
+        220,
+        221,
+        222
+      ],
+      "hoblib.dxe_builders": [
+        422,
+        430,
+        431,
+        461,
+        470,
+        471
+      ],
+      "hoblib.first": [
+        238,
+        244,
+        245
+      ],
+      "hoblib.list": [
+        40,
+        46,
+        47
+      ],
+      "hoblib.next": [
+        199,
+        207,
+        208,
+        209,
+        212
+      ],
+      "hobmacros": [
+        598,
+        641,
+        642,
+        654,
+        655
+      ],
+      "pihob": [
+        22
+      ],
+      "pihob.generic": [
+        42,
+        46,
+        50
+      ],
+      "pihob.guid": [
+        414,
+        418
+      ],
+      "types": [
+        76,
+        78,
+        80,
+        84
+      ],
+      "uefi": [
+        27
+      ]
+    },
+    "guid_hob_struct_bytes_from_declarations": 24,
+    "guid_strings": {
+      "fdtguid": "b1b621d5-f19c-41a5-830b-d9152c69aae0",
+      "hobguid": "7739f24c-93d7-11d4-9a3a-0090273fc14d",
+      "ram": "daee82e6-8090-4e72-bfb9-78c13cd4e359"
+    },
+    "lookup": [
+      "gEfiHobListGuid",
+      "EFI_HOB_TYPE_GUID_EXTENSION",
+      "mEntryArgHobGuid"
+    ],
+    "measured_runtime_abi": false,
+    "minimum_payload_declared_bytes": 8,
+    "minimum_well_formed_extent": 32
+  },
+  "inputs": {
+    "asminit": {
+      "blob": "f5a0e84d703e794090b54a3eb1769e4c260b3f3e",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumNullPkg/Library/PlatformSecLibNull/AArch64/PlatformHelperNull.S",
+      "role": "parent",
+      "sha256": "f9a04adc736ce7d968f114e5248d358e2b3e137d83d4a37bc2abdbb9922bf208"
+    },
+    "base": {
+      "blob": "3b961b7faeb8cde02f14a56771bf4a4b9273f1e1",
+      "lock": "uefi",
+      "path": "MdePkg/Include/Base.h",
+      "role": "core",
+      "sha256": "499fe63a0dd422409f9a86e040bda4513db8fb2623b07cd1de6bc81126fb9cc3"
+    },
+    "board": {
+      "blob": "b637d4c6af5555ac1c7ee1bd7bbe2072a268d4f7",
+      "lock": "refresh",
+      "path": "Platforms/Xiaomi/jinghuPkg/jinghu.dsc",
+      "role": "o1",
+      "sha256": "30b4b05aa71f7444fa800a52e7d9e8a08d69242bee3b1be78adeb7382e9a31e0"
+    },
+    "boardfv": {
+      "blob": "92c3da3a0087f9a94e7dfe805efa15d459d35dbf",
+      "lock": "uefi",
+      "path": "Platforms/Xiaomi/jinghuPkg/jinghu.fdf",
+      "role": "o1",
+      "sha256": "6c6ed54cc1b30fe3d67856ca5cbd6ee02d8824b2d396459912f6c2ba54489a16"
+    },
+    "dxe": {
+      "blob": "84da9484675ec21081f56eb0248a44609fcabd6a",
+      "lock": "refresh",
+      "path": "Platforms/Xiaomi/jinghuPkg/Include/DXE.inc",
+      "role": "o1",
+      "sha256": "ea9457bed0f94419a89a771985fe2a348b523ad83bf3a5d8d58b767035b9c73b"
+    },
+    "dynamic": {
+      "blob": "e7d245d9457390d161783651f67f2d733d1bf0eb",
+      "lock": "refresh",
+      "path": "Silicon/Xring/O1Pkg/Include/O1DynamicRam.h",
+      "role": "o1",
+      "sha256": "46ec3d2471bb413e69e8efb176585ae523a9cb552d597b4b6dc1009f1c75f319"
+    },
+    "entry": {
+      "blob": "0c05ffa35647ef771284b5a308165c9e9a03cd59",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumPkg/Sec/AArch64/ModuleEntryPoint.S",
+      "role": "parent",
+      "sha256": "ac62466d82cb6f1cfe3a67d59de304a60e555fac142dc36c80dace94f53fc149"
+    },
+    "fdtguid": {
+      "blob": "5a990f61f7bc3f71185844b2c22de53bd4911a1b",
+      "lock": "uefi",
+      "path": "MdePkg/Include/Guid/Fdt.h",
+      "role": "core",
+      "sha256": "f1a9b1ffc72f4f710abb373aab62abd1ab6039e52730ee9e7b66130a8a3d5a2f"
+    },
+    "helper": {
+      "blob": "6e09b1c33a52cdbf359d825f3d4039c8a3ade49c",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumPkg/Library/MemoryMapHelperLib/MemoryMapHelper.c",
+      "role": "parent",
+      "sha256": "ec9c5e0f7b9a23fabb8ad7316906742139e0c8f8e49fec74f91a7822b41d5c79"
+    },
+    "helperinf": {
+      "blob": "1aa7576b1369539b6d20b3851a85054388bfa877",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumPkg/Library/MemoryMapHelperLib/MemoryMapHelperLib.inf",
+      "role": "parent",
+      "sha256": "c002bea97077e115317c72b7b6b70b4078d3becb5ac00b0bfe63eca5e6feea90"
+    },
+    "hobguid": {
+      "blob": "c94f89a6a929485f7a53b095764e695b91850c1d",
+      "lock": "uefi",
+      "path": "MdePkg/Include/Guid/HobList.h",
+      "role": "core",
+      "sha256": "b830e2ef42bead1b9980ad52c9c9671aff6aea16ab2284ef4362bfd29a4117be"
+    },
+    "hobinf": {
+      "blob": "603cf6388232253ddb58db96aa1556d676374825",
+      "lock": "uefi",
+      "path": "MdePkg/Library/DxeHobLib/DxeHobLib.inf",
+      "role": "core",
+      "sha256": "d36ea4d50448f62620c78f69e4042834385e4e1d17771dd5de7279ef747e1994"
+    },
+    "hoblib": {
+      "blob": "800ba4b341f28270b5c992254fa70c2142c654c3",
+      "lock": "uefi",
+      "path": "MdePkg/Library/DxeHobLib/HobLib.c",
+      "role": "core",
+      "sha256": "45c6e4498c150f0218ee2ee2076fcb1afd6afe59543f3b81bbb0df85fca0feac"
+    },
+    "hobmacros": {
+      "blob": "6d04c1ca33f6d271cd41817fa024f5bcd6a4e155",
+      "lock": "uefi",
+      "path": "MdePkg/Include/Library/HobLib.h",
+      "role": "core",
+      "sha256": "1cc97a2aa907883a2261690b36f21ff52efc8963958f0290a887e8f84a520438"
+    },
+    "map": {
+      "blob": "ac6fa98b5941f0c80033645a9a2670f68dd9af34",
+      "lock": "refresh",
+      "path": "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c",
+      "role": "o1",
+      "sha256": "c382bdbd1e1c9bf5d31b3b316b430c32346ed2ec85e9755ea8fdc38d785df3aa"
+    },
+    "mapinf": {
+      "blob": "5035278d0cabc493d2412ff3dda6509b676754f4",
+      "lock": "uefi",
+      "path": "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.inf",
+      "role": "o1",
+      "sha256": "5e2d947ed6e125acea4ebcfedde40ffe4791de53c64975e2a120a0334945a585"
+    },
+    "meminit": {
+      "blob": "035254a2de8651ddf25adfa407be7aac88f96fd2",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumPkg/Library/MemoryInitPeiLib/MemoryInitPei.c",
+      "role": "parent",
+      "sha256": "dced274a5e31484b647e643fa255439a9a6f6eb5fc210671233614ed80ef2edb"
+    },
+    "meminitinf": {
+      "blob": "0ddd88cca09fbd5abe42fe151321038c85104736",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumPkg/Library/MemoryInitPeiLib/MemoryInitPeiLib.inf",
+      "role": "parent",
+      "sha256": "e67e74e0633e74d2c04b27254e9fa240aaf317cc9dee88054d8b91418662ae82"
+    },
+    "modules": {
+      "blob": "901009ac612f69713683b6c4c002b74a8a8e8e2e",
+      "lock": "uefi",
+      "path": ".gitmodules",
+      "role": "parent",
+      "sha256": "86fb199bcc333e142654fe47c3dd9c7f946bdced8dd3835bd5a40573302dc1aa"
+    },
+    "o1fdt": {
+      "blob": "80a502a9a0a6697045554e83e777bbfdca04daa7",
+      "lock": "refresh",
+      "path": "Silicon/Xring/O1Pkg/Drivers/O1FdtDxe/O1FdtDxe.c",
+      "role": "o1",
+      "sha256": "6d7c010b370afff8f052531258f87995a5306440ae667a496bb804289e8aac2c"
+    },
+    "o1inc": {
+      "blob": "ea1e875d4629c39ebbbca2837df1971be111fc65",
+      "lock": "rehearsal",
+      "path": "Silicon/Xring/O1Pkg/O1Pkg.dsc.inc",
+      "role": "o1",
+      "sha256": "c1237b7cddfb5a3af133a37a733324b1ed9af764adb39c116d47d807136c314c"
+    },
+    "o1inf": {
+      "blob": "d94174e0d4fbac41b79935aaf700a6ae9068fc67",
+      "lock": "uefi",
+      "path": "Silicon/Xring/O1Pkg/Drivers/O1FdtDxe/O1FdtDxe.inf",
+      "role": "o1",
+      "sha256": "0c2131c63fb9a74197672b87a4a32c56c6c20577636393de80324dea065d4178"
+    },
+    "package": {
+      "blob": "782e9f2c8d1e9372f9d0aba096d504320686424a",
+      "lock": "uefi",
+      "path": "package/UniXNUPkg/UniXNUPkg.dsc",
+      "role": "main",
+      "sha256": "6b2f5bbfc5d9351462f2ac0262d2223936004da7319f41652242d8aab17bdf89"
+    },
+    "parent": {
+      "blob": "12becd6aa7822be4c973770b1e65762d64c84586",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumPkg/SiliciumPkg.dsc.inc",
+      "role": "parent",
+      "sha256": "8938eec290b9e4c9e478c75f9ca948156b067a5e11e3b5bfb6dfeb2f2ee48132"
+    },
+    "peinull": {
+      "blob": "376c466a4a444ff12fb98b9eafdd9d9a2b25d3fd",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumNullPkg/Library/PlatformPeiLibNull/PlatformPeiNull.c",
+      "role": "parent",
+      "sha256": "6058b5604c7a0f3c16b7f0dae98fdb1d4cb0d467af60404c2c81ec18ed911496"
+    },
+    "peinullinf": {
+      "blob": "34af87247fea7bbc58977f5289cecd0360f841c8",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumNullPkg/Library/PlatformPeiLibNull/PlatformPeiLibNull.inf",
+      "role": "parent",
+      "sha256": "c1082107f8782ffd8a2648fde80937473398c159d3239675f5e7a3ac6e05959a"
+    },
+    "pihob": {
+      "blob": "160ffed9ae08477d4d7d5d2ae454a4d49500656d",
+      "lock": "uefi",
+      "path": "MdePkg/Include/Pi/PiHob.h",
+      "role": "core",
+      "sha256": "d561c92a1b2828b93b6fea72b9e5c7035d442c12b1726af5b1e032ebfbd1e475"
+    },
+    "ram": {
+      "blob": "fb997cedf15c6d9957dd0a5dc0f698dc69000e45",
+      "lock": "refresh",
+      "path": "package/UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.c",
+      "role": "main",
+      "sha256": "22398430f7fc3509dc04f2c30b86249de54868158498980590428f5965fbb919"
+    },
+    "raminf": {
+      "blob": "1cf1f5c7fc4429af5009a00aea49a2415b6db2b7",
+      "lock": "uefi",
+      "path": "package/UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.inf",
+      "role": "main",
+      "sha256": "844b6538f609a43a4f3ec5c8f927feb13f588854054eb6a4f13a855653dbb76f"
+    },
+    "sec": {
+      "blob": "8d586b358a5e1a8eb4f4516007efe7fb4887eb3b",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumPkg/Sec/Sec.c",
+      "role": "parent",
+      "sha256": "77639c5a4ca526b199e9bcff2271625bac9952de8b3766d6a2ec03719c5da783"
+    },
+    "secinf": {
+      "blob": "79afd196dde3695ce1b825a1596b8aa121e161dd",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumPkg/Sec/Sec.inf",
+      "role": "parent",
+      "sha256": "a340343850e43c28ecca533a2623590ddef3513219848157353a02821458e9f3"
+    },
+    "secnull": {
+      "blob": "112577b7796efb2eb7ef2c6b4878971f3e19f94a",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumNullPkg/Library/PlatformSecLibNull/PlatformSecNull.c",
+      "role": "parent",
+      "sha256": "0ac703ac4c7bf725307c18e72db484eda7323011d857092ebbf0dfb408b40a0d"
+    },
+    "secnullinf": {
+      "blob": "43f7c4eb7add280983252aee28dd07613216f084",
+      "lock": "uefi",
+      "path": "Silicon/Silicium/SiliciumNullPkg/Library/PlatformSecLibNull/PlatformSecLibNull.inf",
+      "role": "parent",
+      "sha256": "d2d414e5883679deb2fd93d2f16205bd56fc4c1cee75d0a0e392f6ab0b246256"
+    },
+    "shim": {
+      "blob": "5732b6600acbb64077e76c38e4627bcf35814ef9",
+      "lock": "uefi",
+      "path": "BootShim/BootShim.S",
+      "role": "o1",
+      "sha256": "b9ef181a3ddd91b20c41471116f92aee2ee0a873c7f75d9f38cd86922d09c33f"
+    },
+    "types": {
+      "blob": "7811d43e23d30ccda679d34265232049b691f079",
+      "lock": "uefi",
+      "path": "MdePkg/Include/AArch64/ProcessorBind.h",
+      "role": "core",
+      "sha256": "c3f547e05561baa01d0dd8caa6ddc18607122660d2700861c64b3891eb953beb"
+    },
+    "uefi": {
+      "blob": "5bd6e59a934230864d3cefc1f0d03c9862c04fa0",
+      "lock": "uefi",
+      "path": "MdePkg/Include/Uefi/UefiBaseType.h",
+      "role": "core",
+      "sha256": "3849c0033d272b7eb54042e84063145a89e3394a1e3da912db7dc27c8214e180"
+    }
+  },
+  "platforms": {
+    "both_depex_true": true,
+    "evidence_lines": {
+      "board": [
+        18,
+        54,
+        55,
+        62,
+        65
+      ],
+      "boardfv": [
+        16,
+        18,
+        40,
+        51,
+        69,
+        73
+      ],
+      "dxe": [
+        26
+      ],
+      "o1inc": [
+        10
+      ],
+      "o1inf": [
+        9,
+        10,
+        28,
+        29
+      ],
+      "package": [
+        27,
+        53,
+        56
+      ],
+      "parent": [
+        176,
+        177,
+        195,
+        197,
+        344,
+        345,
+        379,
+        383
+      ],
+      "raminf": [
+        9,
+        10,
+        30,
+        31
+      ],
+      "secinf": [
+        16,
+        17,
+        19,
+        23,
+        39,
+        42,
+        43,
+        44,
+        48
+      ]
+    },
+    "jinghu_explicit_fdt_component": true,
+    "o1_gitlink_to_parent_verified": false,
+    "parent_gitlink_to_core_verified": true,
+    "ramdisk_explicit_in_examined_board_lists": false,
+    "ramdisk_explicit_in_unixnu_package": true,
+    "relative_dxe_dispatch_order_proven": false,
+    "selected_images_contain_both_drivers": null,
+    "silicium_parent_is_comparison_only": true,
+    "unixnu_link_to_compared_core_verified": false
+  },
+  "revisions": {
+    "Project-Silicium/Mu-Silicium": "afbb34fc538b63ded6b767e644f800c55313e854",
+    "UniXNU/UniXNU": "71222d64edd2abc26488368adf49898a08c5b0ed",
+    "ayyy7128/Mu-XringO1": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+    "microsoft/mu_basecore": "e6a6ed8c952a8562f220365c5a45259b2b105657"
+  },
+  "same_fdt_proven": false,
+  "same_firmware_identity": null,
+  "source_checked": true,
+  "status": "source-comparison",
+  "target_ready": false,
+  "upstream_code_executed": false
+}

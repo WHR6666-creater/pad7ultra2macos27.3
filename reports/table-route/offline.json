@@ -1,0 +1,21 @@
+{
+  "accepted": 180,
+  "actual_base_tree": null,
+  "actual_entry_hob": null,
+  "actual_initrd_bytes": null,
+  "actual_ramdisk_published": null,
+  "actual_table_installed": null,
+  "authorized_increment_bytes": 0,
+  "bootable": false,
+  "current_public_provider_type": 4,
+  "device_verified": false,
+  "firmware_changed": false,
+  "hob_emitted": false,
+  "media_accessed": false,
+  "physical_memory_accessed": false,
+  "rejected": 741,
+  "required_type": 9,
+  "selected_for_boot": false,
+  "status": "synthetic-only",
+  "type4_control": "rejected"
+}

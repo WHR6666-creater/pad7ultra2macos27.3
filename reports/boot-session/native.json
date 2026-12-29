@@ -1,0 +1,71 @@
+{
+  "actual_device_bytes": null,
+  "actual_free_bytes": null,
+  "authorized_increment_bytes": 0,
+  "bank2_claimed_bytes": 0,
+  "bootable": false,
+  "cases": {
+    "16384-early-auto": {
+      "actual_bytes": 4227858432,
+      "adt_bit_changes": 6944,
+      "arg_bit_changes": 9216,
+      "short_views": 868
+    },
+    "16384-early-config": {
+      "actual_bytes": 2147483648,
+      "adt_bit_changes": 6944,
+      "arg_bit_changes": 9216,
+      "short_views": 868
+    },
+    "16384-late-config": {
+      "actual_bytes": 5754585088,
+      "adt_bit_changes": 6944,
+      "arg_bit_changes": 9216,
+      "short_views": 868
+    },
+    "16384-partial": {
+      "actual_bytes": 5754580992,
+      "adt_bit_changes": 6944,
+      "arg_bit_changes": 9216,
+      "short_views": 868
+    },
+    "4096-early-auto": {
+      "actual_bytes": 4227858432,
+      "adt_bit_changes": 6944,
+      "arg_bit_changes": 9216,
+      "short_views": 868
+    },
+    "4096-early-config": {
+      "actual_bytes": 2147483648,
+      "adt_bit_changes": 6944,
+      "arg_bit_changes": 9216,
+      "short_views": 868
+    },
+    "4096-late-config": {
+      "actual_bytes": 5754585088,
+      "adt_bit_changes": 6944,
+      "arg_bit_changes": 9216,
+      "short_views": 868
+    },
+    "4096-partial": {
+      "actual_bytes": 5754580992,
+      "adt_bit_changes": 6944,
+      "arg_bit_changes": 9216,
+      "short_views": 868
+    }
+  },
+  "compilers": [
+    "msvc",
+    "clang"
+  ],
+  "counts_per_compiler": {
+    "accepted": 659,
+    "rejected": 136901
+  },
+  "device_verified": false,
+  "disagreements": 0,
+  "executed_target_code": false,
+  "provenance_proven": false,
+  "source": "synthetic",
+  "status": "host-verified"
+}

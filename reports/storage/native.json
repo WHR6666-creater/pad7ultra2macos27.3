@@ -1,0 +1,42 @@
+{
+  "address_only_cases": 1,
+  "backing": "immutable Python bytes",
+  "blocked": [
+    "O80 normal-LUN identity, media geometry and read scope",
+    "queue ownership, controller DMA reachability, IOMMU and cache contract",
+    "26C62 IOKit ABI and hardware validation"
+  ],
+  "chunks": 5475,
+  "compiler": "MSVC 14.41.34120 /std:c11 /W4 /WX x64",
+  "compiler_checks": {
+    "x64_static_analysis": "passed",
+    "x86_compile_only": "passed"
+  },
+  "device_verified": false,
+  "image_unchanged": true,
+  "kind": "synthetic",
+  "memory_replays": 258,
+  "mu_reference": {
+    "commit": "4dccb88119fe24788c847506da57f095996b7e79",
+    "header_sha256": "d9f20498bdbd76fd8f578308e8ddbf404413a277626e414127671c809dad3d6d",
+    "license": "BSD-2-Clause-Patent",
+    "matched_chunks": 5475,
+    "status": "host-verified"
+  },
+  "quarantined_faults": 270,
+  "rejected_requests": 325,
+  "sample_chunks": [
+    16,
+    16,
+    5
+  ],
+  "seed": 71280512,
+  "sources_sha256": {
+    "drivers/storage/JinghuUfs.c": "f9a19ca59c5699a0fab6ddb96087f8d1bff2798a19a161026fc2972b3641899c",
+    "drivers/storage/JinghuUfs.h": "da61feccc7a86e95705cf3987a45f7ba8b3a67d4fc3b4c4191a619c4054ec505",
+    "tests/test_ufs_compare.c": "1060bcd4c6c5f19d0b120cc1dee6e77b2ab032a69e5e3d4fa3f5d3b1ed1d1cf6",
+    "tools/ufs_host.py": "0f67e6619ae53bb9fe0b860b767ba40dcb9759d8fbcb3aa2098da79e4202c285",
+    "tools/ufs_replay.py": "87d31c5082d17e7f516f003fd4a133fa6005762afbea4151721cee3b58443223"
+  },
+  "status": "host-verified"
+}

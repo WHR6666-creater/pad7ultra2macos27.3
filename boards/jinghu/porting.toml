@@ -1,0 +1,189 @@
+schema_version = 1
+
+[device]
+name = "jinghu"
+soc = "XRING O1"
+os_profile = "macos-27.3-26C5035r"
+summary = "O80 主机审计工程。仅作结构解析，26C62 仍阻断。"
+
+[[area]]
+id = "configuration"
+status = "planned"
+components = ["ArmDTPlatform"]
+paths = ["board.toml"]
+inputs = ["macOS arm64e 分层配置"]
+configuration = ["board.toml 仅用于核查macOS arm64e 分层配置"]
+procedure = ["解析 Format 2 四层配置"]
+findings = ["通用选择器仍命中 26C5035r"]
+completion = ["26C62 清单、内核和 ABI 一致"]
+limits = ["通用选择器仍命中 26C5035r，目标机未验证"]
+next_action = ["解析 Format 2 四层配置，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "firmware"
+status = "planned"
+components = ["DarwinBoot"]
+paths = ["dts/jinghu.dts"]
+inputs = ["O80 LiveFDT 和同次 EFI 终图"]
+configuration = ["dts/jinghu.dts 仅用于核查O80 LiveFDT 和同次 EFI 终图"]
+procedure = ["核对配置表及内存生命周期"]
+findings = ["BootServicesData 中存在 FDT 副本"]
+completion = ["保留副本和全部活跃分配"]
+limits = ["BootServicesData 中存在 FDT 副本，目标机未验证"]
+next_action = ["核对配置表及内存生命周期，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "cpu"
+status = "planned"
+components = ["ArmCpu"]
+paths = ["dts/jinghu.dts"]
+inputs = ["O1 10 核与 GICv3"]
+configuration = ["dts/jinghu.dts 仅用于核查O1 10 核与 GICv3"]
+procedure = ["核对 PPI、GIC 和 CPU 拓扑"]
+findings = ["静态 PPI 与固件中断号相符"]
+completion = ["逐核 MPIDR、IPI 与 CNTFRQ 均有证据"]
+limits = ["静态 PPI 与固件中断号相符，目标机未验证"]
+next_action = ["核对 PPI、GIC 和 CPU 拓扑，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "memory"
+status = "planned"
+components = []
+paths = ["dts/jinghu.dts"]
+inputs = ["O80 固件描述符、FDT 与 DMA"]
+configuration = ["dts/jinghu.dts 仅用于核查O80 固件描述符、FDT 与 DMA"]
+procedure = ["重放夹具和区间回归"]
+findings = ["Bank2 无许可且高于主窗口"]
+completion = ["接管、拒绝页和保留区逐页一致"]
+limits = ["Bank2 无许可且高于主窗口，目标机未验证"]
+next_action = ["重放夹具和区间回归，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "storage"
+status = "planned"
+components = []
+paths = ["dts/jinghu.dts"]
+inputs = ["UFS 几何和 DMA 归属"]
+configuration = ["dts/jinghu.dts 仅用于核查UFS 几何和 DMA 归属"]
+procedure = ["用内存块设备拒绝写请求"]
+findings = ["不能沿用 O81A 的卷布局"]
+completion = ["只读传输可复现且地址均可达"]
+limits = ["不能沿用 O81A 的卷布局，目标机未验证"]
+next_action = ["用内存块设备拒绝写请求，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "display"
+status = "planned"
+components = ["GopFramebuffer"]
+paths = ["dts/jinghu.dts"]
+inputs = ["双 DSI 面板选择和 GOP"]
+configuration = ["dts/jinghu.dts 仅用于核查双 DSI 面板选择和 GOP"]
+procedure = ["验证帧缓冲映射及旋转"]
+findings = ["退出引导服务后刷新待证"]
+completion = ["稳定可见帧与桌面分别验收"]
+limits = ["退出引导服务后刷新待证，目标机未验证"]
+next_action = ["验证帧缓冲映射及旋转，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "input"
+status = "planned"
+components = []
+paths = ["dts/jinghu.dts"]
+inputs = ["GT7997F、Nanosic 和 HID"]
+configuration = ["dts/jinghu.dts 仅用于核查GT7997F、Nanosic 和 HID"]
+procedure = ["重放触控与键盘事件"]
+findings = ["O81A 的触控控制器不同"]
+completion = ["轨迹、抬起与热插拔正确"]
+limits = ["O81A 的触控控制器不同，目标机未验证"]
+next_action = ["重放触控与键盘事件，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "gpu"
+status = "planned"
+components = []
+paths = ["feeds.toml"]
+inputs = ["XringMaliCsf 和 NativeMaliMetal"]
+configuration = ["feeds.toml 仅用于核查XringMaliCsf 和 NativeMaliMetal"]
+procedure = ["核对传输 ABI 与合成证据"]
+findings = ["同源接口不保证 macOS 运行时兼容"]
+completion = ["WindowServer 硬件合成与恢复可重现"]
+limits = ["同源接口不保证 macOS 运行时兼容，目标机未验证"]
+next_action = ["核对传输 ABI 与合成证据，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "network"
+status = "planned"
+components = []
+paths = ["dts/jinghu.dts"]
+inputs = ["MT6639 Wi-Fi 与蓝牙"]
+configuration = ["dts/jinghu.dts 仅用于核查MT6639 Wi-Fi 与蓝牙"]
+procedure = ["比对 UART 和共享电源资源"]
+findings = ["O80 共存与唤醒待证"]
+completion = ["独立连接和并发稳定"]
+limits = ["O80 共存与唤醒待证，目标机未验证"]
+next_action = ["比对 UART 和共享电源资源，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "audio"
+status = "planned"
+components = []
+paths = ["dts/jinghu.dts"]
+inputs = ["O80 音频路由"]
+configuration = ["dts/jinghu.dts 仅用于核查O80 音频路由"]
+procedure = ["核对编解码器和时钟"]
+findings = ["未绑定板级时钟"]
+completion = ["扬声器与麦克风各有测试"]
+limits = ["未绑定板级时钟，目标机未验证"]
+next_action = ["核对编解码器和时钟，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "power"
+status = "planned"
+components = []
+paths = ["dts/jinghu.dts"]
+inputs = ["电池、热控、协商记录"]
+configuration = ["dts/jinghu.dts 仅用于核查电池、热控、协商记录"]
+procedure = ["仅校验被动观测表"]
+findings = ["无协商与功率实测"]
+completion = ["逐端口确认且保留原厂保护"]
+limits = ["无协商与功率实测，目标机未验证"]
+next_action = ["仅校验被动观测表，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "packaging"
+status = "planned"
+components = []
+paths = ["configs/jinghu_macos_defconfig"]
+inputs = ["正式版受权输入和板级配置"]
+configuration = ["configs/jinghu_macos_defconfig 仅用于核查正式版受权输入和板级配置"]
+procedure = ["检查构建拒绝条件"]
+findings = ["示例标记启用，缺少必要资源"]
+completion = ["所有输入可核验并另获授权"]
+limits = ["示例标记启用，缺少必要资源，目标机未验证"]
+next_action = ["检查构建拒绝条件，补齐 O80 正式版证据"]
+evidence = []
+
+[[area]]
+id = "diagnostics"
+status = "planned"
+components = []
+paths = ["board.toml"]
+inputs = ["O1RamoopsConsole 与脱敏日志"]
+configuration = ["board.toml 仅用于核查O1RamoopsConsole 与脱敏日志"]
+procedure = ["验证环形缓冲区重放"]
+findings = ["日志区域须从内存中扣除"]
+completion = ["证据可重复并与启动会话对应"]
+limits = ["日志区域须从内存中扣除，目标机未验证"]
+next_action = ["验证环形缓冲区重放，补齐 O80 正式版证据"]
+evidence = []

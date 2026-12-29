@@ -1,0 +1,46 @@
+{
+  "arch": null,
+  "artifact": {
+    "ProductBuildVersion": null,
+    "ProductVersion": null,
+    "classification": "unknown"
+  },
+  "blocked": [
+    "artifact.ProductBuildVersion.missing_or_invalid",
+    "artifact.ProductVersion.missing_or_invalid",
+    "artifact.target_not_confirmed",
+    "manifest.abi.incomplete_or_extra",
+    "manifest.abi.missing",
+    "manifest.arch.missing_or_invalid",
+    "manifest.profile.missing_or_invalid",
+    "manifest.required_components.missing_or_invalid",
+    "manifest.unresolved_source_blockers",
+    "observation.missing",
+    "resolved.ProductBuildVersion.missing_or_invalid",
+    "resolved.ProductVersion.missing_or_invalid",
+    "resolved.target_not_confirmed",
+    "system_version.missing"
+  ],
+  "boot_authorized": false,
+  "cache_key": "candidate/unknown-unknown/unknown-unknown/8f2b09ec494de22b5fe88d8827e5c79e30b01425e24bead30212f893a966eeea",
+  "device_verified": false,
+  "expected_abi": {},
+  "inputs_sha256": {
+    "manifest": "dc2599bc1215b4b05aa61cd9c6c56b50287330fe89ef9a50398ed10d7d836372"
+  },
+  "kind": "candidate",
+  "observed_abi": {},
+  "profile": null,
+  "required_components": [],
+  "resolved": {
+    "ProductBuildVersion": null,
+    "ProductVersion": null,
+    "classification": "unknown"
+  },
+  "schema_version": 1,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3"
+  }
+}

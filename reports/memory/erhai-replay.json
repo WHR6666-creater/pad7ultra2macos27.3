@@ -1,0 +1,20 @@
+{
+  "status": "host-verified",
+  "device_verified": false,
+  "kind": "synthetic",
+  "assumptions": "synthetic DDR/regionN and fixed reservations callback only. No OnePlus address reused.",
+  "checks": [
+    {
+      "commit": "c5dee36fa8637bc6b558168fc0609f5ae8750547",
+      "valid_dtb": 128,
+      "truncated_dtb_rejected": 128,
+      "comparison": "C, Python and independent interval engine"
+    },
+    {
+      "commit": "8ba1bacd308cd8c9f370867ffa0f331450a854c4",
+      "valid_dtb": 128,
+      "truncated_dtb_rejected": 128,
+      "comparison": "C, Python and independent interval engine"
+    }
+  ]
+}

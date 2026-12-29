@@ -1,0 +1,332 @@
+[
+  {
+    "area": "设备身份",
+    "category": "可以直接引用",
+    "upstream": "mi",
+    "file": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad.dtsi",
+    "symbol": "XiaoMi,Franklin1-o80-pad",
+    "target": "O80",
+    "decision": "板型、根节点 cells 和产品选择宏已核对",
+    "blocked": "同次固件的板号、SKU 和批次"
+  },
+  {
+    "area": "Format 2",
+    "category": "可以直接引用",
+    "upstream": "main",
+    "file": "scripts/unixnu/profiles.py",
+    "symbol": "def load(",
+    "target": "UniXNU",
+    "decision": "已通过锁定的 Context 和 porting-record.validate 解析，example 保护有效",
+    "blocked": "正式版 profile 和完整组件依赖"
+  },
+  {
+    "area": "同芯片模板",
+    "category": "仅借鉴方法",
+    "upstream": "violin",
+    "file": "board.toml",
+    "symbol": "owned_memory_size",
+    "target": "O81A",
+    "decision": "仅借鉴分层。其 11.75 GiB 描述与 8 GiB 管理窗口都不复制",
+    "blocked": "O80 固件版本、内存、存储几何和卷标识"
+  },
+  {
+    "area": "固件交接",
+    "category": "改接口后复用",
+    "upstream": "mu",
+    "file": "Silicon/Xring/O1Pkg/Drivers/O1FdtDxe/O1FdtDxe.c",
+    "symbol": "O1FdtDxeInitialize",
+    "target": "O80 固件",
+    "decision": "LiveFDT 复制到 BootServicesData，副本及原件均保留",
+    "blocked": "最终地址、有效期和 EFI 图与同次 FDT"
+  },
+  {
+    "area": "Linux 交接",
+    "category": "仅借鉴方法",
+    "upstream": "linux",
+    "file": "uefi/O1LinuxBoot/O1LinuxBoot.c",
+    "symbol": "EfiGetSystemConfigurationTable",
+    "target": "O80 Linux",
+    "decision": "区分继承的 LiveFDT 与下游 /chosen 更新",
+    "blocked": "交接时点、initrd 和加载器占用"
+  },
+  {
+    "area": "动态内存基线",
+    "category": "仅借鉴方法",
+    "upstream": "one15",
+    "file": "boot/darwin/ErhaiMemoryFdt.c",
+    "symbol": "int em_parse_fdt",
+    "target": "一加 v0.15.0",
+    "decision": "借鉴 DDR 与许可交集、固定保留和双实现比对",
+    "blocked": "O1 无法假定相同 DDR 节点、引导器和地址"
+  },
+  {
+    "area": "动态内存对照",
+    "category": "仅借鉴方法",
+    "upstream": "one17",
+    "file": "tools/erhai-memory.py",
+    "symbol": "def physical_layout",
+    "target": "一加 v0.17.0",
+    "decision": "核心 Python AST 相同，新增 I²C 查找与测试",
+    "blocked": "只对照，不切换至 26C91"
+  },
+  {
+    "area": "Bank0 和 Bank1",
+    "category": "改接口后复用",
+    "upstream": "mu",
+    "file": "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c",
+    "symbol": "gMemoryDescriptor[]",
+    "target": "O80 12 GiB",
+    "decision": "六段 Conv 与历史夹具一致。独立扣除 128 MiB DXE 堆",
+    "blocked": "固件退出后每段所有权和仍运行的 DMA"
+  },
+  {
+    "area": "保留区",
+    "category": "可以直接引用",
+    "upstream": "mi",
+    "file": "xring-dts/O1/soc/O1_reserved_memory.dtsi",
+    "symbol": "wifi_mcu_emi:",
+    "target": "O1",
+    "decision": "固定 reg 实际取值与动态申请分开。10 个活跃申请合计 811 MiB",
+    "blocked": "最终叠加树、分配结果及固件保留清单"
+  },
+  {
+    "area": "Bank2",
+    "category": "未知",
+    "upstream": "mu",
+    "file": "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c",
+    "symbol": "Bank 2:",
+    "target": "O80 12 GiB",
+    "decision": "仅有注释，缺少 Conv 条目。整个 Bank2 隔离",
+    "blocked": "独立所有权、别名、PA 位宽、IOMMU 和生命周期"
+  },
+  {
+    "area": "窗口与窗外表",
+    "category": "改接口后复用",
+    "upstream": "db",
+    "file": "DarwinBootPkg/Driver/MemoryWindow.h",
+    "symbol": "DarwinOutsideRangesEx (",
+    "target": "UEFI",
+    "decision": "加载器可列上下两侧，保守模型只准无受限属性的普通内存",
+    "blocked": "32 MiB 对齐下的内核偏移与完整引导头空间"
+  },
+  {
+    "area": "XNU 接管",
+    "category": "需另写",
+    "upstream": "main",
+    "file": "profiles/os/macos-27.3-26C5035r/patches/xnu-12377/window-outside-memory-adoption.patch",
+    "symbol": "end > gPhysBase",
+    "target": "测试版补丁",
+    "decision": "额外接管只接受低于 gPhysBase 且在 DRAM 边界内的段。Bank2 不符合",
+    "blocked": "26C62 配套补丁、pmap 页表及 DMA 安全"
+  },
+  {
+    "area": "页元数据",
+    "category": "仅借鉴方法",
+    "upstream": "xnu",
+    "file": "osfmk/arm/pmap/pmap_data.c",
+    "symbol": "pv_head_size = round_page",
+    "target": "公开 XNU",
+    "decision": "页属性与反向映射表按覆盖跨度估算",
+    "blocked": "vm_page、附加页表和真实分配量"
+  },
+  {
+    "area": "CPU",
+    "category": "改接口后复用",
+    "upstream": "mi",
+    "file": "xring-dts/O1/soc/O1_cpu.dtsi",
+    "symbol": "cpu-map {",
+    "target": "O1",
+    "decision": "10 核 4 簇，静态顺序为 2+2+4+2，与 O1 公用 DTS 一致",
+    "blocked": "各核 MPIDR、arm64e 特性和 PSCI"
+  },
+  {
+    "area": "GICv3",
+    "category": "改接口后复用",
+    "upstream": "mi",
+    "file": "xring-dts/O1/soc/O1_gic.dtsi",
+    "symbol": "redistributor-stride",
+    "target": "O1",
+    "decision": "GICD 与 GICR 基址对应 Mu，十份步长与区域长度匹配",
+    "blocked": "在线核亲和性、ITS 状态及 IPI"
+  },
+  {
+    "area": "计时器",
+    "category": "改接口后复用",
+    "upstream": "mi",
+    "file": "xring-dts/O1/soc/O1_timer.dtsi",
+    "symbol": "arch_timer: timer",
+    "target": "O1",
+    "decision": "PPI 13/14/11/10 与固件 29/30/27/26 一致",
+    "blocked": "O80 CNTFRQ_EL0。7S Pro 的 38.4 MHz 未写入"
+  },
+  {
+    "area": "早期日志",
+    "category": "改接口后复用",
+    "upstream": "mu",
+    "file": "Silicon/Xring/O1Pkg/Library/O1RamLogLib/O1RamLogLib.c",
+    "symbol": "PERSISTENT_RAM_BUFFER",
+    "target": "O1 DEBUG",
+    "decision": "只读环形区重放。控制台处于已排除的 pstore 内",
+    "blocked": "同一轮日志、头部与写入进度一致性"
+  },
+  {
+    "area": "UFS",
+    "category": "改接口后复用",
+    "upstream": "common",
+    "file": "drivers/XringUfs/XringUfsBlock.cpp",
+    "symbol": "reportWriteProtection",
+    "target": "O81A",
+    "decision": "离线只允许 READ(10) 分片，拒绝默认 LUN 和写方向",
+    "blocked": "目标只读范围、容量、缓存和 IOMMU"
+  },
+  {
+    "area": "UFS 队列",
+    "category": "未知",
+    "upstream": "mi",
+    "file": "xring-dts/O1/soc/O1_ufs.dtsi",
+    "symbol": "xring,ufs-mcq-enabled",
+    "target": "O1",
+    "decision": "DT 配置 MCQ，当前原型只支持已确认的 legacy 队列",
+    "blocked": "接管时实际队列和 DMA 静止证据"
+  },
+  {
+    "area": "GOP",
+    "category": "改接口后复用",
+    "upstream": "mu",
+    "file": "Silicon/Xring/O1Pkg/Drivers/O1GopDxe/O1GopDxe.c",
+    "symbol": "O1GopOnExitBootServices",
+    "target": "O80 固件",
+    "decision": "退出启动服务时刷新定时器取消，完整显示保留区不回收",
+    "blocked": "持续扫描、旋转、颜色和帧缓冲生命周期"
+  },
+  {
+    "area": "面板",
+    "category": "需另写",
+    "upstream": "mi",
+    "file": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_display_overlay.dtsi",
+    "symbol": "build_id = <",
+    "target": "O80",
+    "decision": "三组面板需分批次，P3 的 60 Hz 模式也可能有 120 Hz TE",
+    "blocked": "面板 ID 与实际帧扫描证据"
+  },
+  {
+    "area": "触控 SPI",
+    "category": "需另写",
+    "upstream": "win",
+    "file": "README.md",
+    "symbol": "NT36536",
+    "target": "O80 与 O81A",
+    "decision": "GT7997F 和 NT36536 分开，禁止复制控制器初始化",
+    "blocked": "采样边界、SPI 版本及 IRQ"
+  },
+  {
+    "area": "触控 Linux",
+    "category": "仅借鉴方法",
+    "upstream": "linux",
+    "file": "tools/jinghu-touchd/jinghu-touchd.c",
+    "symbol": "RAW_BYTE_OFF",
+    "target": "O80 Linux",
+    "decision": "51×76 矩阵，按上层字段起点解释偏移",
+    "blocked": "无接触与定位帧校准、接触 ID 稳定性"
+  },
+  {
+    "area": "触控 WoA",
+    "category": "仅借鉴方法",
+    "upstream": "win",
+    "file": "drivers/touch/goodix_7997f_jinghu/o1touch.c",
+    "symbol": "tlv_ready",
+    "target": "O80 Windows",
+    "decision": "完整帧按 TLV 单独解析，输出离线 HID 逻辑事件",
+    "blocked": "Darwin IOHID 接收、唤醒和误触"
+  },
+  {
+    "area": "键盘盖",
+    "category": "需另写",
+    "upstream": "mi",
+    "file": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_overlay.dtso",
+    "symbol": "nanosic,803",
+    "target": "O80",
+    "decision": "重放 RX68 子集，闭盖与断链释放。霍尔定义与 violin 不同",
+    "blocked": "实物版本、lid/table 映射与供电"
+  },
+  {
+    "area": "Wi-Fi",
+    "category": "改接口后复用",
+    "upstream": "common",
+    "file": "drivers/XringWifi/XringPcie.cpp",
+    "symbol": "XringMt6639Core.h",
+    "target": "O81A",
+    "decision": "借鉴 PCIe 设备分层和 DMA 所有权约束",
+    "blocked": "O80 的共存、固件版本和电源仲裁"
+  },
+  {
+    "area": "蓝牙",
+    "category": "改接口后复用",
+    "upstream": "mi",
+    "file": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_bt_overlay.dtsi",
+    "symbol": "baudrate =",
+    "target": "O80",
+    "decision": "静态 12 Mbaud 与不同实现的速率记录不一致",
+    "blocked": "UART 工作阶段及独立键鼠连接测试"
+  },
+  {
+    "area": "G925 内核",
+    "category": "改接口后复用",
+    "upstream": "common",
+    "file": "drivers/XringMaliCsf/XringMaliCsfABI.h",
+    "symbol": "XRING_MALI_ABI_VERSION",
+    "target": "O1 公用",
+    "decision": "普通 XringMaliCsf 接口头版本 2，选择器到 24",
+    "blocked": "macOS ABI 和图形内存一致性"
+  },
+  {
+    "area": "G925 用户层",
+    "category": "需另写",
+    "upstream": "gpu",
+    "file": "runner-ios/include/xring_mali_transport.hpp",
+    "symbol": "kXringMaliMethodSyncWrittenAliases",
+    "target": "iPadOS/O81A",
+    "decision": "普通路径缺 25/26 号处理，23 号空列表条件有差异。另核 Perf 路径",
+    "blocked": "修正两端契约、WindowServer 和真实合成"
+  },
+  {
+    "area": "音频",
+    "category": "需另写",
+    "upstream": "mi",
+    "file": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_audio_overlay.dtsi",
+    "symbol": "cirrus,cs35l43",
+    "target": "O80",
+    "decision": "含 CS35L43 和 CS35L45 定义，未绑定功放和总线",
+    "blocked": "激活路由、编解码器、时钟与功耗"
+  },
+  {
+    "area": "睡眠",
+    "category": "未知",
+    "upstream": "linux",
+    "file": "README.md",
+    "symbol": "S3",
+    "target": "O80 Linux",
+    "decision": "Linux 记录禁用深睡，熄屏与恢复分别验收",
+    "blocked": "保存与恢复顺序及唤醒源"
+  },
+  {
+    "area": "温控与充电",
+    "category": "需另写",
+    "upstream": "mi",
+    "file": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_charger_mca_overlay.dtsi",
+    "symbol": "mca,protocol_pd",
+    "target": "O80",
+    "decision": "仅记录协商结果，保留原厂保护",
+    "blocked": "适配器、端口、温度、输入与电池端功率"
+  },
+  {
+    "area": "系统与应用",
+    "category": "未知",
+    "upstream": "main",
+    "file": "profiles/os/macos-27.3-26C5035r/profile.toml",
+    "symbol": "\"build\" = \"26C5035r\"",
+    "target": "通用测试版",
+    "decision": "拒绝用测试版或 26C91 替代 26C62",
+    "blocked": "正式输入、ABI、中文办公及各应用独立验收"
+  }
+]

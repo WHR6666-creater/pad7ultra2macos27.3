@@ -1,0 +1,66 @@
+{
+  "blocked": [
+    "origin_not_independently_verified",
+    "arm64e_runtime_unverified",
+    "native_boot_not_demonstrated"
+  ],
+  "bootable": false,
+  "device_verified": false,
+  "dtb_sha256": "18191e544030d8f3aee6ecf8cf7d918d4f5b8889dc5682fa75949fd82ec41e12",
+  "fdt": {
+    "cluster_sizes": [
+      2,
+      2,
+      4,
+      2
+    ],
+    "cpu_nodes": 10,
+    "declared_counter_hz": null,
+    "gic_resources_match_reference": true,
+    "timer_flags": 8,
+    "timer_intid": [
+      29,
+      30,
+      27,
+      26
+    ]
+  },
+  "kind": "synthetic",
+  "native_target": "blocked",
+  "observed_o80_hz": null,
+  "source_rechecked": true,
+  "status": "consistent",
+  "trace": {
+    "counter_hz": 38400000,
+    "cpu_by_gicr_slot": [
+      1,
+      4,
+      7,
+      0,
+      3,
+      6,
+      9,
+      2,
+      5,
+      8
+    ],
+    "cpu_count": 10,
+    "gicr_slot_by_cpu": [
+      3,
+      0,
+      7,
+      4,
+      1,
+      8,
+      5,
+      2,
+      9,
+      6
+    ],
+    "mach_hz": 24000000,
+    "timebase_ratio": [
+      5,
+      8
+    ]
+  }
+}

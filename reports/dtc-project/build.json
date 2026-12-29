@@ -1,0 +1,53 @@
+{
+  "binary_sha256": "a2a37cb9cd2f2cad7541c6d117a37210c7687844d61a9a35b95fa39debb3382a",
+  "compiled": true,
+  "compiler": "Zig 0.17.1",
+  "compiler_archive_sha256": "b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e",
+  "device_accessed": false,
+  "host_sources": {
+    "dtc_windows.c": "848b0284f9c94006da7afa5938f787db13c16f64ceeb41f5e58286adc643453e",
+    "dtc_windows.h": "70f4e4f4c7afc8eb7bed6ee027bfefba348aa76a9dc789029d584b65fc304ebf"
+  },
+  "installed": false,
+  "msvc": "14.41.34120",
+  "object_sha256": {
+    "checks": "00418843f613d1b420e17bc1e7acdc4141e65791110277692efd578602e7406c",
+    "data": "46c9371f9f60395525ac385060461fe457901875400b31724e623c8a74635fc3",
+    "dtc": "2cbfdc7b6d45566052144ed0c461772d38db5a51b6ae36feeada8c349684d496",
+    "dtc-lexer.lex": "260e04b14996e7fca4dce2353cd239f116b66bc9541a7823cb4fda5a0116fe33",
+    "dtc-parser.tab": "9c966c42e6c92305f9869f47fa0820009bb344de4c4f35594405ceb997d9f68a",
+    "dtc_windows": "2dbab977a48640663b2d098514b14f644758f1755335210e6f7967992cfdd35f",
+    "flattree": "3c12dbab4e4d8b7b888630a227f2b078e7efd927ef278b97568c463e1e8f1570",
+    "fstree": "a1a1a9389484a7cb9cf282a4fa917be2cf9266bb0f86493a5d648659b2805100",
+    "livetree": "1113d244f84e6c73c3f92619fec965b6b575b1efcfbc74efb8e6b1b26d07a221",
+    "srcpos": "3947286efb6cbf8bfca0834a0dc527081b5752804d3863c8e8addab9d25cc519",
+    "treesource": "26906d6f112cf13eb1fe2aeed6f0e50e8dd144293113e9e39c12ea56b8ed5b99",
+    "util": "0d40772d1fc60246ec7e56020fc1fb31fd28722e20a9927a90a4314f1cff6106"
+  },
+  "original_frontend": [
+    "dtc-lexer.lex.c",
+    "dtc-parser.tab.c",
+    "dtc-parser.tab.h"
+  ],
+  "program": "build/dtc-project/dtc.exe",
+  "sdk": "10.0.22621.0",
+  "source_manifest_sha256": "07d68f73d4e9fe1ac0c96fe0f73d2d466df5f37eeb49fe5db0914c4d9b6898bb",
+  "source_revision": "bebc6082da0a9f5d47a1ea2edc099bf671058bd4",
+  "synthetic_only": true,
+  "target": "x86_64-windows-msvc",
+  "upstream_scripts_executed": false,
+  "upstream_units": [
+    "dtc",
+    "flattree",
+    "fstree",
+    "data",
+    "livetree",
+    "treesource",
+    "srcpos",
+    "checks",
+    "util",
+    "dtc-lexer.lex",
+    "dtc-parser.tab"
+  ],
+  "warnings": {}
+}

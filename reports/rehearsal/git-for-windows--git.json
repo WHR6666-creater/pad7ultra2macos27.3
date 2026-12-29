@@ -1,0 +1,22 @@
+{
+  "availability": "selected-source",
+  "checked_utc": "2026-12-29T07:27:31+00:00",
+  "compiled": false,
+  "expected_ref": "git version --build-options",
+  "files": {
+    "COPYING": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e",
+    "apply.c": "1a7c6a46af07d7586fe5f42cc04fd4e83ec99ce28d19dd91259fde3ebd56c811"
+  },
+  "git_blob_ids": {
+    "COPYING": "536e55524db72bd2acf175208aef4f3dfc148d42",
+    "apply.c": "93ca590b71af2cb59f781c1ca684edd17d442bae"
+  },
+  "license": "GPL-2.0 (see COPYING)",
+  "local_modifications": false,
+  "method": "GitHub connector commit, per-path blob IDs and HTTPS text",
+  "remote_resolved": true,
+  "resolved_sha": "c8dff95af823bd04181a583c03f3fbb954551c30",
+  "slug": "git-for-windows/git",
+  "source_obtained": true,
+  "url": "https://github.com/git-for-windows/git"
+}

@@ -1,0 +1,4 @@
+*.docx -text
+*.pdf -text
+*.json text eol=lf
+workspace/notes.txt text eol=lf

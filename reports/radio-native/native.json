@@ -1,0 +1,65 @@
+{
+  "checks": {
+    "decoder": {
+      "decoded": 9078,
+      "rejected": 13366
+    },
+    "fixture_steps": 62,
+    "legacy_steps": 18,
+    "ownership": {
+      "accepted": 7,
+      "denied": 23
+    },
+    "random_hid": {
+      "bt.standalone_unproven": 1,
+      "hid.packet": 30,
+      "ok": 1000,
+      "power.transition": 1,
+      "record.generation": 995,
+      "start.busy": 1
+    },
+    "state_pairs": {
+      "bt.standalone_unproven": 4,
+      "dma.busy": 27,
+      "dma.length": 4,
+      "dma.not_published": 4,
+      "dma.not_synchronized": 1,
+      "dma.wrong_client": 3,
+      "fault.latched": 73,
+      "hid.duplicate": 12,
+      "hid.packet": 4,
+      "hid.stale": 36,
+      "ok": 87,
+      "power.peer_active": 6,
+      "power.transition": 309,
+      "reset.peer_active": 3,
+      "resume.unconfirmed": 4,
+      "sleep.raced": 4,
+      "sleep.unconfirmed": 1,
+      "stale.ticket": 259,
+      "start.busy": 62,
+      "start.duplicate": 24,
+      "wake.incomplete": 20,
+      "wake.unarmed": 2
+    },
+    "uart": {
+      "evidence.missing": 397,
+      "ok": 3
+    }
+  },
+  "device_verified": false,
+  "fixture_sha256": "7f882b6c8a2441e9f22b9bc7fdbe9081e3f5bfa2dec05ef0fbc398e26f8fb8de",
+  "hardware_commands": 0,
+  "kind": "synthetic",
+  "legacy_sha256": "317ba79e1e2256568c4a679874d8dc025c8afe8aad3e043d8c745acf28f7966d",
+  "seed": 107188352,
+  "sources": {
+    "drivers/radio/JinghuRadio.c": "b82b93ba6e5cc7e83db75e47deaf20bc7fd8a43b645bb774992dce8562f14248",
+    "drivers/radio/JinghuRadio.h": "639b9dacf7f16daf9491d0b41b25bae815278aedc72c475556ccc31841107459"
+  },
+  "status": "host-verified",
+  "targets_static_only": [
+    "arm64-apple-darwin",
+    "arm64e-apple-darwin"
+  ]
+}

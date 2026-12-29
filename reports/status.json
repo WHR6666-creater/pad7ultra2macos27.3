@@ -1,0 +1,560 @@
+{
+  "target": "O80 12GB+512GB / native macOS 27.3 26C62",
+  "device_verified": false,
+  "stages": [
+    {
+      "feature": "P0 公共源码锁与哈希",
+      "status": "host-verified",
+      "evidence": "repo-lock.json",
+      "blocked": [
+        "上游 target 均未完整构建"
+      ]
+    },
+    {
+      "feature": "Format 2 与覆盖解析",
+      "status": "host-verified",
+      "evidence": "reports/schema.json",
+      "blocked": [
+        "登记主线仍为 26C5035r。显式 26C62 检查板保留 example=true，缺 O80 资源和 ABI"
+      ]
+    },
+    {
+      "feature": "26C62 产物与 ABI",
+      "status": "implemented",
+      "evidence": "reports/os/profiles.md",
+      "blocked": [
+        "正式版检查样例仅通过解析，缺少授权系统输入、O80 运行期和接口证据"
+      ]
+    },
+    {
+      "feature": "FDT、EFI、保留区和交接上限",
+      "status": "host-verified",
+      "evidence": "reports/memory/linked/summary.json",
+      "blocked": [
+        "只有合成 DTB 和 EFI"
+      ]
+    },
+    {
+      "feature": "Bank0、Bank1 与 Bank2 区间模型",
+      "status": "host-verified",
+      "evidence": "reports/memory/window.json",
+      "blocked": [
+        "Bank2 归属、内核和 DMA 路径未证实"
+      ]
+    },
+    {
+      "feature": "XNU 内存接管与空闲量",
+      "status": "planned",
+      "evidence": "reports/memory/assessment.md",
+      "blocked": [
+        "没有同次内核日志"
+      ]
+    },
+    {
+      "feature": "CPU、GIC、计时器和日志重放",
+      "status": "host-verified",
+      "evidence": "reports/platform-native.json",
+      "blocked": [
+        "未读目标寄存器和各核状态"
+      ]
+    },
+    {
+      "feature": "只读 UFS 协议与内存模拟",
+      "status": "host-verified",
+      "evidence": "reports/storage/native.json",
+      "blocked": [
+        "LUN、MCQ 与 DMA 未核实"
+      ]
+    },
+    {
+      "feature": "GOP 与面板时序核查",
+      "status": "host-verified",
+      "evidence": "reports/input/panels.json",
+      "blocked": [
+        "面板 ID、EBS 后刷新和实际帧率未知"
+      ]
+    },
+    {
+      "feature": "THP、键盘盖和逻辑 HID",
+      "status": "host-verified",
+      "evidence": "reports/input/native.json",
+      "blocked": [
+        "待 O80 捕获、IOHID 对接与唤醒"
+      ]
+    },
+    {
+      "feature": "MT6639 双无线仲裁",
+      "status": "host-verified",
+      "evidence": "reports/radio/replay.json",
+      "blocked": [
+        "未核对固件、UART 模式和 DMA 路径"
+      ]
+    },
+    {
+      "feature": "G925 普通及 Perf 两条接口路径",
+      "status": "host-verified",
+      "evidence": "reports/mali-bridge/source.json",
+      "blocked": [
+        "普通路径缺 25/26 号接口且 23 号条件有差异。Perf v2.6b 有扩展，实际组合、同步和提交均未验证"
+      ]
+    },
+    {
+      "feature": "音频实机通路及休眠驱动",
+      "status": "planned",
+      "evidence": "reports/board-delta.md",
+      "blocked": [
+        "无激活路由、时钟和恢复证据"
+      ]
+    },
+    {
+      "feature": "功耗记录和应用验收表校验",
+      "status": "host-verified",
+      "evidence": "reports/acceptance/acceptance.md",
+      "blocked": [
+        "没有充电或应用实测"
+      ]
+    },
+    {
+      "feature": "原生桌面、图形合成与应用",
+      "status": "planned",
+      "evidence": "reports/acceptance/acceptance.json",
+      "blocked": [
+        "缺少设备、匹配系统和可重复日志"
+      ]
+    },
+    {
+      "feature": "增量源码锁及逐路径差异",
+      "status": "host-verified",
+      "evidence": "reports/refresh-20261229/index.md",
+      "blocked": [
+        "后续浮动分支和上游完整构建未验证"
+      ]
+    },
+    {
+      "feature": "Mu 动态主区与同次记录绑定",
+      "status": "host-verified",
+      "evidence": "reports/memory/dynamic/native.json",
+      "blocked": [
+        "缺少 12+512 同次 LiveFDT、EFI 与动态交接实证"
+      ]
+    },
+    {
+      "feature": "10 个动态池位置敏感性",
+      "status": "host-verified",
+      "evidence": "reports/memory/dynamic/pools/summary.md",
+      "blocked": [
+        "实际生效范围、分配时点与回收状态未知"
+      ]
+    },
+    {
+      "feature": "26C62 独立 Format 2 解析",
+      "status": "host-verified",
+      "evidence": "reports/osdelta/dry/format2.json",
+      "blocked": [
+        "示例板，原生二进制、运行期和 O80 ABI 未验证"
+      ]
+    },
+    {
+      "feature": "音频拓扑与 PCM 离线重放",
+      "status": "host-verified",
+      "evidence": "reports/audio/native.json",
+      "blocked": [
+        "硬件通路、功放保护和音量均未验证"
+      ]
+    },
+    {
+      "feature": "独立休眠与唤醒记录核查",
+      "status": "host-verified",
+      "evidence": "reports/sleep/summary.md",
+      "blocked": [
+        "缺同轮驻留计数及外设恢复日志"
+      ]
+    },
+    {
+      "feature": "整机功率与 SoC 记录核对",
+      "status": "host-verified",
+      "evidence": "reports/energy/summary.md",
+      "blocked": [
+        "缺实机日常负载、机身温度和功率轨记录"
+      ]
+    },
+    {
+      "feature": "O80 充电策略与热区源声明",
+      "status": "host-verified",
+      "evidence": "reports/power/evidence.md",
+      "blocked": [
+        "尚未确认量产系统的最终设备树及策略"
+      ]
+    },
+    {
+      "feature": "固定 PD 与 PPS 五档识别",
+      "status": "host-verified",
+      "evidence": "reports/power/compatibility.md",
+      "blocked": [
+        "华为 HW-200500C02 只有 5 V 2 A 静态交集，高压接收能力未知"
+      ]
+    },
+    {
+      "feature": "连接状态与报文解析",
+      "status": "host-verified",
+      "evidence": "reports/power/native.json",
+      "blocked": [
+        "角色、重传和协商仅对合成流执行。未在目标充电芯片或 26C62 内核运行"
+      ]
+    },
+    {
+      "feature": "USB-C 至少一种协议稳定充电",
+      "status": "planned",
+      "evidence": "reports/power/compatibility.json",
+      "blocked": [
+        "无目标板重复实测。不能确认固定 PD 或 PPS 的充电、功率与稳定性"
+      ]
+    },
+    {
+      "feature": "P0 与 26C62 候选分支变动复核",
+      "status": "host-verified",
+      "evidence": "reports/tip-20261229/summary.md",
+      "blocked": [
+        "变动仅对照，尚未切换或构建新分支"
+      ]
+    },
+    {
+      "feature": "26C62 设备、架构和系统层输入解析",
+      "status": "host-verified",
+      "evidence": "reports/kernel-series/format2.json",
+      "blocked": [
+        "172 项有顺序和来源，未验证全部正文及真实构建"
+      ]
+    },
+    {
+      "feature": "XNU 内存补丁上下文核对",
+      "status": "host-verified",
+      "evidence": "reports/kernel-memory/sources.json",
+      "blocked": [
+        "22 项子集，第 146 项片段头行号存在差异"
+      ]
+    },
+    {
+      "feature": "独立 Git 上下文偏移试验",
+      "status": "host-verified",
+      "evidence": "reports/kernel-gitcheck/git-check.json",
+      "blocked": [
+        "只对计数声明做隔离检查，不能判断全部补丁可应用"
+      ]
+    },
+    {
+      "feature": "Apple ARM64、ARM64e 与候选内核参数交叉编译",
+      "status": "host-verified",
+      "evidence": "reports/arm-board/build.md",
+      "blocked": [
+        "未经完整 XNU 链接，未执行 ARM 对象"
+      ]
+    },
+    {
+      "feature": "公开 XNU 复制、清零和压缩单元编译",
+      "status": "host-verified",
+      "evidence": "reports/xnu-units/summary.md",
+      "blocked": [
+        "缺目标处理器配置、完整内核及其余平台接口"
+      ]
+    },
+    {
+      "feature": "独立目录重新编译与静态库字节比对",
+      "status": "host-verified",
+      "evidence": "reports/arm-board/repeat.md",
+      "blocked": [
+        "只核同机同编译器，未在目标执行"
+      ]
+    },
+    {
+      "feature": "Windows 双编译器整板联调",
+      "status": "host-verified",
+      "evidence": "reports/host-board/matrix.md",
+      "blocked": [
+        "仅合成输入，不能替代目标板联调"
+      ]
+    },
+    {
+      "feature": "完整 26C62 内核构建与链接",
+      "status": "planned",
+      "evidence": "reports/xnu-units/summary.json",
+      "blocked": [
+        "XNU 专用 Clang、生成头、目标 SDK、O80 资源、授权组件及 ABI 均不齐"
+      ]
+    },
+    {
+      "feature": "DTC 本地源码构建与原始 FDT 对照",
+      "status": "host-verified",
+      "evidence": "reports/dtc-project/synthetic.json",
+      "blocked": [
+        "仅合成树，未取得实机最终树"
+      ]
+    },
+    {
+      "feature": "UEFI 入口及交接依赖核查",
+      "status": "host-verified",
+      "evidence": "reports/entry-source/sources.json",
+      "blocked": [
+        "实机底树和装载顺序未知，入口参数 HOB 生产者未证实"
+      ]
+    },
+    {
+      "feature": "ARM64 COFF 引导相关对象编译",
+      "status": "host-verified",
+      "evidence": "reports/uefi-units/summary.md",
+      "blocked": [
+        "仅可重定位对象，无 EFI 镜像或固件执行"
+      ]
+    },
+    {
+      "feature": "入口参数、FDT 副本与 initrd 区间核算",
+      "status": "host-verified",
+      "evidence": "reports/hob-review/native.json",
+      "blocked": [
+        "未确定实际条目、扇区尾部占用及设备发布"
+      ]
+    },
+    {
+      "feature": "标准设备树表的独立只读核对",
+      "status": "host-verified",
+      "evidence": "reports/table-route/native.json",
+      "blocked": [
+        "参考 O1FdtDxe 的类型为 4，标准需要 9。尚未验证实机内存生命周期"
+      ]
+    },
+    {
+      "feature": "脱敏同轮记录与 XNU 页账本",
+      "status": "host-verified",
+      "evidence": "reports/handoff-record/demo.json",
+      "blocked": [
+        "缺同次交接、实际 XNU 接管和空闲页计数"
+      ]
+    },
+    {
+      "feature": "DarwinBoot 三阶段内存表及 BootArgs 核对",
+      "status": "host-verified",
+      "evidence": "reports/boot-session/native.json",
+      "blocked": [
+        "缺实机三阶段描述符、已验证载荷和交接副本"
+      ]
+    },
+    {
+      "feature": "Apple 设备树六字段投影",
+      "status": "host-verified",
+      "evidence": "reports/adt-projection/native.json",
+      "blocked": [
+        "仅有合成受控树，无完整实机树与同次观测"
+      ]
+    },
+    {
+      "feature": "窗内排除、低区接管与 pmap 口径",
+      "status": "host-verified",
+      "evidence": "reports/boot-session/xnu-ranges.json",
+      "blocked": [
+        "低区所有权、DMA、内核实际接管数量均未知"
+      ]
+    },
+    {
+      "feature": "Bank0 段损失、槽位与双单位内存预算",
+      "status": "host-verified",
+      "evidence": "reports/memory/budget/sources.json",
+      "blocked": [
+        "Bank2 额外许可 0 B，无稳定实机采样"
+      ]
+    },
+    {
+      "feature": "CPU、GIC 与计时器交接记录",
+      "status": "host-verified",
+      "evidence": "reports/cpu-boot/native-analysis.json",
+      "blocked": [
+        "无实际各核初始化、时钟换算归属和中断轨迹"
+      ]
+    },
+    {
+      "feature": "UFS 队列与 DMA 同轮核对",
+      "status": "host-verified",
+      "evidence": "reports/ufs-handoff/native.json",
+      "blocked": [
+        "未向控制器发命令，未读取介质或确定容量"
+      ]
+    },
+    {
+      "feature": "SMMU 子页覆盖与保护页",
+      "status": "host-verified",
+      "evidence": "reports/dma-coverage/demo.json",
+      "blocked": [
+        "未证实实际 DMA 可达性和硬件映射世代"
+      ]
+    },
+    {
+      "feature": "GOP、键盘盖和可见扫描联合重放",
+      "status": "host-verified",
+      "evidence": "reports/desk-replay/native.json",
+      "blocked": [
+        "缺实机扫描输出、显示刷新率及唤醒记录"
+      ]
+    },
+    {
+      "feature": "GT7997F 接口差异检查",
+      "status": "host-verified",
+      "evidence": "reports/goodix-delta/native.json",
+      "blocked": [
+        "未取得 O80 原始触控帧和有效标定"
+      ]
+    },
+    {
+      "feature": "多触点及触控板 HID 报文编码解码",
+      "status": "host-verified",
+      "evidence": "reports/digitizer/native.json",
+      "blocked": [
+        "物理尺寸及系统 IOHID 实际接收未核实"
+      ]
+    },
+    {
+      "feature": "无线资源仲裁和数据片段核查",
+      "status": "host-verified",
+      "evidence": "reports/radio-native/native.json",
+      "blocked": [
+        "没有目标板 Wi-Fi、蓝牙键鼠和恢复观测"
+      ]
+    },
+    {
+      "feature": "PD 及 PPS 单次连接与重复请求检查",
+      "status": "host-verified",
+      "evidence": "reports/pd-session/native.json",
+      "blocked": [
+        "没有两次真实的完整连接和功率记录"
+      ]
+    },
+    {
+      "feature": "PPS 保持、降档和退出到固定档",
+      "status": "host-verified",
+      "evidence": "reports/pps-refresh/synthetic/summary.json",
+      "blocked": [
+        "未观察真实协议、持续输入与温控"
+      ]
+    },
+    {
+      "feature": "Word、PDF、ChatGPT、Codex 和代理模式验收回放",
+      "status": "host-verified",
+      "evidence": "reports/app-session/summary.json",
+      "blocked": [
+        "仅核离线样稿和合成事件，未运行任何目标系统应用"
+      ]
+    },
+    {
+      "feature": "到手前信息核对页",
+      "status": "host-verified",
+      "evidence": "reports/arrival/index.html",
+      "blocked": [
+        "需产品实物或包装信息。核对结果不会自动授权采集"
+      ]
+    },
+    {
+      "feature": "原生启动及 WindowServer 桌面",
+      "status": "planned",
+      "evidence": "reports/next.md",
+      "blocked": [
+        "缺可复现的 26C62 启动链、设备授权和目标日志"
+      ]
+    },
+    {
+      "feature": "VM 统计的字段覆盖与重复计数核查",
+      "status": "host-verified",
+      "evidence": "docs/vm-display.md",
+      "blocked": [
+        "缺同一启动的真实页计数、采样时刻和稳定性证据"
+      ]
+    },
+    {
+      "feature": "ARM 目标对象的整数指令解释与主机对照",
+      "status": "host-verified",
+      "evidence": "reports/arm-replay/summary.md",
+      "blocked": [
+        "只覆盖 13 个入口，不解释认证调用帧、外部依赖或硬件指令，未在目标板执行"
+      ]
+    },
+    {
+      "feature": "低区保留组合的交互复算",
+      "status": "host-verified",
+      "evidence": "reports/memory/budget/index.html",
+      "blocked": [
+        "没有实机描述符，128 种组合仅用于静态区间敏感性分析"
+      ]
+    },
+    {
+      "feature": "标准设备树副本保留方式对照",
+      "status": "host-verified",
+      "evidence": "reports/table-route/policy-native.md",
+      "blocked": [
+        "仅创建合成内存副本，未接入任何固件服务",
+        "未验证原入口参数 HOB、介质发布和同次交接，未增加可用内存"
+      ]
+    },
+    {
+      "feature": "内核地址偏移与保守窗口上界",
+      "status": "host-verified",
+      "evidence": "reports/memory/budget/offset-native.md",
+      "blocked": [
+        "只验证固定源码区间的几何关系，未知载荷、偏移、实际表容量及动态分配",
+        "没有在固件中选用本地计算结果，低位接管补丁及目标内核尚未完整验证"
+      ]
+    }
+  ],
+  "charge_goal": {
+    "model": "HW-200500C02",
+    "port": "USB-C",
+    "minimum_count": 1,
+    "protocols": [
+      "pd_fixed",
+      "pps"
+    ],
+    "nominal_target_mw": 65000,
+    "other_point_mw": 60000,
+    "measured_input_mw": null,
+    "stable_compatible_protocol": null,
+    "controller_writes": false
+  },
+  "memory_goal": {
+    "description": "尽量接近 10 GiB，优先长期稳定，不以取整替代实测。11 GiB 仅保留差额对照",
+    "reference_bytes": 10737418240,
+    "comparison_bytes": 11811160064,
+    "minimum_verified_bytes": null,
+    "assumed_page_bytes": null,
+    "decimal_unit_bytes": 1000000000,
+    "binary_unit_bytes": 1073741824,
+    "bank2_authorized_increment_bytes": 0,
+    "observed_handoff_bytes": null,
+    "xnu_managed_bytes": null,
+    "free_after_boot_bytes": null,
+    "stable_on_device": null,
+    "static_geometry_16k": {
+      "kind": "synthetic",
+      "hypothetical_layout_bytes": 134217728,
+      "before_head_bytes": [
+        9960882176,
+        9994420224
+      ],
+      "after_head_bytes": [
+        9696116736,
+        9729130496
+      ],
+      "actual_kernel_offset": null
+    }
+  },
+  "official_compiler": {
+    "name": "Zig",
+    "version": "0.17.1",
+    "source": "https://ziglang.org/download/0.17.1/zig-x86_64-windows-0.17.1.zip",
+    "scope": "project-local only",
+    "installed": false
+  },
+  "hardware": {
+    "device_contacted": false,
+    "storage_writes": 0,
+    "boot_executed": false,
+    "flash_image_created": false,
+    "charge_requests_sent": 0,
+    "authorization_for_device": false
+  }
+}

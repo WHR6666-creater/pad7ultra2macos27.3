@@ -1,0 +1,4 @@
+# The recorded source and fixture digests cover exact bytes, including newlines.
+* -text
+*.docx binary
+*.pdf binary

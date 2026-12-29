@@ -1,0 +1,67 @@
+{
+  "baseline": "c5dee36fa8637bc6b558168fc0609f5ae8750547",
+  "comparison": "8ba1bacd308cd8c9f370867ffa0f331450a854c4",
+  "files": {
+    "boot/darwin/DarwinLoader.c": {
+      "add": 12,
+      "remove": 6,
+      "same": false
+    },
+    "boot/darwin/ErhaiMemoryFdt.c": {
+      "add": 186,
+      "remove": 95,
+      "same": false
+    },
+    "boot/darwin/ErhaiMemoryFdt.h": {
+      "add": 4,
+      "remove": 0,
+      "same": false
+    },
+    "boot/darwin/MemoryHandoff.inc": {
+      "add": 0,
+      "remove": 0,
+      "same": true
+    },
+    "kernel/patches/xnu-12377.121.6/local/feat-macos-memory-window-kernel-policy-and-GPU-stack-work-fo.patch": {
+      "add": 0,
+      "remove": 0,
+      "same": true
+    },
+    "kernel/patches/xnu-12377.121.6/local/fix-retain-split-outside-memory-ranges-from-the-loader.patch": {
+      "add": 0,
+      "remove": 0,
+      "same": true
+    },
+    "kernel/patches/xnu-12377.121.6/local/vm-probe-every-page-in-loader-listed-outside-memory.patch": {
+      "add": 0,
+      "remove": 0,
+      "same": true
+    },
+    "tests/boot/memory_oracle.py": {
+      "add": 0,
+      "remove": 0,
+      "same": true
+    },
+    "tests/boot/test_dynamic_memory.c": {
+      "add": 19,
+      "remove": 1,
+      "same": false
+    },
+    "tests/boot/test_dynamic_memory.py": {
+      "add": 34,
+      "remove": 0,
+      "same": false
+    },
+    "tests/boot/test_memory_map.py": {
+      "add": 0,
+      "remove": 0,
+      "same": true
+    },
+    "tools/erhai-memory.py": {
+      "add": 4,
+      "remove": 3,
+      "same": false
+    }
+  },
+  "physical_layout_ast_equal": true
+}

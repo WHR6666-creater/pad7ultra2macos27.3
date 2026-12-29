@@ -1,0 +1,48 @@
+{
+  "blocked": [
+    "no_device_evidence",
+    "runtime_policy_unknown"
+  ],
+  "contracts": [],
+  "device_verified": false,
+  "hardware_commands": 0,
+  "input_sha256": "43352f2442bc285ed9f1d0751eff56f74003c4a76d5bd1c8eae13a1460124c5b",
+  "kind": "template",
+  "measured_battery_mw": null,
+  "measured_input_mw": null,
+  "model": "HW-200500C02",
+  "port": "USB-C",
+  "record_valid": true,
+  "schema_version": 1,
+  "static": {
+    "active_contract_mw": null,
+    "fixed_12v_max_ma": 3000,
+    "kind": "static_comparison_only",
+    "ma": 2000,
+    "measured_input_mw": null,
+    "mv": 5000,
+    "pps_12v_max_ma": 3250,
+    "source_ma": 3000,
+    "static_sink_ma": 2000,
+    "twelve_volt_five_amp_in_reference": false,
+    "woa_ceiling_ma": 3000,
+    "woa_ceiling_mv": 5500
+  },
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "timeline": [],
+  "verified_5v_contract": null,
+  "verified_65w_pd": null,
+  "verified_65w_pps": null,
+  "verified_protocol": null
+}

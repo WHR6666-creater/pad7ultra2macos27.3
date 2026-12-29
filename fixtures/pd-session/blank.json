@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "model": "HW-200500C02",
+  "port": "USB-C",
+  "target": {
+    "board": "O80",
+    "device": "jinghu",
+    "ram_sku_gb": 12,
+    "storage_sku_gb": 512,
+    "soc": "XRING O1",
+    "execution": "native XNU",
+    "arch": "arm64",
+    "ProductVersion": "27.3",
+    "ProductBuildVersion": "26C62"
+  },
+  "clock": "elapsed_including_suspend_ns",
+  "format": "normalized-sop-le-no-crc",
+  "protection_policy": "oem_unchanged",
+  "kind": "template",
+  "capture": null
+}

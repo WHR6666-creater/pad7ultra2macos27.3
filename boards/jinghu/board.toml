@@ -1,0 +1,24 @@
+schema_version = 2
+
+[board]
+example = true
+name = "jinghu"
+soc = "XRING O1"
+soc_source = "xring-o1"
+kit = "jinghu"
+description = "Xiaomi Pad 7 Ultra O80 | inspection only | release 26C62 required"
+# Sole upstream macOS profile. For schema inspection only. No 26C62 inputs present.
+os_profile = "macos-27.3-26C5035r"
+
+[kernel]
+defconfig = "jinghu_macos_defconfig"
+config_fragments = ["arch:configs/common.config", "soc:configs/xring-o1.config", "os:configs/macos.config"]
+
+[device_tree]
+source = "device:dts/jinghu.dts"
+
+[components]
+include = ["ArmDTPlatform", "ArmCpu", "DarwinBoot", "GopFramebuffer"]
+
+[package.defconfig]
+"macos-27.3-26C5035r" = "jinghu_macos_defconfig"

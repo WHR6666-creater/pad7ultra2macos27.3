@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "template",
+  "target": {
+    "board": "O80",
+    "device": "jinghu",
+    "ram_sku_gb": 12,
+    "storage_sku_gb": 512,
+    "soc": "XRING O1",
+    "execution": "native XNU",
+    "arch": "arm64",
+    "ProductVersion": "27.3",
+    "ProductBuildVersion": "26C62"
+  },
+  "protection_policy": "oem_unchanged",
+  "clock": "elapsed_including_suspend_ms",
+  "power_unit": "interval_mean_mW",
+  "battery_positive": "charge",
+  "runs": []
+}

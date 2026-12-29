@@ -1,0 +1,107 @@
+{
+  "all_consistent": true,
+  "cases": [
+    {
+      "case": "word_zh_input",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "word_save",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "pdf_zoom",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "chatgpt_login",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "chatgpt_message",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "codex_cli",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "codex_desktop",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "computer_use",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "clash_system_proxy",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    },
+    {
+      "case": "clash_tun",
+      "consistent": true,
+      "consistent_rounds": 2,
+      "device_verified": false,
+      "issues": []
+    }
+  ],
+  "device_result": null,
+  "device_verified": false,
+  "gate": "no_device_evidence",
+  "kind": "synthetic",
+  "legacy_cases": 33,
+  "rounds": 2,
+  "sample": {
+    "assets_sha256": {
+      "pdf": "f81da98e190fead201765a6547403eb7b1d0f0a9fbdd848c933550ef90478c62",
+      "word": "df58bbe77a02f86efafab36637596724104d5f550639ba85b521b91fd30d71da",
+      "workspace": "87662767cad04e49bb38dcc1bef25d44e2c5abcf025e6b608f82bcc4598efd5a"
+    },
+    "edit_sha256": "027d95a12cc4c8d71243ce95e0126db175281e96498b3a8d0ea4d1a444a11149",
+    "edited_text_sha256": "bc522c84bdcc22714647f47473fb1c5cd8634d067ec2b754295db4e53a6577b7",
+    "embedded_cjk": true,
+    "pdf_images": 3,
+    "pdf_pages": 3,
+    "word_page_starts": 3
+  },
+  "schema": "jinghu-app-session-v1",
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  }
+}

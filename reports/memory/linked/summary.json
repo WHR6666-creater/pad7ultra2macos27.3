@@ -1,0 +1,355 @@
+{
+  "blocked": [
+    "同次交接与固件所有权未实机核实",
+    "缺少 XNU 接管与运行统计",
+    "Bank2 无可核实交接授权，全部隔离"
+  ],
+  "board": "O80",
+  "build": "26C62",
+  "capture_id": "linked-01",
+  "declared_ram_bytes": 12884901888,
+  "device": "jinghu",
+  "device_verified": false,
+  "dropped_outside_ram": [],
+  "dropped_without_permission": [],
+  "exclusions_in_intersection": [
+    {
+      "bytes": 289406976,
+      "end": "0x11400000",
+      "start": "0x0"
+    },
+    {
+      "bytes": 1,
+      "end": "0x11408002",
+      "start": "0x11408001"
+    },
+    {
+      "bytes": 708837376,
+      "end": "0x4a400000",
+      "start": "0x20000000"
+    },
+    {
+      "bytes": 398000128,
+      "end": "0x75810000",
+      "start": "0x5dc80000"
+    },
+    {
+      "bytes": 17825792,
+      "end": "0xa1100000",
+      "start": "0xa0000000"
+    },
+    {
+      "bytes": 201326592,
+      "end": "0xc0000000",
+      "start": "0xb4000000"
+    },
+    {
+      "bytes": 201326592,
+      "end": "0x10c000000",
+      "start": "0x100000000"
+    },
+    {
+      "bytes": 65536,
+      "end": "0x10c020000",
+      "start": "0x10c010000"
+    },
+    {
+      "bytes": 8192,
+      "end": "0x300000000",
+      "start": "0x2ffffe000"
+    },
+    {
+      "bytes": 1073741824,
+      "end": "0x840000000",
+      "start": "0x800000000"
+    }
+  ],
+  "firmware": "emulated-o80",
+  "input_page_size": 4096,
+  "installed_bytes": 12884901888,
+  "kind": "synthetic",
+  "mu_commit": "4dccb88119fe24788c847506da57f095996b7e79",
+  "pages": {
+    "16384": {
+      "alignment_loss_bytes": 24575,
+      "banks": {
+        "Bank0": {
+          "bytes": 1605812224,
+          "ranges": [
+            {
+              "bytes": 32768,
+              "end": "0x11408000",
+              "start": "0x11400000"
+            },
+            {
+              "bytes": 247414784,
+              "end": "0x20000000",
+              "start": "0x1140c000"
+            },
+            {
+              "bytes": 327680000,
+              "end": "0x5dc80000",
+              "start": "0x4a400000"
+            },
+            {
+              "bytes": 712966144,
+              "end": "0xa0000000",
+              "start": "0x75810000"
+            },
+            {
+              "bytes": 317718528,
+              "end": "0xb4000000",
+              "start": "0xa1100000"
+            }
+          ]
+        },
+        "Bank1": {
+          "bytes": 8388526080,
+          "ranges": [
+            {
+              "bytes": 65536,
+              "end": "0x10c010000",
+              "start": "0x10c000000"
+            },
+            {
+              "bytes": 8388460544,
+              "end": "0x2ffffc000",
+              "start": "0x10c020000"
+            }
+          ]
+        },
+        "Bank2": {
+          "bytes": 0,
+          "ranges": []
+        }
+      },
+      "deficit_bytes": {
+        "10": 743079936,
+        "11": 1816821760
+      },
+      "handoff_candidate_bytes": 9994338304
+    },
+    "4096": {
+      "alignment_loss_bytes": 4095,
+      "banks": {
+        "Bank0": {
+          "bytes": 1605824512,
+          "ranges": [
+            {
+              "bytes": 32768,
+              "end": "0x11408000",
+              "start": "0x11400000"
+            },
+            {
+              "bytes": 247427072,
+              "end": "0x20000000",
+              "start": "0x11409000"
+            },
+            {
+              "bytes": 327680000,
+              "end": "0x5dc80000",
+              "start": "0x4a400000"
+            },
+            {
+              "bytes": 712966144,
+              "end": "0xa0000000",
+              "start": "0x75810000"
+            },
+            {
+              "bytes": 317718528,
+              "end": "0xb4000000",
+              "start": "0xa1100000"
+            }
+          ]
+        },
+        "Bank1": {
+          "bytes": 8388534272,
+          "ranges": [
+            {
+              "bytes": 65536,
+              "end": "0x10c010000",
+              "start": "0x10c000000"
+            },
+            {
+              "bytes": 8388468736,
+              "end": "0x2ffffe000",
+              "start": "0x10c020000"
+            }
+          ]
+        },
+        "Bank2": {
+          "bytes": 0,
+          "ranges": []
+        }
+      },
+      "deficit_bytes": {
+        "10": 743059456,
+        "11": 1816801280
+      },
+      "handoff_candidate_bytes": 9994358784
+    }
+  },
+  "pre_alignment_bytes": 9994362879,
+  "reasons": [],
+  "records": [
+    {
+      "end": "0x11400000",
+      "group": "exclude",
+      "reason": "锁定静态上限之外或 DXE 堆",
+      "source": "Mu+MiCode 4dccb88119fe",
+      "start": "0x0"
+    },
+    {
+      "bank": "Bank0",
+      "end": "0xc0000000",
+      "group": "ram",
+      "source": "dt:/memory@0",
+      "start": "0x0"
+    },
+    {
+      "attributes": "0x8",
+      "end": "0xc0000000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "efi:7:0x8",
+      "start": "0x0"
+    },
+    {
+      "end": "0x11408002",
+      "group": "exclude",
+      "reason": "memreserve",
+      "source": "dt:reserve-map",
+      "start": "0x11408001"
+    },
+    {
+      "end": "0x34200000",
+      "group": "exclude",
+      "reason": "no-map+reserved-memory",
+      "source": "dt:/reserved-memory/display",
+      "start": "0x20000000"
+    },
+    {
+      "end": "0x4a400000",
+      "group": "exclude",
+      "reason": "锁定静态上限之外或 DXE 堆",
+      "source": "Mu+MiCode 4dccb88119fe",
+      "start": "0x20000000"
+    },
+    {
+      "end": "0x75810000",
+      "group": "exclude",
+      "reason": "锁定静态上限之外或 DXE 堆",
+      "source": "Mu+MiCode 4dccb88119fe",
+      "start": "0x5dc80000"
+    },
+    {
+      "end": "0xa1100000",
+      "group": "exclude",
+      "reason": "锁定静态上限之外或 DXE 堆",
+      "source": "Mu+MiCode 4dccb88119fe",
+      "start": "0xa0000000"
+    },
+    {
+      "end": "0xc0000000",
+      "group": "exclude",
+      "reason": "锁定静态上限之外或 DXE 堆",
+      "source": "Mu+MiCode 4dccb88119fe",
+      "start": "0xb4000000"
+    },
+    {
+      "end": "0x10c000000",
+      "group": "exclude",
+      "reason": "锁定静态上限之外或 DXE 堆",
+      "source": "Mu+MiCode 4dccb88119fe",
+      "start": "0x100000000"
+    },
+    {
+      "bank": "Bank1",
+      "end": "0x300000000",
+      "group": "ram",
+      "source": "dt:/memory@0",
+      "start": "0x100000000"
+    },
+    {
+      "attributes": "0x8",
+      "end": "0x300000000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "efi:7:0x8",
+      "start": "0x100000000"
+    },
+    {
+      "end": "0x104000275",
+      "group": "exclude",
+      "reason": "live-dtb",
+      "source": "metadata:dtb",
+      "start": "0x104000000"
+    },
+    {
+      "end": "0x104010090",
+      "group": "exclude",
+      "reason": "live-efi",
+      "source": "metadata:efi",
+      "start": "0x104010000"
+    },
+    {
+      "end": "0x10c020000",
+      "group": "exclude",
+      "reason": "dynamic+DMA+reserved-memory",
+      "source": "dt:/reserved-memory/dma",
+      "start": "0x10c010000"
+    },
+    {
+      "end": "0x300000000",
+      "group": "exclude",
+      "reason": "锁定静态上限之外或 DXE 堆",
+      "source": "Mu+MiCode 4dccb88119fe",
+      "start": "0x2ffffe000"
+    },
+    {
+      "end": "0x840000000",
+      "group": "exclude",
+      "reason": "锁定静态上限之外或 DXE 堆",
+      "source": "Mu+MiCode 4dccb88119fe",
+      "start": "0x800000000"
+    },
+    {
+      "bank": "Bank2",
+      "end": "0x840000000",
+      "group": "ram",
+      "reason": "Bank2 未证实所有权",
+      "source": "dt:/memory@0",
+      "start": "0x800000000"
+    },
+    {
+      "attributes": "0x8",
+      "end": "0x840000000",
+      "group": "windows",
+      "owner": "conventional",
+      "source": "efi:7:0x8",
+      "start": "0x800000000"
+    }
+  ],
+  "runtime_free_bytes": null,
+  "source": "shape-regression",
+  "static_ranges": [
+    {
+      "bytes": 3221225472,
+      "end": "0xc0000000",
+      "start": "0x0"
+    },
+    {
+      "bytes": 8589934592,
+      "end": "0x300000000",
+      "start": "0x100000000"
+    },
+    {
+      "bytes": 1073741824,
+      "end": "0x840000000",
+      "start": "0x800000000"
+    }
+  ],
+  "static_union_bytes": 12884901888,
+  "status": "evaluated",
+  "xnu_owned_bytes": null
+}

@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "kind": "synthetic",
+  "board": "O80",
+  "model": "HW-200500C02",
+  "port": "USB-C",
+  "format": "normalized-sop-le-no-crc",
+  "cases": [
+    {
+      "id": "sim-100",
+      "protocol": "pd_fixed",
+      "mv": 5000,
+      "ma": 2000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c107008214c82003100300a3010300a603"
+    },
+    {
+      "id": "sim-101",
+      "protocol": "pd_fixed",
+      "mv": 5000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082142cb104100300a3010300a603"
+    },
+    {
+      "id": "sim-102",
+      "protocol": "pd_fixed",
+      "mv": 9000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082142cb104200300a3010300a603"
+    },
+    {
+      "id": "sim-103",
+      "protocol": "pd_fixed",
+      "mv": 12000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082142cb104300300a3010300a603"
+    },
+    {
+      "id": "sim-104",
+      "protocol": "pd_fixed",
+      "mv": 15000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082142cb104400300a3010300a603"
+    },
+    {
+      "id": "sim-105",
+      "protocol": "pd_fixed",
+      "mv": 20000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082142cb104500300a3010300a603"
+    },
+    {
+      "id": "sim-106",
+      "protocol": "pd_fixed",
+      "mv": 20000,
+      "ma": 3250,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c107008214451505500300a3010300a603"
+    },
+    {
+      "id": "sim-107",
+      "protocol": "pps",
+      "mv": 5000,
+      "ma": 2000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c10700821428f401600300a3010300a603"
+    },
+    {
+      "id": "sim-108",
+      "protocol": "pps",
+      "mv": 5000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082143cf401600300a3010300a603"
+    },
+    {
+      "id": "sim-109",
+      "protocol": "pps",
+      "mv": 5000,
+      "ma": 3250,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c10700821441f401600300a3010300a603"
+    },
+    {
+      "id": "sim-110",
+      "protocol": "pps",
+      "mv": 9000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082143c8403600300a3010300a603"
+    },
+    {
+      "id": "sim-111",
+      "protocol": "pps",
+      "mv": 9000,
+      "ma": 3250,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c107008214418403600300a3010300a603"
+    },
+    {
+      "id": "sim-112",
+      "protocol": "pps",
+      "mv": 12000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082143cb004600300a3010300a603"
+    },
+    {
+      "id": "sim-113",
+      "protocol": "pps",
+      "mv": 12000,
+      "ma": 3250,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c10700821441b004600300a3010300a603"
+    },
+    {
+      "id": "sim-114",
+      "protocol": "pps",
+      "mv": 15000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082143cdc05600300a3010300a603"
+    },
+    {
+      "id": "sim-115",
+      "protocol": "pps",
+      "mv": 15000,
+      "ma": 3250,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c10700821441dc05600300a3010300a603"
+    },
+    {
+      "id": "sim-116",
+      "protocol": "pps",
+      "mv": 20000,
+      "ma": 3000,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c1070082143cd007600300a3010300a603"
+    },
+    {
+      "id": "sim-117",
+      "protocol": "pps",
+      "mv": 20000,
+      "ma": 3250,
+      "cable_ma": 5000,
+      "marker_5a": true,
+      "pdp_mw": 65000,
+      "trace_hex": "1b00a16f2c9101002cd102002cc103002cb10400454106004122a4c10700821441d007600300a3010300a603"
+    }
+  ]
+}

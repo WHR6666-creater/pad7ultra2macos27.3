@@ -1,0 +1,22 @@
+{
+  "availability": "selected-source",
+  "checked_utc": "2026-12-29T06:12:49+00:00",
+  "compiled": false,
+  "expected_ref": "parent:gitlink",
+  "files": {
+    "DarwinBootPkg/Driver/BootArgs.h": "1d6b172a306bf5d3fc409d22bd7e674d166e5fde92652c4135de5c79f3eddd16",
+    "DarwinBootPkg/Driver/BootVideo.h": "8d25e85a166b272a1cbc0a5238288670e2707303f4cd97aef180ebf0c42246c4"
+  },
+  "git_blob_ids": {
+    "DarwinBootPkg/Driver/BootArgs.h": "aefcd90dbe85248c1d5fd49d6e883645bd5fa381",
+    "DarwinBootPkg/Driver/BootVideo.h": "2bbb634c2e0871128f93c67734b8add615ccebbe"
+  },
+  "license": "BSD-2-Clause-Patent",
+  "local_modifications": false,
+  "method": "HTTPS public text and pinned git ls-tree",
+  "remote_resolved": true,
+  "resolved_sha": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+  "slug": "UniXNU/DarwinBoot",
+  "source_obtained": true,
+  "url": "https://github.com/UniXNU/DarwinBoot"
+}

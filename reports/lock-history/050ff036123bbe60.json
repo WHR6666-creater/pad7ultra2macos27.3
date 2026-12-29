@@ -1,0 +1,318 @@
+[
+  {
+    "annotated_tag_sha": "1abbd8966d02637fe511974f0595cd905de37c6e",
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:14:32+00:00",
+    "compiled": false,
+    "errors": [],
+    "expected_ref": "refs/tags/v0.15.0",
+    "files": {
+      "CHANGELOG.md": "9a8209a13acf0daab7654f2aa760883812c2d5adfeaff8f9ddc1ba75b699e076",
+      "LICENSE": "ebe1a7f4dea1f2300521cf6c8f9cbad3d4d76d0659c8ca0fee2645b02139499a",
+      "README.md": "38ab8a601b1fb3e4da3ef9325d867fd578eadf69f435fbc49e47f2d18a008b8c",
+      "boot/darwin/ErhaiMemoryFdt.c": "0fe2f9d76a077ec1003ddc4791431d5b557e6792bf8f624f9859c9ce3b398406",
+      "docs/ARCHITECTURE.md": "990a35c3f99b1dcdcaaa26a1d4e65aa09e0b7a4d80da25e47601f82b4032569b",
+      "tools/erhai-memory.py": "29cd5f16c766e717b7364f2feb87ec6eb2a15e2e2294ca3c5feb52ec9aa3815b"
+    },
+    "gitlinks": {},
+    "inspect": [
+      "docs/ARCHITECTURE.md",
+      "CHANGELOG.md",
+      "boards/erhai",
+      "boot/darwin/ErhaiMemoryFdt.c",
+      "tools/erhai-memory.py",
+      "kernel/patches"
+    ],
+    "license": "unknown",
+    "local_modifications": false,
+    "manifest_references": [
+      {
+        "ref": "refs/tags/v0.15.0",
+        "sha": "c5dee36fa8637bc6b558168fc0609f5ae8750547",
+        "use": "27.3 26C62 对照基线"
+      },
+      {
+        "ref": "refs/tags/v0.17.0",
+        "sha": "8ba1bacd308cd8c9f370867ffa0f331450a854c4",
+        "use": "27.3.1 26C91 只比较后续改动"
+      }
+    ],
+    "method": "HTTPS git ls-remote",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "c5dee36fa8637bc6b558168fc0609f5ae8750547",
+    "slug": "yzddmr6/onepluspad-2pro-macos",
+    "source_obtained": true,
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos"
+  },
+  {
+    "annotated_tag_sha": "ff093f6019508b56cc79efac54774e580da1066c",
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:14:32+00:00",
+    "compiled": false,
+    "errors": [],
+    "expected_ref": "refs/tags/v0.17.0",
+    "files": {
+      "CHANGELOG.md": "75931289d496c6a4c432a8133f047ddd916d2859465db16d6f9af35218840f6e",
+      "LICENSE": "ebe1a7f4dea1f2300521cf6c8f9cbad3d4d76d0659c8ca0fee2645b02139499a",
+      "README.md": "de44a072ff8f68f9bc4578ef09d243f044c0b430c9fa9e0456f8b693a3e55420",
+      "boot/darwin/ErhaiMemoryFdt.c": "e769603d0ca42819a3aeb1b0584e14de23b31a2702924b1a44cd4addc5136822",
+      "docs/ARCHITECTURE.md": "a8feaa3df92355fe2dedce5b8685e5040707da17ae72ea5fd0b6e90e303bb255",
+      "tools/erhai-memory.py": "d0b5cdcdef01723cf79d23c53b2f315326c5888ae731791a39e2dc60bd64a8ab"
+    },
+    "gitlinks": {},
+    "inspect": [
+      "docs/ARCHITECTURE.md",
+      "CHANGELOG.md",
+      "boards/erhai",
+      "boot/darwin/ErhaiMemoryFdt.c",
+      "tools/erhai-memory.py",
+      "kernel/patches"
+    ],
+    "license": "unknown",
+    "local_modifications": false,
+    "manifest_references": [
+      {
+        "ref": "refs/tags/v0.15.0",
+        "sha": "c5dee36fa8637bc6b558168fc0609f5ae8750547",
+        "use": "27.3 26C62 对照基线"
+      },
+      {
+        "ref": "refs/tags/v0.17.0",
+        "sha": "8ba1bacd308cd8c9f370867ffa0f331450a854c4",
+        "use": "27.3.1 26C91 只比较后续改动"
+      }
+    ],
+    "method": "HTTPS git ls-remote",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "8ba1bacd308cd8c9f370867ffa0f331450a854c4",
+    "slug": "yzddmr6/onepluspad-2pro-macos",
+    "source_obtained": true,
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos"
+  },
+  {
+    "annotated_tag_sha": null,
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:14:32+00:00",
+    "compiled": false,
+    "errors": [],
+    "expected_ref": "HEAD",
+    "files": {
+      ".gitmodules": "9133f086bc61a5a00344082642712aeff67ee07b7a22293cd19f21a120324522",
+      "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b",
+      "README.md": "0d6148a56d70a6af32803f1efe798e647452e695dd1ff7b89861db67ef93c169",
+      "components.toml": "a94763cf4bad6b3920648435aa7f508913e9f5f948cf0d4306580048ab6c7f82",
+      "examples/device/board.toml": "24f3297e17ae30aa36bf55e16507c5edaa44ebbbe57b3a2b2ff9d98099b53302",
+      "feeds.toml": "d0a55d82dc011a3c1cf95d3bcd5333c67283b8c9d44010e4d154ab59562b3091",
+      "unixnu": "a828a07cb2388da4d0b68a8b21b1ff523e52b55d92162164ecce5610106c247d"
+    },
+    "gitlinks": {
+      "drivers/Adreno740": "851872521eaa6851c70b3e9a6141aafb4b5a48df",
+      "drivers/AdrenoMetal": "a28c12ee2abee7ad6297c43f54a2629a6c3c33d1",
+      "drivers/AppleKeyStoreState": "2051df32d057e101848fee7ed94020df1ddce129",
+      "drivers/ArmCpu": "3c8744fc103254033712706f8c45d31d4e386a72",
+      "drivers/ArmDTPlatform": "8491e9868afb0571385a875a9c1a4cb3f0dadd18",
+      "drivers/ArmVirtPlatform": "d1423a8bceac4be0478a93d9173587111c040084",
+      "drivers/DarwinBoot": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "drivers/GopFramebuffer": "94af491449d34c9bfea33aedc6fbd6008250aa8c",
+      "drivers/NativeIOA2Audio": "7811db0fe7c533d1b0bffa2031682211769430c5",
+      "drivers/NativeMetal": "100be55dc19f8387753a0dee00e3eee9fc9fedf5",
+      "drivers/QcomBaseband": "22109ca67af785d751fa671517085ed6903aa885",
+      "drivers/QcomGeniSpi": "d73c35bae52f2404477c352239920ca5df8fba01",
+      "drivers/QcomSdx70Baseband": "2aeb17b93d1c49c1b42f7a1ff962a55d457f639e",
+      "drivers/RamBlock": "847e7207056bd9d2b93543b43cc272fdf6ebf57d",
+      "drivers/SoftwareAES": "f0a748968973a1eb865d431e358cf1be902dbb11",
+      "drivers/VirtioMmioBlock": "4e1013eb8c45077b57f8d38d61b389fe899ea1c3",
+      "drivers/VirtioMmioConsole": "70253216890b2afcaa6333948726f896f84fc757",
+      "kits/AdrenoFirmware": "20ad3d7aca14bd46aecab6335c780f5413fa054b",
+      "kits/AdrenoPM4": "282606b528b2595bc4274ea7490b62b323f35a5f",
+      "kits/AirNir": "69ae6f36124e8fa941351dfc6667f7293d95d797",
+      "kits/ArmSmmu4K": "caa70b01196ddc4c19f464076478aece48e1e389",
+      "kits/VerifiedRoot": "974f043d0c71ba2e60331483a41c6c6d35274ee3",
+      "kits/XnuPrelink": "0ac4483f0ae82dda136c6fb831e43ddeb7924c30"
+    },
+    "inspect": [
+      "examples/device",
+      "profiles/os",
+      "components.toml",
+      "feeds.toml",
+      ".gitmodules",
+      "unixnu"
+    ],
+    "license": "unknown",
+    "local_modifications": false,
+    "manifest_references": [],
+    "method": "HTTPS git ls-remote",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "988d8affbe863b62a4101cef5164b8acfd1e555e",
+    "slug": "UniXNU/UniXNU",
+    "source_obtained": true,
+    "url": "https://github.com/UniXNU/UniXNU"
+  },
+  {
+    "annotated_tag_sha": null,
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:14:32+00:00",
+    "compiled": false,
+    "errors": [],
+    "expected_ref": "HEAD",
+    "files": {
+      ".gitmodules": "d4d214235922cc294868957de3cf0dbdb5c278de9090657566e07fe19bcf6b9e",
+      "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b",
+      "README.md": "07362b811f5632fec1cda4522d04de39115fc41a4b631e4924d4cb59ed114f58",
+      "board.toml": "ea65140abf0f10227aab43d1d70d366d543d27dc15f841a732f71129147ab7f3",
+      "feeds.toml": "fe9ada41c80208b008dd9748af26dc5ad19331d7e018c041b0b757df75a5fd52",
+      "porting.toml": "fa2e2fd85a7eee994c57a075b08d93b64e4af46cc1c0019e6aae3ef60f61a183"
+    },
+    "gitlinks": {
+      "modules/usb-mirror": "ead520e22fa8b25f4941e038d1a55806fda7d08d"
+    },
+    "inspect": [
+      "board.toml",
+      "porting.toml",
+      "feeds.toml",
+      ".gitmodules",
+      "patches",
+      "dts"
+    ],
+    "license": "unknown",
+    "local_modifications": false,
+    "manifest_references": [],
+    "method": "HTTPS git ls-remote",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+    "slug": "liang1228/UniXNU-violin",
+    "source_obtained": true,
+    "url": "https://github.com/liang1228/UniXNU-violin"
+  },
+  {
+    "annotated_tag_sha": null,
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:14:35+00:00",
+    "compiled": false,
+    "errors": [],
+    "expected_ref": "HEAD",
+    "files": {
+      "LICENSE": "7527aa4c7429870a190f389bf5b08dcfe38ae800bdd1131f06fa141ec5771389",
+      "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c": "151fc3a727da7e7cecf241637dc0ead84965092d137d534ae826c185c3df0f70",
+      "README.md": "10239a0b7c35bbba5ee9b997ad1fe28a6adb82ced43ecdbfe89727cdf8489da1"
+    },
+    "gitlinks": {},
+    "inspect": [
+      "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c",
+      "Silicon/Xring/O1Pkg"
+    ],
+    "license": "unknown",
+    "local_modifications": false,
+    "manifest_references": [],
+    "method": "HTTPS git ls-remote",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "4dccb88119fe24788c847506da57f095996b7e79",
+    "slug": "ayyy7128/Mu-XringO1",
+    "source_obtained": true,
+    "url": "https://github.com/ayyy7128/Mu-XringO1"
+  },
+  {
+    "annotated_tag_sha": null,
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:14:35+00:00",
+    "compiled": false,
+    "errors": [],
+    "expected_ref": "refs/tags/v0.2.0-pre.1",
+    "files": {
+      "LICENSE": "5201d82877edc3652756913ef2ee0e15447251e5f2c204c20059e4b3c4747d81",
+      "README.md": "0413333ce631aac3a8db6b87e519ef918e0b3ce63afc3ac82742f2d5dd6135eb",
+      "tools/jinghu-touchd/jinghu-touchd.c": "5e0aecbd2f280f64a7f02ec0f9bb4594415cf87011b386492311c92c5259019f"
+    },
+    "gitlinks": {},
+    "inspect": [
+      "uefi/O1LinuxBoot",
+      "tools/jinghu-touchd/jinghu-touchd.c",
+      "patches"
+    ],
+    "license": "unknown",
+    "local_modifications": false,
+    "manifest_references": [
+      {
+        "ref": "refs/tags/v0.2.0-pre.1",
+        "sha": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+        "use": "Linux 预发布参照点"
+      }
+    ],
+    "method": "HTTPS git ls-remote",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+    "slug": "ayyy7128/jinghu-linux",
+    "source_obtained": true,
+    "url": "https://github.com/ayyy7128/jinghu-linux"
+  },
+  {
+    "annotated_tag_sha": null,
+    "availability": "resolved",
+    "checked_utc": "2026-12-27T05:14:35+00:00",
+    "compiled": false,
+    "errors": [],
+    "expected_ref": "HEAD",
+    "files": {
+      "LICENSE": "cf35e257d84c0444f23600fcdebbcbe90056a17eaa70e8bec59382c755d3f013",
+      "README.md": "3fe488d1c31014e8ddcc6b17994b4595fa45d1f41928b11e0dbf439d42b4f74f"
+    },
+    "gitlinks": {},
+    "inspect": [
+      "drivers/touch/goodix_7997f_jinghu",
+      "drivers/display_kmdod",
+      "drivers/wifi_mt6639_wdi",
+      "drivers/bluetooth_mt6639",
+      "drivers/battery"
+    ],
+    "license": "unknown",
+    "local_modifications": false,
+    "manifest_references": [],
+    "method": "HTTPS git ls-remote",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+    "slug": "ayyy7128/O1-WoA-Drivers",
+    "source_obtained": false,
+    "url": "https://github.com/ayyy7128/O1-WoA-Drivers"
+  },
+  {
+    "annotated_tag_sha": null,
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:14:36+00:00",
+    "compiled": false,
+    "errors": [],
+    "expected_ref": "refs/heads/dijun-v-oss",
+    "files": {
+      "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_charger_mca_overlay.dtsi": "f82b13752c0ae7159568c0b1259521209a67332fad6d4178730b088643c9e3b3",
+      "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_charger_overlay.dtsi": "9817f043a6e7577135d6f0966d80f71182e521a1df64612eea9069df6f4e4408",
+      "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_overlay.dtso": "1704aecc24fdaa0b41aa9eb172c19156bb57e32d09f1f31572676395ed0b055f",
+      "xring-dts/O1/soc/O1_reserved_memory.dtsi": "1579143c4900ec4398c1245068026efdf904b9bc5606404a68e9d6ad2959f4ce"
+    },
+    "inspect": [
+      "xring-dts/O1/overlay/product/pad/pad_o80",
+      "xring-dts/O1/soc/O1_reserved_memory.dtsi",
+      "xring-modules"
+    ],
+    "license": "unknown",
+    "local_modifications": false,
+    "manifest_references": [
+      {
+        "ref": "refs/heads/dijun-v-oss",
+        "use": "先检查远程分支是否存在"
+      }
+    ],
+    "method": "HTTPS git ls-remote",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+    "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+    "source_obtained": true,
+    "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource"
+  }
+]

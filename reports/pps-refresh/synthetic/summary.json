@@ -1,0 +1,202 @@
+{
+  "adjacent_retries": 1,
+  "anchor_contract": {
+    "ma": 3250,
+    "mv": 20000,
+    "nominal_mw": 65000,
+    "protocol": "pps"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "confirmed_point": {
+        "ma": 3250,
+        "mv": 20000,
+        "nominal_mw": 65000,
+        "protocol": "pps"
+      },
+      "controller_matched": true,
+      "lower_nominal": false,
+      "observed_change": "identical_refresh",
+      "ps_rdy": true,
+      "request_to_request_ns": 9002000000,
+      "requested": {
+        "ma": 3250,
+        "mv": 20000,
+        "nominal_mw": 65000,
+        "protocol": "pps"
+      },
+      "response": "accept",
+      "same_rdo": true,
+      "sink_quiet": {
+        "elapsed_ns": 9000000000,
+        "lower_ns": 8999998000,
+        "reference": "within",
+        "upper_ns": 9000002000
+      }
+    },
+    {
+      "attempt": 2,
+      "confirmed_point": {
+        "ma": 3250,
+        "mv": 20000,
+        "nominal_mw": 65000,
+        "protocol": "pps"
+      },
+      "controller_matched": true,
+      "lower_nominal": false,
+      "observed_change": "old_point_after_negative_response",
+      "ps_rdy": false,
+      "request_to_request_ns": 8005000000,
+      "requested": {
+        "ma": 3000,
+        "mv": 20000,
+        "nominal_mw": 60000,
+        "protocol": "pps"
+      },
+      "response": "wait",
+      "same_rdo": false,
+      "sink_quiet": {
+        "elapsed_ns": 8000000000,
+        "lower_ns": 7999998000,
+        "reference": "within",
+        "upper_ns": 8000002000
+      }
+    },
+    {
+      "attempt": 3,
+      "confirmed_point": {
+        "ma": 3250,
+        "mv": 20000,
+        "nominal_mw": 65000,
+        "protocol": "pps"
+      },
+      "controller_matched": true,
+      "lower_nominal": false,
+      "observed_change": "old_point_after_negative_response",
+      "ps_rdy": false,
+      "request_to_request_ns": 7001000000,
+      "requested": {
+        "ma": 3000,
+        "mv": 12000,
+        "nominal_mw": 36000,
+        "protocol": "pps"
+      },
+      "response": "reject",
+      "same_rdo": false,
+      "sink_quiet": {
+        "elapsed_ns": 7000000000,
+        "lower_ns": 6999998000,
+        "reference": "within",
+        "upper_ns": 7000002000
+      }
+    },
+    {
+      "attempt": 4,
+      "confirmed_point": {
+        "ma": 3000,
+        "mv": 20000,
+        "nominal_mw": 60000,
+        "protocol": "pps"
+      },
+      "controller_matched": true,
+      "lower_nominal": true,
+      "observed_change": "lower_pps",
+      "ps_rdy": true,
+      "request_to_request_ns": 9001000000,
+      "requested": {
+        "ma": 3000,
+        "mv": 20000,
+        "nominal_mw": 60000,
+        "protocol": "pps"
+      },
+      "response": "accept",
+      "same_rdo": false,
+      "sink_quiet": {
+        "elapsed_ns": 9000000000,
+        "lower_ns": 8999998000,
+        "reference": "within",
+        "upper_ns": 9000002000
+      }
+    },
+    {
+      "attempt": 5,
+      "confirmed_point": {
+        "ma": 3000,
+        "mv": 20000,
+        "nominal_mw": 60000,
+        "protocol": "pd_fixed"
+      },
+      "controller_matched": true,
+      "lower_nominal": false,
+      "observed_change": "fixed_exit",
+      "ps_rdy": true,
+      "request_to_request_ns": 8005000000,
+      "requested": {
+        "ma": 3000,
+        "mv": 20000,
+        "nominal_mw": 60000,
+        "protocol": "pd_fixed"
+      },
+      "response": "accept",
+      "same_rdo": false,
+      "sink_quiet": {
+        "elapsed_ns": 8000000000,
+        "lower_ns": 7999998000,
+        "reference": "within",
+        "upper_ns": 8000002000
+      }
+    }
+  ],
+  "blocked": [
+    "synthetic_only",
+    "no_physical_measurement",
+    "not_compliance_test"
+  ],
+  "device_verified": false,
+  "fixed_exit_recorded": true,
+  "format": "decoded-sop-spr-ready-v1",
+  "hardware_commands": 0,
+  "identical_confirmed": 1,
+  "identical_within_reference": 1,
+  "input_sha256": "9d04bf7b68e78d4924505de96e8b024dad0ed8ada95c1006751b824a35e295b4",
+  "kind": "synthetic",
+  "last_stage": "fixed_exit",
+  "lower_confirmed": 1,
+  "measured_battery_mw": null,
+  "measured_input_mw": null,
+  "model": "HW-200500C02",
+  "negative_responses": 2,
+  "packets_transmitted": 0,
+  "port": "USB-C",
+  "power_policy_changed": false,
+  "record_valid": true,
+  "schema_version": 1,
+  "sink_max_ns": 10000000000,
+  "sink_quiet_tail": null,
+  "source_range_ns": [
+    12000000000,
+    15000000000
+  ],
+  "source_reset_interval": null,
+  "source_timeout_cause": null,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 12,
+    "soc": "XRING O1",
+    "storage_sku_gb": 512
+  },
+  "terminal_event": "detach",
+  "timer_reference": "USB-PD-R3.0-v2.0-ECN-2020",
+  "verified_5v_contract": null,
+  "verified_65w_pd": null,
+  "verified_65w_pps": null,
+  "verified_pps_persistence": null,
+  "verified_protocol": null
+}

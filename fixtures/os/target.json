@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "board": "O80",
+  "device": "jinghu",
+  "arch": "arm64",
+  "kind": "candidate",
+  "profile": null,
+  "resolved": null,
+  "required_components": null,
+  "abi": null
+}

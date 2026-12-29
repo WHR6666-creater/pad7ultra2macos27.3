@@ -1,0 +1,10 @@
+{
+  "device_verified": false,
+  "handoff_candidate_bytes": null,
+  "reasons": [
+    "E_DUPLICATE_KEY"
+  ],
+  "runtime_free_bytes": null,
+  "status": "blocked",
+  "xnu_owned_bytes": null
+}

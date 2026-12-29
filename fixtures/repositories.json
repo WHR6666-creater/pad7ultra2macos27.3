@@ -1,0 +1,1990 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-27",
+  "target": {
+    "product": "Xiaomi Pad 7 Ultra",
+    "codename": "jinghu",
+    "board": "O80",
+    "soc": "XRING O1",
+    "ram_sku_gb": 12,
+    "storage_sku_gb": 512,
+    "os": "macOS 27.3",
+    "preferred_build": "26C62",
+    "execution": "native XNU",
+    "device_verified": false
+  },
+  "groups": {
+    "A": "小米 7 Ultra 与玄戒 O1 的硬件依据",
+    "B": "UniXNU 与同芯片 7S Pro 的移植骨架",
+    "C": "一加平板与同平台实现",
+    "D": "其他移植与图形对照",
+    "E": "UEFI 依赖、设备树和应用",
+    "F": "社区反馈及待核依赖",
+    "G": "仅见于 UniXNU 设备索引"
+  },
+  "counts": {
+    "unique": 170,
+    "P0": 9,
+    "repository-page": 60,
+    "P1": 16,
+    "P2": 41,
+    "parent-manifest": 6,
+    "Lead": 5,
+    "issue-only": 4,
+    "conflicting-metadata": 1,
+    "Index": 99,
+    "device-index-only": 99
+  },
+  "indexes": {
+    "erhai": {
+      "source": "https://unixnu.com/devices/models/erhai",
+      "entries": 5,
+      "added": 4
+    },
+    "opd2404": {
+      "source": "https://unixnu.com/devices/models/opd2404",
+      "entries": 3,
+      "added": 2
+    },
+    "iceland": {
+      "source": "https://unixnu.com/devices/models/iceland",
+      "entries": 3,
+      "added": 2
+    },
+    "opd2511": {
+      "source": "https://unixnu.com/devices/models/opd2511",
+      "entries": 1,
+      "added": 1
+    },
+    "opd2515": {
+      "source": "https://unixnu.com/devices/models/opd2515",
+      "entries": 2,
+      "added": 2
+    },
+    "piano": {
+      "source": "https://unixnu.com/devices/models/piano",
+      "entries": 5,
+      "added": 3
+    },
+    "uke": {
+      "source": "https://unixnu.com/devices/models/uke",
+      "entries": 8,
+      "added": 8
+    },
+    "muyu": {
+      "source": "https://unixnu.com/devices/models/muyu",
+      "entries": 5,
+      "added": 5
+    },
+    "sheng-macos": {
+      "source": "https://unixnu.com/devices/models/sheng-macos",
+      "entries": 1,
+      "added": 1
+    },
+    "sheng": {
+      "source": "https://unixnu.com/devices/models/sheng",
+      "entries": 60,
+      "added": 60
+    },
+    "elden": {
+      "source": "https://unixnu.com/devices/models/elden",
+      "entries": 3,
+      "added": 3
+    },
+    "tb322fc": {
+      "source": "https://unixnu.com/devices/models/tb322fc",
+      "entries": 1,
+      "added": 1
+    },
+    "tb321fu": {
+      "source": "https://unixnu.com/devices/models/tb321fu",
+      "entries": 4,
+      "added": 4
+    },
+    "tb710fu": {
+      "source": "https://unixnu.com/devices/models/tb710fu",
+      "entries": 3,
+      "added": 3
+    }
+  },
+  "repositories": [
+    {
+      "slug": "ayyy7128/Mu-XringO1",
+      "url": "https://github.com/ayyy7128/Mu-XringO1",
+      "group": "A",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/ayyy7128/Mu-XringO1",
+      "reference_points": [],
+      "inspect": [
+        "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c",
+        "Silicon/Xring/O1Pkg"
+      ],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "ayyy7128/jinghu-linux",
+      "url": "https://github.com/ayyy7128/jinghu-linux",
+      "group": "A",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/ayyy7128/jinghu-linux",
+      "reference_points": [
+        {
+          "ref": "refs/tags/v0.2.0-pre.1",
+          "sha": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+          "use": "Linux 预发布参照点"
+        }
+      ],
+      "inspect": [
+        "uefi/O1LinuxBoot",
+        "tools/jinghu-touchd/jinghu-touchd.c",
+        "patches"
+      ],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "ayyy7128/O1-WoA-Drivers",
+      "url": "https://github.com/ayyy7128/O1-WoA-Drivers",
+      "group": "A",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/ayyy7128/O1-WoA-Drivers",
+      "reference_points": [],
+      "inspect": [
+        "drivers/touch/goodix_7997f_jinghu",
+        "drivers/display_kmdod",
+        "drivers/wifi_mt6639_wdi",
+        "drivers/bluetooth_mt6639",
+        "drivers/battery"
+      ],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource",
+      "group": "A",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource",
+      "reference_points": [
+        {
+          "ref": "refs/heads/dijun-v-oss",
+          "use": "先检查远程分支是否存在"
+        }
+      ],
+      "inspect": [
+        "xring-dts/O1/overlay/product/pad/pad_o80",
+        "xring-dts/O1/soc/O1_reserved_memory.dtsi",
+        "xring-modules"
+      ],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "Mandi-Sa/micode-dijun-v-oss",
+      "url": "https://github.com/Mandi-Sa/micode-dijun-v-oss",
+      "group": "A",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/Mandi-Sa/micode-dijun-v-oss",
+      "reference_points": [
+        {
+          "ref": "refs/heads/dijun-v-oss"
+        }
+      ],
+      "inspect": [
+        "xring-dts/O1/overlay/product/pad/pad_o80"
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "android-kernels/xiaomi-dijun-v-oss",
+      "url": "https://github.com/android-kernels/xiaomi-dijun-v-oss",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/android-kernels/xiaomi-dijun-v-oss",
+      "reference_points": [
+        {
+          "ref": "refs/heads/dijun-v-oss"
+        }
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "PECABOO/mesa-panvk-xring-o1",
+      "url": "https://github.com/PECABOO/mesa-panvk-xring-o1",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/PECABOO/mesa-panvk-xring-o1",
+      "reference_points": [
+        {
+          "ref": "refs/heads/xring-o1"
+        }
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "PECABOO/Droidspaces-Xring-O1",
+      "url": "https://github.com/PECABOO/Droidspaces-Xring-O1",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/PECABOO/Droidspaces-Xring-O1",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Hi-Jiajun/xiaomi-xring-o1-kernel-modules",
+      "url": "https://github.com/Hi-Jiajun/xiaomi-xring-o1-kernel-modules",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Hi-Jiajun/xiaomi-xring-o1-kernel-modules",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Hi-Jiajun/xiaomi-xring-o1-user-drivers",
+      "url": "https://github.com/Hi-Jiajun/xiaomi-xring-o1-user-drivers",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Hi-Jiajun/xiaomi-xring-o1-user-drivers",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Hi-Jiajun/xiaomi-dijun-devicetree",
+      "url": "https://github.com/Hi-Jiajun/xiaomi-dijun-devicetree",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Hi-Jiajun/xiaomi-dijun-devicetree",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Hi-Jiajun/xiaomi-xring-o1-firmware",
+      "url": "https://github.com/Hi-Jiajun/xiaomi-xring-o1-firmware",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Hi-Jiajun/xiaomi-xring-o1-firmware",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "PaeoniaOS-Devices/xiaomi-xring-o1-bsp",
+      "url": "https://github.com/PaeoniaOS-Devices/xiaomi-xring-o1-bsp",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/PaeoniaOS-Devices/xiaomi-xring-o1-bsp",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "PaeoniaOS-Devices/xiaomi-xring-o1-kernel",
+      "url": "https://github.com/PaeoniaOS-Devices/xiaomi-xring-o1-kernel",
+      "group": "A",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/PaeoniaOS-Devices/xiaomi-xring-o1-kernel",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/UniXNU",
+      "url": "https://github.com/UniXNU/UniXNU",
+      "group": "B",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/UniXNU",
+      "reference_points": [],
+      "inspect": [
+        "examples/device",
+        "profiles/os",
+        "components.toml",
+        "feeds.toml",
+        ".gitmodules",
+        "unixnu"
+      ],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "liang1228/UniXNU-violin",
+      "url": "https://github.com/liang1228/UniXNU-violin",
+      "group": "B",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/liang1228/UniXNU-violin",
+      "reference_points": [],
+      "inspect": [
+        "board.toml",
+        "porting.toml",
+        "feeds.toml",
+        ".gitmodules",
+        "patches",
+        "dts"
+      ],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "liang1228/UniXNU-xring-o1-common",
+      "url": "https://github.com/liang1228/UniXNU-xring-o1-common",
+      "group": "B",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/liang1228/UniXNU-xring-o1-common",
+      "pin_source": "https://github.com/liang1228/UniXNU-violin/blob/main/feeds.toml",
+      "reference_points": [
+        {
+          "sha": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+          "use": "violin feeds.toml 引用"
+        }
+      ],
+      "inspect": [
+        "drivers/XringUfs",
+        "drivers/XringMaliCsf",
+        "drivers/XringSpi",
+        "drivers/XringWifi",
+        "drivers/XringBt",
+        "drivers/XringPower",
+        "drivers/XringPogo",
+        "scripts/run-host-tdd.sh"
+      ],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "UniXNU/DarwinBoot",
+      "url": "https://github.com/UniXNU/DarwinBoot",
+      "group": "B",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/DarwinBoot",
+      "gitlink_parent": "UniXNU/UniXNU",
+      "reference_points": [],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "liang1228/NativeMaliMetal",
+      "url": "https://github.com/liang1228/NativeMaliMetal",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/liang1228/NativeMaliMetal",
+      "pin_source": "https://github.com/liang1228/UniXNU-violin/blob/main/feeds.toml",
+      "reference_points": [
+        {
+          "sha": "a353fdb9656be66bffd669381cb12099e7bcc1c0",
+          "use": "violin feeds.toml 引用"
+        }
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "liang1228/LLM-Docs",
+      "url": "https://github.com/liang1228/LLM-Docs",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/liang1228/LLM-Docs",
+      "reference_points": [],
+      "inspect": [
+        "native-mali-metal/TODO_TRACKER.md"
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/LLM-Docs",
+      "url": "https://github.com/UniXNU/LLM-Docs",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/LLM-Docs",
+      "reference_points": [],
+      "inspect": [
+        "native-metal/MACOS_METAL_BUNDLE_CONTRACT.md"
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "liang1228/uefi-violin",
+      "url": "https://github.com/liang1228/uefi-violin",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/liang1228/uefi-violin",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "liang1228/UniXNU-usb-mirror",
+      "url": "https://github.com/liang1228/UniXNU-usb-mirror",
+      "group": "B",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/liang1228/UniXNU-usb-mirror",
+      "gitlink_parent": "liang1228/UniXNU-violin",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "apple-oss-distributions/xnu",
+      "url": "https://github.com/apple-oss-distributions/xnu",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/apple-oss-distributions/xnu",
+      "reference_points": [
+        {
+          "sha": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+          "use": "Apple 公开源码 xnu-12377.121.6 对照"
+        }
+      ],
+      "inspect": [
+        "osfmk/arm64",
+        "osfmk/vm",
+        "pexpert"
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/ArmCpu",
+      "url": "https://github.com/UniXNU/ArmCpu",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/ArmCpu",
+      "gitlink_parent": "UniXNU/UniXNU",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/ArmDTPlatform",
+      "url": "https://github.com/UniXNU/ArmDTPlatform",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/ArmDTPlatform",
+      "gitlink_parent": "UniXNU/UniXNU",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/GopFramebuffer",
+      "url": "https://github.com/UniXNU/GopFramebuffer",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/GopFramebuffer",
+      "gitlink_parent": "UniXNU/UniXNU",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/XnuPrelink",
+      "url": "https://github.com/UniXNU/XnuPrelink",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "parent-manifest",
+      "source": "https://github.com/UniXNU/UniXNU/blob/main/.gitmodules",
+      "gitlink_parent": "UniXNU/UniXNU",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/AppleKeyStoreState",
+      "url": "https://github.com/UniXNU/AppleKeyStoreState",
+      "group": "B",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/AppleKeyStoreState",
+      "gitlink_parent": "UniXNU/UniXNU",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "yzddmr6/onepluspad-2pro-macos",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+      "group": "C",
+      "priority": "P0",
+      "evidence": "repository-page",
+      "source": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+      "reference_points": [
+        {
+          "ref": "refs/tags/v0.15.0",
+          "sha": "c5dee36fa8637bc6b558168fc0609f5ae8750547",
+          "use": "27.3 26C62 对照基线"
+        },
+        {
+          "ref": "refs/tags/v0.17.0",
+          "sha": "8ba1bacd308cd8c9f370867ffa0f331450a854c4",
+          "use": "27.3.1 26C91 只比较后续改动"
+        }
+      ],
+      "inspect": [
+        "docs/ARCHITECTURE.md",
+        "CHANGELOG.md",
+        "boards/erhai",
+        "boot/darwin/ErhaiMemoryFdt.c",
+        "tools/erhai-memory.py",
+        "kernel/patches"
+      ],
+      "first_pass": "metadata-and-selected-source"
+    },
+    {
+      "slug": "linux0922/UniXNU-erhai",
+      "url": "https://github.com/linux0922/UniXNU-erhai",
+      "group": "C",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/linux0922/UniXNU-erhai",
+      "reference_points": [],
+      "first_pass": "skip",
+      "also_indexed_under": [
+        "erhai"
+      ]
+    },
+    {
+      "slug": "yzddmr6/onepluspad-2pro-mainline",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-mainline",
+      "group": "C",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/yzddmr6/onepluspad-2pro-mainline",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "yzddmr6/linux-sm8750",
+      "url": "https://github.com/yzddmr6/linux-sm8750",
+      "group": "C",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/yzddmr6/linux-sm8750",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "cescqh-cloud/pad4pro-macos",
+      "url": "https://github.com/cescqh-cloud/pad4pro-macos",
+      "group": "C",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/cescqh-cloud/pad4pro-macos",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "breezeczz/UniXNU-caihong",
+      "url": "https://github.com/breezeczz/UniXNU-caihong",
+      "group": "C",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/breezeczz/UniXNU-caihong",
+      "reference_points": [],
+      "inspect": [
+        "board.toml"
+      ],
+      "first_pass": "skip",
+      "also_indexed_under": [
+        "opd2404"
+      ]
+    },
+    {
+      "slug": "UniXNU/UniXNU-iceland",
+      "url": "https://github.com/UniXNU/UniXNU-iceland",
+      "group": "C",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/UniXNU-iceland",
+      "reference_points": [],
+      "inspect": [
+        "dts/iceland.dts",
+        "evidence"
+      ],
+      "first_pass": "skip",
+      "also_indexed_under": [
+        "iceland"
+      ]
+    },
+    {
+      "slug": "UniXNU/UniXNU-sheng",
+      "url": "https://github.com/UniXNU/UniXNU-sheng",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/UniXNU-sheng",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/uefi-sheng",
+      "url": "https://github.com/UniXNU/uefi-sheng",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/uefi-sheng",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "UniXNU/UniXNU-sm8550-common",
+      "url": "https://github.com/UniXNU/UniXNU-sm8550-common",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/UniXNU/UniXNU-sm8550-common",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "mccding/UniXNU-xiaomipad6spro",
+      "url": "https://github.com/mccding/UniXNU-xiaomipad6spro",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/mccding/UniXNU-xiaomipad6spro",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "lenzhang/UniXNU-xiaomipad8pro",
+      "url": "https://github.com/lenzhang/UniXNU-xiaomipad8pro",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/lenzhang/UniXNU-xiaomipad8pro",
+      "reference_points": [],
+      "first_pass": "skip",
+      "also_indexed_under": [
+        "piano"
+      ]
+    },
+    {
+      "slug": "code002-2/piano-macos-unixnu",
+      "url": "https://github.com/code002-2/piano-macos-unixnu",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/code002-2/piano-macos-unixnu",
+      "reference_points": [],
+      "first_pass": "skip",
+      "also_indexed_under": [
+        "piano"
+      ]
+    },
+    {
+      "slug": "slwyts/Project-SunUEFI",
+      "url": "https://github.com/slwyts/Project-SunUEFI",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/slwyts/Project-SunUEFI",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "a414339491-source/xiaomi-pad6max-macos",
+      "url": "https://github.com/a414339491-source/xiaomi-pad6max-macos",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/a414339491-source/xiaomi-pad6max-macos",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "chenyuhao0628/legion-y700-gen4-macos",
+      "url": "https://github.com/chenyuhao0628/legion-y700-gen4-macos",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/chenyuhao0628/legion-y700-gen4-macos",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Rubanoxd/macos-pixel8a",
+      "url": "https://github.com/Rubanoxd/macos-pixel8a",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Rubanoxd/macos-pixel8a",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Ken-u/MaliMetal",
+      "url": "https://github.com/Ken-u/MaliMetal",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Ken-u/MaliMetal",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Ken-u/Mali",
+      "url": "https://github.com/Ken-u/Mali",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Ken-u/Mali",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Ken-u/UniXNU-rk3588-common",
+      "url": "https://github.com/Ken-u/UniXNU-rk3588-common",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Ken-u/UniXNU-rk3588-common",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Ken-u/UniXNU-evb10",
+      "url": "https://github.com/Ken-u/UniXNU-evb10",
+      "group": "D",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/Ken-u/UniXNU-evb10",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Project-Silicium/Mu-Silicium",
+      "url": "https://github.com/Project-Silicium/Mu-Silicium",
+      "group": "E",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/Project-Silicium/Mu-Silicium",
+      "reference_points": [],
+      "inspect": [
+        ".gitmodules"
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "microsoft/mu_basecore",
+      "url": "https://github.com/microsoft/mu_basecore",
+      "group": "E",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/microsoft/mu_basecore",
+      "gitlink_parent": "Project-Silicium/Mu-Silicium",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "microsoft/mu",
+      "url": "https://github.com/microsoft/mu",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/microsoft/mu",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "tianocore/edk2",
+      "url": "https://github.com/tianocore/edk2",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/tianocore/edk2",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "microsoft/mu_plus",
+      "url": "https://github.com/microsoft/mu_plus",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "parent-manifest",
+      "source": "https://github.com/Project-Silicium/Mu-Silicium/blob/main/.gitmodules",
+      "gitlink_parent": "Project-Silicium/Mu-Silicium",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "microsoft/mu_oem_sample",
+      "url": "https://github.com/microsoft/mu_oem_sample",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "parent-manifest",
+      "source": "https://github.com/Project-Silicium/Mu-Silicium/blob/main/.gitmodules",
+      "gitlink_parent": "Project-Silicium/Mu-Silicium",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Project-Silicium/Silicium-ACPI",
+      "url": "https://github.com/Project-Silicium/Silicium-ACPI",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "parent-manifest",
+      "source": "https://github.com/Project-Silicium/Mu-Silicium/blob/main/.gitmodules",
+      "gitlink_parent": "Project-Silicium/Mu-Silicium",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Project-Silicium/Device-Binaries",
+      "url": "https://github.com/Project-Silicium/Device-Binaries",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "parent-manifest",
+      "source": "https://github.com/Project-Silicium/Mu-Silicium/blob/main/.gitmodules",
+      "gitlink_parent": "Project-Silicium/Mu-Silicium",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "openssl/openssl",
+      "url": "https://github.com/openssl/openssl",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "parent-manifest",
+      "source": "https://github.com/Project-Silicium/Mu-Silicium/blob/main/.gitmodules",
+      "gitlink_parent": "Project-Silicium/Mu-Silicium",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "devicetree-org/devicetree-specification",
+      "url": "https://github.com/devicetree-org/devicetree-specification",
+      "group": "E",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/devicetree-org/devicetree-specification",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "dgibson/dtc",
+      "url": "https://github.com/dgibson/dtc",
+      "group": "E",
+      "priority": "P1",
+      "evidence": "repository-page",
+      "source": "https://github.com/dgibson/dtc",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "devicetree-org/pylibfdt",
+      "url": "https://github.com/devicetree-org/pylibfdt",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/devicetree-org/pylibfdt",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "devicetree-org/dt-schema",
+      "url": "https://github.com/devicetree-org/dt-schema",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/devicetree-org/dt-schema",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "group": "E",
+      "priority": "P2",
+      "evidence": "repository-page",
+      "source": "https://github.com/openai/codex",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "myendless1/UniXNU",
+      "url": "https://github.com/myendless1/UniXNU",
+      "group": "F",
+      "priority": "Lead",
+      "evidence": "issue-only",
+      "source": "https://github.com/UniXNU/UniXNU/issues/430",
+      "reference_points": [
+        {
+          "ref": "refs/heads/feat/macos-27.3-26C62",
+          "use": "Issue #430 声称存在，尚待核实"
+        }
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "myendless1/XnuPrelink",
+      "url": "https://github.com/myendless1/XnuPrelink",
+      "group": "F",
+      "priority": "Lead",
+      "evidence": "issue-only",
+      "source": "https://github.com/UniXNU/UniXNU/issues/430",
+      "reference_points": [
+        {
+          "ref": "refs/heads/feat/macos-27.3-26C62",
+          "use": "Issue #430 声称存在，尚待核实"
+        }
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "myendless1/UniXNU-sheng",
+      "url": "https://github.com/myendless1/UniXNU-sheng",
+      "group": "F",
+      "priority": "Lead",
+      "evidence": "issue-only",
+      "source": "https://github.com/UniXNU/UniXNU/issues/430",
+      "reference_points": [
+        {
+          "ref": "refs/heads/feat/macos-27.3-26C62",
+          "use": "Issue #430 声称存在，尚待核实"
+        }
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "myendless1/QcaBluetooth",
+      "url": "https://github.com/myendless1/QcaBluetooth",
+      "group": "F",
+      "priority": "Lead",
+      "evidence": "issue-only",
+      "source": "https://github.com/UniXNU/UniXNU/issues/430",
+      "reference_points": [
+        {
+          "ref": "refs/heads/feat/macos-27.3-26C62",
+          "use": "Issue #430 声称存在，尚待核实"
+        }
+      ],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "MetaCubeX/mihomo",
+      "url": "https://github.com/MetaCubeX/mihomo",
+      "group": "F",
+      "priority": "Lead",
+      "evidence": "conflicting-metadata",
+      "source": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "reference_points": [],
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Lsm-cn/UniXNU-erhai",
+      "url": "https://github.com/Lsm-cn/UniXNU-erhai",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/erhai",
+      "device": "erhai",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "wally001012-cyber/UniXNU-erhai",
+      "url": "https://github.com/wally001012-cyber/UniXNU-erhai",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/erhai",
+      "device": "erhai",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "xingxing19035/UniXNU-erhai",
+      "url": "https://github.com/xingxing19035/UniXNU-erhai",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/erhai",
+      "device": "erhai",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "zczyh0922/UniXNU-erhai",
+      "url": "https://github.com/zczyh0922/UniXNU-erhai",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/erhai",
+      "device": "erhai",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "xiaoyuyu6420/OnePluspadpro-macOS",
+      "url": "https://github.com/xiaoyuyu6420/OnePluspadpro-macOS",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/opd2404",
+      "device": "opd2404",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "xin1104/oneplus-pad-pro-macos",
+      "url": "https://github.com/xin1104/oneplus-pad-pro-macos",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/opd2404",
+      "device": "opd2404",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "KMUIPRO/UniXNU-iceland",
+      "url": "https://github.com/KMUIPRO/UniXNU-iceland",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/iceland",
+      "device": "iceland",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "liuliujustin8-ly/UniXNU-iceland",
+      "url": "https://github.com/liuliujustin8-ly/UniXNU-iceland",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/iceland",
+      "device": "iceland",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "zhang1240/UniXNU-opd2511",
+      "url": "https://github.com/zhang1240/UniXNU-opd2511",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/opd2511",
+      "device": "opd2511",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Axiang-dev/UniXNU-opd2515",
+      "url": "https://github.com/Axiang-dev/UniXNU-opd2515",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/opd2515",
+      "device": "opd2515",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "nansi00/UniXNU-opd2515",
+      "url": "https://github.com/nansi00/UniXNU-opd2515",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/opd2515",
+      "device": "opd2515",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "code002-2/UniXNU-piano",
+      "url": "https://github.com/code002-2/UniXNU-piano",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/piano",
+      "device": "piano",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "dongyanchen-dev/UniXNU-piano",
+      "url": "https://github.com/dongyanchen-dev/UniXNU-piano",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/piano",
+      "device": "piano",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "xiaomi-pad-8-pro-development/android_device_xiaomi_piano-unixnu",
+      "url": "https://github.com/xiaomi-pad-8-pro-development/android_device_xiaomi_piano-unixnu",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/piano",
+      "device": "piano",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Allenwdk/UniXNU-uke",
+      "url": "https://github.com/Allenwdk/UniXNU-uke",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/uke",
+      "device": "uke",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "IMPOSTERiSSUS13/UniXNU-uke",
+      "url": "https://github.com/IMPOSTERiSSUS13/UniXNU-uke",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/uke",
+      "device": "uke",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "iOSNJBrepo/UniXNU-uke",
+      "url": "https://github.com/iOSNJBrepo/UniXNU-uke",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/uke",
+      "device": "uke",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "lining520ni/UniXNU-uke",
+      "url": "https://github.com/lining520ni/UniXNU-uke",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/uke",
+      "device": "uke",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "NSR-XINE/UniXNU-uke",
+      "url": "https://github.com/NSR-XINE/UniXNU-uke",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/uke",
+      "device": "uke",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "SuRanHF/UniXNU-muyu",
+      "url": "https://github.com/SuRanHF/UniXNU-muyu",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/uke",
+      "device": "uke",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "TongHuaQWQ/UniXNU-uke",
+      "url": "https://github.com/TongHuaQWQ/UniXNU-uke",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/uke",
+      "device": "uke",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "wuhaoran956-cyber/UniXNU-uke",
+      "url": "https://github.com/wuhaoran956-cyber/UniXNU-uke",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/uke",
+      "device": "uke",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "bozibz/UniXNU-muyu-17-build",
+      "url": "https://github.com/bozibz/UniXNU-muyu-17-build",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/muyu",
+      "device": "muyu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Echo76945/unixnu-for-muyu",
+      "url": "https://github.com/Echo76945/unixnu-for-muyu",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/muyu",
+      "device": "muyu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "is-qian/UniXNU-muyu",
+      "url": "https://github.com/is-qian/UniXNU-muyu",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/muyu",
+      "device": "muyu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "yehua123-oos/UniXNU-muyu",
+      "url": "https://github.com/yehua123-oos/UniXNU-muyu",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/muyu",
+      "device": "muyu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "yehua123-oos/UniXNU-muyu-pad7pro-verynew",
+      "url": "https://github.com/yehua123-oos/UniXNU-muyu-pad7pro-verynew",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/muyu",
+      "device": "muyu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "CrossDarwin/macOS-ForSheng",
+      "url": "https://github.com/CrossDarwin/macOS-ForSheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng-macos",
+      "device": "sheng-macos",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "111027866/UniXNU-sheng",
+      "url": "https://github.com/111027866/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "16Crow/UniXNU-sheng",
+      "url": "https://github.com/16Crow/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "3364789753/UniXNU-sheng",
+      "url": "https://github.com/3364789753/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "4545189wj/unixnu-sheng",
+      "url": "https://github.com/4545189wj/unixnu-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "abdulfarizi/UniXNU-sheng",
+      "url": "https://github.com/abdulfarizi/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "ad1095445/UniXNU-sheng_bk",
+      "url": "https://github.com/ad1095445/UniXNU-sheng_bk",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "aipxu7xs/UniXNU-sheng-dnuya",
+      "url": "https://github.com/aipxu7xs/UniXNU-sheng-dnuya",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "airalex002/UniXNU-sheng",
+      "url": "https://github.com/airalex002/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "alghiffaryfa19/UniXNU-sheng",
+      "url": "https://github.com/alghiffaryfa19/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Arlong8823/UniXNU-sheng",
+      "url": "https://github.com/Arlong8823/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Ason-74/UniXNU-sheng",
+      "url": "https://github.com/Ason-74/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "bai805/UniXNU-sheng",
+      "url": "https://github.com/bai805/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "chenjin1494/UniXNU-sheng",
+      "url": "https://github.com/chenjin1494/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "jerry-2009/UNIXNU_elden",
+      "url": "https://github.com/jerry-2009/UNIXNU_elden",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/elden",
+      "device": "elden",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "TAY0123/UNIXNU_elden",
+      "url": "https://github.com/TAY0123/UNIXNU_elden",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/elden",
+      "device": "elden",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "zenkernelsam/UniXNU_elden",
+      "url": "https://github.com/zenkernelsam/UniXNU_elden",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/elden",
+      "device": "elden",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "5aaee9/tb322fc-unixnu-macos",
+      "url": "https://github.com/5aaee9/tb322fc-unixnu-macos",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/tb322fc",
+      "device": "tb322fc",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Nothing1024/y700-gen3-macos",
+      "url": "https://github.com/Nothing1024/y700-gen3-macos",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/tb321fu",
+      "device": "tb321fu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "PolCPP/unixnu-y700-gen3",
+      "url": "https://github.com/PolCPP/unixnu-y700-gen3",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/tb321fu",
+      "device": "tb321fu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "seilent/UniXNU-tb321fu",
+      "url": "https://github.com/seilent/UniXNU-tb321fu",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/tb321fu",
+      "device": "tb321fu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "wzfh001/unixnu-y700-gen3",
+      "url": "https://github.com/wzfh001/unixnu-y700-gen3",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/tb321fu",
+      "device": "tb321fu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "bmk-keyeast/UniXNU-tb710fu",
+      "url": "https://github.com/bmk-keyeast/UniXNU-tb710fu",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/tb710fu",
+      "device": "tb710fu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "JerkGPF/UniXNU-tb710fu-ipados",
+      "url": "https://github.com/JerkGPF/UniXNU-tb710fu-ipados",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/tb710fu",
+      "device": "tb710fu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "limingerf/UniXNU-tb710fu",
+      "url": "https://github.com/limingerf/UniXNU-tb710fu",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/tb710fu",
+      "device": "tb710fu",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "chrndianjidakai-collab/UniXNU-sheng",
+      "url": "https://github.com/chrndianjidakai-collab/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "daniel-lili/UniXNU-sheng",
+      "url": "https://github.com/daniel-lili/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "dlc16/UniXNU-sheng",
+      "url": "https://github.com/dlc16/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "DnuyaSha/UniXNU-sheng",
+      "url": "https://github.com/DnuyaSha/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Dong666-yantong/UniXNU-sheng",
+      "url": "https://github.com/Dong666-yantong/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "donglc16/UniXNU-sheng",
+      "url": "https://github.com/donglc16/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "doubleloves/UniXNU-sheng",
+      "url": "https://github.com/doubleloves/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Enlixk/UniXNU-sheng",
+      "url": "https://github.com/Enlixk/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "EzhyCc/unixnu-sheng-lab",
+      "url": "https://github.com/EzhyCc/unixnu-sheng-lab",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "fan-ziqi/UniXNU-sheng",
+      "url": "https://github.com/fan-ziqi/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "FFT-infra/UniXNU-alioth-sheng-template",
+      "url": "https://github.com/FFT-infra/UniXNU-alioth-sheng-template",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "ghjkjgddf/UniXNU-sheng",
+      "url": "https://github.com/ghjkjgddf/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "gkxqh/UniXNU-sheng",
+      "url": "https://github.com/gkxqh/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "gnimaijil11/UniXNU-sheng-build",
+      "url": "https://github.com/gnimaijil11/UniXNU-sheng-build",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "ht94911/UniXNU-sheng",
+      "url": "https://github.com/ht94911/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "hxzbaka/UniXNU-sheng",
+      "url": "https://github.com/hxzbaka/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "HYL0924/UniXNU-sheng",
+      "url": "https://github.com/HYL0924/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "jinshuling606-crypto/sheng-macos",
+      "url": "https://github.com/jinshuling606-crypto/sheng-macos",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "jn7163/UniXNU-sheng",
+      "url": "https://github.com/jn7163/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "jsongmax/UniXNU-sheng",
+      "url": "https://github.com/jsongmax/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "kkkpc/UniXNU-fuxi-xiaomi13-forked-bypass-sheng",
+      "url": "https://github.com/kkkpc/UniXNU-fuxi-xiaomi13-forked-bypass-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "ks114514/UniXNU-sheng",
+      "url": "https://github.com/ks114514/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "KuriyamaMirai08/UniXNU-sheng",
+      "url": "https://github.com/KuriyamaMirai08/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "LiangKam/UniXNU-sheng",
+      "url": "https://github.com/LiangKam/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "lilinnan/UniXNU-sheng",
+      "url": "https://github.com/lilinnan/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Lithosss/UniXNU-sheng",
+      "url": "https://github.com/Lithosss/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "loadinghtml/UniXNU-sheng",
+      "url": "https://github.com/loadinghtml/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "mataht/sheng-macos-link-lab",
+      "url": "https://github.com/mataht/sheng-macos-link-lab",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "matejkoo217/UniXNU-fuxi",
+      "url": "https://github.com/matejkoo217/UniXNU-fuxi",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Murderd1/UniXNU-sheng",
+      "url": "https://github.com/Murderd1/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "QianFengMax/UniXNU-sheng-fresh",
+      "url": "https://github.com/QianFengMax/UniXNU-sheng-fresh",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "RamstorageAI/UniXNU-sheng",
+      "url": "https://github.com/RamstorageAI/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "shanggeshijidefeng/UniXNU-sheng",
+      "url": "https://github.com/shanggeshijidefeng/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "Soneoylys/UniXNU-sheng",
+      "url": "https://github.com/Soneoylys/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "ssshian/UniXNU-sheng",
+      "url": "https://github.com/ssshian/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "SunnyHui47/UniXNU-sheng",
+      "url": "https://github.com/SunnyHui47/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "TheArchitectEngineer/UniXNU-sheng",
+      "url": "https://github.com/TheArchitectEngineer/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "tkings4chan/UniXNU-sheng",
+      "url": "https://github.com/tkings4chan/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "v1-727/UniXNU-sheng",
+      "url": "https://github.com/v1-727/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "vanzhang13/UniXNU-sheng",
+      "url": "https://github.com/vanzhang13/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "vanzhang329/UniXNU-sheng",
+      "url": "https://github.com/vanzhang329/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "wzc35418/UniXNU-sheng",
+      "url": "https://github.com/wzc35418/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "yeyingjun-codes/UniXNU-sheng",
+      "url": "https://github.com/yeyingjun-codes/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "yuchengl326-ship-it/UniXNU-sheng",
+      "url": "https://github.com/yuchengl326-ship-it/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "yuyaukong/UniXNU-sheng",
+      "url": "https://github.com/yuyaukong/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "YuYu12138-117/UniXNU-sheng-build",
+      "url": "https://github.com/YuYu12138-117/UniXNU-sheng-build",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    },
+    {
+      "slug": "zy-xyz/UniXNU-sheng",
+      "url": "https://github.com/zy-xyz/UniXNU-sheng",
+      "group": "G",
+      "priority": "Index",
+      "evidence": "device-index-only",
+      "source": "https://unixnu.com/devices/models/sheng",
+      "device": "sheng",
+      "first_pass": "skip"
+    }
+  ]
+}

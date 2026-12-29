@@ -1,0 +1,135 @@
+[
+  {
+    "annotated_tag_sha": null,
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:22:57+00:00",
+    "compile_scope": "selected host test units only",
+    "compiled": false,
+    "expected_ref": "HEAD",
+    "files": {
+      "libfdt/fdt.c": "4584a6f6ea4bf9f9578d71f9c93c430eb155ed403821ee4a7554e4066967ad1e",
+      "libfdt/fdt.h": "f1762a7e8de699e4c2dde3f39b2c1bee7380e8a13017036f7096b688efa059d4",
+      "libfdt/fdt_check.c": "e2ff8eefeaca7bc3499a1af4fde07cea3f8b00526c7d87acca08bc8f7a8f2b69",
+      "libfdt/fdt_ro.c": "fee3147e4a21811f855e553f2e9d7dc4eadc1c51c32345c9926449f68831d117",
+      "libfdt/libfdt.h": "8d3dae9430681e8809f949431afda745af36c32308acae39b67fc14f0fae92e3",
+      "libfdt/libfdt_env.h": "687b9e736f5e5b26812dc3e01609ba3a90c902442cd6f9446030a1f093a0f911",
+      "libfdt/libfdt_internal.h": "8a126e8b84169b6272657f54f98e6c05ffd29e33e2eec45a9c37038f19529c93"
+    },
+    "git_blob_ids": {
+      "libfdt/fdt.c": "c7cedfba7815b9da2b6714cbee76008446bcb3e5",
+      "libfdt/fdt.h": "a07abfcc71089d176dd576397a514db04da11d52",
+      "libfdt/fdt_check.c": "2fd5b61d016a427812c8b3e3c5599851540625a5",
+      "libfdt/fdt_ro.c": "05903e39b9a885923e59eac4059e3318afc2922b",
+      "libfdt/libfdt.h": "c69a18edf09f3199d53b1a0b0ff27a1f03f26a0f",
+      "libfdt/libfdt_env.h": "5580b483e6a94c0c1083de44f6793847074cf092",
+      "libfdt/libfdt_internal.h": "eefea2a3ccf37f160a2ee4d218eed684f5a79808"
+    },
+    "host_only_compile_inputs": [
+      "libfdt/fdt.c",
+      "libfdt/fdt_check.c",
+      "libfdt/fdt_ro.c"
+    ],
+    "license": "GPL-2.0-or-later OR BSD-2-Clause",
+    "local_modifications": false,
+    "manifest_reference_supplied": false,
+    "method": "anonymous HTTPS",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "81891f1efd3abd9b2eeba0d3ad6afc4424767351",
+    "selected_paths": [
+      "libfdt/fdt.c",
+      "libfdt/fdt.h",
+      "libfdt/fdt_check.c",
+      "libfdt/fdt_ro.c",
+      "libfdt/libfdt.h",
+      "libfdt/libfdt_env.h",
+      "libfdt/libfdt_internal.h"
+    ],
+    "slug": "dgibson/dtc",
+    "source_obtained": true,
+    "url": "https://github.com/dgibson/dtc",
+    "verification": "commit tree blob IDs + SHA-256"
+  },
+  {
+    "annotated_tag_sha": null,
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:22:57+00:00",
+    "compile_scope": "none",
+    "compiled": false,
+    "expected_ref": "violin:feeds",
+    "files": {
+      "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b",
+      "README.md": "06ae37bcf5b2c7b37a0108b62ae80e9451eea2e0a2bf29584f9e494e99039e7d",
+      "runner-ios/include/xring_mali_transport.hpp": "80500148ef29ba7215cbc0c0b7e4a8a020e00eb4e391c440f8841fa612703139",
+      "runtime/include/nm_mali_xring_backend.hpp": "59a1f8773c7a5e943c678c9314d87f9648bec1160e803fd3be46161b8f4bf1b1"
+    },
+    "git_blob_ids": {
+      "LICENSE": "f63d2a6e4c80c3bf8d44b047458468289927593d",
+      "README.md": "42945cce3e33bd9578ae9fe5e020dd5589c569b5",
+      "runner-ios/include/xring_mali_transport.hpp": "aa21b2c0103bf1e34f3d278bc13ee4f2930d6b58",
+      "runtime/include/nm_mali_xring_backend.hpp": "4f9009f33d797764aee5a5e24df0b01920fb4c95"
+    },
+    "host_only_compile_inputs": [],
+    "license": "BSD-2-Clause-Patent",
+    "local_modifications": false,
+    "manifest_reference_supplied": false,
+    "method": "anonymous HTTPS",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "a353fdb9656be66bffd669381cb12099e7bcc1c0",
+    "selected_paths": [
+      "LICENSE",
+      "README.md",
+      "runner-ios/include/xring_mali_transport.hpp",
+      "runtime/include/nm_mali_xring_backend.hpp"
+    ],
+    "slug": "liang1228/NativeMaliMetal",
+    "source_obtained": true,
+    "url": "https://github.com/liang1228/NativeMaliMetal",
+    "verification": "commit tree blob IDs + SHA-256"
+  },
+  {
+    "annotated_tag_sha": "9b6e7590204b89788e28b137ddfc897bb1292d8b",
+    "availability": "selected-source",
+    "checked_utc": "2026-12-27T05:22:59+00:00",
+    "compile_scope": "none",
+    "compiled": false,
+    "expected_ref": "refs/tags/xnu-12377.121.6",
+    "files": {
+      "osfmk/arm/pmap.h": "88dfe539e4b866555986ab65c5d4cd85ed6a3d47baf40e8eebee157a810e6972",
+      "osfmk/arm/pmap/pmap_data.c": "61bbb66c764c2559d4d535e03b8addb95d6c9a255d78c60bb8764db48175a8fb",
+      "osfmk/arm/pmap/pmap_data.h": "54e95609345758ef01e64b7cff7ec88bc63c45ea3eab277035e25b40b76de6b6",
+      "osfmk/arm64/arm_vm_init.c": "9e17da181e72144d27df4ce256988226bfef0e41c0744fc9ef6466f0844c2a32",
+      "osfmk/arm64/proc_reg.h": "fcbead4162ad09d0f51be9ce88e5f2d6d89e89e58934975ee1aa23e506485055",
+      "osfmk/vm/vm_page.h": "619b00b1834dd87e9fdd9c0658cc35b8a273933b8ce3ba006ad5b867c3cfc902"
+    },
+    "git_blob_ids": {
+      "osfmk/arm/pmap.h": "223d5b12bab7fe003aaed5e2f43e7566772984f7",
+      "osfmk/arm/pmap/pmap_data.c": "9c758b0e6e194f3c82c42b19a879f2f7e40593f8",
+      "osfmk/arm/pmap/pmap_data.h": "f66dfba3b4ae2445f85574a22c9b2230d905ace8",
+      "osfmk/arm64/arm_vm_init.c": "756af52163a57a83ff61ec1097512eed98e6b660",
+      "osfmk/arm64/proc_reg.h": "f4d148bd1b449f3c93716fe4d50aa56ed49988df",
+      "osfmk/vm/vm_page.h": "08f5e0cd848b588b3d7fd33614c1bd2b3156294b"
+    },
+    "host_only_compile_inputs": [],
+    "license": "APSL-2.0 (see individual headers)",
+    "local_modifications": false,
+    "manifest_reference_supplied": false,
+    "method": "anonymous HTTPS",
+    "path_errors": {},
+    "remote_resolved": true,
+    "resolved_sha": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+    "selected_paths": [
+      "osfmk/arm/pmap.h",
+      "osfmk/arm/pmap/pmap_data.c",
+      "osfmk/arm/pmap/pmap_data.h",
+      "osfmk/arm64/arm_vm_init.c",
+      "osfmk/arm64/proc_reg.h",
+      "osfmk/vm/vm_page.h"
+    ],
+    "slug": "apple-oss-distributions/xnu",
+    "source_obtained": true,
+    "url": "https://github.com/apple-oss-distributions/xnu",
+    "verification": "commit tree blob IDs + SHA-256"
+  }
+]

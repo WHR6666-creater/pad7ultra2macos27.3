@@ -1,0 +1,351 @@
+{
+  "arm_hardware_execution": false,
+  "authentication_modeled": false,
+  "boot_services_called": false,
+  "bootable": false,
+  "cases_per_host": 3548,
+  "checked_hosts": [
+    "msvc",
+    "clang"
+  ],
+  "device_commands": 0,
+  "device_verified": false,
+  "differences": 0,
+  "distinct_interfaces": 14,
+  "executed_kernel": false,
+  "executed_on_device": false,
+  "physical_memory_accessed": false,
+  "scope": "interpreted-integer-subset",
+  "source_manifest_sha256": "e70d6665593b918a3ef154c0046da9561e579bc50c1dfe382f31ecd5802e0bed",
+  "status": "host-verified",
+  "steps_per_host": 916445,
+  "targets": {
+    "arm64": {
+      "calls": {
+        "jh_contract_check": 178,
+        "jh_dynamic_validate": 144,
+        "jh_fixed5_overlap": 60,
+        "jh_gop_validate": 276,
+        "jh_log_read": 128,
+        "jh_plan": 76,
+        "jh_platform_check": 30,
+        "jh_power_decode": 38,
+        "jh_pps_check": 103,
+        "jh_scan_series": 35,
+        "jh_span_bound": 142,
+        "jh_ufs_complete": 87,
+        "jh_ufs_next": 46,
+        "jh_ufs_open": 73
+      },
+      "comparisons": {
+        "display": {
+          "invalid_modes": 154,
+          "scan_samples": 35,
+          "valid_modes": 122
+        },
+        "dynamic": {
+          "accepted": 24,
+          "rejected": 120
+        },
+        "memory": {
+          "accepted": 64,
+          "rejected": 12
+        },
+        "platform": {
+          "cpu": 30,
+          "logs": 128
+        },
+        "power": {
+          "cases": 379,
+          "consistent_contracts": 56,
+          "denied_contracts": 122,
+          "invalid": 121,
+          "jh_contract_check": 178,
+          "jh_fixed5_overlap": 60,
+          "jh_power_decode": 38,
+          "jh_pps_check": 103,
+          "null_arguments": 7,
+          "output_blocks": 34
+        },
+        "ufs": {
+          "cases": 206,
+          "complete": 87,
+          "denied": 82,
+          "differences": 0,
+          "finished": 6,
+          "next": 46,
+          "ok": 50,
+          "open": 73,
+          "output_blocks": 248,
+          "output_bytes": 18216,
+          "quarantined": 68
+        },
+        "window": {
+          "in_bounds": 74,
+          "rejected": 68
+        }
+      },
+      "excluded_objects": [],
+      "instruction_steps": 318298,
+      "objects": {
+        "Dynamic": {
+          "calls": 144,
+          "local_branches": 4,
+          "sha256": "7ef4e731cedcdfd76cc98c9c150a9ab92fc8aaf1e47bdf2b072f0ccc675d078f",
+          "visited_words": 155,
+          "words": 162
+        },
+        "Gop": {
+          "calls": 276,
+          "local_branches": 0,
+          "sha256": "8a7d66d718211b594c49a5f8f4c805ef06de1f03095e0f2563a830c35387a514",
+          "visited_words": 67,
+          "words": 67
+        },
+        "Memory": {
+          "calls": 76,
+          "local_branches": 0,
+          "sha256": "aee5491a4498825449d07473530829929914f6de1c54ef0b293c0f987c988ec2",
+          "visited_words": 245,
+          "words": 248
+        },
+        "Platform": {
+          "calls": 158,
+          "local_branches": 0,
+          "sha256": "618e75ada4e36511235960a1b96764ad3b611c5db64d4a6a891a3dcb9188cd26",
+          "visited_words": 228,
+          "words": 232
+        },
+        "Pps": {
+          "calls": 379,
+          "local_branches": 1,
+          "sha256": "5c38ce03f297df31137e28f002f1f2627b9e6982f96eeb3aa305c1d21c1de9f1",
+          "visited_words": 495,
+          "words": 523
+        },
+        "Scan": {
+          "calls": 35,
+          "local_branches": 0,
+          "sha256": "fa09617b4f2d35cc625f1c8663be130765fa40538a8cee3025912d5f93f2b275",
+          "visited_words": 148,
+          "words": 152
+        },
+        "Span": {
+          "calls": 142,
+          "local_branches": 0,
+          "sha256": "6e6ac76168f033d373208d23ff3e0a380e18a60bbc962a33304d31a705cc7b68",
+          "visited_words": 98,
+          "words": 98
+        },
+        "Ufs": {
+          "calls": 206,
+          "local_branches": 1,
+          "sha256": "d6d9599957581f148a1e1366e9acff4e8cadbd01c33482dd93907e195ee40721",
+          "visited_words": 478,
+          "words": 478
+        }
+      },
+      "text_words": 1960,
+      "total": 1416,
+      "visited": 1914
+    },
+    "arm64e": {
+      "calls": {
+        "jh_contract_check": 178,
+        "jh_fixed5_overlap": 60,
+        "jh_gop_validate": 276,
+        "jh_log_read": 128,
+        "jh_plan": 76,
+        "jh_platform_check": 30,
+        "jh_power_decode": 38,
+        "jh_pps_check": 103,
+        "jh_scan_series": 35,
+        "jh_span_bound": 142
+      },
+      "comparisons": {
+        "display": {
+          "invalid_modes": 154,
+          "scan_samples": 35,
+          "valid_modes": 122
+        },
+        "memory": {
+          "accepted": 64,
+          "rejected": 12
+        },
+        "platform": {
+          "cpu": 30,
+          "logs": 128
+        },
+        "power": {
+          "cases": 379,
+          "consistent_contracts": 56,
+          "denied_contracts": 122,
+          "invalid": 121,
+          "jh_contract_check": 178,
+          "jh_fixed5_overlap": 60,
+          "jh_power_decode": 38,
+          "jh_pps_check": 103,
+          "null_arguments": 7,
+          "output_blocks": 34
+        },
+        "window": {
+          "in_bounds": 74,
+          "rejected": 68
+        }
+      },
+      "excluded_objects": [
+        "Dynamic",
+        "Ufs"
+      ],
+      "instruction_steps": 291601,
+      "objects": {
+        "Gop": {
+          "calls": 276,
+          "local_branches": 0,
+          "sha256": "8d0eba39135070288c5acb56d49ef99446399ebe792ba79f5f3576938cfac409",
+          "visited_words": 67,
+          "words": 67
+        },
+        "Memory": {
+          "calls": 76,
+          "local_branches": 0,
+          "sha256": "b41c4f68cce8db9333861a04160447157a5004e956657ef2d9e49aeb4aa2b44b",
+          "visited_words": 245,
+          "words": 248
+        },
+        "Platform": {
+          "calls": 158,
+          "local_branches": 0,
+          "sha256": "1c5c9b560d6374214f10485e2d42242cae94a813e0ac58b77f4a95966b3ca983",
+          "visited_words": 228,
+          "words": 232
+        },
+        "Pps": {
+          "calls": 379,
+          "local_branches": 1,
+          "sha256": "4ee3b252ae624bb944306bd6d32028ca0e3e5391a476ee00f875ea665b66708e",
+          "visited_words": 495,
+          "words": 523
+        },
+        "Scan": {
+          "calls": 35,
+          "local_branches": 0,
+          "sha256": "9eac04d745df7b4eb637f3263d933bc3e1f890c9ffea21b67b6710f6c87096ed",
+          "visited_words": 148,
+          "words": 152
+        },
+        "Span": {
+          "calls": 142,
+          "local_branches": 0,
+          "sha256": "f2f034152baefa9a6ece53af3ccf5e60de00888ea7cf0e49567b3a88544d32fd",
+          "visited_words": 98,
+          "words": 98
+        }
+      },
+      "text_words": 1320,
+      "total": 1066,
+      "visited": 1281
+    },
+    "arm64e-profile": {
+      "calls": {
+        "jh_contract_check": 178,
+        "jh_fixed5_overlap": 60,
+        "jh_gop_validate": 276,
+        "jh_log_read": 128,
+        "jh_plan": 76,
+        "jh_platform_check": 30,
+        "jh_power_decode": 38,
+        "jh_pps_check": 103,
+        "jh_scan_series": 35,
+        "jh_span_bound": 142
+      },
+      "comparisons": {
+        "display": {
+          "invalid_modes": 154,
+          "scan_samples": 35,
+          "valid_modes": 122
+        },
+        "memory": {
+          "accepted": 64,
+          "rejected": 12
+        },
+        "platform": {
+          "cpu": 30,
+          "logs": 128
+        },
+        "power": {
+          "cases": 379,
+          "consistent_contracts": 56,
+          "denied_contracts": 122,
+          "invalid": 121,
+          "jh_contract_check": 178,
+          "jh_fixed5_overlap": 60,
+          "jh_power_decode": 38,
+          "jh_pps_check": 103,
+          "null_arguments": 7,
+          "output_blocks": 34
+        },
+        "window": {
+          "in_bounds": 74,
+          "rejected": 68
+        }
+      },
+      "excluded_objects": [
+        "Dynamic",
+        "Ufs"
+      ],
+      "instruction_steps": 306546,
+      "objects": {
+        "Gop": {
+          "calls": 276,
+          "local_branches": 0,
+          "sha256": "a05b3085e2d50905f1209e89694386849d209599c5c0340c1ee9f6c6cc3c6ae4",
+          "visited_words": 67,
+          "words": 67
+        },
+        "Memory": {
+          "calls": 76,
+          "local_branches": 0,
+          "sha256": "f26b9995670def2c3ba357aa681ee16fb75dd8d375b38ff5bbbb9c12078dd1c0",
+          "visited_words": 111,
+          "words": 114
+        },
+        "Platform": {
+          "calls": 158,
+          "local_branches": 0,
+          "sha256": "b0af7b43bd98c9ce692ce27aae84bbef548bc951d27baa6fa64bdf738c785ea1",
+          "visited_words": 170,
+          "words": 178
+        },
+        "Pps": {
+          "calls": 379,
+          "local_branches": 1,
+          "sha256": "f206c1fdc7cae92686dfa36bd648771a405887ba12d0be8c27819de7ae901ea6",
+          "visited_words": 495,
+          "words": 523
+        },
+        "Scan": {
+          "calls": 35,
+          "local_branches": 0,
+          "sha256": "7d4313f7c000926fad96b39927d3cd9bde2561962cee18f6bbcb31ec207f8ffe",
+          "visited_words": 148,
+          "words": 152
+        },
+        "Span": {
+          "calls": 142,
+          "local_branches": 0,
+          "sha256": "deb95fedaa6ef37c2fd89f01a31cd57cdf59c21f92d88645f9366d7e3c2b3391",
+          "visited_words": 98,
+          "words": 98
+        }
+      },
+      "text_words": 1132,
+      "total": 1066,
+      "visited": 1089
+    }
+  },
+  "x64_dll_sha256": {
+    "clang": "bf88dc4c49182899ab1523c130b8e898058c85519009abebd1df357aae15bdec",
+    "msvc": "e5c5eda024f853c21c930970e67199a76fb9bff45f9231ebb167df7e494eb024"
+  }
+}

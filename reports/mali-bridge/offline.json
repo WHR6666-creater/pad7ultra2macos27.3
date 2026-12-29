@@ -1,0 +1,40 @@
+{
+  "actual_presented_frames": null,
+  "blocked": [
+    "o80.kmd_variant_unknown",
+    "o80.live_cache_and_display_unverified",
+    "26C62.Metal_IOKit_ABI_unverified"
+  ],
+  "device_verified": false,
+  "display_hz": null,
+  "hardware_transactions": 0,
+  "kind": "synthetic",
+  "metal_available": null,
+  "replay": {
+    "abi_compatibility": "blocked",
+    "actual_presented_frames": null,
+    "device_verified": false,
+    "display_hz": null,
+    "gpu_acceleration": null,
+    "hardware_transactions": 0,
+    "kind": "synthetic",
+    "metrics": {
+      "closed": 1,
+      "completed_queues": 2,
+      "discarded": 0,
+      "failed_ends": 0,
+      "present_calls": 1,
+      "presentation_requests": 1,
+      "steps": 27,
+      "submits": 2,
+      "successful_ends": 1,
+      "synthetic_acks": 1,
+      "timeouts": 1
+    },
+    "reason": "ok"
+  },
+  "source": {
+    "source_status": "not-requested"
+  },
+  "status": "host-verified"
+}

@@ -1,0 +1,174 @@
+{
+  "kind": "synthetic",
+  "schema_version": 1,
+  "target": {
+    "board": "O80",
+    "device": "jinghu",
+    "ram_sku_gb": 12,
+    "storage_sku_gb": 512,
+    "soc": "XRING O1",
+    "execution": "native XNU",
+    "arch": "arm64",
+    "ProductVersion": "27.3",
+    "ProductBuildVersion": "26C62"
+  },
+  "clock": "elapsed_including_suspend_ms",
+  "protection_policy": "oem_unchanged",
+  "runs": [
+    {
+      "capture_id": "sim-101",
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "energy_run_sha256": "e10a449758026ce5cca925b72db5fa76d8d34f392f007d82c26bb31feaf5f8f8",
+      "events": [
+        {"capture_id": "sim-101", "t_ms": 0, "event": "baseline", "value": {"clock_ms": 101000000, "panel_on": true, "visible_frame": true, "wifi_link": true, "wifi_transfer": true, "bluetooth_link": true, "bt_key": true, "bt_motion": true, "cover_key": true}},
+        {"capture_id": "sim-101", "t_ms": 1, "event": "panel_off", "value": null},
+        {"capture_id": "sim-101", "t_ms": 5, "event": "dark_active", "value": {"shallow_ms": 200, "deep_ms": 400, "charge_permille": 800}},
+        {"capture_id": "sim-101", "t_ms": 20005, "event": "wake_signal", "value": {"shallow_ms": 200, "deep_ms": 400, "charge_permille": 799, "source": "power_key"}},
+        {"capture_id": "sim-101", "t_ms": 20010, "event": "panel_on", "value": true},
+        {"capture_id": "sim-101", "t_ms": 20011, "event": "visible_frame", "value": true},
+        {"capture_id": "sim-101", "t_ms": 20012, "event": "bluetooth_link", "value": true},
+        {"capture_id": "sim-101", "t_ms": 20013, "event": "bt_key", "value": true},
+        {"capture_id": "sim-101", "t_ms": 20014, "event": "bt_motion", "value": true},
+        {"capture_id": "sim-101", "t_ms": 20015, "event": "cover_key", "value": true},
+        {"capture_id": "sim-101", "t_ms": 20016, "event": "wifi_link", "value": true},
+        {"capture_id": "sim-101", "t_ms": 20017, "event": "wifi_transfer", "value": true},
+        {"capture_id": "sim-101", "t_ms": 20023, "event": "clock_after", "value": 101020023}
+      ]
+    },
+    {
+      "capture_id": "sim-102",
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "energy_run_sha256": "3054e696e370e7455a3966340f9f051ae7178376a93464467af14debd7e4fe53",
+      "events": [
+        {"capture_id": "sim-102", "t_ms": 0, "event": "baseline", "value": {"clock_ms": 102000000, "panel_on": true, "visible_frame": true, "wifi_link": true, "wifi_transfer": true, "bluetooth_link": true, "bt_key": true, "bt_motion": true, "cover_key": true}},
+        {"capture_id": "sim-102", "t_ms": 1, "event": "panel_off", "value": null},
+        {"capture_id": "sim-102", "t_ms": 2, "event": "suspend_request", "value": null},
+        {"capture_id": "sim-102", "t_ms": 5, "event": "shallow_enter", "value": {"shallow_ms": 200, "deep_ms": 400, "charge_permille": 800}},
+        {"capture_id": "sim-102", "t_ms": 40005, "event": "wake_signal", "value": {"shallow_ms": 40200, "deep_ms": 400, "charge_permille": 799, "source": "lid"}},
+        {"capture_id": "sim-102", "t_ms": 40007, "event": "resume_ack", "value": null},
+        {"capture_id": "sim-102", "t_ms": 40010, "event": "panel_on", "value": true},
+        {"capture_id": "sim-102", "t_ms": 40011, "event": "visible_frame", "value": true},
+        {"capture_id": "sim-102", "t_ms": 40012, "event": "bluetooth_link", "value": true},
+        {"capture_id": "sim-102", "t_ms": 40013, "event": "bt_key", "value": true},
+        {"capture_id": "sim-102", "t_ms": 40014, "event": "bt_motion", "value": true},
+        {"capture_id": "sim-102", "t_ms": 40015, "event": "cover_key", "value": true},
+        {"capture_id": "sim-102", "t_ms": 40016, "event": "wifi_link", "value": true},
+        {"capture_id": "sim-102", "t_ms": 40017, "event": "wifi_transfer", "value": true},
+        {"capture_id": "sim-102", "t_ms": 40023, "event": "clock_after", "value": 102040023}
+      ]
+    },
+    {
+      "capture_id": "sim-103",
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "energy_run_sha256": "e28cc3b7caa90fed86ec94c734d3779984dc30d4259d3a4652db3cfb2e076386",
+      "events": [
+        {"capture_id": "sim-103", "t_ms": 0, "event": "baseline", "value": {"clock_ms": 103000000, "panel_on": true, "visible_frame": true, "wifi_link": true, "wifi_transfer": true, "bluetooth_link": true, "bt_key": true, "bt_motion": true, "cover_key": true}},
+        {"capture_id": "sim-103", "t_ms": 1, "event": "panel_off", "value": null},
+        {"capture_id": "sim-103", "t_ms": 2, "event": "suspend_request", "value": null},
+        {"capture_id": "sim-103", "t_ms": 5, "event": "deep_enter", "value": {"shallow_ms": 200, "deep_ms": 400, "charge_permille": 800}},
+        {"capture_id": "sim-103", "t_ms": 90005, "event": "wake_signal", "value": {"shallow_ms": 200, "deep_ms": 90400, "charge_permille": 799, "source": "rtc"}},
+        {"capture_id": "sim-103", "t_ms": 90007, "event": "resume_ack", "value": null},
+        {"capture_id": "sim-103", "t_ms": 90010, "event": "panel_on", "value": true},
+        {"capture_id": "sim-103", "t_ms": 90011, "event": "visible_frame", "value": true},
+        {"capture_id": "sim-103", "t_ms": 90012, "event": "bluetooth_link", "value": true},
+        {"capture_id": "sim-103", "t_ms": 90013, "event": "bt_key", "value": true},
+        {"capture_id": "sim-103", "t_ms": 90014, "event": "bt_motion", "value": true},
+        {"capture_id": "sim-103", "t_ms": 90015, "event": "cover_key", "value": true},
+        {"capture_id": "sim-103", "t_ms": 90016, "event": "wifi_link", "value": true},
+        {"capture_id": "sim-103", "t_ms": 90017, "event": "wifi_transfer", "value": true},
+        {"capture_id": "sim-103", "t_ms": 90023, "event": "clock_after", "value": 103090023}
+      ]
+    },
+    {
+      "capture_id": "sim-104",
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "energy_run_sha256": "1b3454ea2cccebdfff28c30ca4c483c008ecebbf40575f60ddbd28f3e008c645",
+      "events": [
+        {"capture_id": "sim-104", "t_ms": 0, "event": "baseline", "value": {"clock_ms": 104000000, "panel_on": true, "visible_frame": true, "wifi_link": true, "wifi_transfer": true, "bluetooth_link": true, "bt_key": true, "bt_motion": true, "cover_key": true}},
+        {"capture_id": "sim-104", "t_ms": 1, "event": "panel_off", "value": null},
+        {"capture_id": "sim-104", "t_ms": 2, "event": "suspend_request", "value": null},
+        {"capture_id": "sim-104", "t_ms": 5, "event": "deep_enter", "value": {"shallow_ms": 200, "deep_ms": 400, "charge_permille": 800}},
+        {"capture_id": "sim-104", "t_ms": 80005, "event": "wake_signal", "value": {"shallow_ms": 200, "deep_ms": 80400, "charge_permille": 799, "source": "power_key"}},
+        {"capture_id": "sim-104", "t_ms": 80007, "event": "resume_ack", "value": null},
+        {"capture_id": "sim-104", "t_ms": 80010, "event": "panel_on", "value": true},
+        {"capture_id": "sim-104", "t_ms": 80011, "event": "visible_frame", "value": true},
+        {"capture_id": "sim-104", "t_ms": 80012, "event": "bluetooth_link", "value": true},
+        {"capture_id": "sim-104", "t_ms": 80013, "event": "bt_key", "value": true},
+        {"capture_id": "sim-104", "t_ms": 80014, "event": "bt_motion", "value": true},
+        {"capture_id": "sim-104", "t_ms": 80015, "event": "cover_key", "value": true},
+        {"capture_id": "sim-104", "t_ms": 80016, "event": "wifi_link", "value": true},
+        {"capture_id": "sim-104", "t_ms": 80017, "event": "wifi_transfer", "value": true},
+        {"capture_id": "sim-104", "t_ms": 80023, "event": "clock_after", "value": 104080023}
+      ]
+    },
+    {
+      "capture_id": "sim-105",
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "energy_run_sha256": "c02009fe0bbbcf0b2f45c3f8324b2d88d0beb0d988e04d3df57439d4df2f1f1b",
+      "events": [
+        {"capture_id": "sim-105", "t_ms": 0, "event": "baseline", "value": {"clock_ms": 105000000, "panel_on": true, "visible_frame": true, "wifi_link": true, "wifi_transfer": true, "bluetooth_link": true, "bt_key": true, "bt_motion": true, "cover_key": true}},
+        {"capture_id": "sim-105", "t_ms": 1, "event": "panel_off", "value": null},
+        {"capture_id": "sim-105", "t_ms": 2, "event": "suspend_request", "value": null},
+        {"capture_id": "sim-105", "t_ms": 5, "event": "deep_enter", "value": {"shallow_ms": 200, "deep_ms": 400, "charge_permille": 800}},
+        {"capture_id": "sim-105", "t_ms": 60005, "event": "wake_signal", "value": {"shallow_ms": 200, "deep_ms": 60400, "charge_permille": 799, "source": "bluetooth"}},
+        {"capture_id": "sim-105", "t_ms": 60007, "event": "resume_ack", "value": null},
+        {"capture_id": "sim-105", "t_ms": 60010, "event": "panel_on", "value": true},
+        {"capture_id": "sim-105", "t_ms": 60011, "event": "visible_frame", "value": true},
+        {"capture_id": "sim-105", "t_ms": 60012, "event": "bluetooth_link", "value": true},
+        {"capture_id": "sim-105", "t_ms": 60013, "event": "bt_key", "value": true},
+        {"capture_id": "sim-105", "t_ms": 60015, "event": "cover_key", "value": true},
+        {"capture_id": "sim-105", "t_ms": 60016, "event": "wifi_link", "value": true},
+        {"capture_id": "sim-105", "t_ms": 60017, "event": "wifi_transfer", "value": true},
+        {"capture_id": "sim-105", "t_ms": 60023, "event": "clock_after", "value": 105060023}
+      ]
+    },
+    {
+      "capture_id": "sim-106",
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "energy_run_sha256": "e46653f1621095079e77acfb5e666def6a277f314e2c9b9ee6486268f8643fb6",
+      "events": [
+        {"capture_id": "sim-106", "t_ms": 0, "event": "baseline", "value": {"clock_ms": 106000000, "panel_on": true, "visible_frame": true, "wifi_link": true, "wifi_transfer": true, "bluetooth_link": true, "bt_key": true, "bt_motion": true, "cover_key": true}},
+        {"capture_id": "sim-106", "t_ms": 1, "event": "panel_off", "value": null},
+        {"capture_id": "sim-106", "t_ms": 2, "event": "suspend_request", "value": null},
+        {"capture_id": "sim-106", "t_ms": 5, "event": "deep_enter", "value": {"shallow_ms": 200, "deep_ms": 400, "charge_permille": 800}},
+        {"capture_id": "sim-106", "t_ms": 30005, "event": "wake_signal", "value": {"shallow_ms": 200, "deep_ms": 30400, "charge_permille": 799, "source": "keyboard_cover"}}
+      ]
+    },
+    {
+      "capture_id": "sim-107",
+      "at_utc": null,
+      "log_sha256": null,
+      "firmware_sha256": null,
+      "energy_run_sha256": "b11507c9e8464132d4414411be3a595fee6a99598e0545bd3c12da5bc53800ae",
+      "events": [
+        {"capture_id": "sim-107", "t_ms": 0, "event": "baseline", "value": {"clock_ms": 107000000, "panel_on": true, "visible_frame": true, "wifi_link": true, "wifi_transfer": true, "bluetooth_link": true, "bt_key": true, "bt_motion": true, "cover_key": true}},
+        {"capture_id": "sim-107", "t_ms": 1, "event": "panel_off", "value": null},
+        {"capture_id": "sim-107", "t_ms": 2, "event": "suspend_request", "value": null},
+        {"capture_id": "sim-107", "t_ms": 5, "event": "deep_enter", "value": {"shallow_ms": 200, "deep_ms": 400, "charge_permille": 800}},
+        {"capture_id": "sim-107", "t_ms": 70005, "event": "wake_signal", "value": {"shallow_ms": 200, "deep_ms": 70400, "charge_permille": 799, "source": "wifi"}},
+        {"capture_id": "sim-107", "t_ms": 70007, "event": "resume_ack", "value": null},
+        {"capture_id": "sim-107", "t_ms": 70010, "event": "panel_on", "value": true},
+        {"capture_id": "sim-107", "t_ms": 70011, "event": "visible_frame", "value": true},
+        {"capture_id": "sim-107", "t_ms": 70012, "event": "bluetooth_link", "value": true},
+        {"capture_id": "sim-107", "t_ms": 70013, "event": "bt_key", "value": true},
+        {"capture_id": "sim-107", "t_ms": 70014, "event": "bt_motion", "value": true},
+        {"capture_id": "sim-107", "t_ms": 70015, "event": "cover_key", "value": true},
+        {"capture_id": "sim-107", "t_ms": 70016, "event": "wifi_link", "value": true},
+        {"capture_id": "sim-107", "t_ms": 70017, "event": "wifi_transfer", "value": true},
+        {"capture_id": "sim-107", "t_ms": 70023, "event": "clock_after", "value": 107000023}
+      ]
+    }
+  ]
+}

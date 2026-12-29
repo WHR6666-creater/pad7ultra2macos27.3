@@ -1,0 +1,67 @@
+{
+  "agreed_rejections": [
+    "magic",
+    "truncated",
+    "unaligned_structure",
+    "missing_end"
+  ],
+  "base_fixture": {
+    "memreserve": 1,
+    "nodes": 12,
+    "properties": 43
+  },
+  "commit": "81891f1efd3abd9b2eeba0d3ad6afc4424767351",
+  "compared": {
+    "memreserve": 67,
+    "nodes": 624,
+    "properties": 2347
+  },
+  "compiler": "MSVC 14.41.34120 C11 x64",
+  "compiler_diagnostic_codes": {
+    "C4244": 5,
+    "C4267": 17
+  },
+  "compiler_sites": [
+    "fdt.c:122 C4267",
+    "fdt.c:128 C4267",
+    "fdt.c:132 C4267",
+    "fdt.c:139 C4267",
+    "fdt.c:216 C4244",
+    "fdt_ro.c:46 C4267",
+    "fdt_ro.c:101 C4244",
+    "fdt_ro.c:259 C4267",
+    "fdt_ro.c:280 C4244",
+    "fdt_ro.c:300 C4244",
+    "fdt_ro.c:312 C4267",
+    "fdt_ro.c:343 C4267",
+    "fdt_ro.c:463 C4267",
+    "fdt_ro.c:520 C4267",
+    "fdt_ro.c:569 C4267",
+    "fdt_ro.c:580 C4267",
+    "fdt_ro.c:798 C4244",
+    "fdt_ro.c:789 C4267",
+    "fdt_ro.c:816 C4267",
+    "fdt_ro.c:839 C4267",
+    "fdt_ro.c:843 C4267",
+    "fdt_ro.c:877 C4267"
+  ],
+  "device_verified": false,
+  "fixture_sha256": "bd000d907d114f12d3b78c71f38b141068bd3f843534cba3f6b485cf8174ae59",
+  "inputs_sha256": {
+    "fdt.c": "4584a6f6ea4bf9f9578d71f9c93c430eb155ed403821ee4a7554e4066967ad1e",
+    "fdt.h": "f1762a7e8de699e4c2dde3f39b2c1bee7380e8a13017036f7096b688efa059d4",
+    "fdt_check.c": "e2ff8eefeaca7bc3499a1af4fde07cea3f8b00526c7d87acca08bc8f7a8f2b69",
+    "fdt_ro.c": "fee3147e4a21811f855e553f2e9d7dc4eadc1c51c32345c9926449f68831d117",
+    "libfdt.h": "8d3dae9430681e8809f949431afda745af36c32308acae39b67fc14f0fae92e3",
+    "libfdt_env.h": "687b9e736f5e5b26812dc3e01609ba3a90c902442cd6f9446030a1f093a0f911",
+    "libfdt_internal.h": "8a126e8b84169b6272657f54f98e6c05ffd29e33e2eec45a9c37038f19529c93"
+  },
+  "kind": "synthetic",
+  "license": "BSD-2-Clause",
+  "positive_cases": 25,
+  "random_seed": 20261227,
+  "repo": "dgibson/dtc",
+  "scope": "DTB structure and bytes only",
+  "status": "host-verified",
+  "windows_sdk": "10.0.22621.0"
+}

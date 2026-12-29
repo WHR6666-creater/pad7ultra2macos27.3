@@ -1,0 +1,18 @@
+{
+  "abi": null,
+  "arch": null,
+  "board": "O80",
+  "device": "jinghu",
+  "kind": "candidate",
+  "profile": null,
+  "requested_os": "macos-27.3-26C62",
+  "required_components": null,
+  "resolved": {
+    "ProductBuildVersion": null,
+    "ProductVersion": null
+  },
+  "schema_version": 1,
+  "source_blocked": [
+    "profile.absent_or_ambiguous"
+  ]
+}

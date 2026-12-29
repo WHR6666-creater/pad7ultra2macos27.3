@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-12-29T07:19:14+00:00",
+  "compiled": false,
+  "files": {
+    ".gitmodules": "9b3b3a33bc0983b6feff4ce1d3416408d52cf7b752e341080209e98382fde8aa",
+    "LICENSE": "5b1d3d911103cb0f41641ec0964c5ac1f7e229f57aa072b6ac38bae913a1307b",
+    "profiles/os/macos-27.3-26C62/profile.toml": "d4a0e22076ff315028c8e7be3862dc46b152e8ff60782f93f4ae5b405aaed1a0"
+  },
+  "git_blob_ids": {
+    ".gitmodules": "3ea6a22b50937edad8481c9ef8b177bb3c02e3d6",
+    "LICENSE": "f63d2a6e4c80c3bf8d44b047458468289927593d",
+    "profiles/os/macos-27.3-26C62/profile.toml": "9344bef1b1004b16097ccdebd89f607015c7e850"
+  },
+  "license_file": "LICENSE",
+  "local_modifications": false,
+  "method": "selected HTTPS text with git tree IDs",
+  "resolved_sha": "324387f44c2f580043a719cf342329ec154811bc",
+  "slug": "myendless1/UniXNU",
+  "url": "https://github.com/myendless1/UniXNU"
+}

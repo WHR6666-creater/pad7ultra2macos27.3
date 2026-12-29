@@ -1,0 +1,17 @@
+{
+  "actual_device_bytes": null,
+  "actual_free_bytes": null,
+  "authorized_increment_bytes": 0,
+  "bank2_claimed_bytes": 0,
+  "bootable": false,
+  "capped_outside": 1384,
+  "compressed_exclusions": 1096,
+  "device_verified": false,
+  "mismatches": 0,
+  "pinned_source": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+  "provenance_proven": false,
+  "random_maps": 2000,
+  "scope": "synthetic",
+  "session_maps": 24,
+  "status": "host-verified"
+}

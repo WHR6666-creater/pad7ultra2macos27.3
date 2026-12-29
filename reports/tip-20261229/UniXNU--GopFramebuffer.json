@@ -1,0 +1,18 @@
+{
+  "checked_utc": "2026-12-29T07:19:06+00:00",
+  "compiled": false,
+  "files": {
+    "LICENSE": "03a8ab50f4b3b4c65f070d07302a3522e7badbf54dde090cca59bb3e746bba3f",
+    "NativeLegacyDisplay.cpp": "e7e1e3cbe3aaa8253cfdb89564a53fe7aa83112dfc0562b2a770826bda47bf9e"
+  },
+  "git_blob_ids": {
+    "LICENSE": "217b4df4b4037c3b6cd4522a3909d3223f1ec1ac",
+    "NativeLegacyDisplay.cpp": "52a32683d457bf10166af76139e89983838de31a"
+  },
+  "license_file": "LICENSE",
+  "local_modifications": false,
+  "method": "selected HTTPS text with git tree IDs",
+  "resolved_sha": "bef225b7055784c64dfe45be32a65a6fa9a50c04",
+  "slug": "UniXNU/GopFramebuffer",
+  "url": "https://github.com/UniXNU/GopFramebuffer"
+}

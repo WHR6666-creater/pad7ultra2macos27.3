@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "board": "O80",
+  "device": "jinghu",
+  "arch": "arm64",
+  "kind": "synthetic",
+  "ProductVersion": "27.3",
+  "ProductBuildVersion": "26C62",
+  "abi": {
+    "kernel": {
+      "arch": "arm64",
+      "ProductBuildVersion": "26C62",
+      "page_size": 16384,
+      "interface": "test-v1-kernel",
+      "sha256": "22b210cefb8ceb643821f7d5a9736e6195277d2406f201f5643def928ebe2b0d",
+      "source": "test-observation"
+    },
+    "MockPlatform": {
+      "arch": "arm64",
+      "ProductBuildVersion": "26C62",
+      "page_size": 16384,
+      "interface": "test-v1-MockPlatform",
+      "sha256": "b2c5c974f6c04fb251feaaeccaac9f44de596627ece967d973418b1259f7f819",
+      "source": "test-observation"
+    },
+    "MockDisplay": {
+      "arch": "arm64",
+      "ProductBuildVersion": "26C62",
+      "page_size": 16384,
+      "interface": "test-v1-MockDisplay",
+      "sha256": "c1d82f044fa735ccc07cef10d3f55a508c5a602bfda75a7a0a01befff60499aa",
+      "source": "test-observation"
+    }
+  }
+}

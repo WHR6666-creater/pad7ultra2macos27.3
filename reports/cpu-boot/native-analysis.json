@@ -1,0 +1,27 @@
+{
+  "affinity_cases": 7,
+  "apple_analysis_only": [
+    "arm64-apple-darwin",
+    "arm64e-apple-darwin"
+  ],
+  "counter_cases": 8210,
+  "delay_cases": 8208,
+  "device_verified": false,
+  "invalid_delay_cases": 1,
+  "invalid_traces": 1801,
+  "kind": "synthetic",
+  "mismatches": 0,
+  "register_accesses": 0,
+  "seed": 802662,
+  "sources": {
+    "drivers/handoff/JinghuCpuBoot.c": "ae89c6d419d19aa41f865e5987b7267a6b7d8eff9354722ec8bb5dd974924b1b",
+    "drivers/handoff/JinghuCpuBoot.h": "868e1c38d9760366f5b20f006c883fd39f9d95cf1d0d1b270e8816a3681d958b",
+    "drivers/handoff/JinghuPlatform.c": "e76e4990e768d13291fdbc0168b4e5673c9efc5ca515f1648a7013c5df7002e9",
+    "drivers/handoff/JinghuPlatform.h": "560093882dda6967f8497af0d075d86643d987b4d9d46319aceaa3e957f672bf",
+    "fixtures/cpu-boot/source.json": "708dc0d1c128f69a48b90ee87a768055afcb13a8529ab9387f135992fc8fb533",
+    "tools/cpu_boot.py": "609ee7e1a41c044bf0ae9e7ea8f3a7d819b320f92726fd5c1d565f3cc9a7a874",
+    "tools/cpu_boot_native.py": "d67ac2e610a034f500916c28065f0e7a94744ccf095c1aaeeb61145f987c84c7"
+  },
+  "status": "host-verified",
+  "valid_traces": 128
+}

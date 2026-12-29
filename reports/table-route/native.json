@@ -1,0 +1,31 @@
+{
+  "actual_base_tree": null,
+  "actual_entry_hob": null,
+  "actual_initrd_bytes": null,
+  "actual_ramdisk_published": null,
+  "actual_table_installed": null,
+  "authorized_increment_bytes": 0,
+  "bootable": false,
+  "coff_sha256": "0e548b50ee369fbfc3a63217e666ac5d8a0704f7403c05a161ee994cd9e1bb32",
+  "device_verified": false,
+  "firmware_changed": false,
+  "header_guid_verified": true,
+  "header_side_sha256": "257ec05b626301097c99c8702b478396df27ed9cd0e66546380d57b7ca1b4572",
+  "hob_emitted": false,
+  "media_accessed": false,
+  "object_source_sha256": "a2014eee11dcf039d0662faa1d5c37c6c1b604c80c8374e49af5d152ae943041",
+  "per_build": {
+    "accepted": 180,
+    "calls": 924,
+    "current_provider_rejected": 1,
+    "null_controls": 2,
+    "rejected": 741,
+    "unexpected_differences": 0
+  },
+  "physical_memory_accessed": false,
+  "provider_type": "EfiBootServicesData",
+  "selected_for_boot": false,
+  "standard_type": "EfiACPIReclaimMemory",
+  "status": "host-verified",
+  "tested_on": "Windows x64 synthetic only"
+}

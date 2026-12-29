@@ -1,0 +1,45 @@
+"use strict";
+const db = @@INPUT@@;
+const el = name => document.getElementById(name);
+const checkboxes = [0,1,2,3].map(i => el("part"+i));
+const mb = value => (value / 1048576).toLocaleString("en-US",{maximumFractionDigits:6})+" MiB";
+const show = (key,value) => { el(key).textContent=value; };
+let pg = 16384;
+function draw() {
+  const setting = db.pages[pg];
+  const slots = Number(el("slots").value);
+  const mask = checkboxes.reduce((acc,node,i)=>acc+(node.checked?(1<<i):0),0);
+  const [total,selected] = setting.rows[mask*4+slots-1];
+  const lower = total-setting.primary;
+  const gap = db.goal-total;
+  el("page4").setAttribute("aria-pressed",String(pg===4096));
+  el("page16").setAttribute("aria-pressed",String(pg===16384));
+  show("amount",(total/1073741824).toFixed(3)+" GiB");
+  show("decimal","≈ "+(total/1e9).toFixed(3)+" GB");
+  show("bytes",total.toLocaleString("en-US")+" 字节");
+  show("gap",mb(gap));
+  show("high",mb(setting.primary));
+  show("low",mb(lower));
+  el("primarybar").style.width=(100*setting.primary/db.goal)+"%";
+  el("lowbar").style.width=(100*lower/db.goal)+"%";
+  let kept=0, skip=0;
+  checkboxes.forEach((node,i)=>{
+    const used=!!(selected&(1<<i));
+    const row=node.parentElement;
+    row.dataset.included=used?"yes":"no";
+    row.querySelector("i").style.width=(100*db.parts[i]/Math.max(...db.parts))+"%";
+    row.querySelector("b").textContent=mb(db.parts[i]);
+    if (used) kept++;
+    else if (node.checked) skip++;
+  });
+  const loss=setting.upper-total;
+  const note=skip?"表项不足，另有 "+skip+" 段未计入。":"";
+  show("change","计入 "+kept+" 段。"+note+(loss?"比完整四段少 "+mb(loss)+"。":"已包含全部静态低区，不能再次相加。"));
+}
+el("page4").onclick=()=>{pg=4096;draw();};
+el("page16").onclick=()=>{pg=16384;draw();};
+el("reset").onclick=()=>{el("slots").value="4";checkboxes.forEach(n=>{n.checked=true;});draw();};
+el("only").onclick=()=>{checkboxes.forEach(n=>{n.checked=false;});draw();};
+el("slots").onchange=draw;
+checkboxes.forEach(n=>{n.onchange=draw;});
+el("reset").click();

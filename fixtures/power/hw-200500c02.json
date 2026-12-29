@@ -1,0 +1,44 @@
+{
+  "energy": {
+    "battery_positive": "charge",
+    "clock": "elapsed_including_suspend_ms",
+    "kind": "template",
+    "power_unit": "interval_mean_mW",
+    "protection_policy": "oem_unchanged",
+    "runs": [],
+    "schema_version": 1,
+    "target": {
+      "ProductBuildVersion": "26C62",
+      "ProductVersion": "27.3",
+      "arch": "arm64",
+      "board": "O80",
+      "device": "jinghu",
+      "execution": "native XNU",
+      "ram_sku_gb": 12,
+      "soc": "XRING O1",
+      "storage_sku_gb": 512
+    }
+  },
+  "goal": {
+    "model": "HW-200500C02",
+    "nominal_ma": 3250,
+    "nominal_mv": 20000,
+    "nominal_mw": 65000,
+    "port": "USB-C",
+    "protocol": "pd_fixed_or_pps"
+  },
+  "kind": "template",
+  "publication": {
+    "fixed_20v_ma": 3250,
+    "max_ma": 3250,
+    "max_mv": 21000,
+    "min_mv": 3400,
+    "pps_power_limited": null,
+    "raw_source_word": null,
+    "source": "https://www.chongdiantou.com/archives/352093.html",
+    "source_pdp_mw": null,
+    "ufcs_20v_ma": 5000
+  },
+  "schema": 1,
+  "trace": null
+}

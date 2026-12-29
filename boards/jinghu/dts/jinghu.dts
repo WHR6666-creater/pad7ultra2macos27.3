@@ -1,0 +1,8 @@
+/dts-v1/;
+/* Identity only. O80 overlay o80_pad.dtsi lines 9-13. Deliberately lacks /memory and MMIO. */
+/ {
+    model = "XiaoMi Franklin1 O80 PAD";
+    compatible = "XiaoMi,Franklin1-o80-pad";
+    #address-cells = <2>;
+    #size-cells = <2>;
+};

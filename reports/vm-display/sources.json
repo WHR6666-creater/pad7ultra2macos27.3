@@ -1,0 +1,808 @@
+{
+  "authorized_increment_bytes": 0,
+  "bank_authorizations": [],
+  "blocked": [
+    "no_target_measurements",
+    "no_runtime_page_size",
+    "no_managed_page_ownership",
+    "no_sustained_workload_evidence"
+  ],
+  "boot_authorized": false,
+  "capacity_verified": false,
+  "counterexamples": [
+    {
+      "cache_age": {
+        "age_ns": 400001000,
+        "state": "cached"
+      },
+      "cached_pair": {
+        "compression_event_delta": null,
+        "eligible": false,
+        "free_count_delta_bytes": null,
+        "reason": "freshness_unproven"
+      },
+      "first": {
+        "available_to_apps_bytes": null,
+        "compressed_tag_storage_bytes": 0,
+        "cumulative_counts": {
+          "compressions": 5000000,
+          "cow_faults": 0,
+          "decompressions": 3200000,
+          "faults": 0,
+          "hits": 0,
+          "lookups": 0,
+          "pageins": 0,
+          "pageouts": 0,
+          "purges": 0,
+          "reactivations": 0,
+          "swapins": 0,
+          "swapouts": 0,
+          "tagged_compressions": 0,
+          "tagged_decompressions": 0,
+          "zero_fill_count": 0
+        },
+        "free_excluding_speculative_bytes": 805306368,
+        "freshness": {
+          "age_ns": 1000,
+          "state": "fresh"
+        },
+        "managed_bytes_from_host_fields": null,
+        "overlapping_views_bytes": {
+          "active_count": 4294967296,
+          "compressed_tagged_pages": 0,
+          "compressor_page_count": 536870912,
+          "external_page_count": 2952790016,
+          "free_count": 1342177280,
+          "free_tag_storage_pages": 0,
+          "inactive_count": 2147483648,
+          "internal_page_count": 4026531840,
+          "nontag_pageable_tag_storage_pages": 0,
+          "nontag_wired_tag_storage_pages": 0,
+          "purgeable_count": 402653184,
+          "resident_tagged_pages": 0,
+          "speculative_count": 536870912,
+          "swapped_count": 0,
+          "tag_storing_tag_storage_pages": 0,
+          "throttled_count": 134217728,
+          "total_tag_storage_pages": 0,
+          "total_tagged_pages": 0,
+          "total_uncompressed_pages_in_compressor": 1610612736,
+          "wire_count": 2147483648
+        },
+        "oversized_request": false,
+        "page_bytes": 4096,
+        "returned_words": 62,
+        "revision": 3,
+        "stable_capacity_bytes": null,
+        "verified_on_hardware": false
+      },
+      "fresh_pair": {
+        "compression_event_delta": 300,
+        "eligible": true,
+        "free_count_delta_bytes": -268435456,
+        "reason": "two_synthetic_observations"
+      },
+      "invalid_sum_counting_speculative_twice_bytes": 11005853696,
+      "invalid_sum_would_cross_10_gib": true,
+      "kind": "synthetic",
+      "known_disjoint_example_bytes": 10468982784,
+      "observed_stable_capacity_bytes": null,
+      "page_bytes": 4096,
+      "unknown_pair": {
+        "compression_event_delta": null,
+        "eligible": false,
+        "free_count_delta_bytes": null,
+        "reason": "freshness_unproven"
+      }
+    },
+    {
+      "cache_age": {
+        "age_ns": 400001000,
+        "state": "cached"
+      },
+      "cached_pair": {
+        "compression_event_delta": null,
+        "eligible": false,
+        "free_count_delta_bytes": null,
+        "reason": "freshness_unproven"
+      },
+      "first": {
+        "available_to_apps_bytes": null,
+        "compressed_tag_storage_bytes": 0,
+        "cumulative_counts": {
+          "compressions": 5000000,
+          "cow_faults": 0,
+          "decompressions": 3200000,
+          "faults": 0,
+          "hits": 0,
+          "lookups": 0,
+          "pageins": 0,
+          "pageouts": 0,
+          "purges": 0,
+          "reactivations": 0,
+          "swapins": 0,
+          "swapouts": 0,
+          "tagged_compressions": 0,
+          "tagged_decompressions": 0,
+          "zero_fill_count": 0
+        },
+        "free_excluding_speculative_bytes": 805306368,
+        "freshness": {
+          "age_ns": 1000,
+          "state": "fresh"
+        },
+        "managed_bytes_from_host_fields": null,
+        "overlapping_views_bytes": {
+          "active_count": 4294967296,
+          "compressed_tagged_pages": 0,
+          "compressor_page_count": 536870912,
+          "external_page_count": 2952790016,
+          "free_count": 1342177280,
+          "free_tag_storage_pages": 0,
+          "inactive_count": 2147483648,
+          "internal_page_count": 4026531840,
+          "nontag_pageable_tag_storage_pages": 0,
+          "nontag_wired_tag_storage_pages": 0,
+          "purgeable_count": 402653184,
+          "resident_tagged_pages": 0,
+          "speculative_count": 536870912,
+          "swapped_count": 0,
+          "tag_storing_tag_storage_pages": 0,
+          "throttled_count": 134217728,
+          "total_tag_storage_pages": 0,
+          "total_tagged_pages": 0,
+          "total_uncompressed_pages_in_compressor": 1610612736,
+          "wire_count": 2147483648
+        },
+        "oversized_request": false,
+        "page_bytes": 16384,
+        "returned_words": 62,
+        "revision": 3,
+        "stable_capacity_bytes": null,
+        "verified_on_hardware": false
+      },
+      "fresh_pair": {
+        "compression_event_delta": 300,
+        "eligible": true,
+        "free_count_delta_bytes": -268435456,
+        "reason": "two_synthetic_observations"
+      },
+      "invalid_sum_counting_speculative_twice_bytes": 11005853696,
+      "invalid_sum_would_cross_10_gib": true,
+      "kind": "synthetic",
+      "known_disjoint_example_bytes": 10468982784,
+      "observed_stable_capacity_bytes": null,
+      "page_bytes": 16384,
+      "unknown_pair": {
+        "compression_event_delta": null,
+        "eligible": false,
+        "free_count_delta_bytes": null,
+        "reason": "freshness_unproven"
+      }
+    }
+  ],
+  "device_accessed": false,
+  "device_verified": false,
+  "existing_example": {
+    "actual_free_bytes": null,
+    "actual_managed_bytes": null,
+    "examples": [
+      {
+        "candidate_bytes": 5671157760,
+        "case": "16384-early-full",
+        "free_bytes": 134217728,
+        "free_pages": 8192,
+        "managed_bytes": 1140850688,
+        "managed_pages": 69632,
+        "page_bytes": 16384,
+        "phase": "early"
+      },
+      {
+        "candidate_bytes": 5671157760,
+        "case": "16384-early-handoff",
+        "free_bytes": null,
+        "free_pages": null,
+        "managed_bytes": null,
+        "managed_pages": null,
+        "page_bytes": 16384,
+        "phase": "early"
+      },
+      {
+        "candidate_bytes": 9076916224,
+        "case": "16384-late-full",
+        "free_bytes": 134217728,
+        "free_pages": 8192,
+        "managed_bytes": 1140850688,
+        "managed_pages": 69632,
+        "page_bytes": 16384,
+        "phase": "late"
+      },
+      {
+        "candidate_bytes": 9076916224,
+        "case": "16384-late-handoff",
+        "free_bytes": null,
+        "free_pages": null,
+        "managed_bytes": null,
+        "managed_pages": null,
+        "page_bytes": 16384,
+        "phase": "late"
+      },
+      {
+        "candidate_bytes": 5671157760,
+        "case": "4096-early-full",
+        "free_bytes": 134217728,
+        "free_pages": 32768,
+        "managed_bytes": 1140850688,
+        "managed_pages": 278528,
+        "page_bytes": 4096,
+        "phase": "early"
+      },
+      {
+        "candidate_bytes": 5671157760,
+        "case": "4096-early-handoff",
+        "free_bytes": null,
+        "free_pages": null,
+        "managed_bytes": null,
+        "managed_pages": null,
+        "page_bytes": 4096,
+        "phase": "early"
+      },
+      {
+        "candidate_bytes": 9076924416,
+        "case": "4096-late-full",
+        "free_bytes": 134217728,
+        "free_pages": 32768,
+        "managed_bytes": 1140850688,
+        "managed_pages": 278528,
+        "page_bytes": 4096,
+        "phase": "late"
+      },
+      {
+        "candidate_bytes": 9076924416,
+        "case": "4096-late-handoff",
+        "free_bytes": null,
+        "free_pages": null,
+        "managed_bytes": null,
+        "managed_pages": null,
+        "page_bytes": 4096,
+        "phase": "late"
+      }
+    ],
+    "host_cache_provenance": "unknown",
+    "host_vm_info64_semantics_established": false,
+    "sha256": "47d2c7db987a2b8ffa553d0286985c4993a1510067a09e7864e6fded6811304c",
+    "state": "checked_synthetic_only"
+  },
+  "live_statistics_collected": false,
+  "managed_device_bytes": null,
+  "patches_applied": 0,
+  "reference_10_decimal_gb_bytes": 10000000000,
+  "reference_10_gib_bytes": 10737418240,
+  "reference_10_gib_pages": {
+    "16384": 655360,
+    "4096": 2621440
+  },
+  "runtime_free_bytes": null,
+  "source_checked": true,
+  "sources": {
+    "abi": {
+      "assumed_integer_t_bytes": 4,
+      "assumed_natural_t_bytes": 4,
+      "compiled_abi_measured": false,
+      "count_unit": "integer_t words",
+      "coverage": [
+        {
+          "bytes": 96,
+          "field_count": 15,
+          "new_fields": [
+            "free_count",
+            "active_count",
+            "inactive_count",
+            "wire_count",
+            "zero_fill_count",
+            "reactivations",
+            "pageins",
+            "pageouts",
+            "faults",
+            "cow_faults",
+            "lookups",
+            "hits",
+            "purges",
+            "purgeable_count",
+            "speculative_count"
+          ],
+          "revision": 0,
+          "words": 24
+        },
+        {
+          "bytes": 152,
+          "field_count": 24,
+          "new_fields": [
+            "decompressions",
+            "compressions",
+            "swapins",
+            "swapouts",
+            "compressor_page_count",
+            "throttled_count",
+            "external_page_count",
+            "internal_page_count",
+            "total_uncompressed_pages_in_compressor"
+          ],
+          "revision": 1,
+          "words": 38
+        },
+        {
+          "bytes": 160,
+          "field_count": 25,
+          "new_fields": [
+            "swapped_count"
+          ],
+          "revision": 2,
+          "words": 40
+        },
+        {
+          "bytes": 248,
+          "field_count": 36,
+          "new_fields": [
+            "total_tag_storage_pages",
+            "nontag_pageable_tag_storage_pages",
+            "nontag_wired_tag_storage_pages",
+            "free_tag_storage_pages",
+            "tag_storing_tag_storage_pages",
+            "total_tagged_pages",
+            "resident_tagged_pages",
+            "compressed_tagged_pages",
+            "tagged_compressions",
+            "tagged_decompressions",
+            "compressed_tag_storage_bytes"
+          ],
+          "revision": 3,
+          "words": 62
+        }
+      ],
+      "struct_alignment": 8
+    },
+    "candidate": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+    "candidate_entries": [
+      {
+        "git_blob": "38b88e5d70fe37e230d8184f00b4ea8ff7662eef",
+        "layer": "arch",
+        "path": "patches/xnu-12377/arm64-memorystatus-idle-warn.patch",
+        "sha256": "32c24ae055b254a3b3f69bfd6ec838d30ca7be23d52bc4cbb474de3a297f49ca",
+        "slot": 75
+      },
+      {
+        "git_blob": "235ef04d000348fdf26a9973416d2ca0b2eee26b",
+        "layer": "os",
+        "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/xnuconfig-macos-memorystatus-policy.patch",
+        "sha256": "d0cb7dc1b0f26253bfd4ab3b7db178456588e1f1436f2704e8568c3568dee74b",
+        "slot": 123
+      },
+      {
+        "git_blob": "1a4f42a8a633fdfaf62b3a517be5c291cfba9e0c",
+        "layer": "os",
+        "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/memwired-booter-size-accounting.patch",
+        "sha256": "77290ec06193538cbb4d3d552abaff4a2dffd19a4fd72e13597edabed97a24c1",
+        "slot": 143
+      },
+      {
+        "git_blob": "4689419ea9fd19f4f2c2f26d2a2776784b8c449d",
+        "layer": "os",
+        "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/host-vm-stats-count-ratelimit.patch",
+        "sha256": "a81b43cc2cd3e6b927e23dc4141211ba63c963f31700a73fdbf83d1143f96c95",
+        "slot": 159
+      },
+      {
+        "git_blob": "c9e6932efda830573af6a2aad9e6ba1773760849",
+        "layer": "os",
+        "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/xnuconfig-macos-pageout-balance.patch",
+        "sha256": "d78ebc2cd6006dbe0abbde17b06cf4397e018eff06285c6f8c3735cdb58789fc",
+        "slot": 160
+      },
+      {
+        "git_blob": "3d1cf09a76747013f0c8ecee53217f10bab0cac0",
+        "layer": "os",
+        "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/switch-memorystatus-clean-warn.patch",
+        "sha256": "a8ffa31eff167ebda3b5598b7014236b0cff70fb2df24aef857d192160bf314f",
+        "slot": 162
+      }
+    ],
+    "host": {
+      "cache_index_depends_on_revision": true,
+      "cache_possible": true,
+      "compression_event_counter_is_not_resident": true,
+      "conditional_request_limit_range": [
+        2,
+        10
+      ],
+      "conditional_window_seconds": 1,
+      "exact_user_available_formula_confirmed": false,
+      "free_includes_speculative": true,
+      "freshness_field_in_vm_statistics64": false,
+      "lines": {
+        "host.cache_branch": [
+          769,
+          797,
+          799,
+          803,
+          810,
+          811
+        ],
+        "host.cache_limits": [
+          586,
+          587,
+          588
+        ],
+        "host.cache_output": [
+          671,
+          678,
+          679
+        ],
+        "host.counts": [
+          822,
+          831,
+          844,
+          851,
+          858,
+          863,
+          867,
+          878,
+          889,
+          893
+        ],
+        "host.revision_return": [
+          822,
+          900,
+          903,
+          908,
+          910,
+          920,
+          921,
+          922,
+          925,
+          929,
+          932,
+          967
+        ],
+        "host.revision_selection": [
+          683,
+          686,
+          691,
+          696,
+          699,
+          702
+        ],
+        "host.user": [
+          1061,
+          1070,
+          1071,
+          1078,
+          1081
+        ],
+        "page.compressor": [
+          208
+        ],
+        "page.pressure": [
+          1705,
+          1706,
+          1708,
+          1710,
+          1712,
+          1714,
+          1715,
+          1726
+        ],
+        "resident.diagnostic": [
+          2382,
+          11810,
+          11825,
+          11826,
+          11832
+        ],
+        "resident.queues": [
+          10795,
+          10817,
+          10827,
+          10829,
+          10836,
+          10854,
+          10857,
+          10859
+        ],
+        "resident.speculative": [
+          6553,
+          6642,
+          6643,
+          6644
+        ],
+        "resident.volatile": [
+          3622,
+          3624,
+          3626
+        ]
+      },
+      "macos_wire_includes_throttled_and_lowpage_before_optional_adjustment": true,
+      "pressure_available_formula_depends_on_config": true,
+      "queue_and_backing_counts_overlap": true,
+      "speculative_enqueue_also_increments_pageable_external": true,
+      "window_proves_sample_age": false
+    },
+    "inputs": {
+      "host": {
+        "git_blob": "891abed706850ac3d1e5a3eb42f64d9401255fea",
+        "name": "osfmk/kern/host.c",
+        "sha256": "e3c3b51ca1810af00565eb1d759750a8cb861735e70752708938852e07d4b4fd"
+      },
+      "info": {
+        "git_blob": "d69a561d3c91d53519c49adfb71e7db103aa9d0e",
+        "name": "osfmk/mach/host_info.h",
+        "sha256": "cd4868e7151b298ae314225d4d53d2e9e01849902e3c098f12947252a7d9fa26"
+      },
+      "page": {
+        "git_blob": "08f5e0cd848b588b3d7fd33614c1bd2b3156294b",
+        "name": "osfmk/vm/vm_page.h",
+        "sha256": "619b00b1834dd87e9fdd9c0658cc35b8a273933b8ce3ba006ad5b867c3cfc902"
+      },
+      "resident": {
+        "git_blob": "8bebebb4043c105c98741ea8f5f91092abaa8f08",
+        "name": "osfmk/vm/vm_resident.c",
+        "sha256": "5817d68cf69ce32a8deb2a4bb5eb365e4a4cab57f5ba28e09653c63af5c337b2"
+      },
+      "stat": {
+        "git_blob": "d72e25f7d35bd7de16ded14566fd00e91018d0e4",
+        "name": "osfmk/mach/vm_statistics.h",
+        "sha256": "47bc5404b7d21b27a6a6b30c8f94c9c21bf217bcc8d167f27f3a3f8c85be384f"
+      },
+      "types": {
+        "git_blob": "b1f8b85d042638b9371cb8bb4d5e303070a3fff6",
+        "name": "osfmk/mach/arm/vm_types.h",
+        "sha256": "b2deb6cfadc2972a42f698b1822393d240f96c1f91426f4f087e0cffc367225d"
+      }
+    },
+    "ordered_list_sha256": "fb180cec44d833875c19d16a0fafa91ee55bf9e84b9aaef12c7464a3f382a28c",
+    "patches": {
+      "booter_accounting_guard_in_143": "non-SPTM, nonzero actual size and smaller than span",
+      "booter_machine_implementation_context_checked": false,
+      "changes_cache_or_vm_values_in_159": false,
+      "count_warning_only_in_159": true,
+      "lines": {
+        "123": [
+          47,
+          54,
+          65,
+          74,
+          78
+        ],
+        "143": [
+          16,
+          18,
+          25,
+          26,
+          28
+        ],
+        "159": [
+          13,
+          21,
+          23,
+          32
+        ],
+        "160": [
+          22,
+          33,
+          40,
+          41
+        ],
+        "162": [
+          51,
+          54,
+          55,
+          70,
+          71,
+          102
+        ],
+        "75": [
+          9,
+          73,
+          93,
+          98,
+          160
+        ]
+      },
+      "log_occurrence_cap": 5,
+      "new_ram_from_counter_changes_bytes": 0,
+      "original_host_context_checked": true,
+      "other_policy_hunks_applied": false,
+      "runtime_policy_selected": null
+    },
+    "profile": "macos-27.3-26C62",
+    "xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f"
+  },
+  "stable_usable_device_bytes": null,
+  "status": "source-reviewed",
+  "vm_settings_modified": false,
+  "word_coverage_examples": [
+    {
+      "included": [
+        "free_count",
+        "active_count",
+        "inactive_count",
+        "wire_count",
+        "zero_fill_count",
+        "reactivations",
+        "pageins",
+        "pageouts",
+        "faults",
+        "cow_faults",
+        "lookups",
+        "hits",
+        "purges",
+        "purgeable_count",
+        "speculative_count"
+      ],
+      "not_returned": [
+        "decompressions",
+        "compressions",
+        "swapins",
+        "swapouts",
+        "compressor_page_count",
+        "throttled_count",
+        "external_page_count",
+        "internal_page_count",
+        "total_uncompressed_pages_in_compressor",
+        "swapped_count",
+        "total_tag_storage_pages",
+        "nontag_pageable_tag_storage_pages",
+        "nontag_wired_tag_storage_pages",
+        "free_tag_storage_pages",
+        "tag_storing_tag_storage_pages",
+        "total_tagged_pages",
+        "resident_tagged_pages",
+        "compressed_tagged_pages",
+        "tagged_compressions",
+        "tagged_decompressions",
+        "compressed_tag_storage_bytes"
+      ],
+      "oversized_request": false,
+      "returned_bytes": 96,
+      "returned_words": 24,
+      "revision": 0
+    },
+    {
+      "included": [
+        "free_count",
+        "active_count",
+        "inactive_count",
+        "wire_count",
+        "zero_fill_count",
+        "reactivations",
+        "pageins",
+        "pageouts",
+        "faults",
+        "cow_faults",
+        "lookups",
+        "hits",
+        "purges",
+        "purgeable_count",
+        "speculative_count",
+        "decompressions",
+        "compressions",
+        "swapins",
+        "swapouts",
+        "compressor_page_count",
+        "throttled_count",
+        "external_page_count",
+        "internal_page_count",
+        "total_uncompressed_pages_in_compressor"
+      ],
+      "not_returned": [
+        "swapped_count",
+        "total_tag_storage_pages",
+        "nontag_pageable_tag_storage_pages",
+        "nontag_wired_tag_storage_pages",
+        "free_tag_storage_pages",
+        "tag_storing_tag_storage_pages",
+        "total_tagged_pages",
+        "resident_tagged_pages",
+        "compressed_tagged_pages",
+        "tagged_compressions",
+        "tagged_decompressions",
+        "compressed_tag_storage_bytes"
+      ],
+      "oversized_request": false,
+      "returned_bytes": 152,
+      "returned_words": 38,
+      "revision": 1
+    },
+    {
+      "included": [
+        "free_count",
+        "active_count",
+        "inactive_count",
+        "wire_count",
+        "zero_fill_count",
+        "reactivations",
+        "pageins",
+        "pageouts",
+        "faults",
+        "cow_faults",
+        "lookups",
+        "hits",
+        "purges",
+        "purgeable_count",
+        "speculative_count",
+        "decompressions",
+        "compressions",
+        "swapins",
+        "swapouts",
+        "compressor_page_count",
+        "throttled_count",
+        "external_page_count",
+        "internal_page_count",
+        "total_uncompressed_pages_in_compressor",
+        "swapped_count"
+      ],
+      "not_returned": [
+        "total_tag_storage_pages",
+        "nontag_pageable_tag_storage_pages",
+        "nontag_wired_tag_storage_pages",
+        "free_tag_storage_pages",
+        "tag_storing_tag_storage_pages",
+        "total_tagged_pages",
+        "resident_tagged_pages",
+        "compressed_tagged_pages",
+        "tagged_compressions",
+        "tagged_decompressions",
+        "compressed_tag_storage_bytes"
+      ],
+      "oversized_request": false,
+      "returned_bytes": 160,
+      "returned_words": 40,
+      "revision": 2
+    },
+    {
+      "included": [
+        "free_count",
+        "active_count",
+        "inactive_count",
+        "wire_count",
+        "zero_fill_count",
+        "reactivations",
+        "pageins",
+        "pageouts",
+        "faults",
+        "cow_faults",
+        "lookups",
+        "hits",
+        "purges",
+        "purgeable_count",
+        "speculative_count",
+        "decompressions",
+        "compressions",
+        "swapins",
+        "swapouts",
+        "compressor_page_count",
+        "throttled_count",
+        "external_page_count",
+        "internal_page_count",
+        "total_uncompressed_pages_in_compressor",
+        "swapped_count",
+        "total_tag_storage_pages",
+        "nontag_pageable_tag_storage_pages",
+        "nontag_wired_tag_storage_pages",
+        "free_tag_storage_pages",
+        "tag_storing_tag_storage_pages",
+        "total_tagged_pages",
+        "resident_tagged_pages",
+        "compressed_tagged_pages",
+        "tagged_compressions",
+        "tagged_decompressions",
+        "compressed_tag_storage_bytes"
+      ],
+      "not_returned": [],
+      "oversized_request": false,
+      "returned_bytes": 248,
+      "returned_words": 62,
+      "revision": 3
+    }
+  ]
+}

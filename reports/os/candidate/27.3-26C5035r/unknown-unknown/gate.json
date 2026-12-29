@@ -1,0 +1,47 @@
+{
+  "arch": "arm64e",
+  "artifact": {
+    "ProductBuildVersion": null,
+    "ProductVersion": null,
+    "classification": "unknown"
+  },
+  "blocked": [
+    "artifact.ProductBuildVersion.missing_or_invalid",
+    "artifact.ProductVersion.missing_or_invalid",
+    "artifact.manifest_mismatch",
+    "artifact.target_not_confirmed",
+    "manifest.abi.incomplete_or_extra",
+    "manifest.abi.missing",
+    "manifest.unresolved_source_blockers",
+    "observation.missing",
+    "resolved.target_not_confirmed",
+    "system_version.missing"
+  ],
+  "boot_authorized": false,
+  "cache_key": "candidate/27.3-26C5035r/unknown-unknown/2114b6dc1704e4cd1365a679da159afa35264afde4322640f3c29403690f2d51",
+  "device_verified": false,
+  "expected_abi": {},
+  "inputs_sha256": {
+    "manifest": "f85e86cc7663e84d94163155b5b46337e990f7f436b9676f33a7adff68b09b0f"
+  },
+  "kind": "candidate",
+  "observed_abi": {},
+  "profile": "macos-27.3-26C5035r",
+  "required_components": [
+    "ArmCpu",
+    "ArmDTPlatform",
+    "DarwinBoot",
+    "GopFramebuffer"
+  ],
+  "resolved": {
+    "ProductBuildVersion": "26C5035r",
+    "ProductVersion": "27.3",
+    "classification": "beta"
+  },
+  "schema_version": 1,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3"
+  }
+}

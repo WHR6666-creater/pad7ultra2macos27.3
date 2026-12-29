@@ -1,0 +1,104 @@
+{
+  "authorized_dma_ranges": [],
+  "device_verified": false,
+  "dynamic_regions": {
+    "wifi_mcu_emi": {
+      "assigned_pa": null,
+      "attribute": "no-map",
+      "bytes": 12582912
+    },
+    "wifi_mem": {
+      "assigned_pa": null,
+      "attribute": "no-map",
+      "bytes": 28311552
+    },
+    "wifi_page_pool_mem": {
+      "assigned_pa": null,
+      "attribute": "reusable",
+      "bytes": 88080384
+    }
+  },
+  "firmware_read": false,
+  "kind": "local-public-source",
+  "sources": {
+    "bt": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 44,
+      "path": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_bt_overlay.dtsi",
+      "repo": "MiCode/Xiaomi_Kernel_OpenSource",
+      "sha256": "5ba5aaeb78cede7c22aaf7c4ede3abbe33e6ac19fe0982bf27bda496b835fe35",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_bt_overlay.dtsi#L44"
+    },
+    "coexistence": {
+      "commit": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "line": 277,
+      "path": "drivers/XringBt/XringConnv3ArbiterCore.h",
+      "repo": "liang1228/UniXNU-xring-o1-common",
+      "sha256": "be215a82fcf814cc77da35908b2fec2243c60a48f2e28b56e8d6a4b6d43abd76",
+      "url": "https://github.com/liang1228/UniXNU-xring-o1-common/blob/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringBt/XringConnv3ArbiterCore.h#L277"
+    },
+    "completion": {
+      "commit": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "line": 2069,
+      "path": "drivers/XringWifi/XringMt6639Core.h",
+      "repo": "liang1228/UniXNU-xring-o1-common",
+      "sha256": "7c97ded4b68182495913782689cea7d406dca52addd764a5bb55ed55330152d7",
+      "url": "https://github.com/liang1228/UniXNU-xring-o1-common/blob/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringWifi/XringMt6639Core.h#L2069"
+    },
+    "linux": {
+      "commit": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "line": 19,
+      "path": "README.md",
+      "repo": "ayyy7128/jinghu-linux",
+      "sha256": "0413333ce631aac3a8db6b87e519ef918e0b3ce63afc3ac82742f2d5dd6135eb",
+      "url": "https://github.com/ayyy7128/jinghu-linux/blob/592599bcb171bcc1840cb4dfe0aa0816c29fdad2/README.md#L19"
+    },
+    "reservations": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 147,
+      "path": "xring-dts/O1/soc/O1_reserved_memory.dtsi",
+      "repo": "MiCode/Xiaomi_Kernel_OpenSource",
+      "sha256": "1579143c4900ec4398c1245068026efdf904b9bc5606404a68e9d6ad2959f4ce",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/soc/O1_reserved_memory.dtsi#L147"
+    },
+    "split": {
+      "commit": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "line": 121,
+      "path": "drivers/XringWifi/XringPcie.cpp",
+      "repo": "liang1228/UniXNU-xring-o1-common",
+      "sha256": "7f057647a32505d7bcce16a37917646bff899ec0cc2afe24121299fd3325ca99",
+      "url": "https://github.com/liang1228/UniXNU-xring-o1-common/blob/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringWifi/XringPcie.cpp#L121"
+    },
+    "uart": {
+      "commit": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "line": 98,
+      "path": "drivers/XringBt/XringBtUart.cpp",
+      "repo": "liang1228/UniXNU-xring-o1-common",
+      "sha256": "78f6fbe9a2f17a3261c278615de9283735de728e41f4f14288477f5f3aaff94f",
+      "url": "https://github.com/liang1228/UniXNU-xring-o1-common/blob/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringBt/XringBtUart.cpp#L98"
+    },
+    "wifi": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 165,
+      "path": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_wifi_overlay.dtsi",
+      "repo": "MiCode/Xiaomi_Kernel_OpenSource",
+      "sha256": "c1ec988e4809397a14bf15e3680ad9661d8d9fe76b0db1dc55d06de652868a53",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_wifi_overlay.dtsi#L165"
+    },
+    "windows": {
+      "commit": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "line": 16,
+      "path": "README.md",
+      "repo": "ayyy7128/O1-WoA-Drivers",
+      "sha256": "3fe488d1c31014e8ddcc6b17994b4595fa45d1f41928b11e0dbf439d42b4f74f",
+      "url": "https://github.com/ayyy7128/O1-WoA-Drivers/blob/b3fec281e2fbdb24ae8d24b7b5734ba7933235fc/README.md#L16"
+    }
+  },
+  "uart": {
+    "o80_26C62_runtime": null,
+    "o80_dts": 12000000,
+    "o81a_alternative": 12000000,
+    "o81a_default": 4000000,
+    "woa_uart3_report": 3000000
+  }
+}

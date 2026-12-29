@@ -1,0 +1,142 @@
+{
+  "schema": "jinghu-ufs-detached-v1",
+  "identity": {
+    "board": "O80",
+    "device": "jinghu",
+    "os": "macOS 27.3",
+    "build": "26C62",
+    "installed_bytes": 12884901888,
+    "storage_gb": 512,
+    "mu_revision": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+    "kind": "capture",
+    "firmware": null,
+    "mu_image_sha256": null,
+    "capture_id": null,
+    "boot_id": null,
+    "page_size": null
+  },
+  "record_sha256": null,
+  "handoff_sha256": null,
+  "source": "detached-ufs-log",
+  "queue": {
+    "epoch": null,
+    "media": null,
+    "lun": null,
+    "mode": null,
+    "queues": null,
+    "depth": null,
+    "qid": null,
+    "sq_first": null,
+    "cq_first": null,
+    "serial": null,
+    "idle_before": null,
+    "idle_after": null
+  },
+  "slice": {
+    "epoch": null,
+    "media": null,
+    "lun": null,
+    "source": null,
+    "slice_first": null,
+    "slice_end": null,
+    "first_read": null,
+    "requested_blocks": null,
+    "capacity_sha256": null,
+    "protected_lba": [
+      {
+        "begin": null,
+        "end": null
+      },
+      {
+        "begin": null,
+        "end": null
+      }
+    ]
+  },
+  "dma": {
+    "epoch": null,
+    "media": null,
+    "lun": null,
+    "source": null,
+    "bank": null,
+    "translation": null,
+    "page": null,
+    "address_bits": null,
+    "lease_start": null,
+    "lease_end": null,
+    "lease_ns": null,
+    "release_ns": null,
+    "exclusive": null,
+    "pages": [
+      {
+        "physical": null,
+        "bus": null
+      },
+      {
+        "physical": null,
+        "bus": null
+      }
+    ]
+  },
+  "capacity16_hex": null,
+  "events": [
+    {
+      "operation": "read-capacity-16",
+      "epoch": null,
+      "media": null,
+      "prepared_ns": null,
+      "submitted_ns": null,
+      "completed_ns": null,
+      "checked_ns": null,
+      "lba": null,
+      "data_bus": null,
+      "request_token": null,
+      "completion_token": null,
+      "index": null,
+      "lun": null,
+      "tag": null,
+      "qid": null,
+      "sq_slot": null,
+      "cq_slot": null,
+      "blocks": null,
+      "requested_bytes": null,
+      "received_bytes": null,
+      "direction": null,
+      "finished": null,
+      "guard_before_sha256": null,
+      "guard_after_sha256": null,
+      "cache_synchronized": null,
+      "completion_hex": null,
+      "response_hex": null
+    },
+    {
+      "operation": "read-10",
+      "epoch": null,
+      "media": null,
+      "prepared_ns": null,
+      "submitted_ns": null,
+      "completed_ns": null,
+      "checked_ns": null,
+      "lba": null,
+      "data_bus": null,
+      "request_token": null,
+      "completion_token": null,
+      "index": null,
+      "lun": null,
+      "tag": null,
+      "qid": null,
+      "sq_slot": null,
+      "cq_slot": null,
+      "blocks": null,
+      "requested_bytes": null,
+      "received_bytes": null,
+      "direction": null,
+      "finished": null,
+      "guard_before_sha256": null,
+      "guard_after_sha256": null,
+      "cache_synchronized": null,
+      "completion_hex": null,
+      "response_hex": null
+    }
+  ]
+}

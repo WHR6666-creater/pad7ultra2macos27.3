@@ -1,0 +1,538 @@
+{
+  "actual_scan_rate_hz": null,
+  "board": "O80",
+  "build": "26C62",
+  "darwin_hid_live": false,
+  "device_io": 0,
+  "device_verified": false,
+  "driver_registered": false,
+  "gesture_verified": false,
+  "kind": "synthetic",
+  "physical_dimensions_mm": null,
+  "pogo_sha256": "a541c4deed6258dfcdb5acda7866245129c0cdacbf0091a81882411b6d48ea18",
+  "seed": 498047,
+  "status": "host-verified",
+  "system_input_events": 0,
+  "touchpad": {
+    "counts": {
+      "continuations": 0,
+      "held_or_moved": 4,
+      "new": 81,
+      "packets": 75,
+      "peak_active": 3,
+      "peak_records": 6,
+      "released": 81,
+      "samples": 61,
+      "two_groups": 14
+    },
+    "descriptor_bytes": 248,
+    "descriptor_hex": "050d0905a1018503150095010954250375088102095627ffff00007510550c660110810255006500050909012501750181020902810275068103050d0922a102094225017501810275078103095126ff00750881020501750c093026630e81020931267f088102050d093027ffff000075108102c0050d0922a102094225017501810275078103095126ff00750881020501750c093026630e81020931267f088102050d093027ffff000075108102c0050d0922a102094225017501810275078103095126ff00750881020501750c093026630e81020931267f088102050d093027ffff000075108102c0050d8504095525037508b102c0",
+    "descriptor_sha256": "88e21d89c50a9eec112f9f2c050dc3533c058694a46a4c1787116c03a9003955",
+    "feature_hex": "0403",
+    "layout": {
+      "feature_bytes": 2,
+      "features": [
+        {
+          "exponent": 0,
+          "maximum": 3,
+          "name": "maximum",
+          "offset": 8,
+          "slot": 0,
+          "unit": 0,
+          "width": 8
+        }
+      ],
+      "input_bytes": 26,
+      "inputs": [
+        {
+          "exponent": 0,
+          "maximum": 3,
+          "name": "count",
+          "offset": 8,
+          "slot": 0,
+          "unit": 0,
+          "width": 8
+        },
+        {
+          "exponent": -4,
+          "maximum": 65535,
+          "name": "tick",
+          "offset": 16,
+          "slot": 0,
+          "unit": 4097,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "button1",
+          "offset": 32,
+          "slot": 0,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "button2",
+          "offset": 33,
+          "slot": 0,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 34,
+          "slot": 0,
+          "unit": 0,
+          "width": 6
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "tip",
+          "offset": 40,
+          "slot": 1,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 41,
+          "slot": 1,
+          "unit": 0,
+          "width": 7
+        },
+        {
+          "exponent": 0,
+          "maximum": 255,
+          "name": "id",
+          "offset": 48,
+          "slot": 1,
+          "unit": 0,
+          "width": 8
+        },
+        {
+          "exponent": 0,
+          "maximum": 3683,
+          "name": "x",
+          "offset": 56,
+          "slot": 1,
+          "unit": 0,
+          "width": 12
+        },
+        {
+          "exponent": 0,
+          "maximum": 2175,
+          "name": "y",
+          "offset": 68,
+          "slot": 1,
+          "unit": 0,
+          "width": 12
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "pressure",
+          "offset": 80,
+          "slot": 1,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "tip",
+          "offset": 96,
+          "slot": 2,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 97,
+          "slot": 2,
+          "unit": 0,
+          "width": 7
+        },
+        {
+          "exponent": 0,
+          "maximum": 255,
+          "name": "id",
+          "offset": 104,
+          "slot": 2,
+          "unit": 0,
+          "width": 8
+        },
+        {
+          "exponent": 0,
+          "maximum": 3683,
+          "name": "x",
+          "offset": 112,
+          "slot": 2,
+          "unit": 0,
+          "width": 12
+        },
+        {
+          "exponent": 0,
+          "maximum": 2175,
+          "name": "y",
+          "offset": 124,
+          "slot": 2,
+          "unit": 0,
+          "width": 12
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "pressure",
+          "offset": 136,
+          "slot": 2,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "tip",
+          "offset": 152,
+          "slot": 3,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 153,
+          "slot": 3,
+          "unit": 0,
+          "width": 7
+        },
+        {
+          "exponent": 0,
+          "maximum": 255,
+          "name": "id",
+          "offset": 160,
+          "slot": 3,
+          "unit": 0,
+          "width": 8
+        },
+        {
+          "exponent": 0,
+          "maximum": 3683,
+          "name": "x",
+          "offset": 168,
+          "slot": 3,
+          "unit": 0,
+          "width": 12
+        },
+        {
+          "exponent": 0,
+          "maximum": 2175,
+          "name": "y",
+          "offset": 180,
+          "slot": 3,
+          "unit": 0,
+          "width": 12
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "pressure",
+          "offset": 192,
+          "slot": 3,
+          "unit": 0,
+          "width": 16
+        }
+      ],
+      "kind": 2
+    },
+    "max_active": 3
+  },
+  "touchscreen": {
+    "counts": {
+      "continuations": 363,
+      "held_or_moved": 156,
+      "new": 1596,
+      "packets": 877,
+      "peak_active": 10,
+      "peak_records": 20,
+      "released": 1596,
+      "samples": 372,
+      "two_groups": 142
+    },
+    "descriptor_bytes": 283,
+    "descriptor_hex": "050d0904a1018501150095010954250a75088102095627ffff00007510550c660110810255006500050d0922a10209422501750181020951251475058102250175028103050127ffff000075100930810209318102c0050d0922a10209422501750181020951251475058102250175028103050127ffff000075100930810209318102c0050d0922a10209422501750181020951251475058102250175028103050127ffff000075100930810209318102c0050d0922a10209422501750181020951251475058102250175028103050127ffff000075100930810209318102c0050d0922a10209422501750181020951251475058102250175028103050127ffff000075100930810209318102c0050d85020955250a7508b102c0",
+    "descriptor_sha256": "094eb4c53de78983a365c630ee37019d8017b2be4cdee4da2dd4ba9505f0d780",
+    "feature_hex": "020a",
+    "layout": {
+      "feature_bytes": 2,
+      "features": [
+        {
+          "exponent": 0,
+          "maximum": 10,
+          "name": "maximum",
+          "offset": 8,
+          "slot": 0,
+          "unit": 0,
+          "width": 8
+        }
+      ],
+      "input_bytes": 29,
+      "inputs": [
+        {
+          "exponent": 0,
+          "maximum": 10,
+          "name": "count",
+          "offset": 8,
+          "slot": 0,
+          "unit": 0,
+          "width": 8
+        },
+        {
+          "exponent": -4,
+          "maximum": 65535,
+          "name": "tick",
+          "offset": 16,
+          "slot": 0,
+          "unit": 4097,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "tip",
+          "offset": 32,
+          "slot": 1,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 20,
+          "name": "id",
+          "offset": 33,
+          "slot": 1,
+          "unit": 0,
+          "width": 5
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 38,
+          "slot": 1,
+          "unit": 0,
+          "width": 2
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "x",
+          "offset": 40,
+          "slot": 1,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "y",
+          "offset": 56,
+          "slot": 1,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "tip",
+          "offset": 72,
+          "slot": 2,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 20,
+          "name": "id",
+          "offset": 73,
+          "slot": 2,
+          "unit": 0,
+          "width": 5
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 78,
+          "slot": 2,
+          "unit": 0,
+          "width": 2
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "x",
+          "offset": 80,
+          "slot": 2,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "y",
+          "offset": 96,
+          "slot": 2,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "tip",
+          "offset": 112,
+          "slot": 3,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 20,
+          "name": "id",
+          "offset": 113,
+          "slot": 3,
+          "unit": 0,
+          "width": 5
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 118,
+          "slot": 3,
+          "unit": 0,
+          "width": 2
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "x",
+          "offset": 120,
+          "slot": 3,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "y",
+          "offset": 136,
+          "slot": 3,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "tip",
+          "offset": 152,
+          "slot": 4,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 20,
+          "name": "id",
+          "offset": 153,
+          "slot": 4,
+          "unit": 0,
+          "width": 5
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 158,
+          "slot": 4,
+          "unit": 0,
+          "width": 2
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "x",
+          "offset": 160,
+          "slot": 4,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "y",
+          "offset": 176,
+          "slot": 4,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "tip",
+          "offset": 192,
+          "slot": 5,
+          "unit": 0,
+          "width": 1
+        },
+        {
+          "exponent": 0,
+          "maximum": 20,
+          "name": "id",
+          "offset": 193,
+          "slot": 5,
+          "unit": 0,
+          "width": 5
+        },
+        {
+          "exponent": 0,
+          "maximum": 1,
+          "name": "reserved",
+          "offset": 198,
+          "slot": 5,
+          "unit": 0,
+          "width": 2
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "x",
+          "offset": 200,
+          "slot": 5,
+          "unit": 0,
+          "width": 16
+        },
+        {
+          "exponent": 0,
+          "maximum": 65535,
+          "name": "y",
+          "offset": 216,
+          "slot": 5,
+          "unit": 0,
+          "width": 16
+        }
+      ],
+      "kind": 1
+    },
+    "max_active": 10
+  }
+}

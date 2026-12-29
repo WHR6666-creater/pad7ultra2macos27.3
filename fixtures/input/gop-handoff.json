@@ -1,0 +1,33 @@
+{
+  "gop": {
+    "kind": "synthetic",
+    "board": "O80",
+    "device": "jinghu",
+    "firmware": "lab-gop",
+    "capture_id": "lab-a",
+    "build": "26C62",
+    "mode": {
+      "base": 553648128, "size": 27340800,
+      "width": 3200, "height": 2136, "pixels_per_line": 3200,
+      "format": 1, "rotation": 0
+    }
+  },
+  "memory": {
+    "kind": "synthetic",
+    "board": "O80",
+    "device": "jinghu",
+    "firmware": "lab-gop",
+    "capture_id": "lab-a",
+    "build": "26C62",
+    "source": "synthetic:gop-handoff",
+    "schema_version": 1,
+    "page_size": 4096,
+    "installed_bytes": 12884901888,
+    "ram": [{"bank":"Bank0", "start":"0x10000000", "end":"0x40000000", "source":"dt:/memory"}],
+    "windows": [{"start":"0x10000000", "end":"0x20000000", "owner":"conventional", "source":"efi:7:0x8"}],
+    "exclude": [
+      {"start":"0x20000000", "end":"0x34200000", "reason":"display", "source":"metadata:live"},
+      {"start":"0x21000000", "size":27340800, "reason":"framebuffer", "source":"dt:/chosen/framebuffer"}
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "contracts": 6,
+  "device_verified": false,
+  "events": 30,
+  "fixture_sha256": "b0c46a05c7c50bf2d013740a953bde2ecbc09c45b9095de827354f2b72316abe",
+  "hardware_commands": 0,
+  "kind": "synthetic",
+  "profiles": 18,
+  "sop_variants": {
+    "accepted": 556,
+    "rejected": 1892
+  },
+  "sources": {
+    "drivers/power/JinghuCharge.c": "61a5b24bf9377e768614c8606f8966e59c94c126c15d54c79665aa71a1483977",
+    "drivers/power/JinghuCharge.h": "ed2d6d2b6128e6e2cf3f7db4064034f1d0bb642873d8c8fdd173acae4a634125",
+    "drivers/power/JinghuPdCapture.c": "4121951735e0cb31e7b278a0b133bab2be3ae766ced7d8be93f00c187878d027",
+    "drivers/power/JinghuPdCapture.h": "8c08d51c0236a3d74664bbbe698359538f09f80b9e66114ea98ba9565aa71d0a",
+    "drivers/power/JinghuPdSession.c": "fd7545eba79451bd665561785f28240096bb816b1bb78f2ca3b1e4c80c5d2c32",
+    "drivers/power/JinghuPdSession.h": "4dcf269c36d7767eafe2eb01a9351e4b3f394cb78c6acf3076b3ec8dd7c769e9",
+    "drivers/power/JinghuPps.c": "7d35be6995489ea7755c8abd4a8bd75391741e2625905552b5da4cbd7d483340",
+    "drivers/power/JinghuPps.h": "398f126c639a9c193793b4b9e545f6eecf5bc33c2b027559f380f649d837b211"
+  },
+  "status": "host-verified",
+  "targets_static_only": [
+    "arm64-apple-darwin",
+    "arm64e-apple-darwin"
+  ],
+  "timeline_variants": {
+    "rejected": 156
+  }
+}

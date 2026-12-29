@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-@@DIGEST@@'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Pad 7 Ultra · 内存交接上限</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#132f3e;--muted:#475e69;--rule:#d3e0e4;--main:#204e63;--low:#107563;--gap:#91491e}
+body{margin:0;background:#f2f6f6;color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:36px 28px 34px}
+header,.heading,.set,.actions,.level{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.product{font-size:12px;font-weight:700;letter-spacing:.13em;color:var(--main)}
+.tag{border:1px solid #d7beb1;background:#f9eee6;color:#803e16;padding:4px 11px;border-radius:20px;font-size:13px}
+h1,h2,p{margin:0}
+h1{margin:7px 0 2px;font-size:clamp(24px,3.2vw,36px);letter-spacing:-.04em;line-height:1.35}
+h2{font-size:18px;letter-spacing:-.02em}
+.note,footer{color:var(--muted);font-size:14px}
+.hero,.card{padding:24px 27px;border:1px solid var(--rule);border-radius:16px;background:white}
+.hero{margin:20px 0 16px}
+.level{align-items:flex-end;margin-top:6px}
+.big{font-size:clamp(35px,4.1vw,49px);line-height:1.1;letter-spacing:-.04em;font-weight:650}
+.decimal{font-size:18px;font-weight:500;margin-left:10px;white-space:nowrap;color:var(--muted)}
+.detail{font-size:13px;color:var(--muted);margin-top:5px}
+.gap{font-size:21px;font-weight:650;color:var(--gap)}
+.meter{height:29px;margin:20px 0 0;display:flex;border-radius:7px;overflow:hidden;background:#f6e4d2}
+#primarybar{background:var(--main)}
+#lowbar{background:#16836d}
+#missingbar{flex:1;background:repeating-linear-gradient(130deg,#f4dfcd 0,#f4dfcd 5px,#e7c2a6 5px,#e7c2a6 7px)}
+.ticks{position:relative;color:var(--muted);font-size:12px;height:20px;margin:4px 0 12px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{left:0;transform:none}.ticks span:nth-child(2){left:20%}.ticks span:nth-child(3){left:40%}
+.ticks span:nth-child(4){left:60%}.ticks span:nth-child(5){left:80%}.ticks span:last-child{right:0;transform:none}
+.legend{display:flex;gap:12px 26px;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:3px;background:var(--main)}
+.dot.low{background:#16836d}.dot.red{background:#e7c2a6}
+.legend strong{font-weight:600}
+.controls{display:flex;gap:4px;border:1px solid var(--rule);border-radius:9px;padding:3px}
+button,select{font:inherit;background:white;border:1px solid #adbec6;border-radius:8px;color:var(--main);padding:6px 12px;cursor:pointer}
+button:hover,select:hover{background:#edf4f4}
+.controls button{border:0;padding:4px 12px;background:transparent}
+.controls button[aria-pressed=true]{background:var(--main);color:white;border-radius:6px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c36e2b;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1.17fr 1fr;align-items:stretch;gap:16px}
+.list{display:grid;margin:13px 0 14px}
+.row{padding:11px 0;cursor:pointer;display:grid;grid-template-columns:auto 58px minmax(20px,1fr) 113px;gap:11px;align-items:center;border-bottom:1px solid #e0eaec}
+.row input{margin:0;width:18px;height:18px;accent-color:var(--low)}
+.row b{font-weight:600;text-align:right;font-size:14px}
+.row i{display:block;background:var(--low);height:10px;border-radius:3px}
+.row[data-included=no]{color:#687b82}
+.row[data-included=no] i{background:#c5d0d4}
+.actions{justify-content:flex-start;gap:8px}
+.actions button{font-size:14px}
+.pad{margin-top:8px}
+.limits{list-style:none;padding:0;margin:14px 0 0}
+.limits li{padding:11px 0;border-top:1px solid #e0eaec;font-size:14px}
+.limits li:first-child{padding-top:0;border:0}
+.limits b{font-weight:650;display:block;margin-bottom:1px}
+.hint{border-radius:9px;background:#eff7f4;padding:11px 14px;margin-top:13px;color:#135343;font-size:14px}
+footer{margin-top:15px;font-size:13px}
+@media(max-width:810px){.grid{grid-template-columns:1fr}main{padding:22px 17px}.hero,.card{padding:18px 20px}.level{align-items:start;margin-top:12px}.decimal{display:block;margin:4px 0 0}.detail{font-size:12px}.row{gap:8px;grid-template-columns:auto 49px minmax(20px,1fr) 107px}.row b{font-size:13px}.legend{gap:6px 16px}.meter{margin-top:14px}.heading{align-items:flex-start}h2{font-size:17px}}
+@media(max-width:510px){.tag{font-size:12px}.level{display:block}.gap{font-size:18px;margin-top:12px}.legend{display:grid;gap:5px}.product{letter-spacing:.05em}.note{font-size:13px}.controls button{font-size:14px}.actions button{padding:6px 9px}}
+@media print{body{background:white}main{padding:6px}.meter,.dot,.row i{print-color-adjust:exact}.actions{display:none}.card,.hero{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="product">O80 &nbsp; / &nbsp; JINGHU &nbsp; · &nbsp; 12 GB + 512 GB</span><span class="tag">静态算例 · 无实机数据</span></header>
+<h1>四段低地址内存能保住多少？</h1>
+<p class="note">小米 Pad 7 Ultra &nbsp; · &nbsp; 目标 macOS 27.3 26C62 &nbsp; · &nbsp; 以 10 GiB 为参考，优先保持稳定</p>
+<section class="hero">
+<div class="heading"><h2>交接前的候选上限</h2><div class="controls" role="group" aria-label="计算页长">
+<button type="button" id="page4" aria-pressed="false">4 KiB</button>
+<button type="button" id="page16" aria-pressed="true">16 KiB</button>
+</div></div>
+<div class="level" aria-live="polite">
+<div><span class="big" id="amount">—</span><span class="decimal" id="decimal">—</span><div id="bytes" class="detail">等待本地计算</div></div>
+<div><div class="gap" id="gap">—</div><div class="detail">距 10 GiB 的差额</div></div>
+</div>
+<div class="meter" aria-hidden="true"><div id="primarybar"></div><div id="lowbar"></div><div id="missingbar"></div></div>
+<div class="ticks" aria-hidden="true"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span><span>10 GiB</span></div>
+<div class="legend"><span><i class="dot"></i>Bank1 主区 <strong id="high"></strong></span>
+<span><i class="dot low"></i>Bank0 低区 <strong id="low"></strong></span><span><i class="dot red"></i>距目标的差额</span></div>
+</section>
+<div class="grid">
+<section class="card"><div class="set"><h2>模拟保留的低区</h2><label>表项上限 <select id="slots"><option>1</option><option>2</option><option>3</option><option selected>4</option></select></label></div>
+<p class="note pad">取消勾选可模拟某段无法交接。表项不足时优先保留较大的段。</p>
+<div class="list">
+<label class="row"><input type="checkbox" checked id="part0"><span>第 1 段</span><i></i><b></b></label>
+<label class="row"><input type="checkbox" checked id="part1"><span>第 2 段</span><i></i><b></b></label>
+<label class="row"><input type="checkbox" checked id="part2"><span>第 3 段</span><i></i><b></b></label>
+<label class="row"><input type="checkbox" checked id="part3"><span>第 4 段</span><i></i><b></b></label>
+</div>
+<div class="actions"><button id="reset" type="button">恢复完整四段</button><button id="only" type="button">只看主区</button></div>
+<div id="change" class="hint" role="status"></div>
+</section>
+<section class="card"><h2>如何看这个数字</h2><ul class="limits">
+<li><b>GB 和 GiB 是同一批字节的两种写法</b>十进制 1 GB 是 10 亿字节，1 GiB 是 1,073,741,824 字节。切换单位不会产生额外内存。</li>
+<li><b>Bank2 在此始终计 0 B</b>这 1 GiB 已包含在 12 GiB 布局假设里。目前缺少归属与高地址接管证据。</li>
+<li><b>实际接管和运行期空闲均未知</b>固定排除区和 DXE 堆已扣除。十个动态池没有实机位置，不能按申请总数直接相减。</li>
+</ul></section>
+</div>
+<footer>仅在本页重放预计算结果。不会连接设备、读写固件或保存选择。图中 10 GiB 是参考线，和标称安装量分开计算。</footer>
+</main>
+<script>@@CODE@@</script>
+</body></html>

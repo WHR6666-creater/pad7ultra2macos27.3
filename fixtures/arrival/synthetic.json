@@ -1,0 +1,12 @@
+{
+  "schema": "jinghu-arrival-v1",
+  "kind": "synthetic",
+  "product": "Xiaomi Pad 7 Ultra",
+  "physical_ram_gb": 12,
+  "storage_gb": 512,
+  "hyperos_build": "OS1.0.0.0.EXAMPLE",
+  "expansion": "on",
+  "adapter": "HW-200500C02",
+  "cable": "usb-c-to-c",
+  "keyboard_cover": null
+}

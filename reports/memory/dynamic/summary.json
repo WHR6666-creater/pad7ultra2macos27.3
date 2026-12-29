@@ -1,0 +1,1632 @@
+{
+  "authorized_increment_bytes": 0,
+  "cases": {
+    "bank0-memreserve": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2ffffe000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 24575,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605812224,
+              "ranges": [
+                {
+                  "bytes": 32768,
+                  "end": "0x11408000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 247414784,
+                  "end": "0x20000000",
+                  "start": "0x1140c000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8388591616,
+              "ranges": [
+                {
+                  "bytes": 8388591616,
+                  "end": "0x2ffffc000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 743014400,
+            "11": 1816756224
+          },
+          "eligible_before_kernel_overhead": 9994354688,
+          "handoff_candidate_bytes": 9994403840,
+          "hole_only_counterfactual_bytes": 9994403840,
+          "largest_main_run_bytes": 8388591616,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffc000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 4095,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605824512,
+              "ranges": [
+                {
+                  "bytes": 32768,
+                  "end": "0x11408000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 247427072,
+                  "end": "0x20000000",
+                  "start": "0x11409000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8388599808,
+              "ranges": [
+                {
+                  "bytes": 8388599808,
+                  "end": "0x2ffffe000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 742993920,
+            "11": 1816735744
+          },
+          "eligible_before_kernel_overhead": 9994362880,
+          "handoff_candidate_bytes": 9994424320,
+          "hole_only_counterfactual_bytes": 9994424320,
+          "largest_main_run_bytes": 8388599808,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffe000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "bank2-high": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2ffffe000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 8192,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8388591616,
+              "ranges": [
+                {
+                  "bytes": 8388591616,
+                  "end": "0x2ffffc000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 742998016,
+            "11": 1816739840
+          },
+          "eligible_before_kernel_overhead": 9994420224,
+          "handoff_candidate_bytes": 9994420224,
+          "hole_only_counterfactual_bytes": 9994420224,
+          "largest_main_run_bytes": 8388591616,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffc000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8388599808,
+              "ranges": [
+                {
+                  "bytes": 8388599808,
+                  "end": "0x2ffffe000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 742989824,
+            "11": 1816731648
+          },
+          "eligible_before_kernel_overhead": 9994428416,
+          "handoff_candidate_bytes": 9994428416,
+          "hole_only_counterfactual_bytes": 9994428416,
+          "largest_main_run_bytes": 8388599808,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffe000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "earliest-of-two": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2e0000000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 7851737088,
+              "ranges": [
+                {
+                  "bytes": 7851737088,
+                  "end": "0x2e0000000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 1279852544,
+            "11": 2353594368
+          },
+          "eligible_before_kernel_overhead": 9457565696,
+          "handoff_candidate_bytes": 9457565696,
+          "hole_only_counterfactual_bytes": 9975545856,
+          "largest_main_run_bytes": 7851737088,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 517980160,
+          "main_end_after_alignment": "0x2e0000000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 7851737088,
+              "ranges": [
+                {
+                  "bytes": 7851737088,
+                  "end": "0x2e0000000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 1279852544,
+            "11": 2353594368
+          },
+          "eligible_before_kernel_overhead": 9457565696,
+          "handoff_candidate_bytes": 9457565696,
+          "hole_only_counterfactual_bytes": 9975554048,
+          "largest_main_run_bytes": 7851737088,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 517988352,
+          "main_end_after_alignment": "0x2e0000000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "early-hole": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2e0000000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 7851737088,
+              "ranges": [
+                {
+                  "bytes": 7851737088,
+                  "end": "0x2e0000000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 1279852544,
+            "11": 2353594368
+          },
+          "eligible_before_kernel_overhead": 9457565696,
+          "handoff_candidate_bytes": 9457565696,
+          "hole_only_counterfactual_bytes": 9977643008,
+          "largest_main_run_bytes": 7851737088,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 520077312,
+          "main_end_after_alignment": "0x2e0000000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 7851737088,
+              "ranges": [
+                {
+                  "bytes": 7851737088,
+                  "end": "0x2e0000000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 1279852544,
+            "11": 2353594368
+          },
+          "eligible_before_kernel_overhead": 9457565696,
+          "handoff_candidate_bytes": 9457565696,
+          "hole_only_counterfactual_bytes": 9977651200,
+          "largest_main_run_bytes": 7851737088,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 520085504,
+          "main_end_after_alignment": "0x2e0000000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "final-dma": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2ffffe000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 8192,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8386494464,
+              "ranges": [
+                {
+                  "bytes": 268435456,
+                  "end": "0x11c000000",
+                  "start": "0x10c000000"
+                },
+                {
+                  "bytes": 8118059008,
+                  "end": "0x2ffffc000",
+                  "start": "0x11c200000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 745095168,
+            "11": 1818836992
+          },
+          "eligible_before_kernel_overhead": 9992323072,
+          "handoff_candidate_bytes": 9992323072,
+          "hole_only_counterfactual_bytes": 9992323072,
+          "largest_main_run_bytes": 8118059008,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffc000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8386502656,
+              "ranges": [
+                {
+                  "bytes": 268435456,
+                  "end": "0x11c000000",
+                  "start": "0x10c000000"
+                },
+                {
+                  "bytes": 8118067200,
+                  "end": "0x2ffffe000",
+                  "start": "0x11c200000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 745086976,
+            "11": 1818828800
+          },
+          "eligible_before_kernel_overhead": 9992331264,
+          "handoff_candidate_bytes": 9992331264,
+          "hole_only_counterfactual_bytes": 9992331264,
+          "largest_main_run_bytes": 8118067200,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffe000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "guard-only": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2ffffe000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 8192,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8388591616,
+              "ranges": [
+                {
+                  "bytes": 8388591616,
+                  "end": "0x2ffffc000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 742998016,
+            "11": 1816739840
+          },
+          "eligible_before_kernel_overhead": 9994420224,
+          "handoff_candidate_bytes": 9994420224,
+          "hole_only_counterfactual_bytes": 9994420224,
+          "largest_main_run_bytes": 8388591616,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffc000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8388599808,
+              "ranges": [
+                {
+                  "bytes": 8388599808,
+                  "end": "0x2ffffe000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 742989824,
+            "11": 1816731648
+          },
+          "eligible_before_kernel_overhead": 9994428416,
+          "handoff_candidate_bytes": 9994428416,
+          "hole_only_counterfactual_bytes": 9994428416,
+          "largest_main_run_bytes": 8388599808,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffe000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "last-page": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2ffffe000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 8192,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8388591616,
+              "ranges": [
+                {
+                  "bytes": 8388591616,
+                  "end": "0x2ffffc000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 742998016,
+            "11": 1816739840
+          },
+          "eligible_before_kernel_overhead": 9994420224,
+          "handoff_candidate_bytes": 9994420224,
+          "hole_only_counterfactual_bytes": 9994420224,
+          "largest_main_run_bytes": 8388591616,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffc000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8388599808,
+              "ranges": [
+                {
+                  "bytes": 8388599808,
+                  "end": "0x2ffffe000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 742989824,
+            "11": 1816731648
+          },
+          "eligible_before_kernel_overhead": 9994428416,
+          "handoff_candidate_bytes": 9994428416,
+          "hole_only_counterfactual_bytes": 9994428416,
+          "largest_main_run_bytes": 8388599808,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffe000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "mixed": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2e0000000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 16383,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605812224,
+              "ranges": [
+                {
+                  "bytes": 32768,
+                  "end": "0x11408000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 247414784,
+                  "end": "0x20000000",
+                  "start": "0x1140c000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 7831814144,
+              "ranges": [
+                {
+                  "bytes": 268435456,
+                  "end": "0x11c000000",
+                  "start": "0x10c000000"
+                },
+                {
+                  "bytes": 132120576,
+                  "end": "0x124000000",
+                  "start": "0x11c200000"
+                },
+                {
+                  "bytes": 133169152,
+                  "end": "0x12c000000",
+                  "start": "0x124100000"
+                },
+                {
+                  "bytes": 7298088960,
+                  "end": "0x2e0000000",
+                  "start": "0x12d000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 1299791872,
+            "11": 2373533696
+          },
+          "eligible_before_kernel_overhead": 9437577216,
+          "handoff_candidate_bytes": 9437626368,
+          "hole_only_counterfactual_bytes": 9957703680,
+          "largest_main_run_bytes": 7298088960,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 520077312,
+          "main_end_after_alignment": "0x2e0000000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 4095,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605824512,
+              "ranges": [
+                {
+                  "bytes": 32768,
+                  "end": "0x11408000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 247427072,
+                  "end": "0x20000000",
+                  "start": "0x11409000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 7831814144,
+              "ranges": [
+                {
+                  "bytes": 268435456,
+                  "end": "0x11c000000",
+                  "start": "0x10c000000"
+                },
+                {
+                  "bytes": 132120576,
+                  "end": "0x124000000",
+                  "start": "0x11c200000"
+                },
+                {
+                  "bytes": 133169152,
+                  "end": "0x12c000000",
+                  "start": "0x124100000"
+                },
+                {
+                  "bytes": 7298088960,
+                  "end": "0x2e0000000",
+                  "start": "0x12d000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 1299779584,
+            "11": 2373521408
+          },
+          "eligible_before_kernel_overhead": 9437577216,
+          "handoff_candidate_bytes": 9437638656,
+          "hole_only_counterfactual_bytes": 9957724160,
+          "largest_main_run_bytes": 7298088960,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 520085504,
+          "main_end_after_alignment": "0x2e0000000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "public-window-cut": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x1e8000000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 3690987520,
+              "ranges": [
+                {
+                  "bytes": 3690987520,
+                  "end": "0x1e8000000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 5440602112,
+            "11": 6514343936
+          },
+          "eligible_before_kernel_overhead": 5296816128,
+          "handoff_candidate_bytes": 5296816128,
+          "hole_only_counterfactual_bytes": 9992323072,
+          "largest_main_run_bytes": 3690987520,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 4695506944,
+          "main_end_after_alignment": "0x1e8000000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 3690987520,
+              "ranges": [
+                {
+                  "bytes": 3690987520,
+                  "end": "0x1e8000000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 5440602112,
+            "11": 6514343936
+          },
+          "eligible_before_kernel_overhead": 5296816128,
+          "handoff_candidate_bytes": 5296816128,
+          "hole_only_counterfactual_bytes": 9992331264,
+          "largest_main_run_bytes": 3690987520,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 4695515136,
+          "main_end_after_alignment": "0x1e8000000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "reserve-map-only": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2ffffe000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 8192,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8371814400,
+              "ranges": [
+                {
+                  "bytes": 536870912,
+                  "end": "0x12c000000",
+                  "start": "0x10c000000"
+                },
+                {
+                  "bytes": 7834943488,
+                  "end": "0x2ffffc000",
+                  "start": "0x12d000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 759775232,
+            "11": 1833517056
+          },
+          "eligible_before_kernel_overhead": 9977643008,
+          "handoff_candidate_bytes": 9977643008,
+          "hole_only_counterfactual_bytes": 9977643008,
+          "largest_main_run_bytes": 7834943488,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffc000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8371822592,
+              "ranges": [
+                {
+                  "bytes": 536870912,
+                  "end": "0x12c000000",
+                  "start": "0x10c000000"
+                },
+                {
+                  "bytes": 7834951680,
+                  "end": "0x2ffffe000",
+                  "start": "0x12d000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 759767040,
+            "11": 1833508864
+          },
+          "eligible_before_kernel_overhead": 9977651200,
+          "handoff_candidate_bytes": 9977651200,
+          "hole_only_counterfactual_bytes": 9977651200,
+          "largest_main_run_bytes": 7834951680,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffe000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "rounded": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2fbfff000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 12288,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8321482752,
+              "ranges": [
+                {
+                  "bytes": 8321482752,
+                  "end": "0x2fbffc000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 810106880,
+            "11": 1883848704
+          },
+          "eligible_before_kernel_overhead": 9927311360,
+          "handoff_candidate_bytes": 9927311360,
+          "hole_only_counterfactual_bytes": 9993355264,
+          "largest_main_run_bytes": 8321482752,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 66043904,
+          "main_end_after_alignment": "0x2fbffc000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8321495040,
+              "ranges": [
+                {
+                  "bytes": 8321495040,
+                  "end": "0x2fbfff000",
+                  "start": "0x10c000000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 810094592,
+            "11": 1883836416
+          },
+          "eligible_before_kernel_overhead": 9927323648,
+          "handoff_candidate_bytes": 9927323648,
+          "hole_only_counterfactual_bytes": 9993379840,
+          "largest_main_run_bytes": 8321495040,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 66056192,
+          "main_end_after_alignment": "0x2fbfff000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    },
+    "runtime-efi": {
+      "authorized_increment_bytes": 0,
+      "device_verified": false,
+      "kind": "synthetic",
+      "mu_end": "0x2ffffe000",
+      "pages": {
+        "16384": {
+          "alignment_loss_bytes": 8192,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8387543040,
+              "ranges": [
+                {
+                  "bytes": 402653184,
+                  "end": "0x124000000",
+                  "start": "0x10c000000"
+                },
+                {
+                  "bytes": 7984889856,
+                  "end": "0x2ffffc000",
+                  "start": "0x124100000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 744046592,
+            "11": 1817788416
+          },
+          "eligible_before_kernel_overhead": 9993371648,
+          "handoff_candidate_bytes": 9993371648,
+          "hole_only_counterfactual_bytes": 9993371648,
+          "largest_main_run_bytes": 7984889856,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffc000"
+        },
+        "4096": {
+          "alignment_loss_bytes": 0,
+          "banks": {
+            "Bank0": {
+              "bytes": 1605828608,
+              "ranges": [
+                {
+                  "bytes": 247463936,
+                  "end": "0x20000000",
+                  "start": "0x11400000"
+                },
+                {
+                  "bytes": 327680000,
+                  "end": "0x5dc80000",
+                  "start": "0x4a400000"
+                },
+                {
+                  "bytes": 712966144,
+                  "end": "0xa0000000",
+                  "start": "0x75810000"
+                },
+                {
+                  "bytes": 317718528,
+                  "end": "0xb4000000",
+                  "start": "0xa1100000"
+                }
+              ]
+            },
+            "Bank1": {
+              "bytes": 8387551232,
+              "ranges": [
+                {
+                  "bytes": 402653184,
+                  "end": "0x124000000",
+                  "start": "0x10c000000"
+                },
+                {
+                  "bytes": 7984898048,
+                  "end": "0x2ffffe000",
+                  "start": "0x124100000"
+                }
+              ]
+            },
+            "Bank2": {
+              "bytes": 0,
+              "ranges": []
+            }
+          },
+          "deficit_bytes": {
+            "10": 744038400,
+            "11": 1817780224
+          },
+          "eligible_before_kernel_overhead": 9993379840,
+          "handoff_candidate_bytes": 9993379840,
+          "hole_only_counterfactual_bytes": 9993379840,
+          "largest_main_run_bytes": 7984898048,
+          "loader_model": "model-only",
+          "loader_reason": null,
+          "loss_from_contiguous_cut_bytes": 0,
+          "main_end_after_alignment": "0x2ffffe000"
+        }
+      },
+      "raw_bank1_bytes": 8589934592,
+      "runtime_free_bytes": null,
+      "status": "synthetic-only",
+      "total_ram_bytes": 12884901888,
+      "xnu_owned_bytes": null
+    }
+  },
+  "device_verified": false,
+  "dynamic_mu": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+  "handoff_candidate_bytes": null,
+  "inventory": {
+    "aliasing_established": false,
+    "bank2_authorized_bytes": 0,
+    "bank2_included_bytes": 1073741824,
+    "declared_banks": [
+      {
+        "bytes": 3221225472,
+        "end": "0xc0000000",
+        "start": "0x0"
+      },
+      {
+        "bytes": 8589934592,
+        "end": "0x300000000",
+        "start": "0x100000000"
+      },
+      {
+        "bytes": 1073741824,
+        "end": "0x840000000",
+        "start": "0x800000000"
+      }
+    ],
+    "declared_bytes": 12884901888,
+    "hidden_ram_established": false,
+    "low_two_bytes": 11811160064,
+    "outside_declared_banks": [
+      {
+        "bytes": 1073741824,
+        "end": "0x100000000",
+        "start": "0xc0000000"
+      },
+      {
+        "bytes": 21474836480,
+        "end": "0x800000000",
+        "start": "0x300000000"
+      }
+    ],
+    "physical_envelope_bytes": 35433480192,
+    "remap_established": false
+  },
+  "runtime_free_bytes": null,
+  "source_ceiling_id": "092027cf0a69c71db2b09ec8508dc529a0273208fdd23bfde6de45059894e478",
+  "static_mu": "4dccb88119fe24788c847506da57f095996b7e79",
+  "status": "host-model-only",
+  "xnu_owned_bytes": null
+}

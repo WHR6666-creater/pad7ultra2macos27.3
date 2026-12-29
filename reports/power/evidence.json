@@ -1,0 +1,230 @@
+{
+  "android": {
+    "brightness_cd_m2": 150,
+    "device": "Xiaomi Pad 7 Ultra",
+    "geekbench55_at_brightness_mw": 15400,
+    "idle_at_brightness_mw": 5260,
+    "idle_min_avg_max_mw": [
+      4500,
+      4800,
+      5200
+    ],
+    "load_avg_max_mw": [
+      11900,
+      15700
+    ],
+    "os": "Android",
+    "source": "https://www.notebookcheck.net/The-best-Android-tablet-isn-t-from-Samsung-Xiaomi-Pad-7-Ultra-review.1043674.0.html",
+    "video_minutes_at_brightness": 1305,
+    "web_minutes_at_brightness": 1281
+  },
+  "blocked": [
+    "runtime_device_tree",
+    "effective_policy",
+    "same_boot_power_traces"
+  ],
+  "budgets": {
+    "actual_mean_w": null,
+    "actual_runtime_h": null,
+    "actual_usable_wh": null,
+    "evidence": "comparison only, nominal model; no battery measurement",
+    "full_nominal_mean_w": {
+      "10": 4.644,
+      "12": 3.87,
+      "6": 7.74,
+      "8": 5.805
+    },
+    "nominal_wh": 46.44,
+    "reference_1s_mv": 3870,
+    "reported_1s_equivalent_mah": 12000,
+    "with_10pct_reserve_mean_w": {
+      "10": 4.1796,
+      "12": 3.483,
+      "6": 6.966,
+      "8": 5.2245
+    }
+  },
+  "charge": {
+    "adapt_power_raw": 120,
+    "auth_strategy_enabled": true,
+    "battery_name": "O80_12000mah_120w",
+    "charging_policy_raw": "0x31",
+    "cp_master": "sc8577_master",
+    "cp_num": 1,
+    "default_sink_fixed_ma": 2000,
+    "default_sink_fixed_mv": 5000,
+    "default_sink_pdo": "0x190c8",
+    "design_mah": 12000,
+    "interpretation": "static selected includes, runtime overlays and policy unknown",
+    "label_overrides": {
+      "mca_protocol_pd_class": {
+        "disabled_base_max_power": 90,
+        "enabled_overlay_max_power": 120
+      },
+      "mca_strategy_quick_charge": {
+        "disabled_base_max_power": 67000,
+        "enabled_overlay_max_power": 120000
+      }
+    },
+    "maximum_third_party_pps_w": null,
+    "pd_controller": "southchip,sc660x",
+    "pps_contract_verified": false,
+    "pps_taper_fcc_thr_raw": 2100
+  },
+  "compatibility": {
+    "can_assert_device_compatibility": false,
+    "common_fixed_mv": 5000,
+    "common_ma": 2000,
+    "common_mw": 10000,
+    "device_verified": false,
+    "known_65w_receiver": false,
+    "source_at_5v_ma": 3000,
+    "static_sink_ma": 2000,
+    "woa_allows_20v": false,
+    "woa_fixed_ceiling_mv": 5500,
+    "woa_icl_ceiling_ma": 3000,
+    "woa_ignores_apdo": true
+  },
+  "device_verified": false,
+  "goal": {
+    "model": "HW-200500C02",
+    "nominal_ma": 3250,
+    "nominal_mv": 20000,
+    "nominal_mw": 65000,
+    "port": "USB-C",
+    "protocol": "pd_fixed_or_pps"
+  },
+  "kind": "static-and-public-comparison",
+  "other_board": {
+    "board": "O81A",
+    "charge_pump": "Dual-SC8585",
+    "copy_allowed": false,
+    "stage2_div4_ma": 3250
+  },
+  "source_anchors": {
+    "base": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 74,
+      "path": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_charger_mca_overlay.dtsi",
+      "sha256": "f82b13752c0ae7159568c0b1259521209a67332fad6d4178730b088643c9e3b3",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_charger_mca_overlay.dtsi#L74"
+    },
+    "battery": {
+      "commit": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "line": 490,
+      "path": "drivers/battery/o1batt_core.h",
+      "sha256": "90473a81a9f46112a96d16283c8b5fe04d8cabb0a2bcdb8c173cf10dd625e156",
+      "slug": "ayyy7128/O1-WoA-Drivers",
+      "url": "https://github.com/ayyy7128/O1-WoA-Drivers/blob/b3fec281e2fbdb24ae8d24b7b5734ba7933235fc/drivers/battery/o1batt_core.h#L490"
+    },
+    "board": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 67,
+      "path": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_charger_overlay.dtsi",
+      "sha256": "9817f043a6e7577135d6f0966d80f71182e521a1df64612eea9069df6f4e4408",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_charger_overlay.dtsi#L67"
+    },
+    "include": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 50,
+      "path": "xring-dts/O1/soc/O1_basic.dts",
+      "sha256": "1aaa88c8c460d99bf5d93439bb3956f263bee84d691b155b96d93d6f166e8133",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/soc/O1_basic.dts#L50"
+    },
+    "mapped": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 136,
+      "path": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_thermal_overlay.dtsi",
+      "sha256": "f8829238ae921755d46b06d62b61ecb4ff126a09bf2a8b9be5ce7e35f57950cd",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_thermal_overlay.dtsi#L136"
+    },
+    "order": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 19,
+      "path": "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_overlay.dtso",
+      "sha256": "1704aecc24fdaa0b41aa9eb172c19156bb57e32d09f1f31572676395ed0b055f",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_overlay.dtso#L19"
+    },
+    "thermal": {
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "line": 573,
+      "path": "xring-dts/O1/soc/O1_thermal.dtsi",
+      "sha256": "4be5381a68a2d07263e57e3270cf4e389bb368b5fc98ea482f61b7560b3e39db",
+      "slug": "MiCode/Xiaomi_Kernel_OpenSource",
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/soc/O1_thermal.dtsi#L573"
+    },
+    "violin": {
+      "commit": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "line": 122,
+      "path": "drivers/XringPower/XringChargePumpCore.h",
+      "sha256": "473e1670fec777e74a85fe835e068f75cee11eec3d06e44b24bc03f941e64b1e",
+      "slug": "liang1228/UniXNU-xring-o1-common",
+      "url": "https://github.com/liang1228/UniXNU-xring-o1-common/blob/42939304126d8d211d0a5f234c2f0ec7cd6487be/drivers/XringPower/XringChargePumpCore.h#L122"
+    },
+    "win_pd": {
+      "commit": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "line": 1140,
+      "path": "drivers/battery/o1batt_core.h",
+      "sha256": "90473a81a9f46112a96d16283c8b5fe04d8cabb0a2bcdb8c173cf10dd625e156",
+      "slug": "ayyy7128/O1-WoA-Drivers",
+      "url": "https://github.com/ayyy7128/O1-WoA-Drivers/blob/b3fec281e2fbdb24ae8d24b7b5734ba7933235fc/drivers/battery/o1batt_core.h#L1140"
+    }
+  },
+  "stock_cable_sample": "https://www.chongdiantou.com/archives/357521.html",
+  "thermal": {
+    "cooling_maps": {
+      "cpub-pause": {
+        "devices": [
+          "cpu8_pause",
+          "cpu9_pause"
+        ],
+        "source_trip": "cpubpause_trip2",
+        "trip_mc": 90000
+      },
+      "gpu-ss-max": {
+        "devices": [
+          "gpufreq"
+        ],
+        "source_trip": "gpu_trip1",
+        "trip_mc": 85000
+      },
+      "shell-thermal": {
+        "devices": [
+          "CPU0",
+          "CPU2",
+          "CPU4",
+          "CPU8"
+        ],
+        "source_trip": "shell_target",
+        "trip_mc": 35000
+      },
+      "soc-hp": {
+        "devices": [
+          "cpu8_hotplug",
+          "cpu9_hotplug",
+          "gpu_hotplug"
+        ],
+        "source_trip": "sochp_trip2",
+        "trip_mc": 95000
+      }
+    },
+    "doc": "https://docs.kernel.org/driver-api/thermal/power_allocator.html",
+    "estimated_zones": {
+      "shell-thermal": {
+        "sustainable_power_mw": 26814,
+        "target_mc": 35000
+      },
+      "soc-thermal": {
+        "sustainable_power_mw": 11492,
+        "target_mc": 85000
+      }
+    },
+    "governor_active": null,
+    "measured_soc_wall_w": null
+  }
+}

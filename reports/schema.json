@@ -1,0 +1,38 @@
+{
+  "schema": 2,
+  "name": "jinghu",
+  "arch": "arm64e",
+  "soc": "xring-o1",
+  "platform": "988d8affbe863b62a4101cef5164b8acfd1e555e",
+  "os_profile": "macos-27.3-26C5035r",
+  "selected_page": 4096,
+  "os": "27.3",
+  "build": "26C5035r",
+  "device_verified": false,
+  "porting_areas": 13,
+  "schema_test": "host-verified",
+  "catalog_disagreements": {
+    "ArmCpu": {
+      "gitlink": "3c8744fc103254033712706f8c45d31d4e386a72",
+      "catalog": "42c850d574d20ad2f4e0eda483b2238875b57111"
+    },
+    "ArmDTPlatform": {
+      "gitlink": "8491e9868afb0571385a875a9c1a4cb3f0dadd18",
+      "catalog": "e8bd8d5de395c6cbc00d762c1bef57dbd15a448d"
+    },
+    "DarwinBoot": {
+      "gitlink": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "catalog": "980cb3c640e5e3945384a42aef4b3e5173acbd07"
+    },
+    "GopFramebuffer": {
+      "gitlink": "94af491449d34c9bfea33aedc6fbd6008250aa8c",
+      "catalog": "46de784793bef981aa94b00751e13c836bb9811a"
+    }
+  },
+  "image": "blocked",
+  "reasons": [
+    "example=true",
+    "MMIO incomplete",
+    "26C62 artifacts and ABI missing"
+  ]
+}

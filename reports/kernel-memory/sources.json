@@ -1,0 +1,2066 @@
+{
+  "bank_authorizations": [],
+  "blocked": [
+    "unexamined_series_entries",
+    "missing_build_and_abi",
+    "no_live_memory_handoff",
+    "no_device_validation",
+    "selected_hunk_conflict"
+  ],
+  "bootable": false,
+  "contracts": {
+    "accounting": {
+      "canonical_counter_owner": "vm_page_create",
+      "chosen_inputs": [
+        "dram-base",
+        "dram-size"
+      ],
+      "conditional_radix_startup_slot": 139,
+      "counter_is_free_bytes": false,
+      "counter_source_lines": [
+        3194,
+        3201,
+        3204,
+        3220,
+        3224,
+        3225
+      ],
+      "dram_source_lines": [
+        560,
+        564,
+        568,
+        569,
+        570
+      ],
+      "excluded_count": "vm.pages_excluded",
+      "linear_array_radix_range": "[pmap_first_pnum, vm_pages_first_pnum)",
+      "live_properties_verified": false,
+      "outside_uses_exclusion_type": true,
+      "outside_uses_existing_canonical_creation": true,
+      "payload_report": "kern.boot_payload_memory",
+      "property_consumers": {
+        "122": [
+          "darwinboot-memory-excluded"
+        ],
+        "146": [
+          "darwinboot-memory-outside",
+          "darwinboot-memory-outside-kept"
+        ]
+      },
+      "runtime_page_bounds_verified": false
+    },
+    "active_page_bytes": null,
+    "assumed_pointer_bits": 64,
+    "lp64_required": true,
+    "managed_page_change": "development_logging_guard_only",
+    "peripheral_coherency_verified": false,
+    "ppnum_bits": 32,
+    "shared_attribute_references_in_three_files": {
+      "osfmk/arm/pmap/pmap.c": 6,
+      "osfmk/arm/pmap/pmap_data.c": 2,
+      "osfmk/arm64/arm_vm_init.c": 3
+    },
+    "width_cases": [
+      {
+        "page_bytes": 4096,
+        "ppnum_at_4_gib": 1048576,
+        "synthetic_examples": [
+          {
+            "loss": false,
+            "ppnum": 1048575,
+            "shift_then_widen_bytes": 4294963200,
+            "widen_then_shift_bytes": 4294963200
+          },
+          {
+            "loss": true,
+            "ppnum": 1048576,
+            "shift_then_widen_bytes": 0,
+            "widen_then_shift_bytes": 4294967296
+          },
+          {
+            "loss": true,
+            "ppnum": 1048577,
+            "shift_then_widen_bytes": 4096,
+            "widen_then_shift_bytes": 4294971392
+          },
+          {
+            "loss": true,
+            "ppnum": 4294967295,
+            "shift_then_widen_bytes": 4294963200,
+            "widen_then_shift_bytes": 17592186040320
+          }
+        ]
+      },
+      {
+        "page_bytes": 16384,
+        "ppnum_at_4_gib": 262144,
+        "synthetic_examples": [
+          {
+            "loss": false,
+            "ppnum": 262143,
+            "shift_then_widen_bytes": 4294950912,
+            "widen_then_shift_bytes": 4294950912
+          },
+          {
+            "loss": true,
+            "ppnum": 262144,
+            "shift_then_widen_bytes": 0,
+            "widen_then_shift_bytes": 4294967296
+          },
+          {
+            "loss": true,
+            "ppnum": 262145,
+            "shift_then_widen_bytes": 16384,
+            "widen_then_shift_bytes": 4294983680
+          },
+          {
+            "loss": true,
+            "ppnum": 4294967295,
+            "shift_then_widen_bytes": 4294950912,
+            "widen_then_shift_bytes": 70368744161280
+          }
+        ]
+      }
+    ]
+  },
+  "device_accessed": false,
+  "device_verified": false,
+  "entries": [
+    {
+      "all_hunks": 7,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 243,
+          "declared_before": 243,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/proc_reg.h",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 8,
+          "patch_line": 164,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 1,
+      "focus": false,
+      "git_blob": "9b057e66542097d4be9c546408dafebcd3c42a4f",
+      "in_scope_hunks": 1,
+      "layer": "arch",
+      "path": "patches/xnu-12377/bcm2837-machine-config.patch",
+      "role": "candidate",
+      "sha256": "aee609b3a399a34aecd1fdff8a96622ab520b531bc981a9bd8e1f45c458e3adf",
+      "slot": 1
+    },
+    {
+      "all_hunks": 5,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 115,
+          "declared_before": 115,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.h",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 5,
+          "patch_line": 5,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 1,
+      "focus": false,
+      "git_blob": "31d951ee26bc2baef1fe6db74487d81e8161a44b",
+      "in_scope_hunks": 1,
+      "layer": "arch",
+      "path": "patches/xnu-12377/native-4k-bootstrap-capacity.patch",
+      "role": "candidate",
+      "sha256": "692541bcd418b454aa0d6af9605610a22601a55d47efb6420e2f89d85390ff75",
+      "slot": 8
+    },
+    {
+      "all_hunks": 2,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 7235,
+          "declared_before": 7235,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 2,
+          "patch_line": 5,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 7568,
+          "declared_before": 7568,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/sptm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 2,
+          "patch_line": 20,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 2,
+      "focus": true,
+      "git_blob": "1eefd00720846475941b602a1371e20c24349a7b",
+      "in_scope_hunks": 2,
+      "layer": "arch",
+      "path": "patches/xnu-12377/zzx-pmap-sync-64bit-pa.patch",
+      "role": "candidate",
+      "sha256": "e15821f127754419735cf64bd036d2f88d2d45a303427d1c935b4da6c34c1148",
+      "slot": 13
+    },
+    {
+      "all_hunks": 2,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 33,
+          "declared_before": 33,
+          "exact_hits": 1,
+          "file": "iokit/Kernel/IOMemoryDescriptor.cpp",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 4,
+          "patch_line": 5,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 5605,
+          "declared_before": 5601,
+          "exact_hits": 1,
+          "file": "iokit/Kernel/IOMemoryDescriptor.cpp",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 0,
+          "patch_line": 16,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 2,
+      "focus": true,
+      "git_blob": "4b895a903abbe6b32769f5e0bd3b079e563d9456",
+      "in_scope_hunks": 2,
+      "layer": "arch",
+      "path": "patches/xnu-12377/native-quiet-managed-page-report.patch",
+      "role": "candidate",
+      "sha256": "2d4c2d744a954d7de2d905082402682f68dda954586ae280d02f68b0dfe83ad7",
+      "slot": 14
+    },
+    {
+      "all_hunks": 1,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 1031,
+          "declared_before": 1031,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 13,
+          "patch_line": 4,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 1,
+      "focus": false,
+      "git_blob": "780140024d1fa96f4f5a4545582e8d95ee8832f0",
+      "in_scope_hunks": 1,
+      "layer": "arch",
+      "path": "patches/xnu-12377/native-4k-block-split.patch",
+      "role": "candidate",
+      "sha256": "411acef69d746d3bf33e38ad0b835debd2658fa0c0e25dcaa61a718bed7fca06",
+      "slot": 67
+    },
+    {
+      "all_hunks": 2,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 4622,
+          "declared_before": 4622,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 0,
+          "patch_line": 5,
+          "shift_from_header": -112,
+          "state": "unique"
+        },
+        {
+          "declared_after": 4634,
+          "declared_before": 4634,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 0,
+          "patch_line": 14,
+          "shift_from_header": -112,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 2,
+      "focus": false,
+      "git_blob": "eefc4ad97c37683142ea65975b441368d79498a5",
+      "in_scope_hunks": 2,
+      "layer": "arch",
+      "path": "patches/xnu-12377/arm64-pmap-remove-batch.patch",
+      "role": "candidate",
+      "sha256": "fd98d57e9e62b8a44162fb4ccb48d7ad8d2b75167119044ffa6636b121815d6a",
+      "slot": 72
+    },
+    {
+      "all_hunks": 6,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 125,
+          "declared_before": 125,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 5,
+          "patch_line": 64,
+          "shift_from_header": -12,
+          "state": "unique"
+        },
+        {
+          "declared_after": 333,
+          "declared_before": 328,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 21,
+          "patch_line": 77,
+          "shift_from_header": -12,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2310,
+          "declared_before": 2284,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 3,
+          "patch_line": 105,
+          "shift_from_header": -16,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 3,
+      "focus": false,
+      "git_blob": "f5d764c08202260ed587f486128a5279674aac3a",
+      "in_scope_hunks": 3,
+      "layer": "arch",
+      "path": "patches/xnu-12377/arm64-bcm2837-16k-option.patch",
+      "role": "candidate",
+      "sha256": "d6ab791cd08ecdb320fd5ed2b6aef235dabe73fdbb8d24f5705da751f4bb28f9",
+      "slot": 77
+    },
+    {
+      "all_hunks": 3,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 1414,
+          "declared_before": 1414,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 0,
+          "patch_line": 5,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 1,
+      "focus": false,
+      "git_blob": "82d6e6666456061fd9420b279552991475d806a9",
+      "in_scope_hunks": 1,
+      "layer": "arch",
+      "path": "patches/xnu-12377/arm64-aff2-mpidr-and-16cpus.patch",
+      "role": "candidate",
+      "sha256": "a00e40485950ec6a802fe13c00794ec030230fbb2a0090c7a589d0c9b53fc01d",
+      "slot": 90
+    },
+    {
+      "all_hunks": 5,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 11036,
+          "declared_before": 11036,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 2,
+          "patch_line": 3,
+          "shift_from_header": -78,
+          "state": "unique"
+        },
+        {
+          "declared_after": 11120,
+          "declared_before": 11118,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 2,
+          "patch_line": 14,
+          "shift_from_header": -78,
+          "state": "unique"
+        },
+        {
+          "declared_after": 11168,
+          "declared_before": 11164,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 5,
+          "patch_line": 25,
+          "shift_from_header": -78,
+          "state": "unique"
+        },
+        {
+          "declared_after": 1146,
+          "declared_before": 1146,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/proc_reg.h",
+          "header_delta_error": 0,
+          "hunk": 4,
+          "net_lines": 0,
+          "patch_line": 41,
+          "shift_from_header": -2,
+          "state": "unique"
+        },
+        {
+          "declared_after": 1834,
+          "declared_before": 1834,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/proc_reg.h",
+          "header_delta_error": 0,
+          "hunk": 5,
+          "net_lines": 3,
+          "patch_line": 64,
+          "shift_from_header": 1,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 5,
+      "focus": true,
+      "git_blob": "1da16a4527b2dd3e01733f7ccd84b0b0b2a7892a",
+      "in_scope_hunks": 5,
+      "layer": "soc",
+      "path": "patches/xnu/05-xring-o1-pmap-wc-and-sh-inner.patch",
+      "role": "soc",
+      "sha256": "25d422905af513e772f79beb679513d44c4785e6f4a46cb28d5b886326558858",
+      "slot": 91
+    },
+    {
+      "all_hunks": 37,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 1,
+          "declared_before": 1,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/sleh.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 1,
+          "patch_line": 195,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 1513,
+          "declared_before": 1512,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/sleh.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 1,
+          "patch_line": 200,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2081,
+          "declared_before": 2079,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/sleh.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 1,
+          "patch_line": 208,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 3012,
+          "declared_before": 3009,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/sleh.c",
+          "header_delta_error": 0,
+          "hunk": 4,
+          "net_lines": 1,
+          "patch_line": 216,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 4,
+      "focus": false,
+      "git_blob": "a94a6ecad6930c414a5c02e17b4d06784b3d725a",
+      "in_scope_hunks": 4,
+      "layer": "os",
+      "path": "patches/xnu-12377/zzz-boot-progress.patch",
+      "role": "candidate",
+      "sha256": "2e765b4416bab549027a7024c4777b003ca833b80addcc29daafbbcf65241e28",
+      "slot": 92
+    },
+    {
+      "all_hunks": 2,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 11671,
+          "declared_before": 11671,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 7,
+          "patch_line": 26,
+          "shift_from_header": -45,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 1,
+      "focus": false,
+      "git_blob": "0eaf52a0207818c72727778a1911276458783403",
+      "in_scope_hunks": 1,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/macos-user-address-space.patch",
+      "role": "candidate",
+      "sha256": "f28a535b4bd10accaa2e7d58d137e41a04e6d78619854112dd21c08bc55d5c53",
+      "slot": 105
+    },
+    {
+      "all_hunks": 47,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 495,
+          "declared_before": 495,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 6,
+          "patch_line": 725,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2472,
+          "declared_before": 2466,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 33,
+          "patch_line": 742,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2529,
+          "declared_before": 2490,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 0,
+          "patch_line": 798,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2541,
+          "declared_before": 2502,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 4,
+          "net_lines": 0,
+          "patch_line": 807,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2658,
+          "declared_before": 2619,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 5,
+          "net_lines": 5,
+          "patch_line": 816,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2729,
+          "declared_before": 2685,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 6,
+          "net_lines": 1,
+          "patch_line": 828,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 6,
+      "focus": false,
+      "git_blob": "1db2a40f78bfb2168a846c30e317a9c830ce2e0e",
+      "in_scope_hunks": 6,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/macos-droidvm-k27-parity.patch",
+      "role": "candidate",
+      "sha256": "6f1cd7711aefa6afec92650c3e84199df1f1018ac5ea5c6c1dd8549812fc528c",
+      "slot": 118
+    },
+    {
+      "all_hunks": 19,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 3456,
+          "declared_before": 3456,
+          "exact_hits": 1,
+          "file": "bsd/vm/vm_unix.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 4,
+          "patch_line": 28,
+          "shift_from_header": -92,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2715,
+          "declared_before": 2715,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 2,
+          "patch_line": 43,
+          "shift_from_header": 17,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2736,
+          "declared_before": 2734,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 21,
+          "patch_line": 54,
+          "shift_from_header": 17,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2788,
+          "declared_before": 2765,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 4,
+          "net_lines": 10,
+          "patch_line": 86,
+          "shift_from_header": 17,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2813,
+          "declared_before": 2780,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 5,
+          "net_lines": 6,
+          "patch_line": 103,
+          "shift_from_header": 17,
+          "state": "unique"
+        },
+        {
+          "declared_after": 11861,
+          "declared_before": 11822,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 6,
+          "net_lines": 1,
+          "patch_line": 120,
+          "shift_from_header": 24,
+          "state": "unique"
+        },
+        {
+          "declared_after": 606,
+          "declared_before": 606,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.h",
+          "header_delta_error": 0,
+          "hunk": 7,
+          "net_lines": 9,
+          "patch_line": 143,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 349,
+          "declared_before": 349,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 8,
+          "net_lines": 27,
+          "patch_line": 163,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 473,
+          "declared_before": 446,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 9,
+          "net_lines": 112,
+          "patch_line": 197,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 1693,
+          "declared_before": 1554,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 10,
+          "net_lines": 24,
+          "patch_line": 316,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2115,
+          "declared_before": 1952,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 11,
+          "net_lines": 1,
+          "patch_line": 349,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2352,
+          "declared_before": 2188,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 12,
+          "net_lines": 3,
+          "patch_line": 357,
+          "shift_from_header": -2,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2403,
+          "declared_before": 2236,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 13,
+          "net_lines": 1,
+          "patch_line": 367,
+          "shift_from_header": -2,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2573,
+          "declared_before": 2405,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 14,
+          "net_lines": 4,
+          "patch_line": 379,
+          "shift_from_header": -2,
+          "state": "unique"
+        },
+        {
+          "declared_after": 263,
+          "declared_before": 263,
+          "exact_hits": 1,
+          "file": "osfmk/vm/vm_resident.c",
+          "header_delta_error": 0,
+          "hunk": 15,
+          "net_lines": 1,
+          "patch_line": 394,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2770,
+          "declared_before": 2769,
+          "exact_hits": 1,
+          "file": "osfmk/vm/vm_resident.c",
+          "header_delta_error": 0,
+          "hunk": 16,
+          "net_lines": 12,
+          "patch_line": 402,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2790,
+          "declared_before": 2777,
+          "exact_hits": 1,
+          "file": "osfmk/vm/vm_resident.c",
+          "header_delta_error": 0,
+          "hunk": 17,
+          "net_lines": 6,
+          "patch_line": 421,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2812,
+          "declared_before": 2793,
+          "exact_hits": 1,
+          "file": "osfmk/vm/vm_resident.c",
+          "header_delta_error": 0,
+          "hunk": 18,
+          "net_lines": 2,
+          "patch_line": 440,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 4220,
+          "declared_before": 4199,
+          "exact_hits": 1,
+          "file": "osfmk/vm/vm_resident.c",
+          "header_delta_error": 0,
+          "hunk": 19,
+          "net_lines": 5,
+          "patch_line": 449,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 19,
+      "focus": true,
+      "git_blob": "9c62e90d503f183e67b7613509344add97c3445a",
+      "in_scope_hunks": 19,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/window-memory-excluded-ranges.patch",
+      "role": "candidate",
+      "sha256": "a53fdc0d23cdac9d8764e81e64a37cbfa8cb46967ea1151ca7eedd20467fb9e0",
+      "slot": 122
+    },
+    {
+      "all_hunks": 5,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 2475,
+          "declared_before": 2475,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 7,
+          "patch_line": 24,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2491,
+          "declared_before": 2484,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 24,
+          "patch_line": 40,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2539,
+          "declared_before": 2508,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": -1,
+          "patch_line": 80,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 3,
+      "focus": false,
+      "git_blob": "65f24e78dbce560a34adfe1f81b85e082abdc0d8",
+      "in_scope_hunks": 3,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/kperf-timebase-scale-no-division.patch",
+      "role": "candidate",
+      "sha256": "370fc00a276422d1af727f54e248d03d6bd58a320e29cc86d379afe0852de771",
+      "slot": 129
+    },
+    {
+      "all_hunks": 4,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 7150,
+          "declared_before": 7150,
+          "exact_hits": 1,
+          "file": "bsd/kern/kern_sysctl.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 98,
+          "patch_line": 22,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2152,
+          "declared_before": 2152,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 14,
+          "patch_line": 128,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2184,
+          "declared_before": 2170,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 2,
+          "patch_line": 149,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2238,
+          "declared_before": 2222,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 4,
+          "net_lines": 2,
+          "patch_line": 158,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 4,
+      "focus": true,
+      "git_blob": "c79531d6f8fa623aedb93557d783667c9ba81ab9",
+      "in_scope_hunks": 4,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/payload-boot-memory-report.patch",
+      "role": "candidate",
+      "sha256": "57e4e44e4b68796e9b42a97d6bffd264e687b3c0e92956fd961118a7f76f9a1f",
+      "slot": 132
+    },
+    {
+      "all_hunks": 6,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 1955,
+          "declared_before": 1955,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 26,
+          "patch_line": 86,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2009,
+          "declared_before": 1983,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 0,
+          "patch_line": 119,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2192,
+          "declared_before": 2166,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 18,
+          "patch_line": 128,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2227,
+          "declared_before": 2183,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 4,
+          "net_lines": 0,
+          "patch_line": 153,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 4,
+      "focus": false,
+      "git_blob": "faaeea09c6a8e1d63b4e4ae3ffffec10b4796a15",
+      "in_scope_hunks": 4,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/payload-addon-release.patch",
+      "role": "candidate",
+      "sha256": "727ecd908d5f7657e7bdd5fb64e4849035010c4d396714c4ed94d1f8534132fa",
+      "slot": 133
+    },
+    {
+      "all_hunks": 2,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 498,
+          "declared_before": 498,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 53,
+          "patch_line": 14,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 1,
+      "focus": false,
+      "git_blob": "8b871826283a6acb39bd50e2fd1d0d2889096bef",
+      "in_scope_hunks": 1,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/timebase-user-scaled-read.patch",
+      "role": "candidate",
+      "sha256": "15e12fbef76af69ec2db486d471d9bc2e87c4f2469b4f4132795cadc3c9e154b",
+      "slot": 136
+    },
+    {
+      "all_hunks": 2,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 3008,
+          "declared_before": 3008,
+          "exact_hits": 1,
+          "file": "osfmk/vm/vm_resident.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 18,
+          "patch_line": 11,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 3120,
+          "declared_before": 3102,
+          "exact_hits": 1,
+          "file": "osfmk/vm/vm_resident.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 2,
+          "patch_line": 36,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 2,
+      "focus": false,
+      "git_blob": "d07b41856947f8dbbfbba7e98d9e20f905e0196e",
+      "in_scope_hunks": 2,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/payload-radix-root-at-startup.patch",
+      "role": "candidate",
+      "sha256": "9cdc7cd087396d2329a889ccfd2e72ebafc87be46d5184fff115ed094b5e0daa",
+      "slot": 139
+    },
+    {
+      "all_hunks": 4,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 247,
+          "declared_before": 247,
+          "exact_hits": 1,
+          "file": "iokit/Kernel/IOMemoryDescriptor.cpp",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 60,
+          "patch_line": 25,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2230,
+          "declared_before": 2170,
+          "exact_hits": 1,
+          "file": "iokit/Kernel/IOMemoryDescriptor.cpp",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 4,
+          "patch_line": 98,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2594,
+          "declared_before": 2530,
+          "exact_hits": 1,
+          "file": "iokit/Kernel/IOMemoryDescriptor.cpp",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 6,
+          "patch_line": 109,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 3,
+      "focus": false,
+      "git_blob": "67403d653132f1401eea7ff89b6e109411043d63",
+      "in_scope_hunks": 3,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/gpupool-device-pager-close.patch",
+      "role": "candidate",
+      "sha256": "cc7b0fc02cf2a4a4c417c3c1e219b36e178cdee63d5ebac92ab6978ded8203a9",
+      "slot": 141
+    },
+    {
+      "all_hunks": 5,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 1415,
+          "declared_before": 1415,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 48,
+          "patch_line": 27,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2032,
+          "declared_before": 2032,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 14,
+          "patch_line": 89,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2076,
+          "declared_before": 2062,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 0,
+          "patch_line": 110,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2271,
+          "declared_before": 2257,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 4,
+          "net_lines": 0,
+          "patch_line": 119,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2294,
+          "declared_before": 2280,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 5,
+          "net_lines": 0,
+          "patch_line": 128,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 5,
+      "focus": false,
+      "git_blob": "fd98b4cc126fb750f424dfb4a4b4e67825735929",
+      "in_scope_hunks": 5,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/memwired-kc-segment-release.patch",
+      "role": "candidate",
+      "sha256": "c2fa78ec97d6c0cd812d781ef9b8a95f356ca728c9ba86834c494aaffd0b69c0",
+      "slot": 142
+    },
+    {
+      "all_hunks": 1,
+      "consistent": true,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 551,
+          "declared_before": 551,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/sleh.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 1,
+          "patch_line": 11,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 1,
+      "focus": false,
+      "git_blob": "038a82d6de7e186852cd428c1a4f05b3651562fe",
+      "in_scope_hunks": 1,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/platform-error-name-address.patch",
+      "role": "candidate",
+      "sha256": "2e50174296dfba7ad9c3d2bad55c1e95adffba83abd5545b52e08b7a1c576899",
+      "slot": 145
+    },
+    {
+      "all_hunks": 24,
+      "consistent": false,
+      "diagnostic_after_rollback": false,
+      "events": [
+        {
+          "declared_after": 551,
+          "declared_before": 551,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 1,
+          "net_lines": 5,
+          "patch_line": 32,
+          "shift_from_header": -30,
+          "state": "unique"
+        },
+        {
+          "declared_after": 1605,
+          "declared_before": 1600,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 0,
+          "patch_line": 44,
+          "shift_from_header": -30,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2925,
+          "declared_before": 2920,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 1,
+          "patch_line": 53,
+          "shift_from_header": -33,
+          "state": "unique"
+        },
+        {
+          "declared_after": 3047,
+          "declared_before": 3041,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 4,
+          "net_lines": 0,
+          "patch_line": 63,
+          "shift_from_header": -33,
+          "state": "unique"
+        },
+        {
+          "declared_after": 4227,
+          "declared_before": 4221,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 5,
+          "net_lines": 0,
+          "patch_line": 76,
+          "shift_from_header": -33,
+          "state": "unique"
+        },
+        {
+          "declared_after": 4286,
+          "declared_before": 4280,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 6,
+          "net_lines": 5,
+          "patch_line": 85,
+          "shift_from_header": -33,
+          "state": "unique"
+        },
+        {
+          "declared_after": 7926,
+          "declared_before": 7915,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap.c",
+          "header_delta_error": 0,
+          "hunk": 7,
+          "net_lines": 58,
+          "patch_line": 97,
+          "shift_from_header": -37,
+          "state": "unique"
+        },
+        {
+          "declared_after": 634,
+          "declared_before": 634,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap_data.c",
+          "header_delta_error": 0,
+          "hunk": 8,
+          "net_lines": 3,
+          "patch_line": 169,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 669,
+          "declared_before": 666,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap_data.c",
+          "header_delta_error": 0,
+          "hunk": 9,
+          "net_lines": 9,
+          "patch_line": 183,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 1247,
+          "declared_before": 1235,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap_data.c",
+          "header_delta_error": 0,
+          "hunk": 10,
+          "net_lines": 0,
+          "patch_line": 202,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 1565,
+          "declared_before": 1553,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap_data.c",
+          "header_delta_error": 0,
+          "hunk": 11,
+          "net_lines": 0,
+          "patch_line": 211,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2638,
+          "declared_before": 2626,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap_data.c",
+          "header_delta_error": 0,
+          "hunk": 12,
+          "net_lines": 0,
+          "patch_line": 220,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 63,
+          "declared_before": 63,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap_data.h",
+          "header_delta_error": 0,
+          "hunk": 13,
+          "net_lines": 11,
+          "patch_line": 232,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 85,
+          "declared_before": 74,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap_data.h",
+          "header_delta_error": 0,
+          "hunk": 14,
+          "net_lines": 7,
+          "patch_line": 250,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 116,
+          "declared_before": 98,
+          "exact_hits": 1,
+          "file": "osfmk/arm/pmap/pmap_data.h",
+          "header_delta_error": 0,
+          "hunk": 15,
+          "net_lines": 17,
+          "patch_line": 266,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 377,
+          "declared_before": 377,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 16,
+          "net_lines": 23,
+          "patch_line": 295,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 608,
+          "declared_before": 585,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 17,
+          "net_lines": 107,
+          "patch_line": 325,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "candidate_lines": [
+            1968,
+            1995
+          ],
+          "declared_after": 1995,
+          "declared_before": 1865,
+          "exact_hits": 2,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 18,
+          "net_lines": 11,
+          "patch_line": 439,
+          "shift_from_header": 0,
+          "state": "repeated_at_dual_anchor"
+        },
+        {
+          "declared_after": 2253,
+          "declared_before": 2112,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 19,
+          "net_lines": 21,
+          "patch_line": 457,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2278,
+          "declared_before": 2278,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 20,
+          "net_lines": 102,
+          "patch_line": 488,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 606,
+          "declared_before": 606,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/sleh.c",
+          "header_delta_error": 0,
+          "hunk": 21,
+          "net_lines": 13,
+          "patch_line": 600,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 2667,
+          "declared_before": 2655,
+          "exact_hits": 1,
+          "file": "osfmk/arm64/sleh.c",
+          "header_delta_error": -1,
+          "hunk": 22,
+          "net_lines": 5,
+          "patch_line": 620,
+          "shift_from_header": -7,
+          "state": "unique"
+        },
+        {
+          "declared_after": 125,
+          "declared_before": 125,
+          "exact_hits": 1,
+          "file": "osfmk/vm/pmap.h",
+          "header_delta_error": 0,
+          "hunk": 23,
+          "net_lines": 4,
+          "patch_line": 635,
+          "shift_from_header": 0,
+          "state": "unique"
+        },
+        {
+          "declared_after": 342,
+          "declared_before": 342,
+          "exact_hits": 1,
+          "file": "osfmk/mach/arm/thread_status.h",
+          "header_delta_error": 0,
+          "hunk": 24,
+          "net_lines": 5,
+          "patch_line": 650,
+          "shift_from_header": 0,
+          "state": "unique"
+        }
+      ],
+      "fingerprints_matched": 24,
+      "focus": true,
+      "git_blob": "4839d70767387f2bf211ef26ea28ca0f34d2e0ba",
+      "in_scope_hunks": 24,
+      "layer": "os",
+      "path": "profiles/os/macos-27.3-26C62/patches/xnu-12377/window-outside-memory-adoption.patch",
+      "role": "candidate",
+      "sha256": "9496b5b0f92c93e55a00f878a8619e8f5ec9839dc82be71408bc3e408cf36f53",
+      "slot": 146
+    }
+  ],
+  "focus": {
+    "consistent_slots": [
+      13,
+      14,
+      91,
+      122,
+      132
+    ],
+    "exact_context_shifted": 22,
+    "examined": 56,
+    "header_delta_errors": 1,
+    "repeated_at_dual_anchor": 1,
+    "unique": 55,
+    "unresolved": 0
+  },
+  "full_series_verified": false,
+  "generated_patches": 0,
+  "inputs": {
+    "bsd/kern/kern_sysctl.c": {
+      "git_blob": "94a949b572cc652d4dbc66e8987d3dad7e816564",
+      "sha256": "e9afd60d06752d2eaa7fada1316f293c342c3666f54d3c7e94d82d5ab55c851a"
+    },
+    "bsd/vm/vm_unix.c": {
+      "git_blob": "64d187a50afc3942c90c656fab52bdbc225a174f",
+      "sha256": "822a007542978158ddc0ad13ed8d8a2bcaef35cbb61a03dbd8a01625b9776861"
+    },
+    "iokit/Kernel/IOMemoryDescriptor.cpp": {
+      "git_blob": "779de89b45c93d7a3bed2b82ea978b0ad856a1b6",
+      "sha256": "8b8e747e24d5750230bc81d497884ad1b881ecc701ab6e8fd249757b062ab7d3"
+    },
+    "osfmk/arm/arm_init.c": {
+      "git_blob": "6690846b06c4fa47da78b2557a9fe41b76200bb5",
+      "sha256": "14006b33b9b508d3579010ec2d3427c3d9255b8d59917cfa8b7826d3b71c60c0"
+    },
+    "osfmk/arm/pmap/pmap.c": {
+      "git_blob": "19e7e67a276ca1f60a9daeff58b821ce8c54eb66",
+      "sha256": "90312d444fae75ef692106aa0ce755bfcf046395fe39d0c8bda72077d2adb9f0"
+    },
+    "osfmk/arm/pmap/pmap.h": {
+      "git_blob": "f9e841f85710050783fad019f2ad974316bdedf8",
+      "sha256": "90eb47769ca63b300cb4f589c6121a2bb1553c0f704b10c5af2e042cc4d8bc55"
+    },
+    "osfmk/arm/pmap/pmap_data.c": {
+      "git_blob": "9c758b0e6e194f3c82c42b19a879f2f7e40593f8",
+      "sha256": "61bbb66c764c2559d4d535e03b8addb95d6c9a255d78c60bb8764db48175a8fb"
+    },
+    "osfmk/arm/pmap/pmap_data.h": {
+      "git_blob": "f66dfba3b4ae2445f85574a22c9b2230d905ace8",
+      "sha256": "54e95609345758ef01e64b7cff7ec88bc63c45ea3eab277035e25b40b76de6b6"
+    },
+    "osfmk/arm64/arm_vm_init.c": {
+      "git_blob": "756af52163a57a83ff61ec1097512eed98e6b660",
+      "sha256": "9e17da181e72144d27df4ce256988226bfef0e41c0744fc9ef6466f0844c2a32"
+    },
+    "osfmk/arm64/machine_routines.c": {
+      "git_blob": "07143d539042d97ce493de3a26ac90999e813034",
+      "sha256": "a1eb04ef6e17b597fbfedc41ff84558dcda18768fdb4f59f0dda242f9267800e"
+    },
+    "osfmk/arm64/proc_reg.h": {
+      "git_blob": "f4d148bd1b449f3c93716fe4d50aa56ed49988df",
+      "sha256": "fcbead4162ad09d0f51be9ce88e5f2d6d89e89e58934975ee1aa23e506485055"
+    },
+    "osfmk/arm64/sleh.c": {
+      "git_blob": "0554aa8021cb07cb3e723009faebd4869b7f6caf",
+      "sha256": "4eeb208fb2510bfdc0338d1a1d7d2d702fe9eb65d332eea388720ef6574375d1"
+    },
+    "osfmk/arm64/sptm/pmap/pmap.c": {
+      "git_blob": "3622ef28d974953a51d561621e5710866ebc7549",
+      "sha256": "6b84a52d8a387f51f9cb8db1952fc10ef89c93bb2a7daa919bf38c7d6315b8fe"
+    },
+    "osfmk/mach/arm/thread_status.h": {
+      "git_blob": "99971b0c193c4e49183bd29669af0b060e429d28",
+      "sha256": "60434026c659eebe0137ad2dd6536637e7330cf355958f580afe95bc34a82e95"
+    },
+    "osfmk/mach/arm/vm_types.h": {
+      "git_blob": "b1f8b85d042638b9371cb8bb4d5e303070a3fff6",
+      "sha256": "b2deb6cfadc2972a42f698b1822393d240f96c1f91426f4f087e0cffc367225d"
+    },
+    "osfmk/mach/vm_param.h": {
+      "git_blob": "7164c494d2cd6442c375d7601e7056f4b96a6077",
+      "sha256": "a239321abc0bcdf480bfb7210fcfa58676e035f4c15eec6e6d9f284698e837cb"
+    },
+    "osfmk/mach/vm_types.h": {
+      "git_blob": "bd9b86240c3609b5a130a83106d76b8ea72c428a",
+      "sha256": "78229ab12fce5873e9b92618d7762554b17e255bde1e8b51fe72e2c8dd95c0f3"
+    },
+    "osfmk/vm/pmap.h": {
+      "git_blob": "67ebd6a47d5326bc3256083750bb56a762137aaf",
+      "sha256": "a9841f9ce3edf182c43f3205095a19221d5d17089a044166184951b6ba014c08"
+    },
+    "osfmk/vm/vm_resident.c": {
+      "git_blob": "8bebebb4043c105c98741ea8f5f91092abaa8f08",
+      "sha256": "5817d68cf69ce32a8deb2a4bb5eb365e4a4cab57f5ba28e09653c63af5c337b2"
+    }
+  },
+  "kernel_built": false,
+  "native_target": "blocked",
+  "omission_checks": [
+    {
+      "context_failures_only": [
+        {
+          "after_rollback": false,
+          "candidate_lines": [
+            1907,
+            1934
+          ],
+          "declared_after": 1995,
+          "declared_before": 1865,
+          "exact_hits": 2,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 18,
+          "net_lines": 11,
+          "patch_line": 439,
+          "slot": 146,
+          "state": "ambiguous"
+        },
+        {
+          "after_rollback": false,
+          "declared_after": 2278,
+          "declared_before": 2278,
+          "exact_hits": 0,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 20,
+          "net_lines": 102,
+          "patch_line": 488,
+          "slot": 146,
+          "state": "missing"
+        }
+      ],
+      "omitted": [
+        1,
+        8,
+        67,
+        72,
+        77,
+        90,
+        92,
+        105,
+        118,
+        129,
+        133,
+        136,
+        139,
+        141,
+        142,
+        145
+      ],
+      "rejected_slots": [
+        146
+      ]
+    },
+    {
+      "context_failures_only": [
+        {
+          "after_rollback": false,
+          "candidate_lines": [
+            1955,
+            1982
+          ],
+          "declared_after": 1995,
+          "declared_before": 1865,
+          "exact_hits": 2,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 18,
+          "net_lines": 11,
+          "patch_line": 439,
+          "slot": 146,
+          "state": "ambiguous"
+        }
+      ],
+      "omitted": [
+        67
+      ],
+      "rejected_slots": [
+        146
+      ]
+    },
+    {
+      "context_failures_only": [
+        {
+          "after_rollback": false,
+          "declared_after": 377,
+          "declared_before": 377,
+          "exact_hits": 0,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 16,
+          "net_lines": 23,
+          "patch_line": 295,
+          "slot": 146,
+          "state": "missing"
+        }
+      ],
+      "omitted": [
+        122
+      ],
+      "rejected_slots": [
+        146
+      ]
+    },
+    {
+      "context_failures_only": [
+        {
+          "after_rollback": false,
+          "declared_after": 2192,
+          "declared_before": 2166,
+          "exact_hits": 0,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 3,
+          "net_lines": 18,
+          "patch_line": 128,
+          "slot": 133,
+          "state": "missing"
+        },
+        {
+          "after_rollback": true,
+          "declared_after": 2032,
+          "declared_before": 2032,
+          "exact_hits": 0,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 14,
+          "patch_line": 89,
+          "slot": 142,
+          "state": "missing"
+        },
+        {
+          "after_rollback": true,
+          "candidate_lines": [
+            1920,
+            1947
+          ],
+          "declared_after": 1995,
+          "declared_before": 1865,
+          "exact_hits": 2,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 18,
+          "net_lines": 11,
+          "patch_line": 439,
+          "slot": 146,
+          "state": "ambiguous"
+        }
+      ],
+      "omitted": [
+        132
+      ],
+      "rejected_slots": [
+        133,
+        142,
+        146
+      ]
+    },
+    {
+      "context_failures_only": [
+        {
+          "after_rollback": false,
+          "declared_after": 2032,
+          "declared_before": 2032,
+          "exact_hits": 0,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 2,
+          "net_lines": 14,
+          "patch_line": 89,
+          "slot": 142,
+          "state": "missing"
+        },
+        {
+          "after_rollback": true,
+          "candidate_lines": [
+            1920,
+            1947
+          ],
+          "declared_after": 1995,
+          "declared_before": 1865,
+          "exact_hits": 2,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 18,
+          "net_lines": 11,
+          "patch_line": 439,
+          "slot": 146,
+          "state": "ambiguous"
+        },
+        {
+          "after_rollback": true,
+          "declared_after": 2278,
+          "declared_before": 2278,
+          "exact_hits": 0,
+          "file": "osfmk/arm64/machine_routines.c",
+          "header_delta_error": 0,
+          "hunk": 20,
+          "net_lines": 102,
+          "patch_line": 488,
+          "slot": 146,
+          "state": "missing"
+        }
+      ],
+      "omitted": [
+        133
+      ],
+      "rejected_slots": [
+        142,
+        146
+      ]
+    },
+    {
+      "context_failures_only": [],
+      "omitted": [
+        139
+      ],
+      "rejected_slots": [
+        146
+      ]
+    },
+    {
+      "context_failures_only": [
+        {
+          "after_rollback": false,
+          "candidate_lines": [
+            1920,
+            1947
+          ],
+          "declared_after": 1995,
+          "declared_before": 1865,
+          "exact_hits": 2,
+          "file": "osfmk/arm64/arm_vm_init.c",
+          "header_delta_error": 0,
+          "hunk": 18,
+          "net_lines": 11,
+          "patch_line": 439,
+          "slot": 146,
+          "state": "ambiguous"
+        }
+      ],
+      "omitted": [
+        142
+      ],
+      "rejected_slots": [
+        146
+      ]
+    }
+  ],
+  "profile": "macos-27.3-26C62",
+  "rejected_slots": [
+    146
+  ],
+  "schema": 1,
+  "scoped": {
+    "consistent_slots": [
+      1,
+      8,
+      13,
+      14,
+      67,
+      72,
+      77,
+      90,
+      91,
+      92,
+      105,
+      118,
+      122,
+      129,
+      132,
+      133,
+      136,
+      139,
+      141,
+      142,
+      145
+    ],
+    "exact_context_shifted": 28,
+    "examined": 95,
+    "header_delta_errors": 1,
+    "repeated_at_dual_anchor": 1,
+    "unique": 94,
+    "unresolved": 0
+  },
+  "series": {
+    "cached_bodies": 31,
+    "counts": {
+      "arch": 90,
+      "os": 81,
+      "soc": 1
+    },
+    "cpu_positions_one_based": {
+      "affinity": 90,
+      "base": 1,
+      "clock": 118,
+      "page": 77,
+      "ratio": 129,
+      "user_clock": 136
+    },
+    "full_plan_verified": false,
+    "inspected_slots": 22,
+    "missing_bodies": 141,
+    "order_sha256": "fb180cec44d833875c19d16a0fafa91ee55bf9e84b9aaef12c7464a3f382a28c",
+    "soc05_touched_files": {
+      "osfmk/arm/pmap/pmap.c": 3,
+      "osfmk/arm64/proc_reg.h": 2
+    },
+    "subset_matches_public_jinghu": true,
+    "unexamined_slots": 150,
+    "unexamined_through_last_focus": 124,
+    "unfiltered_soc_total": 181,
+    "unique_index_entries": 172
+  },
+  "source_checked": true,
+  "source_revisions": {
+    "apple-oss-distributions/xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+    "liang1228/UniXNU-xring-o1-common": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+    "myendless1/UniXNU": "bc32834191fd5708b6c8b925cc5646bff9af4aaf"
+  },
+  "status": "source-findings",
+  "strict_subset_consistent": false,
+  "target_files": [
+    "bsd/kern/kern_sysctl.c",
+    "bsd/vm/vm_unix.c",
+    "iokit/Kernel/IOMemoryDescriptor.cpp",
+    "osfmk/arm/pmap/pmap.c",
+    "osfmk/arm/pmap/pmap.h",
+    "osfmk/arm/pmap/pmap_data.c",
+    "osfmk/arm/pmap/pmap_data.h",
+    "osfmk/arm64/arm_vm_init.c",
+    "osfmk/arm64/machine_routines.c",
+    "osfmk/arm64/proc_reg.h",
+    "osfmk/arm64/sleh.c",
+    "osfmk/arm64/sptm/pmap/pmap.c",
+    "osfmk/mach/arm/thread_status.h",
+    "osfmk/vm/pmap.h",
+    "osfmk/vm/vm_resident.c"
+  ],
+  "usable_gib": null
+}

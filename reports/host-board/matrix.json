@@ -1,0 +1,572 @@
+{
+  "board_files": 24,
+  "bootable": false,
+  "calls_by_name": {
+    "jh_boot_review": 16,
+    "jh_charge_event": 2023,
+    "jh_contract_check": 185,
+    "jh_cpu_affinity": 7,
+    "jh_cpu_boot_check": 1929,
+    "jh_cpu_counter_to_mach": 8210,
+    "jh_cpu_delay_to_counter": 8209,
+    "jh_digitizer_decode": 4157,
+    "jh_digitizer_descriptor": 14,
+    "jh_digitizer_feature": 14,
+    "jh_digitizer_pad": 75,
+    "jh_digitizer_touch": 396,
+    "jh_dynamic_validate": 15,
+    "jh_fixed5_overlap": 5,
+    "jh_gop_validate": 504,
+    "jh_hid_encode": 2030,
+    "jh_hob_review": 2115,
+    "jh_log_read": 256,
+    "jh_outside_account": 1144,
+    "jh_pcm_replay": 35,
+    "jh_pd_capture": 3242,
+    "jh_pd_session_step": 120,
+    "jh_plan": 2,
+    "jh_platform_check": 2,
+    "jh_pogo_drop": 11,
+    "jh_pogo_frame": 36,
+    "jh_power_decode": 4096,
+    "jh_pps_check": 4096,
+    "jh_radio_decode": 22446,
+    "jh_radio_init": 448,
+    "jh_radio_step": 4523,
+    "jh_radio_uart_issues": 401,
+    "jh_raw_decode": 800,
+    "jh_raw_filter": 160,
+    "jh_scan_series": 1224,
+    "jh_span_bound": 46,
+    "jh_table_review": 924,
+    "jh_thp_frame": 2038,
+    "jh_thp_init": 14,
+    "jh_ufs_complete": 1084,
+    "jh_ufs_handoff_check": 324,
+    "jh_ufs_next": 817,
+    "jh_ufs_open": 867,
+    "jhmb_alias_contract": 5184,
+    "jhmb_finish": 210,
+    "jhmb_step": 43313
+  },
+  "calls_per_build": 127767,
+  "checks_per_build": {
+    "charging": {
+      "contracts": {
+        "common_5v_checks": 5,
+        "device_verified": false,
+        "matching_request_variants": 25,
+        "rejected_variants": 160,
+        "synthetic": true
+      },
+      "events": {
+        "accepted_points_3a": 12,
+        "accepted_points_5a": 18,
+        "events": 2021,
+        "mutated_offer_sets": 768,
+        "negative_events": 489,
+        "rejected_points_3a": 6,
+        "state_event_pairs": 104
+      },
+      "matrix": 18,
+      "sample_checks": 4096,
+      "sop": {
+        "accepted": 715,
+        "comparisons": 3240,
+        "named": 18,
+        "null_checks": 2,
+        "rejected": 2525,
+        "seed": 5255296
+      }
+    },
+    "check_controls": {
+      "accepted": 10,
+      "differences": 0,
+      "null_controls": 2,
+      "rejected": 34
+    },
+    "digitizer": {
+      "descriptors_and_features": 4,
+      "existing_cover_samples": 7,
+      "invalid_state_rejections": 35,
+      "length_guard_checks": 20,
+      "logical_contacts": 3514,
+      "mutations_rejected": 1930,
+      "mutations_valid_shape": 1790,
+      "native_pad_batches": 61,
+      "native_touch_batches": 372,
+      "null_or_bad_packet_calls": 6,
+      "reports_compared": 952,
+      "sample_roundtrips": 433,
+      "split_samples": 156
+    },
+    "display": {
+      "fixture_digest": "a3ca397226b6a2227ed17f7c5e7261d5f3c38a290dcb7b2acc134db163e9b254",
+      "gop": {
+        "accepted": 88,
+        "cases": 503,
+        "rejected": 415
+      },
+      "physical": {
+        "matched": 739,
+        "rejected": 468
+      },
+      "raw": {
+        "accepted": 160,
+        "rejected": 640
+      },
+      "thp": {
+        "bad_frames_rejected": 12,
+        "compared_frames": 1044,
+        "duplicate_id_rejected": 4
+      }
+    },
+    "dtb_table": {
+      "accepted": 180,
+      "calls": 924,
+      "current_provider_rejected": 1,
+      "null_controls": 2,
+      "rejected": 741,
+      "unexpected_differences": 0
+    },
+    "graphics": {
+      "atomic_rejection_checks": true,
+      "batch_classifications": 5184,
+      "comparisons": 1512,
+      "generated_valid_timelines": 128,
+      "input_mutations": 0,
+      "outcomes": {
+        "aliases": 6,
+        "coherency": 50,
+        "command": 36,
+        "fence": 10,
+        "incomplete": 28,
+        "invalid": 54,
+        "layout": 778,
+        "ok": 182,
+        "order": 247,
+        "range": 23,
+        "resource": 90,
+        "unsupported": 8
+      },
+      "reference_mismatches": 0,
+      "seed": 260062
+    },
+    "hob": {
+      "accepted": 1024,
+      "differences": 0,
+      "null_controls": 2,
+      "rejected": 1089,
+      "total_calls": 2115
+    },
+    "memory": {
+      "boot_review": {
+        "accepted": 8,
+        "rejected": 8
+      },
+      "outside_checks": {
+        "abi_controls": 8,
+        "accepted": 552,
+        "actual_device_bytes": null,
+        "authorized_increment_bytes": 0,
+        "boot": {
+          "16384-early-auto": {
+            "adopted_bytes": 67108864,
+            "aperture_bytes": 2751463424,
+            "eligible_bytes": 1443299328,
+            "held_or_disabled_bytes": 0,
+            "ignored_bytes": 0,
+            "raw_bytes": 1443299328,
+            "refused_bytes": 1376190464,
+            "reported_increment_bytes": 33554432
+          },
+          "16384-early-config": {
+            "adopted_bytes": 67108864,
+            "aperture_bytes": 2751463424,
+            "eligible_bytes": 1443299328,
+            "held_or_disabled_bytes": 0,
+            "ignored_bytes": 2080374784,
+            "raw_bytes": 3523674112,
+            "refused_bytes": 1376190464,
+            "reported_increment_bytes": 67108864
+          },
+          "16384-late-config": {
+            "adopted_bytes": 67108864,
+            "aperture_bytes": 2751463424,
+            "eligible_bytes": 1443299328,
+            "held_or_disabled_bytes": 0,
+            "ignored_bytes": 1878982656,
+            "raw_bytes": 3322281984,
+            "refused_bytes": 1376190464,
+            "reported_increment_bytes": 67108864
+          },
+          "16384-partial": {
+            "adopted_bytes": 67108864,
+            "aperture_bytes": 2751463424,
+            "eligible_bytes": 1443299328,
+            "held_or_disabled_bytes": 0,
+            "ignored_bytes": 1878982656,
+            "raw_bytes": 3322281984,
+            "refused_bytes": 1376190464,
+            "reported_increment_bytes": 67108864
+          },
+          "4096-early-auto": {
+            "adopted_bytes": 67108864,
+            "aperture_bytes": 2730491904,
+            "eligible_bytes": 1443299328,
+            "held_or_disabled_bytes": 0,
+            "ignored_bytes": 0,
+            "raw_bytes": 1443299328,
+            "refused_bytes": 1376190464,
+            "reported_increment_bytes": 33554432
+          },
+          "4096-early-config": {
+            "adopted_bytes": 67108864,
+            "aperture_bytes": 2730491904,
+            "eligible_bytes": 1443299328,
+            "held_or_disabled_bytes": 0,
+            "ignored_bytes": 2080374784,
+            "raw_bytes": 3523674112,
+            "refused_bytes": 1376190464,
+            "reported_increment_bytes": 67108864
+          },
+          "4096-late-config": {
+            "adopted_bytes": 67108864,
+            "aperture_bytes": 2730491904,
+            "eligible_bytes": 1443299328,
+            "held_or_disabled_bytes": 0,
+            "ignored_bytes": 1878982656,
+            "raw_bytes": 3322281984,
+            "refused_bytes": 1376190464,
+            "reported_increment_bytes": 67108864
+          },
+          "4096-partial": {
+            "adopted_bytes": 67108864,
+            "aperture_bytes": 2730491904,
+            "eligible_bytes": 1443299328,
+            "held_or_disabled_bytes": 0,
+            "ignored_bytes": 1878982656,
+            "raw_bytes": 3322281984,
+            "refused_bytes": 1376190464,
+            "reported_increment_bytes": 67108864
+          }
+        },
+        "bootable": false,
+        "device_verified": false,
+        "differences": 0,
+        "groups": {
+          "boot": 8,
+          "boundaries": 104,
+          "counter_controls": 512,
+          "enumerated": 512
+        },
+        "rejected": 584,
+        "source": "synthetic",
+        "statuses": {
+          "0": 552,
+          "1": 14,
+          "2": 8,
+          "3": 10,
+          "4": 4,
+          "5": 4,
+          "6": 6,
+          "7": 12,
+          "8": 520,
+          "9": 6
+        }
+      }
+    },
+    "platform": {
+      "affinity_cases": 7,
+      "counter_cases": 8210,
+      "delay_cases": 8208,
+      "invalid_delay_cases": 1,
+      "invalid_traces": 1801,
+      "mismatches": 0,
+      "register_accesses": 0,
+      "seed": 802662,
+      "valid_traces": 128
+    },
+    "sound": {
+      "invalid": {
+        "clock_gap": {
+          "native": 4,
+          "python": "clock"
+        },
+        "double_mute": {
+          "native": 5,
+          "python": "state"
+        },
+        "gain_outside": {
+          "native": 6,
+          "python": "value"
+        },
+        "missing_frame": {
+          "native": 3,
+          "python": "bytes"
+        },
+        "missing_volume": {
+          "native": 5,
+          "python": "state"
+        },
+        "non_volume_value": {
+          "native": 6,
+          "python": "value"
+        },
+        "partial_frame": {
+          "native": 3,
+          "python": "bytes"
+        },
+        "prefix_0": {
+          "native": 1,
+          "python": "event_count"
+        },
+        "prefix_1": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_10": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_11": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_12": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_13": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_14": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_15": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_16": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_2": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_3": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_4": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_5": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_6": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_7": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_8": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "prefix_9": {
+          "native": 7,
+          "python": "incomplete"
+        },
+        "repeated_frame": {
+          "native": 4,
+          "python": "clock"
+        },
+        "unexpected_frame": {
+          "native": 3,
+          "python": "bytes"
+        },
+        "unknown_control": {
+          "native": 6,
+          "python": "event"
+        },
+        "wrong_channels": {
+          "native": 2,
+          "python": "format"
+        },
+        "wrong_format": {
+          "native": 2,
+          "python": "format"
+        },
+        "wrong_period_frames": {
+          "native": 2,
+          "python": "format"
+        },
+        "wrong_position": {
+          "native": 2,
+          "python": "format"
+        },
+        "wrong_rate": {
+          "native": 2,
+          "python": "format"
+        },
+        "wrong_ring_periods": {
+          "native": 2,
+          "python": "format"
+        }
+      },
+      "muted": {
+        "absolute_sum": [
+          0,
+          0
+        ],
+        "final_q15": 0,
+        "first_frame": [
+          null,
+          null
+        ],
+        "frames": 5760,
+        "muted_periods": 2,
+        "nonzero": [
+          0,
+          0
+        ],
+        "peak": [
+          0,
+          0
+        ],
+        "period_q15": [
+          24576,
+          0,
+          24576,
+          0,
+          8192,
+          0
+        ],
+        "signed_sum": [
+          0,
+          0
+        ],
+        "weighted_sum": [
+          0,
+          0
+        ]
+      },
+      "stereo": {
+        "absolute_sum": [
+          42000,
+          28004
+        ],
+        "final_q15": 0,
+        "first_frame": [
+          19,
+          643
+        ],
+        "frames": 5760,
+        "muted_periods": 2,
+        "nonzero": [
+          3,
+          3
+        ],
+        "peak": [
+          18000,
+          12002
+        ],
+        "period_q15": [
+          24576,
+          0,
+          24576,
+          0,
+          8192,
+          0
+        ],
+        "signed_sum": [
+          42000,
+          -28004
+        ],
+        "weighted_sum": [
+          58440000,
+          -56438416
+        ]
+      }
+    },
+    "storage": {
+      "chunks": [
+        16,
+        16,
+        5
+      ],
+      "evidence_rejected": 322,
+      "quarantined": 270,
+      "requests_denied": 325
+    },
+    "wireless": {
+      "decoder": {
+        "decoded": 9078,
+        "rejected": 13366
+      },
+      "grid": {
+        "bt.standalone_unproven": 4,
+        "dma.busy": 27,
+        "dma.length": 4,
+        "dma.not_published": 4,
+        "dma.not_synchronized": 1,
+        "dma.wrong_client": 3,
+        "fault.latched": 73,
+        "hid.duplicate": 12,
+        "hid.packet": 4,
+        "hid.stale": 36,
+        "ok": 87,
+        "power.peer_active": 6,
+        "power.transition": 309,
+        "reset.peer_active": 3,
+        "resume.unconfirmed": 4,
+        "sleep.raced": 4,
+        "sleep.unconfirmed": 1,
+        "stale.ticket": 259,
+        "start.busy": 62,
+        "start.duplicate": 24,
+        "wake.incomplete": 20,
+        "wake.unarmed": 2
+      },
+      "inputs": {
+        "bt.standalone_unproven": 1,
+        "hid.packet": 30,
+        "ok": 1000,
+        "power.transition": 1,
+        "record.generation": 995,
+        "start.busy": 1
+      },
+      "ownership": {
+        "accepted": 7,
+        "denied": 23
+      },
+      "steps": 62,
+      "uart": {
+        "evidence.missing": 397,
+        "ok": 3
+      }
+    }
+  },
+  "compilers": [
+    "msvc",
+    "clang"
+  ],
+  "device_verified": false,
+  "disagreements": 0,
+  "dll_sha256": {
+    "clang": "bf88dc4c49182899ab1523c130b8e898058c85519009abebd1df357aae15bdec",
+    "msvc": "e5c5eda024f853c21c930970e67199a76fb9bff45f9231ebb167df7e494eb024"
+  },
+  "scope": "synthetic host events",
+  "status": "host-verified",
+  "target_execution": false,
+  "unique_functions": 46
+}

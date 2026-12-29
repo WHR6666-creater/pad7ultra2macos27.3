@@ -1,0 +1,31 @@
+{
+  "checks": "-*,clang-analyzer-core.*,clang-analyzer-deadcode.*,clang-analyzer-unix.*,clang-analyzer-security.*,bugprone-sizeof-expression,bugprone-integer-division,bugprone-signed-char-misuse",
+  "device_verified": false,
+  "flags": [
+    "-std=c11",
+    "-target",
+    "arm64-apple-darwin",
+    "-ffreestanding",
+    "-nostdinc",
+    "-Ibuild/input/headers",
+    "-Wall",
+    "-Wextra",
+    "-Wconversion",
+    "-Werror"
+  ],
+  "integer_header": "compiler builtins only",
+  "kind": "static-analysis",
+  "linked": false,
+  "sdk": null,
+  "sources": [
+    "drivers/display/JinghuGop.c",
+    "drivers/input/JinghuThp.c",
+    "drivers/input/JinghuRaw.c",
+    "drivers/input/JinghuHid.c",
+    "drivers/input/JinghuPogo.c"
+  ],
+  "status": "host-verified",
+  "tool": "clang-tidy",
+  "version": "17.0.3",
+  "warnings_as_errors": true
+}
