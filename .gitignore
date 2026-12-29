@@ -42,3 +42,15 @@ id_rsa
 id_ed25519
 .DS_Store
 Thumbs.db
+
+# Local Linux build and unstripped XNU artifacts
+*.vhdx
+*.wsl
+*.macho
+*.unstripped
+*.noctf
+*.so
+mach.development.*
+mach.release.*
+link.map
+*.dSYM/

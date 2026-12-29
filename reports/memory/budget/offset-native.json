@@ -307,7 +307,7 @@
   "loader_sha256": "c69b5d21d7e0d837b1a74bd9c22ac71d473d4edf66b2e2cdb28a7784dc5a8ceb",
   "low_policy_sha256": "9496b5b0f92c93e55a00f878a8619e8f5ec9839dc82be71408bc3e408cf36f53",
   "maps_emitted": false,
-  "object_sha256": "4b9ca92d7c7e7286edfba4da69d28fe47972e8c56587f744c95d92a8007a9c79",
+  "object_sha256": "5aa712c09db5be42444a9e4d082d46107acf07515bff1ce50e58fe6ce3df5f44",
   "on_host": [
     "msvc",
     "clang"

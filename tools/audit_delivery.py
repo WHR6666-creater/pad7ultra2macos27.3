@@ -5,8 +5,10 @@ import hashlib, json, re, tomllib, subprocess
 
 if __package__:
     from . import audit_rehearsal as rehearsal
+    from .xnu_host import compare, evidence
 else:
     import audit_rehearsal as rehearsal
+    from xnu_host import compare, evidence
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -38,6 +40,7 @@ def main():
         check(p.resolve().is_relative_to(ROOT), "path escape")
         check(
             not name.startswith(("refs/", "private/", "reports/private/", "build/"))
+            and not p.name.startswith("mach.development.")
             and p.suffix.lower()
             not in {
                 ".dtb",
@@ -51,6 +54,14 @@ def main():
                 ".ipsw",
                 ".img",
                 ".pyc",
+                ".macho",
+                ".vhdx",
+                ".wsl",
+                ".so",
+                ".unstripped",
+                ".noctf",
+                ".kc",
+                ".map",
                 ".zip",
                 ".a",
                 ".o",
@@ -266,10 +277,15 @@ def main():
         check(
             not read("reports/" + key + ".json")["device_verified"], "telemetry provenance " + key
         )
+    link = read("reports/xnu-host/link.json")
+    kernel_digest = evidence.verify(link)
+    compare.validate_receipt(link, read("reports/xnu-host/repeat.json"))
     milestones = rehearsal.verify(suites)
     summary = dict(
         status="host-verified",
         milestones=milestones,
+        linked_kernel_sha256=kernel_digest,
+        target_executed=False,
         bootable=False,
         device_accessed=False,
         commands_with_sources=len(suites[0]["checks"]),

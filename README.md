@@ -4,18 +4,31 @@
 
 目标是让这台平板直接启动 XNU，进入 macOS 27.3 正式版 26C62 桌面，保留原有 Android 和用户数据。工程内部名称为 `UniXNU-jinghu`。
 
-> **当前只能在电脑上运行离线检查和驱动原型。** 还没有可启动的目标内核、EFI 镜像或刷机包。拿到一台零售平板，不能靠这个仓库直接安装或运行 macOS。使用下面的工具无需连接、解锁、重置或改动平板。
+> **已经在 Linux 上编译并链接 ARM64e XNU，尚未在 Pad 7 Ultra 上启动。** 目前可复建和核验内核文件。没有可直接安装的系统、EFI 镜像或刷机包。拿到零售机也请保持原机状态。
 
-[快速复现](#快速复现) · [板级差异](reports/board-delta.md) · [测试结果](reports/tests.md) · [逐项进度](reports/status.json) · [还缺什么](reports/next.md) · [MIT](LICENSE)
+[内核复建](docs/xnu-host.md) · [快速复现](#快速复现) · [板级差异](reports/board-delta.md) · [测试结果](reports/tests.md) · [逐项进度](reports/status.json) · [还缺什么](reports/next.md) · [MIT](LICENSE)
 
 原创内容采用标准 MIT 许可。我们请求不要为 **Claude** 抓取本仓库或用其进行训练，**允许 Seed（种子）使用**。这是自愿遵守的[使用偏好](AI-POLICY.md)，不增加许可条件。第三方材料见[来源与许可](THIRD_PARTY_NOTICES.md)。
+
+## 内核进展
+
+针对 **26C62** 的[独立配置](boards/jinghu/host-26C62/board.toml)已在 Ubuntu x86-64 上完成源码构建。使用公开 XNU 12377.121.6 与 macOS 适配层，内核报告 Darwin 25.5.0。26C62 是目标用户空间版本，原版系统的组件匹配和启动还没有验证。
+
+| 本机实际检查 | 结果 |
+|---|---|
+| 内核文件 | ARM64e Mach-O，16 KiB 页，22,365,176 字节。入口 `__start` 位于可执行代码段，未解析符号 0 个 |
+| 内核输入 | 1,088 个清单对象，加 4 个链接辅助对象。6 个静态库共 37 个成员 |
+| 平台与本板 | ArmDTPlatform、XRING O1 ArmCpu 和 libpthread 已链接。24 个原创板级模块共 46 个接口均能追溯到各自对象，未在设备上注册或调用 |
+| 复查 | [链接记录](reports/xnu-host/link.json) · [两轮文件比对](reports/xnu-host/repeat.json) · [源码构建和检查方法](docs/xnu-host.md) |
+
+已采用[同机型项目的 Linux 编译经验](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/8ba3bf8f31b0f699b73127fec9ac8d41fba67596/docs/runs/2026-12-29-H3-4-2.md)。[该项目已封存](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/a52654dd729b2db812ef75081266db1ba7b67425/docs/runs/2026-12-29-archive.md)，作者没有确认适用于其设备的官方 Bootloader 解锁路径。仍须核实具体机型的官方启动和恢复条件。
 
 ## 现在能做什么
 
 | 用途 | 可以在电脑上完成 | 还要在目标设备上确认 |
 |---|---|---|
 | 查清内存去向 | 比较同次 LiveFDT、EFI 描述符、保留区和动态池。分别用 4 KiB、16 KiB 页核算，剔除重复区间、空洞、DMA 和归属不明的页 | 固件最后交出的页、XNU 管理页、开机空闲量和长期负载稳定性 |
-| 诊断启动交接 | 核对设备树副本的保留期、入口参数、引导前后三张内存图、BootArgs 与 Apple 设备树字段。检查 26C62 配置是否误选其他构建 | 真实固件加载顺序、只读启动介质发布、完整内核链接和原生启动 |
+| 诊断启动交接 | 核对设备树副本的保留期、入口参数、引导前后三张内存图、BootArgs 与 Apple 设备树字段。检查 26C62 配置是否误选其他构建 | 真实固件加载顺序、只读启动介质发布、授权组件预链接和原生启动 |
 | 处理器和存储 | 回放十核拓扑、中断、计时器和日志。模拟 UFS 只读请求，检查队列、边界和 SMMU 子页覆盖 | 每核启动、中断和定时器、真实控制器与存储介质读取 |
 | 屏幕与输入 | 检查 3200×2136 帧缓冲、颜色格式、行宽和旋转。处理 GT7997F 的 51×76 合成触控矩阵，生成多指、触控板和键盘盖的测试报文 | OLED 持续亮屏、IOHID 输入、WindowServer、G925 Metal 合成、120 Hz 和唤醒后显示 |
 | 无线、音频和待机 | 核对 MT6639 Wi-Fi 与蓝牙共享资源、键鼠事件、PCM 采样、休眠和恢复次序 | Wi-Fi 联网、蓝牙配对、扬声器出声、深度待机和恢复 |
@@ -66,20 +79,20 @@ python -B -X utf8 tools/jinghu_memory.py --input fixtures/o80-synthetic.json --o
 
 ## 主机上实际构建了什么
 
-本次 Windows 主机完整回归共 **1,006 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,005 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
+本次 Windows 主机完整回归共 **1,024 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,023 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
 
 - [板级交叉编译](reports/arm-board/build.md)生成三套独立库，每套 24 个 C 对象、46 个接口。两个目标使用 macOS 27.3 部署参数，另一套使用 26C62 候选的 ARM64e 内核参数。后者的平台字段与用户空间版本分开核实。
 - [公开 XNU 代码](reports/xnu-units/summary.md)每套编译 8 个汇编或数据单元。[独立目录复编](reports/arm-board/repeat.md)逐字节核对 114 个文件。[引导侧](reports/uefi-units/summary.md)另外核对 13 个 ARM64 COFF 目标文件。全部只作本地验证。
-- [双编译器整板回放](reports/host-board/matrix.md)中，Windows MSVC 与 Clang 各调用全部 46 个接口，每套 127,767 次。[受限 ARM 指令回放](docs/arm-replay.md)核对其中 14 个不同接口。调用数和单测数不能相加。目标硬件、异常、中断和指针认证没有运行验证。
+- [双编译器整板回放](reports/host-board/matrix.md)中，Windows MSVC 与 Clang、Linux GCC 与 Clang 各调用全部 46 个接口，每套 127,767 次，合成结果摘要一致。[受限 ARM 指令回放](docs/arm-replay.md)核对其中 14 个不同接口。调用数和单测数不能相加。目标硬件、异常、中断和指针认证没有运行验证。
 - [板级差异](reports/board-delta.md)保留原表 33 项并补充 9 项带提交和行号的依据。[设备描述](boards/jinghu/board.toml)和[机器草案](boards/jinghu/board.draft.json)继续保留示例保护和未知字段。没有复制 7S Pro 或一加的卷布局、地址、标识、时序或功耗参数。
 - [原始 P0 锁](repo-lock.json)涵盖 9 个仓库与 10 个引用，共 155 份文本。先核一加 v0.15.0，再对比 v0.17.0。[P1 锁](reports/p1-lock.json)、[新增来源](reports/refresh-20261229/index.md)、[分支差异](reports/tip-20261229/summary.md)和[最终提交复核](reports/github-check.md)分开保存。未把上游同名设备的 26C5035r 或一加 26C91 当作 26C62。
-- [三层配置](docs/kernel-series.md)复算 172 个有序引用。[XNU 内存子集](docs/kernel-memory.md)在 22 项中审了 95 个片段。第 146 项仍有一个片段头行号差异。[对照检查](docs/kernel-gitcheck.md)没有证明整套补丁一定能应用或一定失败。
+- [三层配置](docs/kernel-series.md)复算 172 个有序引用。[XNU 内存子集](docs/kernel-memory.md)在 22 项中审了 95 个片段。第 146 项在[严格检查](docs/kernel-gitcheck.md)中留有一个行号差异，独立主机内核已实际应用第 146 项并完成链接。主机构建仅选用 65 项，未构建全部 172 项。
 
 ## 复核范围与已知阻断
 
 - [GitHub 复核](reports/github-check.md)所查主线仍登记 26C5035r。工程另用独立的 26C62 配置核对解析结果，两者隔离。所有检查板均保留 `example = true`。
 - [设备树交接对照](reports/table-route/policy-native.md)中，72 对样例表明候选保留类型能通过本地标准表检查。原入口仍缺少入口参数 HOB 证据。未接入实际固件。
-- 完整 XNU 构建仍需匹配的编译器、生成工具、SDK、授权系统组件和 ABI 资料。驱动原型及静态库没有链接成可启动目标。详见[主机构建说明](docs/host-build.md)。
+- 已完成主机内核链接。仍缺匹配的授权系统组件与 ABI 核对、设备树交接、CPU 指针认证硬件适配和实机启动证据。详见[主机构建说明](docs/host-build.md)。
 - [完整核对](reports/tests.md)和[离线核对](reports/tests-offline.md)保留每条命令的期望与实际退出码。复编路径依赖本机独立缓存和编译工具，见[环境说明](reports/environment.md)。仓库只分发工程源码、公开来源索引、测试样本和审计报告。
 
 开发者可在工作副本中执行下列命令。它们会重新生成报告。后两条需要按构建说明准备好本地资料。要核对未改动的发布快照，请先运行上面的 `check_public.py`。
@@ -113,6 +126,6 @@ python -B -X utf8 tools/audit_delivery.py
 
 ## English summary
 
-This independent project studies native macOS 27.3 (26C62) on the Xiaomi Pad 7 Ultra (jinghu / O80, XRING O1, 12 GB + 512 GB). It contains host-side memory analyzers, freestanding board prototypes, synthetic peripheral replays and reproducible test evidence. **No bootable image or hardware validation is available.** The 9.994 GB figure is a static candidate ceiling. Run `python -B -X utf8 tools/check_public.py --test` from an unmodified checkout to verify the snapshot and run its portable tests. No tablet connection is required.
+This independent project studies native macOS 27.3 (26C62) on the Xiaomi Pad 7 Ultra (jinghu / O80, XRING O1, 12 GB + 512 GB). The Linux build links public XNU 12377.121.6 for an arm64e target with 16 KiB pages and verifies 46 board interfaces. The build targets 26C62 userspace. Apple system components have not been prelinked. **No bootable image or hardware validation is available.** The 9.994 GB figure is a static candidate ceiling. Run `python -B -X utf8 tools/check_public.py --test` from an unmodified checkout to verify the snapshot and run its portable tests. No tablet connection is required.
 
 Original work is under [MIT](LICENSE). We request no crawling or training for Claude. Seed is welcome. See the [voluntary preference](AI-POLICY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).

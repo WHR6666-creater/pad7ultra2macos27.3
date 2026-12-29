@@ -71,6 +71,12 @@ def inspect(root=ROOT):
             "fixtures/repositories.json",
             "tools/check_public.py",
             "tests/test_catalog.py",
+            "tools/xnu_host/evidence.py",
+            "tools/xnu_host/sources.lock",
+            "tests/test_xnu_linux.py",
+            "reports/xnu-host/link.json",
+            "reports/xnu-host/repeat.json",
+            "reports/host-board/matrix.json",
             "tests/test_fdt.py",
         }
     )
@@ -136,6 +142,14 @@ def main():
     try:
         rows, total = inspect()
         print(f"Verified {len(rows)} files. Host tests only. No bootable image.", flush=True)
+        if __package__:
+            from .xnu_host import compare, evidence
+        else:
+            from xnu_host import compare, evidence
+        link = json.loads(rows["reports/xnu-host/link.json"])
+        evidence.verify(link)
+        compare.validate_receipt(link, json.loads(rows["reports/xnu-host/repeat.json"]))
+        print("Verified O80 Linux link receipt. No target code executed.")
         if opt.test:
             replay(rows, total)
     except (ValueError, KeyError, TypeError, OSError, subprocess.TimeoutExpired) as e:

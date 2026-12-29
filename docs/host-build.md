@@ -1,11 +1,11 @@
 # 主机可复算的构建范围
 
-目标始终为 O80 12 GB + 512 GB 直接运行 macOS 27.3 正式版 26C62。当前没有启动镜像。以下所有程序都留在 Windows 设备工程内，未安装到系统，也没有可供平板执行的命令。
+目标始终为 O80 12 GB + 512 GB 直接运行 macOS 27.3 正式版 26C62。当前没有启动镜像。Windows 主机工具与后续新增的专用 WSL 2 Ubuntu 编译环境均限本工程使用。[Linux 内核构建](xnu-host.md)现已链接 ARM64e XNU，未执行内核。
 
 ## 起点和结果
 
 1. [架构、设备和系统三层检查板](../boards/jinghu/inspection-26C62-series/board.toml)保留示例保护。[配置核对](kernel-series.md)确认最终 ProductBuildVersion 为 26C62。合并时后续层会替换列表，原先只检查了系统选择器。新样例单独列出三层，实际解析器核对 90 个架构项、1 个 SoC 项和 81 个系统项。旧样例仍保留作对照。
-2. [内存项核对](kernel-memory.md)限定 22 个条目、95 个片段。第 146 项第 22 段新起点写为 2667，按前文净增量推得 2668。严格检查保留这一行差异。[Git 对照](kernel-gitcheck.md)只对独立计数声明测试偏移查找。没有将第 146 项交给 Git，不能由此断定它一定无法应用，也不能标为已经应用。
+2. [内存项核对](kernel-memory.md)限定 22 个条目、95 个片段。第 146 项第 22 段新起点写为 2667，按前文净增量推得 2668。严格检查保留这一行差异。[Git 对照](kernel-gitcheck.md)只对独立计数声明测试偏移查找。该对照程序不应用第 146 项。独立 Linux 构建已在 65 项清单中实际应用它，原有的坐标差异依然记录。
 3. [三套板级库](../reports/arm-board/build.md)以 freestanding C11 编译，自写驱动只用传入的内存副本。每个目标有 24 个板级对象和 46 个公共入口。另编 C++17 调用端与布局探针，逐项核对 Mach-O CPU 类型、部署平台、外部定义和引用、归档成员以及 Darwin 符号索引。Apple 用户空间目标为 ARM64 与 ARM64e 两套 macOS 27.3 对照。第三套复现候选内核使用的 arm64e 平台参数、27.0 部署版本及 XNU_TARGET_OS_OSX 宏，用户空间目标不变。
 4. [Apple XNU 公开源码子集](../reports/xnu-units/summary.md)每套 8 个未改动的 ARM 汇编或数据单元。覆盖复制、清零、全零判断与 WKdm 4/16 KiB 压缩解压。只做目标文件和归档检查。板级符号表里的 memcpy、bzero 可找到同名实现，栈保护依赖保留。没有链接内核。缺处理器配置的私有头探针如期失败，公开模式的字符串对照不进入库。
 5. [UEFI 引导侧](../reports/uefi-units/summary.md)独立编译 13 个 AArch64 COFF 对象。类型来自 Mu-Silicium 固定的 Mu_Basecore 头文件。用同提交的 X64 头和本工程三个无硬件操作的本地缓冲区函数做独立回放。没有构建 EFI 镜像，没有把一加或 7S Pro 的资源地址写入 O80 配置。
@@ -49,9 +49,9 @@ python -B -X utf8 tools/repeat_build.py
 | `build/host-board/` | 本机 x64 测试库，不在平板执行 |
 | `reports/private/` | 本地日志，剔除用户目录和常见标识，Git 忽略 |
 
-## 仍然阻断完整构建的条件
+## 从主机链接到设备启动仍缺什么
 
-- 所锁编译器可用来生成 ARM 对象，但不支持当前 XNU 头要求的三项专用内建函数。需要符合所选 XNU 版本的编译器、生成头与生成工具、平台配置、正确的链接环境和匹配 SDK。[UniXNU 构建条件](https://unixnu.com/guide/requirements)和[macOS 构建说明](https://unixnu.com/porting/macos)分别说明了通用、系统专用前提。本次无匹配的 Mac、Xcode 和 SDK，未将其他机型的无 Mac 构建方式视为可直接使用。
+- Windows 下的 Zig 仍只用于对象检查。另一套 Ubuntu 环境已从源码构建带 XNU 内建函数的 Clang、生成头和链接工具，[终链与复编](xnu-host.md)保留独立记录。没有取得匹配的 Xcode、专有 SDK 或预链接组件。另见[UniXNU 构建条件](https://unixnu.com/guide/requirements)和[macOS 说明](https://unixnu.com/porting/macos)。
 - 未取得获授权的 26C62 产物清单、真实组件摘要、用户空间与内核 ABI 观测。主线 26C5035r、候选 26C62 和一加更新使用的 26C91 分别报告。没有获取系统镜像、密钥或设备固件。
 - 当前 CPU 参数、内存范围、GOP 和 DMA 日志均为合成数据。未采用猜测的 MMIO、IRQ、启动槽、分区、卷标识、时钟或设备树值。O80 的 [FDT 和入口 HOB](entry-source.md) 与 [UEFI 表类型](table-route.md)尚有独立缺口。确认用户设备规格也不会解除这些阻断。
 - 设备启动、内存长期稳定性、WindowServer、Mali G925 硬件合成、120 Hz、深睡恢复、应用、日常功耗和真实充电均未验证。设备操作需要另外授权。

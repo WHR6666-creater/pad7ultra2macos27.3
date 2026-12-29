@@ -1,0 +1,27 @@
+schema_version = 2
+
+[board]
+example = true
+name = "jinghu"
+kit = "jinghu"
+soc = "XRING O1"
+soc_source = "xring-o1"
+description = "O80 12+512 | isolated Linux kernel link only"
+os_profile = "macos-27.3-26C62"
+
+[arch]
+page_size = 16384
+
+[components]
+include = ["ArmDTPlatform", "ArmCpu"]
+
+[kernel]
+config_fragments = ["arch:configs/common.config", "soc:configs/xring-o1.config", "os:configs/macos.config"]
+patch_series = ["device:patches/xnu/series"]
+archives = ["component:ArmDTPlatform", "component:ArmCpu", "build-libpthread-kernel.py"]
+
+[device_tree]
+source = "device:dts/jinghu.dts"
+
+[package.defconfig]
+"macos-27.3-26C62" = "jinghu_26C62_host_defconfig"

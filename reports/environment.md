@@ -24,8 +24,16 @@
 - [DTC 工程](../docs/dtc-project.md)使用固定的 Linux v4.14 文本、同版词法与语法生成文件和自写兼容层。主机 DTC 由 11 个原始源单元及兼容层编译得到，未下载 DTC 二进制。只对合成样本进行比较。每次提供给单元测试子进程前重新核对来源和程序摘要。
 - [引导侧来源](uefi-units/sources.json)包含 Mu-Silicium 比较树、其固定的 microsoft/mu_basecore、Mu-XringO1 和 UniXNU 选读文本。底树按 LICENSE 或 BSD-2-Clause-Patent 及文件声明核对。使用其中 34 个头文件作比较，未声称这些树就是实机固件。入口、内存表及引导说明按文本分析，不调用上游引导脚本。初查所述底树版本不明的限制仍在。
 - [第一批增量](refresh-20261229/index.md)共 13 份选择记录、104 个文本条目。[进一步核对](tip-20261229/summary.md)保留 5 组新的比较文本和 14 个选读条目。[主机复核锁](rehearsal/)覆盖 11 个仓库和 125 个文本条目。各阶段存在相同文件，不能相加当作独立文件数。另保留[本机 Git 对应实现](rehearsal/git-for-windows--git.json)和 [DTC 的源码锁](dtc-project/sources.json)。Git 文件按 COPYING 仅供静态查读，不编译。测试只用主机既有 Git 在临时样本中进行应用前检查。
-- 选定 XNU 基线为 xnu-12377.121.6。除公开源码单元编译外，额外选读的内存区间和设备树字段遍历函数只用于独立测试程序。无完整内核。对自写的部分板级函数还执行了[受限的 ARM 整数解释](../docs/arm-replay.md)。缺少 XNU 专用编译器功能、匹配 SDK、授权组件和实机证据。详细范围见[构建说明](../docs/host-build.md)。
+- 选定 XNU 基线为 xnu-12377.121.6。除公开源码单元编译外，额外选读的内存区间和设备树字段遍历函数只用于独立测试程序。此项 Windows 检查不链接内核。对自写的部分板级函数还执行了[受限的 ARM 整数解释](../docs/arm-replay.md)。缺少 XNU 专用编译器功能、匹配 SDK、授权组件和实机证据。详细范围见[构建说明](../docs/host-build.md)。
 - 页面宽度检查在预先已有的浏览器中用独立临时配置完成，只打开本工程内置的空白示例。没有操作账号、真实系统设置或平板。独立于总测试，无浏览器时仍可复算标准库测试。
+
+## 12 月 29 日的专用 Linux 构建
+
+经单独授权在工程内注册一套 WSL 2 Ubuntu 24.04.5。初查时没有可用发行版，它成为默认发行版。没有替换 Windows 工具、安装 Apple 系统、连接设备或改动引导设置。
+
+- [Ubuntu 官方发行目录](https://releases.ubuntu.com/noble/)提供 AMD64 版 WSL 输入，SHA-256 为 `bb415d824822c4b878125729af451a5d18fb13d1cf5cbed9a7393ad64ac6039e`，导入前已核对签名及文件摘要。
+- 仅在专用发行版内准备依赖。Ubuntu GCC 13.3、系统 Clang 18、自建 Clang 24.0.0git、ld64 956.6、Python 3.12.3。非特权账户、只读源码挂载、隔离网络和设备。未发布虚拟磁盘、工具链或编译产物。
+- [Linux 构建及版本边界](../docs/xnu-host.md)独立于此前 Windows 的源码片段与对象核对。保存[本机链接记录](xnu-host/link.json)和[重复编译结果](xnu-host/repeat.json)。设备启动与硬件可用性仍无实测。
 
 ## 选读、锁定和复算
 

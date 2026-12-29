@@ -8,6 +8,8 @@ DIRS = ("drivers", "tests", "tools", "fixtures", "boards")
 EXTRA = (
     "repo-lock.json",
     "reports/p1-lock.json",
+    "reports/xnu-host/link.json",
+    "reports/xnu-host/repeat.json",
     "reports/memory/source-delta.json",
     "reports/uefi-units/sources.json",
     "reports/dtc-project/sources.json",

@@ -16,6 +16,15 @@
 
 详细依据见[环境记录](reports/environment.md)、[第一批版本锁](repo-lock.json)、[补充锁](reports/p1-lock.json)和[板级来源表](reports/board-delta.md)。[仓库索引](fixtures/repositories.json)仅供发现和复核。列入索引不表示项目已参与、授权或通过本板测试。
 
+## Linux 内核链接所用的本地外部材料
+
+[源码版本索引](tools/xnu_host/sources.lock)记录独立工作树。核对提交与本地使用不会授予再分发权限。外部代码及其原有声明保存在本地，当前仓库不分发上游源文件、补丁正文、编译器、内核或库文件。
+
+- [Apple 开源发行库](https://github.com/apple-oss-distributions)提供 XNU、DriverKit、TrustCache 公开头、Libc、libpthread、libdispatch、libplatform、AvailabilityVersions 与 bootstrap_cmds。请逐文件遵守 APSL 及其他适用条款。
+- [LLVM](https://github.com/llvm/llvm-project)、[cctools-port](https://github.com/tpoechtrager/cctools-port)、[Swift libdispatch](https://github.com/swiftlang/swift-corelibs-libdispatch)、[iig-port](https://github.com/Nyktis/iig-port)、[lzfse](https://github.com/lzfse/lzfse)用于构建与本地检查。各自源文件和构建工具依赖适用其原许可。
+- [ArmDTPlatform](https://github.com/UniXNU/ArmDTPlatform)、[XRING O1](https://github.com/liang1228/UniXNU-xring-o1-common)和 [26C62 适配分支](https://github.com/myendless1/UniXNU)用于独立设备配置及平台库构建，根目录标明 BSD-2-Clause-Patent。Apple 及其他第三方材料适用各自声明。
+- [同机型 Linux 构建参考](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/tree/8ba3bf8f31b0f699b73127fec9ac8d41fba67596)固定版本未见根许可证。仅对照其公开记录，在本机工作副本引用三项兼容补丁。未将其脚本或补丁作为 MIT 内容发布。复建者应自行确认适用权限。
+
 ## 自编应用样本
 
 [湖畔阅读笔记](docs/app-session.md)是虚构的中文样本。图表和正文由本项目编写，DOCX 内没有宏或外部关系。PDF 内嵌 Noto Sans SC 字体子集。字体信息为 © 2014–2021 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’. 字体采用 [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)，其许可独立于文档正文。仓库不分发独立字体文件。

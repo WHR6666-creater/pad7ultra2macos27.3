@@ -4,6 +4,8 @@
 
 [逐段结果](../reports/kernel-memory/sources.json)给出每段的补丁行号、原文命中数、偏移和严格结论。[无源码样例](../reports/kernel-memory/offline.json)仅验证工具自身。
 
+[独立 Linux 内核构建](xnu-host.md)采用 Git 实际应用选出的 65 项补丁，含第 122 项与第 146 项。两项都已编入内核。以下是严格文本检查的历史口径，源码可应用与设备内存授权仍分开记录。
+
 ## 核对范围
 
 沿用 [Format 2 三层样例](kernel-series.md) 的候选 [26C62 配置](https://github.com/myendless1/UniXNU/blob/bc32834191fd5708b6c8b925cc5646bff9af4aaf/profiles/os/macos-27.3-26C62/profile.toml)，基于 [XNU 12377.121.6](https://github.com/apple-oss-distributions/xnu/blob/ac9718fb1af618d5ce8678d0dc6e8a58f252216f/APPLE_LICENSE)。依次解析 90 个架构条目、1 个设备选择的 SoC 条目及 81 个系统条目。顺序摘要、Git 文件标识、SHA-256 和提交均须匹配本地锁。

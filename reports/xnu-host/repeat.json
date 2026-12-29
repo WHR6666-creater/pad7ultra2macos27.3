@@ -1,0 +1,26 @@
+{
+  "archives_compared": 6,
+  "bootable": false,
+  "byte_equal": true,
+  "compiler_sha256": [
+    "85d520924b519b4639857281050daeff1e7e609c2f82e3111019534e36d37119",
+    "85d520924b519b4639857281050daeff1e7e609c2f82e3111019534e36d37119"
+  ],
+  "device_verified": false,
+  "kernel_bytes": 22365176,
+  "kernel_sha256": [
+    "e2cc6441edd4b204946ea892facc8b6a6cab0ccbdd6e8cc43fd566329064432a",
+    "e2cc6441edd4b204946ea892facc8b6a6cab0ccbdd6e8cc43fd566329064432a"
+  ],
+  "map_sha256": [
+    "d66aa3b2c562cbaa38f76143726554422f4be04e6d0b92d24a2e786cdf2b20b7",
+    "d66aa3b2c562cbaa38f76143726554422f4be04e6d0b92d24a2e786cdf2b20b7"
+  ],
+  "prelinked": false,
+  "prepared_tree": "7fcc8847977f82c1544c902df73962f0e37d61b5",
+  "result": "identical-kernel",
+  "runs": 2,
+  "same_archives": true,
+  "same_map": true,
+  "target_executed": false
+}

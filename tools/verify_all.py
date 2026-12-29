@@ -173,6 +173,9 @@ def main():
     run("tools/memory_lab.py")
     run("tools/board.py --offline")
     run("tools/board.py --offline --require-boot", 2)
+    # Check the Linux link receipt without reusing a local kernel or starting WSL.
+    run("tools/xnu_host/evidence.py")
+    run("tools/xnu_host/evidence.py --require-boot", 2)
     run("tools/input_demo.py")
     run("tools/gop.py --input fixtures/input/gop-synthetic.json --out reports/input/gop.json")
     run(

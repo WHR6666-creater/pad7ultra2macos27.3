@@ -4,6 +4,10 @@
 
 这次以接近 10 GiB 且稳定为目标。16 KiB 页的[静态算例](../reports/memory/budget/sources.md)约为 9.994 GB，也就是 9.308 GiB。[交互页](../reports/memory/budget/index.html)可以分别关掉四段低区，查看上限如何变化。实际可用量还需要同次内存交接和系统统计。暂不能根据 Android 设置页或包装容量作出判断。
 
+## 已链接内核后，拿到机器能做什么
+
+[本工程的主机内核](xnu-host.md)只验证到静态链接。[同机型参考项目的封存说明](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/a52654dd729b2db812ef75081266db1ba7b67425/docs/runs/2026-12-29-archive.md)指出作者未能确认其国行设备可用的官方 Bootloader 解锁途径。先从已有资料核实具体版本的官方启动和恢复条件。无法确认时保留原机状态。该项目没有实机启动记录，不能据此推断另一台机器的状态。
+
 ## 先带什么
 
 - 小米 Pad 7 Ultra 本体即可。保持现有 Android、数据和设置。无需提前更新、恢复出厂、解锁、切换启动槽、开启开发者选项或 USB 调试。

@@ -223,7 +223,7 @@
       "status": "host-verified",
       "evidence": "reports/kernel-series/format2.json",
       "blocked": [
-        "172 项有顺序和来源，未验证全部正文及真实构建"
+        "此项只核对 172 项来源及顺序，独立主机内核从中选用 65 项，未构建全量清单"
       ]
     },
     {
@@ -247,7 +247,7 @@
       "status": "host-verified",
       "evidence": "reports/arm-board/build.md",
       "blocked": [
-        "未经完整 XNU 链接，未执行 ARM 对象"
+        "该 Windows 编译步骤只检查独立静态库，未执行目标代码"
       ]
     },
     {
@@ -255,7 +255,7 @@
       "status": "host-verified",
       "evidence": "reports/xnu-units/summary.md",
       "blocked": [
-        "缺目标处理器配置、完整内核及其余平台接口"
+        "此项核对 Windows 交叉编译的八个单元，独立 Linux 工程另行链接，未执行目标代码"
       ]
     },
     {
@@ -275,11 +275,12 @@
       ]
     },
     {
-      "feature": "完整 26C62 内核构建与链接",
-      "status": "planned",
-      "evidence": "reports/xnu-units/summary.json",
+      "feature": "26C62 配置的公开 XNU 与 O80 板级库链接",
+      "status": "host-verified",
+      "evidence": "reports/xnu-host/link.json",
       "blocked": [
-        "XNU 专用 Clang、生成头、目标 SDK、O80 资源、授权组件及 ABI 均不齐"
+        "主机以 XNU 12377.121.6 适配 26C62，仅完成静态链接和结构核对",
+        "未预链接授权组件，PAC 硬件、系统 ABI、固件交接与实际启动均未验证"
       ]
     },
     {
@@ -498,6 +499,22 @@
       "blocked": [
         "只验证固定源码区间的几何关系，未知载荷、偏移、实际表容量及动态分配",
         "没有在固件中选用本地计算结果，低位接管补丁及目标内核尚未完整验证"
+      ]
+    },
+    {
+      "feature": "原版系统组件匹配、预链接与实机启动",
+      "status": "planned",
+      "evidence": "reports/next.md",
+      "blocked": [
+        "缺少已获授权的 26C62 组件和 ABI 核对、硬件资源证据及官方允许的启动与恢复路径"
+      ]
+    },
+    {
+      "feature": "Linux 双编译器板级回放与接口生成对照",
+      "status": "host-verified",
+      "evidence": "reports/xnu-host/link.json",
+      "blocked": [
+        "主机合成回放，不代表硬件工作。目标版 IOUserServer 的三项输出缺少同版本 Xcode 对照"
       ]
     }
   ],
