@@ -1,0 +1,86 @@
+{
+  "device_verified": false,
+  "examples": {
+    "dp_with_input": {
+      "candidate_contracts": 6,
+      "outcomes": [
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate"
+      ]
+    },
+    "meter_reports_export": {
+      "candidate_contracts": 0,
+      "outcomes": [
+        "reverse_supply_or_role_conflict",
+        "new_attachment_required",
+        "new_attachment_required",
+        "new_attachment_required",
+        "new_attachment_required",
+        "new_attachment_required"
+      ]
+    },
+    "missing_evidence": {
+      "candidate_contracts": 5,
+      "outcomes": [
+        "insufficient",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate"
+      ]
+    },
+    "role_change": {
+      "candidate_contracts": 2,
+      "outcomes": [
+        "inbound_candidate",
+        "inbound_candidate",
+        "reverse_supply_or_role_conflict",
+        "new_attachment_required",
+        "new_attachment_required",
+        "new_attachment_required"
+      ]
+    },
+    "sink": {
+      "candidate_contracts": 6,
+      "outcomes": [
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate",
+        "inbound_candidate"
+      ]
+    },
+    "unpowered_adapter": {
+      "candidate_contracts": 0,
+      "outcomes": [
+        "reverse_supply_or_role_conflict",
+        "new_attachment_required",
+        "new_attachment_required",
+        "new_attachment_required",
+        "new_attachment_required",
+        "new_attachment_required"
+      ]
+    }
+  },
+  "hardware_writes": 0,
+  "measured_input_watts": null,
+  "positive_indications": 15016,
+  "predicate_vectors": 16384,
+  "reference": {
+    "blob": "acc0b979ee1ec8de761d5225a36894199a814e72",
+    "commit": "53150394898eae71ee6b1f9ccfbd0fa515a479e2",
+    "path": "drivers/battery/o1batt_core.h",
+    "repo": "ayyy7128/O1-WoA-Drivers",
+    "sha256": "7b4b629b6fd3064f80ae2faa97d8bcc5eef06f83717f8d17da5e63eed827e1e8"
+  },
+  "synthetic": true,
+  "verified_65w_pd": null,
+  "verified_65w_pps": null,
+  "verified_compatible_protocol": null
+}

@@ -1,0 +1,64 @@
+{
+  "core": {
+    "repo": "myendless1/UniXNU",
+    "commit": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+    "files": {
+      "package/UniXNUPkg/Application/UniXNU/UniXNU.inf": "8afae643b8f99a923e9c89ed371538f15895ab974a639e894da9a36f7fc5efad",
+      "package/UniXNUPkg/Application/UniXNU/UniXNU.c": "81673f58102492d1ed00ac017ac57943d8020fa1478d73bda08f5dd27fd09ba9",
+      "package/UniXNUPkg/Library/UniXNULib/Boot.c": "674f34b0ea51b7a077e79a130c8f85d41638160fbaf7238dd120fd888222b6d3",
+      "package/UniXNUPkg/Library/UniXNULib/Main.c": "2ef56f687d207b09a8fe1d67699f16581cb87166af8897b56d613d6458ec6290",
+      "package/UniXNUPkg/Include/Protocol/UniXNULoader.h": "4853991ceac062a2bd3d8d36d262d0cf09b1fe751c44813e267371cd93479cbb",
+      "package/UniXNUPkg/UniXNUPkg.dec": "08e87df9581889cecc387f01cc7e56586c1db4d63280f5c4600d02d63fd12e8f",
+      "profiles/os/macos-27.3-26C62/profile.toml": "d4a0e22076ff315028c8e7be3862dc46b152e8ff60782f93f4ae5b405aaed1a0"
+    }
+  },
+  "darwin": {
+    "repo": "UniXNU/DarwinBoot",
+    "commit": "28bf7aead2e1aa5db8433c58db5d3c9bad8bc71d",
+    "files": {
+      "DarwinBootPkg/Driver/BootArgs.h": "1d6b172a306bf5d3fc409d22bd7e674d166e5fde92652c4135de5c79f3eddd16",
+      "DarwinBootPkg/Driver/BootVideo.h": "8d25e85a166b272a1cbc0a5238288670e2707303f4cd97aef180ebf0c42246c4",
+      "DarwinBootPkg/Driver/DarwinBoot.c": "c69b5d21d7e0d837b1a74bd9c22ac71d473d4edf66b2e2cdb28a7784dc5a8ceb",
+      "DarwinBootPkg/Driver/DarwinBoot.inf": "3ae1feded485d67fc1c03b0da2ffb732cfbddbe0ad67944e5b352d5c922e411d",
+      "DarwinBootPkg/Driver/Entry.S": "396cfff83f8a7aeb7596f48bd446f4a1bb6349df392e2ef4fa1d96765f54024a",
+      "DarwinBootPkg/Driver/LoaderInputs.h": "df3251367849dd4c3cd0dbd0acb73070a77c490507be94308faf5941a2c68967",
+      "DarwinBootPkg/Driver/MemoryWindow.h": "ec76d4de41f54b351142d399372cf916c1585301ae9d36e980f7de22c78cc01a",
+      "DarwinBootPkg/Driver/PackedRamdisk.h": "8b3a326062baee88a179274e92df05a3a07792d25ef84daa23b71aa47b4a2326",
+      "DarwinBootPkg/Driver/WindowSize.h": "da8adaa7b22d06d8957f8fce0d9fd09d76b2705a5a3066a1165c557debf1c8c6",
+      "Test/packed_ramdisk.py": "efb5fac21ae94dcb1aecd47da2b73a7112b487e43692ac6396858552d27a0e48",
+      "Test/test-adt-window.py": "98d5585416abb4b44ca47a36a1ce9544555bb0987ae860e207a18750366ed96a",
+      "Test/test-kernel-parser.py": "92be15ff6060ee1cd98e7feb8a021f1ebed477189375140dfc3ac8371f9b48d7",
+      "Test/test-loader-inputs.py": "360abd5857cd68483d215f3099d9a7d26b8327a37f2fe88b32830a7000fd2099",
+      "Test/test-memory-outside.py": "22268526c0fc3b03cf4b054b45f252cbdca6c8cfe5691abbe49d10ec2358116c",
+      "Test/test-memory-window.py": "1db6339c4fb2305fc970042b205746c89aed0b50e57e1acc185089a018f7f10f",
+      "Test/test-packed-ramdisk.py": "2486f299ebb0616493bcc7535de421a80629b78c2fb8dbc96bf1d4e1425defa5"
+    }
+  },
+  "prelink": {
+    "repo": "UniXNU/XnuPrelink",
+    "commit": "a16e1e59edf494ceb82bf96279b5aa942d7d89e2",
+    "files": {
+      "kc_image.py": "fb7a8bab0ed57a1c74ebe44476b518017d1d040031241e85abdb198c851f59dc",
+      "fileset_names.py": "6c6bd6cdf8f4029c13afb8c116d8069fbd8ed8f408ef66dec0b90b51fdc3da80",
+      "fileset_match.py": "d87f4f10aeb306466948719f1674f26877b71bb1c60a4d8535687d2e1ff1a007",
+      "fileset_shape.py": "d256a5714846268554493de069f53b896d3d17e3afcd0ec343fb938734832ca1"
+    }
+  },
+  "mu": {
+    "repo": "ayyy7128/Mu-XringO1",
+    "commit": "286b21be2f79b110718b13fa9cd2d434d8576a6b",
+    "files": {
+      "README.md": "ec498162534e757be8ecdb2d1bb87f30bfb24a97c69c833225082a5e000ff17a",
+      "Platforms/Xiaomi/jinghuPkg/Include/Extra.inc": "3ca2b37a8d42cb6cfd3f7d89732e16ef2cc839579785589f9b7b4ce0aff07e72",
+      "Platforms/Xiaomi/jinghuPkg/jinghu.dsc": "487f12c9d30adac550552d0717486479ef6e70339b3a29df873456218193daea",
+      "Silicon/Xring/O1Pkg/Drivers/O1UfsDxe/O1UfsDxe.c": "b1ae8ea626f8731bada0d851625016d11f075886c6835c1b2cb2862c6c412957",
+      "Silicon/Xring/O1Pkg/Drivers/O1AcpiDxe/O1AcpiDxe.c": "587a56ed25fb316442b47ed605abb051e39cd4e502f67da64306eec4cfe76002",
+      "Silicon/Xring/O1Pkg/Library/O1MultiBootMenuLib/O1MultiBootMenuLib.c": "0dc72df6e1adda77722035ca76b066417fa237961eaa1a00ace5ef2ae0aa7d4f",
+      "Silicon/Xring/O1Pkg/Library/O1MultiBootMenuLib/O1MultiBootMenuLib.inf": "a1b9a2fc983e18416c904727b6c2f218dab438a7e1af48e5bf06f3089b0bd942",
+      "Silicon/Xring/O1Pkg/O1Pkg.dec": "fac0aeb391ecaf41d45ed8ddf6564a0ceedc8a40e4346a7c967c852a8a860f8e",
+      "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c": "c382bdbd1e1c9bf5d31b3b316b430c32346ed2ec85e9755ea8fdc38d785df3aa",
+      "Platforms/Xiaomi/jinghuPkg/jinghu.fdf": "6c6ed54cc1b30fe3d67856ca5cbd6ee02d8824b2d396459912f6c2ba54489a16",
+      "Silicon/Xring/O1Pkg/Include/O1DynamicRam.h": "46ec3d2471bb413e69e8efb176585ae523a9cb552d597b4b6dc1009f1c75f319"
+    }
+  }
+}

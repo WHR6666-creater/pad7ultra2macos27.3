@@ -4,6 +4,8 @@
 
 [板级配置](../boards/jinghu/host-26C62/board.toml) · [工具入口](../tools/xnu_host/run.py) · [18 个源码提交](../tools/xnu_host/sources.lock) · [链接记录](../reports/xnu-host/link.json) · [复编记录](../reports/xnu-host/repeat.json)
 
+下文保留 24 个模块的基线，便于独立复查。新增的 26 模块内核、正式版原始组件核验和预链接缺口见[扩展构建](bringup.md)。
+
 ## 这次构建的是什么
 
 | 项目 | 实际选择 |
@@ -16,7 +18,7 @@
 | 编译与链接 | Ubuntu 24.04.5 x86-64，Clang 18 引导自建 Clang 24.0.0git，ld64-956.6，MIG 和 IIG。无全局工具替换 |
 | 发布范围 | MIT 原创工程、版本索引、测试与去标识化核对结果。完整内核和库只在本机保存 |
 
-26C62 指适配目标。上游 profile 说明该版原厂内核为 13432.61.2。2026-12-29 复核 [Apple 的标签](https://github.com/apple-oss-distributions/xnu/tags)，可取得的最高版本为 12377.121.6。主机只能验证所选源码和编译参数，对接原版用户空间仍需已获授权的同版组件、导出符号和 ABI 证据。
+26C62 指适配目标。上游 profile 说明该版原厂内核为 13432.61.2。2026-12-29 复核 [Apple 的标签](https://github.com/apple-oss-distributions/xnu/tags)，可取得的最高版本为 12377.121.6。主机只能验证所选源码和编译参数，另已核对同版参考缓存和具名引用，对接原版用户空间仍缺少完整的符号和 ABI 证据。
 
 ### 参考项目与差异
 

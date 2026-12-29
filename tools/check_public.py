@@ -28,7 +28,11 @@ TOP = {
     ".gitattributes",
 }
 COPY = {"tools", "tests", "boards", "drivers", "fixtures"}
-EXTRA = {"repo-lock.json", "reports/platform.json", "reports/memory/source-delta.json"}
+EXTRA = {"repo-lock.json", "reports/platform.json", "reports/memory/source-delta.json",
+         "reports/xnu-host/link.json"}
+EXTRA.update("reports/bringup/" + name + ".json" for name in
+             ("kernel", "repeat", "matrix", "prelink", "extended-prelink", "restore", "bundles", "route",
+              "direction", "heads"))
 
 
 def exact_file(root: Path, name: str) -> Path:
@@ -76,6 +80,10 @@ def inspect(root=ROOT):
             "tests/test_xnu_linux.py",
             "reports/xnu-host/link.json",
             "reports/xnu-host/repeat.json",
+            "tools/bringup/evidence.py",
+            "tools/bringup/sources.lock.json",
+            "tests/test_bringup.py",
+            "tests/native/o80_transfer.c",
             "reports/host-board/matrix.json",
             "tests/test_fdt.py",
         }
@@ -149,7 +157,12 @@ def main():
         link = json.loads(rows["reports/xnu-host/link.json"])
         evidence.verify(link)
         compare.validate_receipt(link, json.loads(rows["reports/xnu-host/repeat.json"]))
-        print("Verified O80 Linux link receipt. No target code executed.")
+        if str(ROOT) not in sys.path:
+            sys.path.insert(0, str(ROOT))
+        from tools.bringup.evidence import verify as extension
+        if extension() != json.loads((ROOT/"reports/delivery.json").read_bytes())["extended_kernel_sha256"]:
+            raise ValueError("extended kernel receipt does not match the delivery manifest")
+        print("Verified both O80 Linux link receipts and the offline bring-up records.")
         if opt.test:
             replay(rows, total)
     except (ValueError, KeyError, TypeError, OSError, subprocess.TimeoutExpired) as e:

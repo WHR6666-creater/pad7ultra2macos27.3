@@ -1,8 +1,8 @@
 # Windows 主机复核
 
-主测试集共 1024 项，通过 1024，失败或错误 0，跳过 0。重复运行与原生对照不重复计入用例数。
+主测试集共 1125 项，通过 1125，失败或错误 0，跳过 0。重复运行与原生对照不重复计入用例数。
 
-命令与检查共 75 项，符合预期 75 项。非零期望值为主动拒绝测试。复核时间 2026-12-29T10:39:34+00:00。
+命令与检查共 78 项，符合预期 78 项。非零期望值为主动拒绝测试。复核时间 2026-12-29T14:38:48+00:00。
 
 原始 DTC 对照使用工程内由公开源码编译的工具。验证可执行文件和来源后仅为单元测试子进程提供，不改系统设置。干净副本也使用这个独立主机工具。所有板级回放均使用合成输入。预期拒绝属于防误判测试，不表示相关功能已在平板上实现。
 
@@ -20,6 +20,9 @@
 | `python tools/board.py --offline --require-boot` | 2 | 2 | 通过 |
 | `python tools/xnu_host/evidence.py` | 0 | 0 | 通过 |
 | `python tools/xnu_host/evidence.py --require-boot` | 2 | 2 | 通过 |
+| `python -m tools.bringup.evidence` | 0 | 0 | 通过 |
+| `python -m tools.bringup.evidence --require-boot` | 2 | 2 | 通过 |
+| `python -m tools.bringup.direction --check` | 0 | 0 | 通过 |
 | `python tools/input_demo.py` | 0 | 0 | 通过 |
 | `python tools/gop.py --input fixtures/input/gop-synthetic.json --out reports/input/gop.json` | 0 | 0 | 通过 |
 | `python tools/gop_handoff.py --input fixtures/input/gop-handoff.json --out reports/input/gop-handoff.json` | 0 | 0 | 通过 |
@@ -84,8 +87,8 @@
 | `python -m unittest discover -s tests -v` | 0 | 0 | 通过 |
 | `python -m unittest discover -s tests -v`（无 refs 副本） | 0 | 0 | 通过 |
 
-本轮覆盖的工具、驱动、板级输入、测试与固定夹具共 434 项。
+本轮覆盖的工具、驱动、板级输入、测试与固定夹具共 476 项。
 
-输入清单 SHA-256 1e042dd99fb3a1ab492682cdd94dcef728bcddb8501eb80bdda343b640f2f5dc
+输入清单 SHA-256 c25539fdb80f0cacc7c20d8a1a4e098c9cc05d789c43e29426bd0faaf78b58d6
 
 运行前后输入一致。

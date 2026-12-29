@@ -1,0 +1,140 @@
+{
+  "abi": {
+    "alignment": 8,
+    "boot_args": 1152,
+    "compiled_separately": true,
+    "efi_header_bytes": 40,
+    "fields": 13,
+    "xnu_header_sha256": "479a74f100116358a0e425d8deefc62c5bcbee72e49e69721c9e2d9c53465cd3"
+  },
+  "arm": {
+    "apple_code_executed": false,
+    "assembler_objects": {
+      "O80PAuth": {
+        "apple_sha256": "146f6b0182f25e15b816709c77d9346be568b21c8d0e7dbd8dca41cfd704a6f1",
+        "coff_machine": "ARM64",
+        "elf_ops": {
+          "blraa": 1,
+          "pacia": 2,
+          "pacibsp": 3,
+          "retab": 3
+        },
+        "linux_sha256": "ccecbe24936fa4dac8b5ababb6b042eb06cf74061eaac0317bb40848f8b060f4",
+        "macho_ops": {
+          "blraa": 1,
+          "pacia": 2,
+          "pacibsp": 3,
+          "retab": 3
+        }
+      },
+      "O80Transfer": {
+        "apple_sha256": "f2bd3c8f11e9e9a24c990b76aed2d40a542c6a2278bb64b2b769b6c4d3af9d20",
+        "coff_machine": "ARM64",
+        "linux_sha256": "18c3ccf6138a59f6c6b317cc732cac7b28b496fc2114ae52615e7fd3df3ef0a0"
+      }
+    },
+    "cpu_a53_refused_before_call": 77,
+    "cpu_max_status": 0,
+    "emulated_valid_calls": 65536,
+    "emulator_version": "8.2.2",
+    "executed": "own-linux-user-mode-test",
+    "kernel_executed": false,
+    "operations": {
+      "blraa": 3,
+      "pacia": 12,
+      "pacibsp": 10,
+      "retab": 10
+    },
+    "pac_on_o80_verified": false,
+    "target": "aarch64-linux-pauthtest",
+    "test_elf_sha256": "542347ff18e01c964d64f3662e8016a7cd9ef99054260644f6dfa6dbdca968ce"
+  },
+  "bootable": false,
+  "darwin": {
+    "changed_production_files": 0,
+    "host_unaligned_prototypes": 8,
+    "parser_accepted_link": true,
+    "random_maps": 2600,
+    "suites": [
+      "adt-window",
+      "kernel-parser",
+      "loader-inputs",
+      "memory-outside",
+      "memory-window",
+      "packed-ramdisk"
+    ]
+  },
+  "device_verified": false,
+  "geometry": {
+    "entry_offset": 5555344,
+    "file_executed": false,
+    "memory_span": 23511040,
+    "real_kernel_metadata": true
+  },
+  "kernel_sha256": "f83c6765a42db41104783fdd10df3c022c58261fbbec7bb441fa565edd5e5645",
+  "linked_kernel_ops": {
+    "autda": 12964,
+    "autia": 232,
+    "autib": 3,
+    "autibsp": 5072,
+    "autiza": 18,
+    "blraa": 13105,
+    "blraaz": 9,
+    "braa": 946,
+    "braaz": 1,
+    "pacda": 2348,
+    "pacdb": 3,
+    "pacga": 17,
+    "pacia": 2908,
+    "pacia1716": 1,
+    "paciasp": 3,
+    "pacib": 3,
+    "pacibsp": 20255,
+    "paciza": 228,
+    "pacizb": 1,
+    "retaa": 3,
+    "retab": 17019
+  },
+  "native": {
+    "compilers": [
+      "clang",
+      "gcc"
+    ],
+    "replay": {
+      "bank2_offered": 0,
+      "first": {
+        "attempts": 1,
+        "bank0": 1605828608,
+        "bank1_lower": 0,
+        "head": 154337280,
+        "load_offset": 16793600,
+        "main": 8369733632,
+        "total": 9975562240,
+        "upper_withheld": 2064384,
+        "used": 23560192,
+        "window": 8369733632
+      },
+      "maps": 768,
+      "real_memory_bytes": null,
+      "seed": 26006280,
+      "synthetic": true,
+      "trace_sha256": "a3cec4c204086385c0b7f189019d724f50a97c7ad708ab9c40a45db98f5f9689",
+      "trials": 384
+    },
+    "tests": [
+      "pauth",
+      "transfer"
+    ],
+    "undefined_behavior_checks": true
+  },
+  "os_prelinked": false,
+  "protocol": {
+    "boot_services": "synthetic",
+    "native": "x86_64",
+    "object_target": "aarch64-pc-windows-msvc",
+    "production_run_xnu": true,
+    "request": 72,
+    "test_cases": 9
+  },
+  "target_device_executed": false
+}

@@ -6,7 +6,7 @@
   "actual_table_installed": null,
   "authorized_increment_bytes": 0,
   "bootable": false,
-  "coff_sha256": "a45af22e39b983c20d83101903b38d6b2dffe576d11d063355db3550c6abc236",
+  "coff_sha256": "183e18f26dac43318bb953558289e60e36b29fd654ef04ef17b7f9156a07e748",
   "device_verified": false,
   "firmware_changed": false,
   "header_guid_verified": true,

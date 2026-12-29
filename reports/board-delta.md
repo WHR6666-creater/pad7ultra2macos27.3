@@ -66,6 +66,12 @@
 
 [内存与表容量](memory/budget/sources.md) · [三套板级编译](arm-board/build.md) · [UEFI 对照编译](uefi-units/summary.md) · [XNU 局部编译](xnu-units/summary.md)
 
+## 第二次交接核对
+
+[O80 固件菜单](https://github.com/ayyy7128/Mu-XringO1/commit/286b21be2f79b110718b13fa9cd2d434d8576a6b)为 jinghu 添加可选的 UniXNU 和 DarwinBoot。随后一个提交更新启动槽信息的来源。主机复核 [应用与加载器接口](bringup/route.json)，未确认零售固件已有该路径。配套 KernelSU 功能用于 Android 内同步，尚无证据说明菜单需要 Root。
+
+[扩展内核](bringup/kernel.json)链接 26 个本板模块。[Windows 驱动的供电方向检查](bringup/direction.json)只对照反向供电判断，不使用别的机型的充电参数。详见[独立复核](../docs/bringup.md)。
+
 ## 配置保护
 
 主线 gitlink 与 components.toml 对 ArmCpu、ArmDTPlatform、GopFramebuffer、DarwinBoot 的提交记录均不同。使用父树 gitlink，保留冲突见 [schema.json](schema.json)。O1 SoC 层来自 violin 的 feeds，内部引用的小米上游为另一分支，不能覆盖 dijun-v-oss 的 O80 资料。

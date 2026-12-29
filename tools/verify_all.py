@@ -85,7 +85,9 @@ def clean():
                     "__pycache__", "*.bin", "*.dtb", "*.dll", "*.exe", "*.log", "private"
                 ),
             )
-        for file in ["repo-lock.json", "reports/platform.json", "reports/memory/source-delta.json"]:
+        for file in ["repo-lock.json", "reports/platform.json", "reports/memory/source-delta.json",
+                     "reports/xnu-host/link.json", *(p.relative_to(ROOT).as_posix()
+                     for p in (REPORT / "bringup").glob("*.json"))]:
             dest = path / file
             dest.parent.mkdir(exist_ok=True, parents=True)
             shutil.copyfile(ROOT / file, dest)
@@ -176,6 +178,9 @@ def main():
     # Check the Linux link receipt without reusing a local kernel or starting WSL.
     run("tools/xnu_host/evidence.py")
     run("tools/xnu_host/evidence.py --require-boot", 2)
+    run("-m tools.bringup.evidence")
+    run("-m tools.bringup.evidence --require-boot", 2)
+    run("-m tools.bringup.direction --check")
     run("tools/input_demo.py")
     run("tools/gop.py --input fixtures/input/gop-synthetic.json --out reports/input/gop.json")
     run(
@@ -289,6 +294,7 @@ def main():
         run("tools/rehearsal_sources.py")
         run("tools/tip_review.py")
         run("tools/uefi_sources.py")
+        run("-m tools.bringup.windows")
         run("tools/entry_source.py --sources")
         run("tools/entry_source.py --sources --require-target", 2)
         run("tools/hob_review.py --check-sources")

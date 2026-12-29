@@ -1,0 +1,35 @@
+{
+  "app_identifier_match": true,
+  "attempts": 3,
+  "bootable": false,
+  "default_macos_enabled": false,
+  "device_verified": false,
+  "firmware_executed": false,
+  "optional_volume_includes_both": true,
+  "payload_volume_verified": false,
+  "prior_map": {
+    "earlier": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+    "identical": [
+      "Platforms/Xiaomi/jinghuPkg/Library/MemoryMapLib/MemoryMapLib.c",
+      "Platforms/Xiaomi/jinghuPkg/jinghu.fdf",
+      "Silicon/Xring/O1Pkg/Include/O1DynamicRam.h"
+    ]
+  },
+  "protocol_identifier_match": true,
+  "protocol_revision": 2,
+  "ramdisk_published": false,
+  "references": {
+    "core": "bc32834191fd5708b6c8b925cc5646bff9af4aaf",
+    "darwin": "28bf7aead2e1aa5db8433c58db5d3c9bad8bc71d",
+    "mu": "286b21be2f79b110718b13fa9cd2d434d8576a6b",
+    "prelink": "a16e1e59edf494ceb82bf96279b5aa942d7d89e2"
+  },
+  "scope": "pinned-source-order",
+  "subsequent_menu": {
+    "commit": "f78cd0e96519a599ee89d1ab2446c45d2c2d318d",
+    "same_contract_checks": true,
+    "sha256": "eecef4de19251388025d2fe164edd8ffe23507e65d42a7f7037dd92daea156cf"
+  },
+  "ufs_release_before_route": true,
+  "usb_teardown_on_success": true
+}

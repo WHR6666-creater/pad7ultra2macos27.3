@@ -1,0 +1,20 @@
+{
+  "bootable": false,
+  "device_verified": false,
+  "links": 2,
+  "matching": {
+    "audit": {
+      "sha256": "16332edc7586b08ed1ab668f251c26feb4e4b272e6c3b4c941183e024f5f9cd5",
+      "size": 4574
+    },
+    "kernel": {
+      "sha256": "f83c6765a42db41104783fdd10df3c022c58261fbbec7bb441fa565edd5e5645",
+      "size": 22381808
+    },
+    "map": {
+      "sha256": "346ccc34171d1169fa4903d1f4518053c7c5a9b7b8ff27dfd8318965f923941a",
+      "size": 7716654
+    }
+  },
+  "separate_outputs": true
+}

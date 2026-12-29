@@ -1,0 +1,59 @@
+{
+  "build": "26C62",
+  "cache": {
+    "arch": "arm64e",
+    "darwin": "27.3.0",
+    "kind": "MH_FILESET",
+    "sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e",
+    "size": 124583936,
+    "xnu": "13432.61.2"
+  },
+  "code_executed_from_inputs": false,
+  "device_verified": false,
+  "identities": 198,
+  "installed": false,
+  "manifest_sha256": "3b4eb8111d79281024be86734bc0c92b6dffd9a7145017507db318837be50a50",
+  "members": {
+    "Cryptex1,AppTrustCache": {
+      "manifest_sha384_match": true,
+      "payload_size": 2112,
+      "sha256": "b74bfb096b4a4cdcaed2cfdbcad1a52a5c52e51fff1c3a4afe25a98a6d66fd64",
+      "size": 2135,
+      "type": "trca"
+    },
+    "Cryptex1,SystemTrustCache": {
+      "manifest_sha384_match": true,
+      "payload_size": 3480,
+      "sha256": "4ec3d016f52495a24994f192e4b0a7e64dad2272f33e424175135b6187de5148",
+      "size": 3503,
+      "type": "trcs"
+    },
+    "DeviceTree": {
+      "manifest_sha384_match": true,
+      "payload_size": 106558,
+      "sha256": "0b222bf170e47e5ca415c5fea244e524e9a427cd2a4436d50e4ba75b18f16c57",
+      "size": 106627,
+      "type": "dtre"
+    },
+    "KernelCache": {
+      "manifest_sha384_match": true,
+      "payload_size": 32746887,
+      "sha256": "05a8017b5cdc690daa491593dcd1bc8097126402cdfd1e3aad91c768b89a545e",
+      "size": 32747292,
+      "type": "krnl"
+    },
+    "StaticTrustCache": {
+      "manifest_sha384_match": true,
+      "payload_size": 445872,
+      "sha256": "d81cc8b4860ba40e8d85974235b0dacdacd48a5834d38edda70a29396e6e70de",
+      "size": 445897,
+      "type": "trst"
+    }
+  },
+  "product": "27.3",
+  "reference_board": "k114cap",
+  "reference_model": "Mac17,11",
+  "signature_validation_performed": false,
+  "verified_scope": "local-input-consistency",
+  "version_sha256": "55234f47dd7a884a53ed5c9c325934253b75da62790351701a210b4f35089400"
+}

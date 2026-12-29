@@ -1,0 +1,35 @@
+{
+  "arm64e_kexts": 369,
+  "bootable": false,
+  "bundles": 391,
+  "cache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e",
+  "compared_versions": 225,
+  "complete_abi_verified": false,
+  "device_verified": false,
+  "groups": {
+    "collection": {
+      "above_version": 0,
+      "below_floor": 0,
+      "declarations": 2903,
+      "outside_selection": 0,
+      "unique_versions": 225
+    },
+    "declared": {
+      "above_version": 0,
+      "below_floor": 0,
+      "declarations": 677,
+      "outside_selection": 0,
+      "unique_versions": 109
+    },
+    "upstream_profile": {
+      "above_version": 0,
+      "below_floor": 0,
+      "declarations": 606,
+      "outside_selection": 5,
+      "unique_versions": 107
+    }
+  },
+  "parser_sha256": "d1f38765aa3a0056e10604b509d41a85541bba20ec82ae0a2771be141eb8ad84",
+  "real_apple_payload_executed": false,
+  "system_prelinked": false
+}

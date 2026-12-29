@@ -60,3 +60,15 @@ python -B -m unittest discover -s tests -p test_pd_capture.py
 ```
 
 [五档表回放](../tools/charge_paths.py)的 `--input` 可以一次读入多份已导出的记录。结果仅保留于 `reports/private/power`。字段或来源矛盾时拒绝并覆盖本次旧结果，未知功率不补填。人工构造输入的功率读数只用于验证数据通道彼此独立。
+
+## 区分给平板充电和向外供电
+
+部分连接中，平板可能充当供电端。参考 [O1 Windows 驱动的电源方向判断](https://github.com/ayyy7128/O1-WoA-Drivers/blob/53150394898eae71ee6b1f9ccfbd0fa515a479e2/drivers/battery/o1batt_core.h#L899)，[回放工具](../tools/bringup/direction.py)把控制器方向、角色和外部表计分开。只读取已有记录。显示输出模式本身不能判断电流方向。已逐项对照 16,384 组状态组合和六种合成会话，见[核验结果](../reports/bringup/direction.json)。
+
+`python -B -m tools.bringup.direction --check` 可在无硬件时复查。另有同次脱敏记录时，使用 `--session` 和 `--direction` 分别指定会话和方向文件。方向文件需要如下字段。
+
+- `schema` 为 `o80-power-direction-1`。另有与会话一致的 `kind`、原始会话字节的 `session_sha256` 和按表计采样顺序排列的 `rows`。
+- 每行的 `sequence`、`generation`、`begin_ns`、`end_ns`、`exchange_sha256` 必须与对应区间一致。状态布尔量为 `controller_valid`、`pd_initialized`、`boost_active`、`boost_gpio` 和 `dp_mode`。另附两个字节字段 `cc_status`、`charger_status` 和 32 位 `pd_flags`。缺失状态可写 `null`。
+- `power_role` 取 `source`、`sink` 或 `unknown`。`meter_flow` 取 `into_tablet`、`out_of_tablet`、`idle` 或 `unknown`。
+
+如出现反向供电迹象或角色冲突，当前合同及这次连接后续的合同都不能用作充电证据。缺乏关键状态时单独标明证据不足。即使方向一致，也只说明该区间可以继续分析，不证明 65 W、长期功率或电池净充电量。

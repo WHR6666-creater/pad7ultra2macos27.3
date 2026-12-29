@@ -26,7 +26,7 @@
   "host_sha256": "257ec05b626301097c99c8702b478396df27ed9cd0e66546380d57b7ca1b4572",
   "invalid_buffers": 13,
   "media_accessed": false,
-  "object_sha256": "b09f1f3b4378ebfc53620dcaf6f9f392c2aba682327f98a99b0bc8e74133195d",
+  "object_sha256": "2902903b11319c81e799116a5d083afa5d2401447dd2549164da9adef935a2ae",
   "physical_memory_accessed": false,
   "proposal": "EfiACPIReclaimMemory",
   "provider": "EfiBootServicesData",

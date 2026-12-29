@@ -54,3 +54,19 @@ mach.development.*
 mach.release.*
 link.map
 *.dSYM/
+
+# Private restore inputs, comparison caches and user-mode tests
+*.im4p
+*.img4
+*.aea
+*.lzfse
+*.trustcache
+*.part
+*.elf
+*.kext/
+kernelcache.*
+BuildManifest.plist
+SystemVersion.plist
+
+# This private status note is outside the source delivery.
+/reports/bringup/index.html

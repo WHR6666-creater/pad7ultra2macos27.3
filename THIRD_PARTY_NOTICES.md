@@ -12,7 +12,11 @@
 | [jinghu-linux](https://github.com/ayyy7128/jinghu-linux)、[O1-WoA-Drivers](https://github.com/ayyy7128/O1-WoA-Drivers) | 设备识别、触控、显示及电源线索。对照提交的仓库许可为 MIT |
 | [MiCode](https://github.com/MiCode/Xiaomi_Kernel_OpenSource/tree/dijun-v-oss) | 从公开设备树及头文件中提取板级事实。逐文件查看 SPDX，未分发原厂设备树或内核 |
 | [Apple XNU](https://github.com/apple-oss-distributions/xnu)、[26C62 候选](https://github.com/myendless1/UniXNU) | 公共源码和结构布局对照。XNU 文件含 APSL 等许可声明，具体内容以对应提交为准 |
+| [XnuPrelink](https://github.com/UniXNU/XnuPrelink/tree/a16e1e59edf494ceb82bf96279b5aa942d7d89e2) | 本地使用只读解析部分核对参考缓存、依赖与接口。对照仓库许可为 BSD-2-Clause-Patent |
+| [QEMU](https://www.qemu.org/) | 本地 Ubuntu 的 8.2.2 用户态模拟器，仅运行独立测试程序。未分发工具或系统镜像 |
 | [libfdt](https://github.com/dgibson/dtc)、[Linux DTC](https://github.com/torvalds/linux/tree/v4.14/scripts/dtc) | 本地交叉校验，未随仓库分发源码或可执行文件 |
+
+[正式版核验](docs/bringup.md)中的 Apple 恢复包成员仅在本地读取。公开结果限于版本、摘要、大小、分类和统计等核对信息，不包含系统组件。
 
 详细依据见[环境记录](reports/environment.md)、[第一批版本锁](repo-lock.json)、[补充锁](reports/p1-lock.json)和[板级来源表](reports/board-delta.md)。[仓库索引](fixtures/repositories.json)仅供发现和复核。列入索引不表示项目已参与、授权或通过本板测试。
 

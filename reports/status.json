@@ -23,7 +23,7 @@
       "status": "implemented",
       "evidence": "reports/os/profiles.md",
       "blocked": [
-        "正式版检查样例仅通过解析，缺少授权系统输入、O80 运行期和接口证据"
+        "Apple 输入和本板内核的版本差异已确认，接口、完整组件预链接和 O80 运行期仍未验证"
       ]
     },
     {
@@ -502,11 +502,11 @@
       ]
     },
     {
-      "feature": "原版系统组件匹配、预链接与实机启动",
+      "feature": "正式组件预链接与实机启动",
       "status": "planned",
-      "evidence": "reports/next.md",
+      "evidence": "reports/bringup/extended-prelink.json",
       "blocked": [
-        "缺少已获授权的 26C62 组件和 ABI 核对、硬件资源证据及官方允许的启动与恢复路径"
+        "上游配置剩两个无直接名称的目标，完整依赖另缺一个具名接口。硬件条件和官方恢复路径未确认"
       ]
     },
     {
@@ -515,6 +515,70 @@
       "evidence": "reports/xnu-host/link.json",
       "blocked": [
         "主机合成回放，不代表硬件工作。目标版 IOUserServer 的三项输出缺少同版本 Xcode 对照"
+      ]
+    },
+    {
+      "feature": "26C62 恢复包七份本地输入和解压缓存一致性",
+      "status": "host-verified",
+      "evidence": "reports/bringup/restore.json",
+      "blocked": [
+        "未安装系统，未核实设备启动链信任状态"
+      ]
+    },
+    {
+      "feature": "原版组件声明版本和映像类型",
+      "status": "host-verified",
+      "evidence": "reports/bringup/bundles.json",
+      "blocked": [
+        "版本范围相符不保证接口布局一致。上游选集另有五条外部依赖"
+      ]
+    },
+    {
+      "feature": "26 模块 XNU 扩展内核与 50 个接口",
+      "status": "host-verified",
+      "evidence": "reports/bringup/kernel.json",
+      "blocked": [
+        "尚无板上注册与调用证据"
+      ]
+    },
+    {
+      "feature": "两轮独立扩展构建逐字节检查",
+      "status": "host-verified",
+      "evidence": "reports/bringup/repeat.json",
+      "blocked": [
+        "仅证明内核、链接表与审计文件可复算"
+      ]
+    },
+    {
+      "feature": "UEFI 入口和 v2 请求链",
+      "status": "host-verified",
+      "evidence": "reports/bringup/route.json",
+      "blocked": [
+        "仍无实机启动卷、UEFI 执行与设备树证据"
+      ]
+    },
+    {
+      "feature": "真实内核元数据与合成 EFI 交接回放",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "动态分配、固件与 XNU 实际接管未测"
+      ]
+    },
+    {
+      "feature": "XRING O1 十核记录与 ARM64 指针认证回调",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "仅运行自编用户态测试。尚无十核真实能力和认证上下文证据"
+      ]
+    },
+    {
+      "feature": "PD 与 PPS 记录的反向供电排除",
+      "status": "host-verified",
+      "evidence": "reports/bringup/direction.json",
+      "blocked": [
+        "未实测任一充电协议、持续功率或电池温度"
       ]
     }
   ],
@@ -557,6 +621,18 @@
         9729130496
       ],
       "actual_kernel_offset": null
+    },
+    "linked_layout_16k": {
+      "kind": "synthetic",
+      "kernel_sha256": "f83c6765a42db41104783fdd10df3c022c58261fbbec7bb441fa565edd5e5645",
+      "load_offset_from_main_bytes": 16793600,
+      "window_bytes": 8369733632,
+      "bank0_candidate_bytes": 1605828608,
+      "bank2_candidate_bytes": 0,
+      "total_before_head_bytes": 9975562240,
+      "head_bytes": 154337280,
+      "total_after_head_bytes": 9821224960,
+      "measured_on_device": false
     }
   },
   "official_compiler": {

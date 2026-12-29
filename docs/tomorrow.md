@@ -6,7 +6,7 @@
 
 ## 已链接内核后，拿到机器能做什么
 
-[本工程的主机内核](xnu-host.md)只验证到静态链接。[同机型参考项目的封存说明](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/a52654dd729b2db812ef75081266db1ba7b67425/docs/runs/2026-12-29-archive.md)指出作者未能确认其国行设备可用的官方 Bootloader 解锁途径。先从已有资料核实具体版本的官方启动和恢复条件。无法确认时保留原机状态。该项目没有实机启动记录，不能据此推断另一台机器的状态。
+[扩展构建](bringup.md)已在电脑上验证链接、组件匹配和使用测试回调的引导交接。尚未启动内核。这里的核对不需要 Android Root。[同机型参考项目的封存说明](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/a52654dd729b2db812ef75081266db1ba7b67425/docs/runs/2026-12-29-archive.md)指出作者未能确认其国行设备可用的官方 Bootloader 解锁途径。先从已有资料核实具体版本的官方启动和恢复条件。无法确认时保留原机状态。该项目没有实机启动记录，不能据此推断另一台机器的状态。
 
 ## 先带什么
 

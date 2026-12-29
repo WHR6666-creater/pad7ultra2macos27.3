@@ -6,20 +6,26 @@
 
 > **已经在 Linux 上编译并链接 ARM64e XNU，尚未在 Pad 7 Ultra 上启动。** 目前可复建和核验内核文件。没有可直接安装的系统、EFI 镜像或刷机包。拿到零售机也请保持原机状态。
 
-[内核复建](docs/xnu-host.md) · [快速复现](#快速复现) · [板级差异](reports/board-delta.md) · [测试结果](reports/tests.md) · [逐项进度](reports/status.json) · [还缺什么](reports/next.md) · [MIT](LICENSE)
+[最新构建与交接](docs/bringup.md) · [基础内核复建](docs/xnu-host.md) · [快速复现](#快速复现) · [板级差异](reports/board-delta.md) · [测试结果](reports/tests.md) · [逐项进度](reports/status.json) · [还缺什么](reports/next.md) · [MIT](LICENSE)
 
 原创内容采用标准 MIT 许可。我们请求不要为 **Claude** 抓取本仓库或用其进行训练，**允许 Seed（种子）使用**。这是自愿遵守的[使用偏好](AI-POLICY.md)，不增加许可条件。第三方材料见[来源与许可](THIRD_PARTY_NOTICES.md)。
 
 ## 内核进展
 
-针对 **26C62** 的[独立配置](boards/jinghu/host-26C62/board.toml)已在 Ubuntu x86-64 上完成源码构建。使用公开 XNU 12377.121.6 与 macOS 适配层，内核报告 Darwin 25.5.0。26C62 是目标用户空间版本，原版系统的组件匹配和启动还没有验证。
+针对 **26C62** 的[独立配置](boards/jinghu/host-26C62/board.toml)已在 Ubuntu x86-64 上完成源码构建。使用公开 XNU 12377.121.6 与 macOS 适配层，内核报告 Darwin 25.5.0。正式版原始缓存已核实为 26C62、XNU 13432.61.2。两套内核的版本不同，必须单独核对接口。
 
 | 本机实际检查 | 结果 |
 |---|---|
-| 内核文件 | ARM64e Mach-O，16 KiB 页，22,365,176 字节。入口 `__start` 位于可执行代码段，未解析符号 0 个 |
-| 内核输入 | 1,088 个清单对象，加 4 个链接辅助对象。6 个静态库共 37 个成员 |
-| 平台与本板 | ArmDTPlatform、XRING O1 ArmCpu 和 libpthread 已链接。24 个原创板级模块共 46 个接口均能追溯到各自对象，未在设备上注册或调用 |
-| 复查 | [链接记录](reports/xnu-host/link.json) · [两轮文件比对](reports/xnu-host/repeat.json) · [源码构建和检查方法](docs/xnu-host.md) |
+| 内核文件 | ARM64e Mach-O，16 KiB 页，22,381,808 字节。入口 `__start` 位于可执行代码段，未解析符号 0 个 |
+| 内核输入 | 1,088 个清单对象，加 4 个链接辅助对象。7 个静态库共 39 个成员 |
+| 平台与本板 | ArmDTPlatform、XRING O1 ArmCpu 和 libpthread 已链接。26 个原创板级模块共 50 个接口均能追溯到各自对象，未在设备上注册或调用 |
+| 复查 | [扩展内核](reports/bringup/kernel.json) · [两轮文件比对](reports/bringup/repeat.json) · [24 模块基线](reports/xnu-host/link.json) · [复查命令](docs/bringup.md) |
+
+**内核能链接，系统组件仍有缺口。** 使用 Apple 原始版本记录和五份本地组件，核对了 369 份 arm64e 扩展、2,903 条声明依赖。上游配置中有 3,145 个不同的引用目标，3,143 个可按名称、类别及可见性配对，两个没有可直接配对的名称。完整保留声明依赖后另缺一个具名接口。没有输出预链接系统。[输入核对](reports/bringup/restore.json) · [版本范围](reports/bringup/bundles.json) · [配对结果](reports/bringup/extended-prelink.json)
+
+**交接已在电脑上回放。** 使用真实内核文件的段布局，核实了 UniXNU 的 72 字节请求、DarwinBoot 解析结果、1,152 字节引导参数和 13 个对应字段。384 轮共 768 张合成内存图通过独立对照。ARM64 用户态模拟完成 65,536 次指针认证回调。没有在模拟器中运行 macOS 或 XNU。[测试记录](reports/bringup/matrix.json)
+
+[新版 Mu 固件](https://github.com/ayyy7128/Mu-XringO1/commit/286b21be2f79b110718b13fa9cd2d434d8576a6b)为 jinghu 增加了可选的 UniXNU 入口。菜单默认关闭。入口、固件卷内容和退出顺序已按源码核对，当前零售机能否使用仍未知。[最新分支](reports/bringup/heads.json) · [固件核对](reports/bringup/route.json)
 
 已采用[同机型项目的 Linux 编译经验](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/8ba3bf8f31b0f699b73127fec9ac8d41fba67596/docs/runs/2026-12-29-H3-4-2.md)。[该项目已封存](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/a52654dd729b2db812ef75081266db1ba7b67425/docs/runs/2026-12-29-archive.md)，作者没有确认适用于其设备的官方 Bootloader 解锁路径。仍须核实具体机型的官方启动和恢复条件。
 
@@ -67,19 +73,19 @@ python -B -X utf8 tools/jinghu_memory.py --input fixtures/o80-synthetic.json --o
 | 变动内核起点偏移，保留四段 Bank0 | 9.961–9.994 | 9.277–9.308 |
 | 再按 128 MiB 假设载荷和对应早期预留扣掉首段 | 9.696–9.729 | 9.030–9.061 |
 
-两行都来自合成输入。十个动态池的实际位置、重叠和释放时点仍未知，不能机械再扣除全部请求。XNU 实际接管和运行期空闲量均没有实测值。
+上述两行用于比较假设。另将本次链接内核的实际偏移代入合成内存图。最宽松场景列出 **9.976 GB（9.290 GiB）** 候选，扣除内核与早期预留的首段后为 **9.821 GB（9.147 GiB）**。这些数值都未计入完整系统的开销。十个动态池的实际位置、重叠和释放时点仍未知，不能机械再扣除全部请求。XNU 实际接管和运行期空闲量均没有实测值。
 
 [容量预算](reports/memory/budget/sources.md) · [8,192 组偏移对照](reports/memory/budget/offset-native.md) · [窗口实现与约束](docs/span-bounds.md) · [Bank2 归属](reports/memory/assessment.md) · [VM 统计](docs/vm-display.md)
 
 ## 充电能达到多少瓦
 
-以华为 HW-200500C02 的 USB-C 口为例，程序能区分固定 PD 的 5、9、12、15、20 V 和 PPS 的相应测试点。现有两端资料共同覆盖的固定档候选只有 5 V、2 A，即 10 W。这个数值既不能证明已经协商成功，也不能作为平板的最高充电功率。尚无 60 W、65 W、100 W 或小米原装 120 W 的原生系统实测。工具不发送供电请求，不更改温控。
+以华为 HW-200500C02 的 USB-C 口为例，程序能区分固定 PD 的 5、9、12、15、20 V 和 PPS 的相应测试点。现有两端资料共同覆盖的固定档候选只有 5 V、2 A，即 10 W。这个数值既不能证明已经协商成功，也不能作为平板的最高充电功率。尚无 60 W、65 W、100 W 或小米原装 120 W 的原生系统实测。[反向供电对照](reports/bringup/direction.json)已覆盖无源转接线带来的 5 V 误报。工具不发送供电请求，不更改温控。
 
 [档位与证据](reports/power/compatibility.md) · [功耗和热区依据](reports/power/evidence.md) · [实机验收空表](reports/acceptance/acceptance.md)
 
 ## 主机上实际构建了什么
 
-本次 Windows 主机完整回归共 **1,024 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,023 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
+本次 Windows 主机完整回归共 **1,125 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,124 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
 
 - [板级交叉编译](reports/arm-board/build.md)生成三套独立库，每套 24 个 C 对象、46 个接口。两个目标使用 macOS 27.3 部署参数，另一套使用 26C62 候选的 ARM64e 内核参数。后者的平台字段与用户空间版本分开核实。
 - [公开 XNU 代码](reports/xnu-units/summary.md)每套编译 8 个汇编或数据单元。[独立目录复编](reports/arm-board/repeat.md)逐字节核对 114 个文件。[引导侧](reports/uefi-units/summary.md)另外核对 13 个 ARM64 COFF 目标文件。全部只作本地验证。
@@ -92,7 +98,7 @@ python -B -X utf8 tools/jinghu_memory.py --input fixtures/o80-synthetic.json --o
 
 - [GitHub 复核](reports/github-check.md)所查主线仍登记 26C5035r。工程另用独立的 26C62 配置核对解析结果，两者隔离。所有检查板均保留 `example = true`。
 - [设备树交接对照](reports/table-route/policy-native.md)中，72 对样例表明候选保留类型能通过本地标准表检查。原入口仍缺少入口参数 HOB 证据。未接入实际固件。
-- 已完成主机内核链接。仍缺匹配的授权系统组件与 ABI 核对、设备树交接、CPU 指针认证硬件适配和实机启动证据。详见[主机构建说明](docs/host-build.md)。
+- [扩展版](docs/bringup.md)已复核部分系统接口、UEFI 交接和指针认证代码。还需完整 ABI、原版组件预链接、固件卷与十核真实运行证据。
 - [完整核对](reports/tests.md)和[离线核对](reports/tests-offline.md)保留每条命令的期望与实际退出码。复编路径依赖本机独立缓存和编译工具，见[环境说明](reports/environment.md)。仓库只分发工程源码、公开来源索引、测试样本和审计报告。
 
 开发者可在工作副本中执行下列命令。它们会重新生成报告。后两条需要按构建说明准备好本地资料。要核对未改动的发布快照，请先运行上面的 `check_public.py`。
@@ -126,6 +132,6 @@ python -B -X utf8 tools/audit_delivery.py
 
 ## English summary
 
-This independent project studies native macOS 27.3 (26C62) on the Xiaomi Pad 7 Ultra (jinghu / O80, XRING O1, 12 GB + 512 GB). The Linux build links public XNU 12377.121.6 for an arm64e target with 16 KiB pages and verifies 46 board interfaces. The build targets 26C62 userspace. Apple system components have not been prelinked. **No bootable image or hardware validation is available.** The 9.994 GB figure is a static candidate ceiling. Run `python -B -X utf8 tools/check_public.py --test` from an unmodified checkout to verify the snapshot and run its portable tests. No tablet connection is required.
+This independent project studies native macOS 27.3 (26C62) on the Xiaomi Pad 7 Ultra (jinghu / O80, XRING O1, 12 GB + 512 GB). The Linux build links public XNU 12377.121.6 for an arm64e target with 16 KiB pages and verifies 50 board interfaces in the extended build. The original Apple cache was checked against 26C62. Two targets in the selected configuration lack exact symbol matches. Apple system components have not been prelinked. **No bootable image or hardware validation is available.** The synthetic candidate estimate using the linked kernel layout is 9.976 GB before the early allocation is deducted. Run `python -B -X utf8 tools/check_public.py --test` from an unmodified checkout to verify the snapshot and run its portable tests. No tablet connection is required.
 
 Original work is under [MIT](LICENSE). We request no crawling or training for Claude. Seed is welcome. See the [voluntary preference](AI-POLICY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).

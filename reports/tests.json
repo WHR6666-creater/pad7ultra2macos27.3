@@ -75,6 +75,24 @@
       "ok": true
     },
     {
+      "command": "python -m tools.bringup.evidence",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python -m tools.bringup.evidence --require-boot",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python -m tools.bringup.direction --check",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
       "command": "python tools/input_demo.py",
       "expected": 0,
       "actual": 0,
@@ -621,6 +639,12 @@
       "ok": true
     },
     {
+      "command": "python -m tools.bringup.windows",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
       "command": "python tools/entry_source.py --sources",
       "expected": 0,
       "actual": 0,
@@ -931,8 +955,8 @@
       "expected": 0,
       "actual": 0,
       "ok": true,
-      "total": 1024,
-      "passed": 1024,
+      "total": 1125,
+      "passed": 1125,
       "failed": 0,
       "skipped": 0,
       "dtc_comparison": true,
@@ -943,8 +967,8 @@
       "expected": 0,
       "actual": 0,
       "ok": true,
-      "total": 1024,
-      "passed": 1024,
+      "total": 1125,
+      "passed": 1125,
       "failed": 0,
       "skipped": 0,
       "dtc_comparison": true,
@@ -953,9 +977,9 @@
     }
   ],
   "dtc_binary_sha256": "a2a37cb9cd2f2cad7541c6d117a37210c7687844d61a9a35b95fa39debb3382a",
-  "input_files": 434,
-  "input_sha256": "1e042dd99fb3a1ab492682cdd94dcef728bcddb8501eb80bdda343b640f2f5dc",
+  "input_files": 476,
+  "input_sha256": "c25539fdb80f0cacc7c20d8a1a4e098c9cc05d789c43e29426bd0faaf78b58d6",
   "inputs_changed": [],
   "ok": true,
-  "completed_utc": "2026-12-29T10:38:36+00:00"
+  "completed_utc": "2026-12-29T14:37:46+00:00"
 }

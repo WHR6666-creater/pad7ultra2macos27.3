@@ -1,7 +1,7 @@
 """Check internal links, test results, provenance and export boundaries without staging files."""
 
 from pathlib import Path
-import hashlib, json, re, tomllib, subprocess
+import hashlib, json, re, tomllib, subprocess, sys
 
 if __package__:
     from . import audit_rehearsal as rehearsal
@@ -40,7 +40,8 @@ def main():
         check(p.resolve().is_relative_to(ROOT), "path escape")
         check(
             not name.startswith(("refs/", "private/", "reports/private/", "build/"))
-            and not p.name.startswith("mach.development.")
+            and not p.name.startswith(("mach.development.", "kernelcache."))
+            and p.name not in ("BuildManifest.plist", "SystemVersion.plist")
             and p.suffix.lower()
             not in {
                 ".dtb",
@@ -52,6 +53,14 @@ def main():
                 ".obj",
                 ".log",
                 ".ipsw",
+                ".im4p",
+                ".img4",
+                ".aea",
+                ".lzfse",
+                ".part",
+                ".elf",
+                ".trustcache",
+                ".kext",
                 ".img",
                 ".pyc",
                 ".macho",
@@ -104,6 +113,7 @@ def main():
                 "reports/rehearsal/",
                 "reports/refresh-20261229/",
                 "reports/tip-20261229/",
+                "reports/bringup/",
             )
         ) or name in (
             "README.md",
@@ -280,11 +290,16 @@ def main():
     link = read("reports/xnu-host/link.json")
     kernel_digest = evidence.verify(link)
     compare.validate_receipt(link, read("reports/xnu-host/repeat.json"))
+    subprocess.run([sys.executable, "-B", "-m", "tools.bringup.evidence"], cwd=ROOT, check=True)
+    extended = read("reports/bringup/kernel.json")
     milestones = rehearsal.verify(suites)
     summary = dict(
         status="host-verified",
         milestones=milestones,
         linked_kernel_sha256=kernel_digest,
+        extended_kernel_sha256=extended["kernel"]["sha256"],
+        arm_user_tests_emulated=True,
+        system_prelinked=False,
         target_executed=False,
         bootable=False,
         device_accessed=False,

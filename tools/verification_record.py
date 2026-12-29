@@ -20,7 +20,7 @@ IGNORE = {".pyc", ".pyd", ".dtb", ".bin", ".exe", ".dll", ".log", ".obj", ".a", 
 def manifest(root=ROOT):
     base = root.resolve()
     paths = [base / s for s in EXTRA if (base / s).is_file()]
-    for key in ("rehearsal", "refresh-20261229", "tip-20261229"):
+    for key in ("rehearsal", "refresh-20261229", "tip-20261229", "bringup"):
         paths.extend((base / "reports" / key).glob("*.json"))
     for name in DIRS:
         group = base / name

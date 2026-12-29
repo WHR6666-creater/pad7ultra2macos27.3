@@ -52,6 +52,6 @@ python -B -X utf8 tools/repeat_build.py
 ## 从主机链接到设备启动仍缺什么
 
 - Windows 下的 Zig 仍只用于对象检查。另一套 Ubuntu 环境已从源码构建带 XNU 内建函数的 Clang、生成头和链接工具，[终链与复编](xnu-host.md)保留独立记录。没有取得匹配的 Xcode、专有 SDK 或预链接组件。另见[UniXNU 构建条件](https://unixnu.com/guide/requirements)和[macOS 说明](https://unixnu.com/porting/macos)。
-- 未取得获授权的 26C62 产物清单、真实组件摘要、用户空间与内核 ABI 观测。主线 26C5035r、候选 26C62 和一加更新使用的 26C91 分别报告。没有获取系统镜像、密钥或设备固件。
+- 已核对[26C62 版本清单和五份原始组件](bringup.md)。未完成系统预链接，仍缺用户空间与内核 ABI 观测。主线 26C5035r、候选 26C62 和一加更新使用的 26C91 分别报告。本工程不分发 Apple 组件、密钥或设备固件。
 - 当前 CPU 参数、内存范围、GOP 和 DMA 日志均为合成数据。未采用猜测的 MMIO、IRQ、启动槽、分区、卷标识、时钟或设备树值。O80 的 [FDT 和入口 HOB](entry-source.md) 与 [UEFI 表类型](table-route.md)尚有独立缺口。确认用户设备规格也不会解除这些阻断。
 - 设备启动、内存长期稳定性、WindowServer、Mali G925 硬件合成、120 Hz、深睡恢复、应用、日常功耗和真实充电均未验证。设备操作需要另外授权。
