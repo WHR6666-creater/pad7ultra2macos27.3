@@ -11,7 +11,7 @@ import tempfile
 import tomllib
 from types import ModuleType
 
-from . import prelink, restore, sources
+from . import edges, prelink, restore, sources
 from .restore import require
 
 VERSION_SOURCE = "d1f38765aa3a0056e10604b509d41a85541bba20ec82ae0a2771be141eb8ad84"
@@ -122,7 +122,14 @@ def run():
         counts, texts = declarations(rows, graph, group)
         groups[label] = counts
         versions.update(texts)
+    require(prelink.KERNEL in cache.entries and
+            sum(c[0] == 0x80000035 for c in cache.commands) == len(cache.entries),
+            "ambiguous reference inventory")
+    owner = prelink.regions(reader.Image, raw, cache.entries)
+    pairs = edges.census(cache.fixups(), owner, set(cache.entries) - {prelink.KERNEL})
+    observations = edges.compare(pairs, graph, selected, declared)
     return dict(groups=groups, bundles=len(rows), real_apple_payload_executed=False,
+                references=observations,
                 cache_sha256=restore.CACHE[1], parser_sha256=VERSION_SOURCE,
                 compared_versions=native_parser(Path("/version.c"), versions),
                 arm64e_kexts=verify_images(raw, cache, reader.Image, rows),

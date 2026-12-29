@@ -21,7 +21,7 @@
 | 平台与本板 | ArmDTPlatform、XRING O1 ArmCpu 和 libpthread 已链接。26 个原创板级模块共 50 个接口均能追溯到各自对象，未在设备上注册或调用 |
 | 复查 | [扩展内核](reports/bringup/kernel.json) · [两轮文件比对](reports/bringup/repeat.json) · [24 模块基线](reports/xnu-host/link.json) · [复查命令](docs/bringup.md) |
 
-**内核能链接，系统组件仍有缺口。** 使用 Apple 原始版本记录和五份本地组件，核对了 369 份 arm64e 扩展、2,903 条声明依赖。上游配置中有 3,145 个不同的引用目标，3,143 个可按名称、类别及可见性配对，两个没有可直接配对的名称。完整保留声明依赖后另缺一个具名接口。没有输出预链接系统。[输入核对](reports/bringup/restore.json) · [版本范围](reports/bringup/bundles.json) · [配对结果](reports/bringup/extended-prelink.json)
+**内核能链接，系统组件仍有缺口。** 使用 Apple 原始版本记录和五份本地组件，核对了 369 份 arm64e 扩展、2,903 条声明依赖。上游配置中有 3,145 个不同的引用目标，3,143 个可按名称、类别及可见性配对，两个没有可直接配对的名称。91 项选集中，指向选集外的 5 条声明都有原始引用，共 8 处。按记录的跨组件引用追踪两轮，得到与全部声明依赖完全相同的 99 项。完整保留声明依赖后另缺一个具名接口。没有输出预链接系统。[输入核对](reports/bringup/restore.json) · [版本范围与跨组件引用](reports/bringup/bundles.json) · [配对结果](reports/bringup/extended-prelink.json)
 
 **交接已在电脑上回放。** 使用真实内核文件的段布局，核实了 UniXNU 的 72 字节请求、DarwinBoot 解析结果、1,152 字节引导参数和 13 个对应字段。384 轮共 768 张合成内存图通过独立对照。ARM64 用户态模拟完成 65,536 次指针认证回调。没有在模拟器中运行 macOS 或 XNU。[测试记录](reports/bringup/matrix.json)
 
@@ -85,7 +85,7 @@ python -B -X utf8 tools/jinghu_memory.py --input fixtures/o80-synthetic.json --o
 
 ## 主机上实际构建了什么
 
-本次 Windows 主机完整回归共 **1,125 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,124 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
+本次 Windows 主机完整回归共 **1,141 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,140 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
 
 - [板级交叉编译](reports/arm-board/build.md)生成三套独立库，每套 24 个 C 对象、46 个接口。两个目标使用 macOS 27.3 部署参数，另一套使用 26C62 候选的 ARM64e 内核参数。后者的平台字段与用户空间版本分开核实。
 - [公开 XNU 代码](reports/xnu-units/summary.md)每套编译 8 个汇编或数据单元。[独立目录复编](reports/arm-board/repeat.md)逐字节核对 114 个文件。[引导侧](reports/uefi-units/summary.md)另外核对 13 个 ARM64 COFF 目标文件。全部只作本地验证。

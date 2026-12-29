@@ -31,5 +31,65 @@
   },
   "parser_sha256": "d1f38765aa3a0056e10604b509d41a85541bba20ec82ae0a2771be141eb8ad84",
   "real_apple_payload_executed": false,
+  "references": {
+    "beyond_declared": 0,
+    "declared_not_reached": 0,
+    "from_original_kernel": 71586,
+    "groups": {
+      "collection": {
+        "additional_per_wave": [],
+        "cross_pairs": 787,
+        "cross_sites": 47712,
+        "declared_outside_observed": 0,
+        "declared_outside_unobserved": 0,
+        "kernel_sites": 685198,
+        "outside_pairs": 0,
+        "outside_providers": 0,
+        "outside_sites": 0,
+        "outside_without_direct_declaration": 0,
+        "pairs_without_direct_declaration": 17,
+        "reachable": 391,
+        "self_sites": 213062,
+        "sites_without_direct_declaration": 120
+      },
+      "declared": {
+        "additional_per_wave": [],
+        "cross_pairs": 148,
+        "cross_sites": 7530,
+        "declared_outside_observed": 0,
+        "declared_outside_unobserved": 0,
+        "kernel_sites": 276613,
+        "outside_pairs": 0,
+        "outside_providers": 0,
+        "outside_sites": 0,
+        "outside_without_direct_declaration": 0,
+        "pairs_without_direct_declaration": 0,
+        "reachable": 99,
+        "self_sites": 98386,
+        "sites_without_direct_declaration": 0
+      },
+      "upstream_profile": {
+        "additional_per_wave": [
+          4,
+          4
+        ],
+        "cross_pairs": 124,
+        "cross_sites": 6535,
+        "declared_outside_observed": 5,
+        "declared_outside_unobserved": 0,
+        "kernel_sites": 245871,
+        "outside_pairs": 5,
+        "outside_providers": 4,
+        "outside_sites": 8,
+        "outside_without_direct_declaration": 0,
+        "pairs_without_direct_declaration": 0,
+        "reachable": 99,
+        "self_sites": 94603,
+        "sites_without_direct_declaration": 0
+      }
+    },
+    "recorded_sites": 1017558,
+    "same_members_as_declared": true
+  },
   "system_prelinked": false
 }

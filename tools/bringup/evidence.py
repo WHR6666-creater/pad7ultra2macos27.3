@@ -121,6 +121,40 @@ def verify_dependencies(a, b, versions):
                 (r["bundles"], r["with_image"], v["declarations"], v["outside_selection"],
                  r["reference_sites"], r["unique_targets"], r["code"], r["data"], r["strict_blockers"],
                  r["unnamed"]) == totals, "unaccounted interface gap")
+    verify_links(versions["references"], a["counts"], versions["groups"])
+
+
+def verify_links(refs, summaries, versions):
+    """Reconcile disjoint site classes with both independent declaration and kernel totals."""
+    expected = {
+        # intra-image, cross-image sites, pairs, outside sites, pairs, providers, indirect pairs/sites, waves
+        "collection": (213062, 47712, 787, 0, 0, 0, 17, 120, []),
+        "declared": (98386, 7530, 148, 0, 0, 0, 0, 0, []),
+        "upstream_profile": (94603, 6535, 124, 8, 5, 4, 0, 0, [4, 4]),
+    }
+    require(set(refs) == {"recorded_sites", "from_original_kernel", "groups", "beyond_declared",
+                          "declared_not_reached", "same_members_as_declared"} and
+            set(refs["groups"]) == set(expected), "reference groups")
+    require(refs["same_members_as_declared"] is True and
+            equal([refs["recorded_sites"], refs["from_original_kernel"], refs["beyond_declared"],
+                   refs["declared_not_reached"]], [1017558, 71586, 0, 0]), "reference collection")
+    for label, data in expected.items():
+        own, cross, pairs, outside, outside_pairs, providers, indirect, sites, waves = data
+        kernel = summaries[label]
+        observed = refs["groups"][label]
+        required = dict(self_sites=own, kernel_sites=kernel["reference_sites"], cross_sites=cross,
+                        cross_pairs=pairs, outside_sites=outside, outside_pairs=outside_pairs,
+                        outside_providers=providers, declared_outside_observed=outside_pairs,
+                        declared_outside_unobserved=0, outside_without_direct_declaration=0,
+                        pairs_without_direct_declaration=indirect, sites_without_direct_declaration=sites,
+                        additional_per_wave=waves, reachable=kernel["bundles"] + sum(waves))
+        require(equal(observed, required) and versions[label]["outside_selection"] == outside_pairs,
+                "reference counts changed")
+    all_rows = refs["groups"]["collection"]
+    require(all_rows["self_sites"] + all_rows["kernel_sites"] + all_rows["cross_sites"] +
+            refs["from_original_kernel"] == refs["recorded_sites"] and
+            refs["groups"]["upstream_profile"]["reachable"] == summaries["declared"]["bundles"],
+            "inconsistent reference accounting")
 
 
 def verify_route(row):

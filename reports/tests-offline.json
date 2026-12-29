@@ -463,8 +463,8 @@
       "expected": 0,
       "actual": 0,
       "ok": true,
-      "total": 1125,
-      "passed": 1125,
+      "total": 1141,
+      "passed": 1141,
       "failed": 0,
       "skipped": 0,
       "dtc_comparison": true,
@@ -475,8 +475,8 @@
       "expected": 0,
       "actual": 0,
       "ok": true,
-      "total": 1125,
-      "passed": 1125,
+      "total": 1141,
+      "passed": 1141,
       "failed": 0,
       "skipped": 0,
       "dtc_comparison": true,
@@ -485,9 +485,9 @@
     }
   ],
   "dtc_binary_sha256": "a2a37cb9cd2f2cad7541c6d117a37210c7687844d61a9a35b95fa39debb3382a",
-  "input_files": 476,
-  "input_sha256": "c25539fdb80f0cacc7c20d8a1a4e098c9cc05d789c43e29426bd0faaf78b58d6",
+  "input_files": 478,
+  "input_sha256": "72dd50d9712273f4adda46c5e85d7930085367bed8d76cba27aef03716ea4f36",
   "inputs_changed": [],
   "ok": true,
-  "completed_utc": "2026-12-29T14:38:48+00:00"
+  "completed_utc": "2026-12-29T14:56:39+00:00"
 }
