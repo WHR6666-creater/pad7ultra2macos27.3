@@ -4,6 +4,7 @@
 
 #include "JinghuBoot.h"
 #include "JinghuMemory.h"
+#include "O80Capacity.h"
 
 #ifdef __cplusplus
 extern "C" {
@@ -77,6 +78,11 @@ typedef struct {
 O80TransferStatus o80_transfer_layout(const O80Plan *plan, O80Layout *layout);
 O80TransferStatus o80_transfer_replay(const O80Plan *plan, O80ReadMap read_map, O80TryExit try_exit,
                                       void *ctx, O80Scratch *scratch, O80Transfer *out);
+/* The legacy call stays capped at the original 12 GiB layout. This entry
+ * additionally requires independent inventory evidence from the same boot. */
+O80TransferStatus o80_profile_replay(const O80Plan *plan, const O80Inventory *inventory,
+                                     O80ReadMap read_map, O80TryExit try_exit,
+                                     void *ctx, O80Scratch *scratch, O80Transfer *out);
 #ifdef __cplusplus
 }
 #endif

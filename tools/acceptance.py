@@ -9,8 +9,10 @@ from pathlib import Path
 
 if __package__:
     from .os_records import digest, parse_json, publish, read_bytes
+    from . import variants
 else:
     from os_records import digest, parse_json, publish, read_bytes
+    import variants
 
 # Procedures describe future evidence requirements, not actions taken by this tool.
 CASES = {
@@ -53,6 +55,18 @@ TARGET = {
     "soc": "XRING O1", "execution": "native XNU", "arch": "arm64",
     "ProductVersion": "27.3", "ProductBuildVersion": "26C62",
 }
+SUPPORTED_TARGETS = tuple(dict(TARGET, ram_sku_gb=r, storage_sku_gb=s) for r, s in variants.PAIRS)
+
+
+def is_supported(target):
+    return (type(target) is dict and target in SUPPORTED_TARGETS and
+            all(type(target[k]) is type(v) for k, v in TARGET.items()))
+
+
+def sku_label(target):
+    return f"{target['ram_sku_gb']} GB + " + ("1 TB" if target['storage_sku_gb'] == 1024 else "512 GB")
+
+
 # Nameplate values classify the adapter and never supply negotiated or measured power.
 ADAPTERS = {
     "xiaomi_120": ("小米原装 120 W", ("unknown", "USB-A", "USB-C")),
@@ -139,8 +153,7 @@ def validate(doc):
     _require(type(doc["schema_version"]) is int and doc["schema_version"] == 1, "record.schema")
     kind = doc["kind"]
     _require(kind in ("template", "synthetic", "observation"), "record.kind")
-    _require(doc["target"] == TARGET
-             and all(type(doc["target"][k]) is type(v) for k, v in TARGET.items()), "record.target")
+    _require(is_supported(doc["target"]), "record.target")
     _require(doc["protection_policy"] == "oem_unchanged", "record.protection_policy")
     _require(isinstance(doc["observations"], list) and isinstance(doc["power"], list), "record.lists")
     if kind == "template":
@@ -175,7 +188,7 @@ def validate(doc):
         cases.append({"case": name, "procedure": procedure, "level": "planned",
                       "blocked": blockers, "observations": rows})
     return {
-        "schema_version": 1, "kind": kind, "target": TARGET.copy(), "record_valid": True,
+        "schema_version": 1, "kind": kind, "target": doc["target"].copy(), "record_valid": True,
         "status": "blocked", "device_verified": False, "protection_policy": "oem_unchanged",
         "cases": cases, "power": power,
     }
@@ -187,7 +200,7 @@ def render(data):
         return "\n".join([*lines, "输入无效，本次记录已阻断。", ""])
     lines += [
         f"输入为 {data['kind']}，共 {len(data['cases'])} 项。所有项目均待实机核验。",
-        "目标为 O80 12 GB + 512 GB 原生 macOS 27.3 正式版 26C62。下表仅列验收标准，未执行设备、账户或网络操作。", "",
+        f"目标为 O80 {sku_label(data['target'])} 原生 macOS 27.3 正式版 26C62。下表仅列验收标准，未执行设备、账户或网络操作。", "",
         "| 项目 | 待核内容 | 等级 | 阻断原因 |", "| --- | --- | --- | --- |",
     ]
     for row in data["cases"]:

@@ -1,0 +1,44 @@
+{
+  "blocked": [
+    "no_device_evidence",
+    "repeated_full_cycles_missing"
+  ],
+  "device_verified": false,
+  "energy_sha256": "d5ab34092eddb49b526d91e4bf5a6e2dcf681ec33315855fe3c8390714075422",
+  "full_deep_cycle_records": 0,
+  "input_sha256": "ff4f1b5e1f7e040fe70f4068ab501bc18a5e1b80cd77b493da65e85146466d7b",
+  "kind": "template",
+  "record_valid": true,
+  "schema_version": 1,
+  "state_counts": {
+    "deep_sleep": 0,
+    "screen_off": 0,
+    "shallow": 0
+  },
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 16,
+    "soc": "XRING O1",
+    "storage_sku_gb": 1024
+  },
+  "trace_summaries": [],
+  "verified_deep_residency_ms": null,
+  "verified_recovery": {
+    "bluetooth_link": null,
+    "bt_key": null,
+    "bt_motion": null,
+    "clock_after": null,
+    "cover_key": null,
+    "panel_on": null,
+    "visible_frame": null,
+    "wifi_link": null,
+    "wifi_transfer": null
+  },
+  "verified_wake_delay_ms": null
+}

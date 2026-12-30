@@ -1,13 +1,19 @@
 {
   "additional_exports": [
+    "o80_batch_wakes",
+    "o80_capacity_review",
+    "o80_copy_frame",
+    "o80_idle_hint",
     "o80_pa_batch",
     "o80_pa_selftest",
+    "o80_profile_replay",
+    "o80_review_demand",
     "o80_transfer_layout",
     "o80_transfer_replay"
   ],
   "baseline_api": 46,
   "board": "jinghu",
-  "board_modules": 26,
+  "board_modules": 30,
   "bootable": false,
   "bootstrap_sha256": "d4eae51e6c2e1f0120a99d4b52069f776c3af1093602ad2b54461f1e74b8db37",
   "compiler_sha256": "85d520924b519b4639857281050daeff1e7e609c2f82e3111019534e36d37119",
@@ -16,17 +22,25 @@
   "device_verified": false,
   "example": true,
   "extension_files": {
+    "O80Blit.c": "136f38a4b503788f8b4a26777c91b45c40f24a8d18dc0df51dd7b99e32f2cd9f",
+    "O80Blit.h": "784c21956cfad9c8b07898ee3912add1ed962fa4477243e9b26abed196b084d4",
+    "O80Capacity.c": "5600cb9c6d6c370ab79422bacc35b9a6df5c8b33edb7d203cb1c367fa7628f1e",
+    "O80Capacity.h": "2542857d267b62a559c5e7db78db28fce77f1777a9f43e9e34e8c31e3bfaa29d",
+    "O80Demand.c": "1a9e220574ee8fae15aac12a860c622d5d9333e9757a9dec1f622f7ffdbb5400",
+    "O80Demand.h": "cd8c95febe3a6d02c1eefa5d6f17d4d8d2b5c96ee7a088ffd9129af0f162688f",
+    "O80Idle.c": "eb848abb1442e74f5dbac87e056dd26bdcadc404f416a5bab186effd5db8960d",
+    "O80Idle.h": "45b6b51c0c8918456229a673ee23fe3b052cac4e46c3d2141660a6564d1734f7",
     "O80PAuth.c": "0f0c9742c8956deff838be1859f667e0bdf241fddb447882e4d639a4a18072a9",
     "O80PAuth.h": "46f345ec7b25bd7e491b517de9ead791be63ac512733f210d9cf6412855fa536",
-    "O80Transfer.c": "09630f41b9954b359498695b25af18b62b01f6e07c72141483c1b80196727b72",
-    "O80Transfer.h": "3d30a1620a2059bf1f9030c748fd454928959fcfc6befc6cbe38dc81e4decadd"
+    "O80Transfer.c": "5dfe3be1b059259ed70caa72d8be33454f418634671f7fb7fbacd19eafcf3e63",
+    "O80Transfer.h": "f5bd246a26f3f2ee8810a000d623d91276e133db1000dc7be92542ea913f9cf6"
   },
-  "extension_symbols_in_link_map": 4,
+  "extension_symbols_in_link_map": 10,
   "extra_objects": 4,
   "kernel": {
-    "api_symbols": 50,
+    "api_symbols": 56,
     "arch": "arm64e",
-    "bytes": 22381808,
+    "bytes": 22382312,
     "commands": 25,
     "entry": "0xfffffff007550490",
     "entry_section": "__TEXT_EXEC,__text",
@@ -39,8 +53,8 @@
     "sdk_field": 1769472,
     "sections": 53,
     "segments": 18,
-    "sha256": "f83c6765a42db41104783fdd10df3c022c58261fbbec7bb441fa565edd5e5645",
-    "symbols": 225598,
+    "sha256": "25561a3fb89c25d2eceba4515e928811fa568b3b08734406fcd0c3606b8e2acb",
+    "symbols": 225615,
     "thread_starts_bytes": 100,
     "undefined": 0
   },
@@ -59,8 +73,8 @@
       "sha256": "a084975f404c7dad1327a38ce5928401558d530053479117e0c10149c02b8d22"
     },
     "libO80Checks.a": {
-      "members": 2,
-      "sha256": "986a39bc25b94697793919827297dfa62be622dad87b9cdc889774a5d59e8214"
+      "members": 6,
+      "sha256": "05053a009abe01b2d01d6593d44d093f7743344f8b8a7087fc84ad73ace29201"
     },
     "libcc_kext.a": {
       "members": 6,
@@ -75,7 +89,7 @@
       "sha256": "cd26631f127c801f0671919f6bc424cf45f6d99c3ee9efb3ef9db321b57e7a45"
     }
   },
-  "link_map_sha256": "346ccc34171d1169fa4903d1f4518053c7c5a9b7b8ff27dfd8318965f923941a",
+  "link_map_sha256": "0af454b01513c245ccc3acd4f2f1d37f947a8f93b52ed301dbfac2c8f9886ed1",
   "llvm_undefined": 0,
   "os_profile": "macos-27.3-26C62",
   "page_shift": 14,
@@ -95,7 +109,7 @@
   ],
   "result": "host-linked",
   "scripts": {
-    "extra_link.py": "8cb071674723c8982fc86b60b996024874a6d6d8ee9965032ee82f85692eaabf",
+    "extra_link.py": "fff793cd36d3332a7ae4eb9707abee1af259a1b863edaf23a6fc059017ce494c",
     "kernel_build.py": "597119ddb42512c71956bbea88579bf18fe4cdf1c1fd8f3f053d77e97fb94237"
   },
   "source_commits": {

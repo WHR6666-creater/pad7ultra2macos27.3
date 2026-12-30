@@ -1,8 +1,8 @@
 # Pad 7 Ultra 到手当天
 
-**保留原机状态。现在只能在电脑上核对信息，尚不能启动 macOS。** [打开离线核对页](../reports/arrival/index.html)。填完不会连接平板、查询网络或保存结果，清空或刷新即可重新开始。平板不需要接线。
+**保留设备原状。当前只适合在电脑上核对资料，尚不能启动 macOS。** 无需连线、获取 Root 或提供维修、账户及个人信息。主配置为 16 GB + 1 TB，兼顾 12 GB + 512 GB。
 
-这次以接近 10 GiB 且稳定为目标。16 KiB 页的[静态算例](../reports/memory/budget/sources.md)约为 9.994 GB，也就是 9.308 GiB。[交互页](../reports/memory/budget/index.html)可以分别关掉四段低区，查看上限如何变化。实际可用量还需要同次内存交接和系统统计。暂不能根据 Android 设置页或包装容量作出判断。
+16 GB 机型的内存分布仍需同一次启动的设备树、固件上限和最终内存表才能确定。见[双规格对照](efficiency.md)。旧的 9.308 GiB 静态数值只适用于 12 GB 的合成样本。
 
 ## 已链接内核后，拿到机器能做什么
 
@@ -21,11 +21,11 @@
 | 项目 | 可用的信息 | 易混淆之处 |
 |---|---|---|
 | 产品 | 包装上的「小米 Pad 7 Ultra」 | 用户起的设备名、7S Pro 及其他型号均不能证明板号 |
-| 运行内存 | 零售规格 12 GB | 例如「12 + 4」只计 12。扩展空间不能记为物理内存 |
-| 存储 | 零售规格 512 GB | 剩余空间不等于标称容量 |
+| 运行内存 | 16 GB 或 12 GB | 例如「12 + 4」只计 12。扩展空间不能记为物理内存 |
+| 存储 | 对应 1 TB 或 512 GB | 剩余空间不等于标称容量 |
 | 系统版本 | 已知的澎湃 OS 完整版本号，带版本后缀 | 格式核对不能证实固件来源、锁状态或 EFI 支持 |
 
-若有明确不一致，暂停沿用 12+512 的板级数据。规格吻合也仅表示可以继续核对，不能据此判断原生内核、显示加速或充电可用。如设备是借来的，任何后续采集还须由有权授权的人决定。
+若有明确不一致，暂停沿用相应的板级数据。规格吻合也仅表示可以继续核对，不能据此判断原生内核、显示加速或充电可用。如设备是借来的，任何后续采集还须由有权授权的人决定。
 
 ## 需要另行授权的边界
 
@@ -40,13 +40,13 @@
 
 ## 这台电脑能做的检查
 
-1. 直接打开[核对页](../reports/arrival/index.html)。网页只接受选择项及版本格式。预览可用于手工核对，页面没有保存、上传或连接设备的按钮。
+1. 用 `python -B -X utf8 tools/board.py --offline --ram-gb 16` 检查 16 GB 档的板级草案。12 GB 档使用 `--ram-gb 12`。
 2. 如以后已有授权的手填记录，可使用工程内未跟踪的 `private/arrival.json`，参见[空模板](../fixtures/arrival/arrival.json)。只使用本地常规文件，命令不会读取 USB 或枚举设备。缺失、错误、与目标不符均返回 2。即使产品标签匹配并返回 0，仍明确保持 `device_verified=false`、`bootable=false`。
 3. 在没有任何实机资料时可完整运行下列前两条命令。最后一条仅适用于已有手填文件。
 
 ```powershell
-python -B -X utf8 tools/arrival.py
-python -B -X utf8 tools/verify_all.py
+python -B -X utf8 tools/board.py --offline --ram-gb 16
+python -B -X utf8 -m tools.bringup.capacity
 python -B -X utf8 tools/arrival.py --input private/arrival.json
 ```
 

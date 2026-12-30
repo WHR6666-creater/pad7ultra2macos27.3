@@ -1,8 +1,8 @@
 # Windows 主机复核
 
-主测试集共 1141 项，通过 1141，失败或错误 0，跳过 0。重复运行与原生对照不重复计入用例数。
+主测试集共 1192 项，通过 1192，失败或错误 0，跳过 0。重复运行与原生对照不重复计入用例数。
 
-命令与检查共 78 项，符合预期 78 项。非零期望值为主动拒绝测试。复核时间 2026-12-29T14:56:39+00:00。
+命令与检查共 84 项，符合预期 84 项。非零期望值为主动拒绝测试。复核时间 2026-12-30T06:20:37+00:00。
 
 原始 DTC 对照使用工程内由公开源码编译的工具。验证可执行文件和来源后仅为单元测试子进程提供，不改系统设置。干净副本也使用这个独立主机工具。所有板级回放均使用合成输入。预期拒绝属于防误判测试，不表示相关功能已在平板上实现。
 
@@ -17,6 +17,9 @@
 | `python tools/span_bounds.py` | 0 | 0 | 通过 |
 | `python tools/memory_lab.py` | 0 | 0 | 通过 |
 | `python tools/board.py --offline` | 0 | 0 | 通过 |
+| `python tools/board.py --offline --ram-gb 12` | 0 | 0 | 通过 |
+| `python tools/board.py --offline --ram-gb 16 --require-boot` | 2 | 2 | 通过 |
+| `python -m tools.bringup.capacity` | 0 | 0 | 通过 |
 | `python tools/board.py --offline --require-boot` | 2 | 2 | 通过 |
 | `python tools/xnu_host/evidence.py` | 0 | 0 | 通过 |
 | `python tools/xnu_host/evidence.py --require-boot` | 2 | 2 | 通过 |
@@ -71,6 +74,9 @@
 | `python tools/release_dry.py --report` | 0 | 0 | 通过 |
 | `python tools/release_dry.py --require-target` | 2 | 2 | 通过 |
 | `python tools/energy_audit.py` | 0 | 0 | 通过 |
+| `python tools/acceptance.py --input fixtures/acceptance/o80-16.json --out reports/acceptance/o80-16` | 0 | 0 | 通过 |
+| `python tools/energy_audit.py --input fixtures/energy/o80-16.json --out reports/energy/o80-16` | 0 | 0 | 通过 |
+| `python tools/sleep_audit.py --input fixtures/sleep/o80-16.json --energy fixtures/energy/o80-16.json --out reports/sleep/o80-16` | 0 | 0 | 通过 |
 | `python tools/energy_audit.py --input fixtures/energy/synthetic.json --out reports/energy/synthetic` | 0 | 0 | 通过 |
 | `python tools/pps_audit.py` | 0 | 0 | 通过 |
 | `python tools/pps_audit.py --input fixtures/power/synthetic-pps.json --out reports/power/synthetic` | 0 | 0 | 通过 |
@@ -87,8 +93,8 @@
 | `python -m unittest discover -s tests -v` | 0 | 0 | 通过 |
 | `python -m unittest discover -s tests -v`（无 refs 副本） | 0 | 0 | 通过 |
 
-本轮覆盖的工具、驱动、板级输入、测试与固定夹具共 478 项。
+本轮覆盖的工具、驱动、板级输入、测试与固定夹具共 499 项。
 
-输入清单 SHA-256 72dd50d9712273f4adda46c5e85d7930085367bed8d76cba27aef03716ea4f36
+输入清单 SHA-256 5627f5d7c580c6167ba57787c944bf5c826d70158efaecdbd74039595feb6cac
 
 运行前后输入一致。

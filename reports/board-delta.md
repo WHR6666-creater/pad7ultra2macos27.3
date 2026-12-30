@@ -1,6 +1,6 @@
 # O80 板级差异与复用边界
 
-**设备构建 blocked**。目标为 12 GB + 512 GB O80、原生 macOS 27.3 / 26C62。表中链接定位到实际读取的提交和行号。仅源码和作者记录，无本机实测。
+**设备构建 blocked**。主配置为 16 GB + 1 TB O80，回归配置为 12 GB + 512 GB O80、原生 macOS 27.3 / 26C62。表中链接定位到实际读取的提交和行号。仅源码和作者记录，无本机实测。
 
 可以直接引用仅指事实和声明。现有原型为独立实现，部分上游只在主机对照程序中编译。判断不用文件数或百分比。
 
@@ -70,7 +70,13 @@
 
 [O80 固件菜单](https://github.com/ayyy7128/Mu-XringO1/commit/286b21be2f79b110718b13fa9cd2d434d8576a6b)为 jinghu 添加可选的 UniXNU 和 DarwinBoot。随后一个提交更新启动槽信息的来源。主机复核 [应用与加载器接口](bringup/route.json)，未确认零售固件已有该路径。配套 KernelSU 功能用于 Android 内同步，尚无证据说明菜单需要 Root。
 
-[扩展内核](bringup/kernel.json)链接 26 个本板模块。[Windows 驱动的供电方向检查](bringup/direction.json)只对照反向供电判断，不使用别的机型的充电参数。详见[独立复核](../docs/bringup.md)。
+[扩展内核](bringup/kernel.json)链接 30 个本板模块。[Windows 驱动的供电方向检查](bringup/direction.json)只对照反向供电判断，不使用别的机型的充电参数。详见[独立复核](../docs/bringup.md)。
+
+## 16 GB 与系统负载
+
+[双规格核对](../docs/efficiency.md)根据同一次的三段内存、保留区、固件上限和 EFI 表计算候选页。容量标签不赋予内存所有权。原 12 GB 引导入口保持原有上限。
+
+[O1 处理器声明](https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/soc/O1_cpu.dtsi)中的四组 CPU、空闲时序与频点已在主机核对。控制器、温控、唤醒及功耗未在实机验证。
 
 ## 配置保护
 

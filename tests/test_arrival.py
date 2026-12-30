@@ -31,7 +31,7 @@ class ArrivalTests(unittest.TestCase):
                     obj = dict(self.normal, product=p, physical_ram_gb=gb, storage_gb=s)
                     result = a.evaluate(obj)
                     self.assertEqual(
-                        result["status"] == "matching-labels", (p, gb, s) == (a.NAME, 12, 512)
+                        result["status"] == "matching-labels", p == a.NAME and (gb, s) in ((12, 512), (16, 1024))
                     )
                     self.assertEqual({k: result[k] for k in a.SAFE}, a.SAFE)
 

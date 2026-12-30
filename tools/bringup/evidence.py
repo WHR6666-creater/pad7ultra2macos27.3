@@ -7,14 +7,14 @@ from pathlib import Path
 import re
 import sys
 
-from . import bundles, prelink, restore, route, sources
+from . import bundles, prelink, restore, route, sources, qualification
 from .restore import require
 from ..xnu_host.macho import audit_kernel
 
 BASE = sources.PROJECT
 REPORT = BASE / "reports/bringup"
 NAMES = ("kernel", "repeat", "matrix", "restore", "route", "prelink", "extended-prelink", "bundles")
-UNITS = ("O80PAuth", "O80Transfer")
+UNITS = ("O80PAuth", "O80Transfer", "O80Capacity", "O80Blit", "O80Demand", "O80Idle")
 
 
 def equal(a, b):
@@ -47,14 +47,16 @@ def validate_kernel(observed, base, repeat):
             image["flags_noundefs"] is True and type(image["undefined"]) is int and
             image["undefined"] == observed["llvm_undefined"] == 0 and image["kind"] == "MH_EXECUTE" and
             image["arch"] == "arm64e" and image["entry_symbol"] == "__start" and
-            image["api_symbols"] == 50 and observed["board_modules"] == 26 and
-            observed["baseline_api"] == 46 and observed["extension_symbols_in_link_map"] == 4 and
-            observed["additional_exports"] == ["o80_pa_batch", "o80_pa_selftest",
+            image["api_symbols"] == 56 and observed["board_modules"] == 30 and
+            observed["baseline_api"] == 46 and observed["extension_symbols_in_link_map"] == 10 and
+            observed["additional_exports"] == ["o80_batch_wakes", "o80_capacity_review", "o80_copy_frame",
+                                               "o80_idle_hint", "o80_pa_batch", "o80_pa_selftest",
+                                               "o80_profile_replay", "o80_review_demand",
                                                "o80_transfer_layout", "o80_transfer_replay"],
             "wrong extended kernel")
     libs = observed["libraries"]
     require(set(libs) == set(base["libraries"]) | {"libO80Checks.a"} and
-            libs["libO80Checks.a"]["members"] == 2 and
+            libs["libO80Checks.a"]["members"] == len(UNITS) and
             all(equal(libs[k], v) for k, v in base["libraries"].items()),
             "baseline archives replaced")
     require(equal(observed["scripts"], {name: sha(sources.HERE/name)
@@ -196,7 +198,15 @@ def verify_matrix(row):
             f["window"] == f["main"] and f["bank0"] == 1605828608 and
             f["head"] >= f["used"] >= row["geometry"]["memory_span"] > row["geometry"]["entry_offset"] > 0,
             "candidate totals")
+    qualification.profiles(row["native"], row["geometry"])
+    qualification.power(row["native"]["efficiency"])
     arm = row["arm"]
+    require(row["native"]["tests"] == ["pauth", "transfer", "energy"] and
+            set(arm["assembler_objects"]) == set(UNITS), "missing native tests or target objects")
+    for obj in arm["assembler_objects"].values():
+        require(obj["coff_machine"] == "ARM64" and all(
+            re.fullmatch("[0-9a-f]{64}", obj[k]) for k in ("apple_sha256", "linux_sha256")),
+            "missing cross build")
     require(arm["executed"] == "own-linux-user-mode-test" and arm["emulated_valid_calls"] == 65536
             and arm["cpu_max_status"] == 0 and arm["cpu_a53_refused_before_call"] == 77 and
             arm["apple_code_executed"] is arm["kernel_executed"] is arm["pac_on_o80_verified"] is False,

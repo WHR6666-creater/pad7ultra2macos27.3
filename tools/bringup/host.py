@@ -84,6 +84,7 @@ def main():
     p.add_argument("--work", type=Path, required=True, help="local src/{darwin,prelink} and deps/")
     p.add_argument("--name", required=True)
     p.add_argument("--repeat")
+    p.add_argument("--stage-records", action="store_true", help="private review only, never overwrite")
     for prop in ("cache", "members", "baseline"):
         p.add_argument("--"+prop, type=Path)
     args = p.parse_args()
@@ -92,14 +93,26 @@ def main():
     refs = [args.cache, args.members, args.baseline]
     if any(refs) and not all(refs):
         p.error("all three local inputs required for component comparison")
+    if args.stage_records and (not args.repeat or not all(refs)):
+        p.error("candidate receipts require repeated build and complete local comparison")
     for run in (args.name, args.repeat):
         require(run is None or re.fullmatch("o80-[a-z0-9][a-z0-9_-]{0,36}", run), "run name")
     lab, work = rooted(args.lab), rooted(args.work)
     stage = rooted(lab/"runs"/args.name/"26C62")
     read_file(stage/IMAGE, sources.EXTENDED_IMAGE)
-    compare("kernel", json.loads((stage/"extended.json").read_bytes()))
+    # Recompiling after a board change needs a reviewable set of new receipts.
+    # Staging never changes the published evidence or labels the output verified.
+    staged = {}
+
+    def record(name, value):
+        if args.stage_records and name in ("kernel", "repeat", "matrix", "extended-prelink"):
+            staged[name] = value
+        else:
+            compare(name, value)
+
+    record("kernel", json.loads((stage/"extended.json").read_bytes()))
     if args.repeat:
-        compare("repeat", repeated(stage, lab/"runs"/args.repeat/"26C62"))
+        record("repeat", repeated(stage, lab/"runs"/args.repeat/"26C62"))
     base = {"/project/tools": ROOT/"tools", "/core": lab/"src/UniXNU", "/extra/kernel.macho": stage/IMAGE}
     host = {**base, "/project/tests": ROOT/"tests", "/project/fixtures": ROOT/"fixtures",
             "/project/boards": ROOT/"boards", "/project/drivers": ROOT/"drivers",
@@ -109,12 +122,14 @@ def main():
             "/opt/unixnu-linux": lab/"toolchain", "/deps": work/"deps", "/src/darwin": work/"src/darwin",
             "/xnu": stage/"tree/.cache/xnu-work", "/sdk": stage/"tree/.cache/fakeroot",
             "/mu": headers(), "/mu80": sources.snapshot("mu"), "/prior": sources.snapshot("mu").parent/PRIOR}
+    from .efficiency import CPU_COMMIT, CPU_PATH
+    host["/cpu.dtsi"] = ROOT/"refs"/"MiCode/Xiaomi_Kernel_OpenSource"/CPU_COMMIT/CPU_PATH
     host["/menu.c"] = sources.snapshot("mu").parent/NEW_MENU/MENU
     from .direction import REFERENCE
     battery = ROOT / "refs" / REFERENCE["repo"] / REFERENCE["commit"] / REFERENCE["path"]
-    compare("direction", launch({**host, "/reference.h": battery}, "direction", "--reference", "/reference.h"))
-    compare("route", launch(host, "route"))
-    compare("matrix", launch(host, "linux"))
+    record("direction", launch({**host, "/reference.h": battery}, "direction", "--reference", "/reference.h"))
+    record("route", launch(host, "route"))
+    record("matrix", launch(host, "linux"))
     if all(refs):
         # Do not mount an entire private folder. Bind the seven pinned member names only.
         from .restore import MEMBERS
@@ -125,15 +140,32 @@ def main():
             part.replace(",", "-")+".im4p" for part in MEMBERS]
         private.update({"/input/"+key: args.members/key for key in names})
         params = ("--members", "/input", "--cache", "/stock.kc")
-        compare("restore", launch(private, "restore", *params))
-        compare("bundles", launch({**base, "/stock.kc": args.cache, "/prelink": work/"src/prelink",
+        record("restore", launch(private, "restore", *params))
+        record("bundles", launch({**base, "/stock.kc": args.cache, "/prelink": work/"src/prelink",
                                    "/version.c": stage/"tree/.cache/xnu-work/libkern/OSKextVersion.c"}, "bundles"))
         common = (*params, "--core", "/core", "--prelink", "/prelink")
-        compare("prelink", launch(private, "prelink", *common, "--kernel", "/base.macho"))
-        compare("extended-prelink", launch(private, "prelink", *common, "--kernel",
+        record("prelink", launch(private, "prelink", *common, "--kernel", "/base.macho"))
+        record("extended-prelink", launch(private, "prelink", *common, "--kernel",
                                             "/extra/kernel.macho", "--extended",
                                             "--require-prelinked", result=2))
-    print("Checked local receipts. No kernel, firmware or target OS was run.")
+    if args.stage_records:
+        require(set(staged) == {"kernel", "repeat", "matrix", "extended-prelink"}, "missing records")
+        require(staged["kernel"]["kernel"]["sha256"] == staged["matrix"]["kernel_sha256"] ==
+                staged["extended-prelink"]["host_sha256"] ==
+                staged["repeat"]["matching"]["kernel"]["sha256"] == sources.EXTENDED_IMAGE[1],
+                "inconsistent new image")
+        folder = ROOT/"build"/"bringup"/("review-"+args.name)
+        require(folder == folder.resolve() and not folder.exists(), "use a fresh private review path")
+        folder.mkdir(parents=True)
+        for name, value in staged.items():
+            raw = json.dumps(value, sort_keys=True, indent=2).encode("utf8")+b"\n"
+            if name == "kernel":
+                require(raw == (stage/"extended.json").read_bytes(), "audit encoding mismatch")
+            with (folder/(name+".json")).open("xb") as f:
+                f.write(raw)
+        print("Staged for review. Published comparison still required.")
+    else:
+        print("Checked local receipts. No kernel, firmware or target OS was run.")
 
 
 if __name__ == "__main__":

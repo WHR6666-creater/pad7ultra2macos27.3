@@ -6,9 +6,11 @@ from pathlib import Path
 if __package__:
     from .source_memory import source, ROOT
     from .jinghu_memory import need
+    from . import variants
 else:
     from source_memory import source, ROOT
     from jinghu_memory import need
+    import variants
 
 BOARD = ROOT / "boards/jinghu"
 SOURCES = {
@@ -199,8 +201,9 @@ def inventory():
         codename="jinghu",
         board="O80",
         soc="XRING O1",
-        ram_sku_gb=12,
-        storage_sku_gb=512,
+        ram_sku_gb=variants.PRIMARY[0],
+        storage_sku_gb=variants.PRIMARY[1],
+        retail_profiles=variants.profile_list(),
         execution="native XNU",
         os="27.3",
         build="26C62",
@@ -238,8 +241,10 @@ def validate(record):
     need(
         record["board"] == "O80"
         and record["build"] == "26C62"
-        and record["ram_sku_gb"] == 12
-        and record["storage_sku_gb"] == 512
+        and variants.supported(record["ram_sku_gb"], record["storage_sku_gb"])
+        and (record["ram_sku_gb"], record["storage_sku_gb"]) == variants.PRIMARY
+        and json.dumps(record.get("retail_profiles"), sort_keys=True) ==
+            json.dumps(variants.profile_list(), sort_keys=True)
         and record["codename"] == "jinghu",
         "E_TARGET",
     )
@@ -316,7 +321,7 @@ def render(record):
     rows = [
         "# O80 板级差异与复用边界",
         "",
-        "**设备构建 blocked**。目标为 12 GB + 512 GB O80、原生 macOS 27.3 / 26C62。表中链接定位到实际读取的提交和行号。仅源码和作者记录，无本机实测。",
+        "**设备构建 blocked**。主配置为 16 GB + 1 TB O80，回归配置为 12 GB + 512 GB O80、原生 macOS 27.3 / 26C62。表中链接定位到实际读取的提交和行号。仅源码和作者记录，无本机实测。",
         "",
         "可以直接引用仅指事实和声明。现有原型为独立实现，部分上游只在主机对照程序中编译。判断不用文件数或百分比。",
         "",
@@ -358,8 +363,16 @@ def render(record):
         "主机复核 [应用与加载器接口](bringup/route.json)，未确认零售固件已有该路径。"
         "配套 KernelSU 功能用于 Android 内同步，尚无证据说明菜单需要 Root。",
         "",
-        "[扩展内核](bringup/kernel.json)链接 26 个本板模块。[Windows 驱动的供电方向检查](bringup/direction.json)"
+        "[扩展内核](bringup/kernel.json)链接 30 个本板模块。[Windows 驱动的供电方向检查](bringup/direction.json)"
         "只对照反向供电判断，不使用别的机型的充电参数。详见[独立复核](../docs/bringup.md)。",
+        "",
+        "## 16 GB 与系统负载",
+        "",
+        "[双规格核对](../docs/efficiency.md)根据同一次的三段内存、保留区、固件上限和 EFI 表计算候选页。"
+        "容量标签不赋予内存所有权。原 12 GB 引导入口保持原有上限。",
+        "",
+        "[O1 处理器声明](https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/soc/O1_cpu.dtsi)"
+        "中的四组 CPU、空闲时序与频点已在主机核对。控制器、温控、唤醒及功耗未在实机验证。",
         "",
         "## 配置保护",
         "",
@@ -375,6 +388,8 @@ def render(record):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--ram-gb", type=int, choices=[r for r, _ in variants.PAIRS],
+                    default=variants.PRIMARY[0], help="select the matching inspection profile")
     ap.add_argument(
         "--require-boot", action="store_true", help="check only, never emits boot configuration"
     )
@@ -382,6 +397,8 @@ def main():
     target = BOARD / "board.draft.json"
     record = load(target) if args.offline else inventory()
     validate(record)
+    chosen = next(x for x in record["retail_profiles"] if x["ram_sku_gb"] == args.ram_gb)
+    print("O80 inspection", chosen["role"], chosen["ram_sku_gb"], chosen["storage_sku_gb"])
     if args.require_boot:
         print("blocked:", ", ".join(record["blocked"]))
         return 2

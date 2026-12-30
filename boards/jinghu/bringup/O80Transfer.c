@@ -5,10 +5,13 @@
 #define MIB (1ULL << 20)
 #define GRANULE 16384u
 #define EFI_UNIT 4096u
+
+_Static_assert(2 * O80_RUN_MAX + O80_FIXED_LIMIT + O80_MAP_MAX + 2 <= JH_MAX_RECORDS,
+               "scratch must cover all inputs");
 #define BLOCK (32u * MIB)
 #define LOW_END 0xc0000000ULL
 #define MAIN 0x10c000000ULL
-#define MAX_MAIN 0x2ffffe000ULL
+#define LEGACY_MAX_MAIN 0x2ffffe000ULL
 #define ALIGN_UP(a,b) (((a) + (b) - 1ULL) & ~((uint64_t)(b) - 1ULL))
 
 static uint32_t rd32(const uint8_t *b)
@@ -53,7 +56,7 @@ static int permitted(const O80Plan *p)
     return 1;
 }
 
-O80TransferStatus o80_transfer_layout(const O80Plan *p, O80Layout *out)
+static O80TransferStatus layout_for(const O80Plan *p, const O80Inventory *inv, O80Layout *out)
 {
     O80Layout t = {0};
     JhGopLayout gop;
@@ -61,18 +64,27 @@ O80TransferStatus o80_transfer_layout(const O80Plan *p, O80Layout *out)
     if (!out) return O80_ARGUMENT;
     empty(out, sizeof(*out));
     if (!p || !p->session) return O80_ARGUMENT;
+    uint64_t end_limit = LEGACY_MAX_MAIN, installed = 12ULL * 1024 * MIB;
+    if (inv) {
+        O80Capacity c;
+        if (o80_capacity_review(inv, p->session, &c) != O80_CAP_OK ||
+            p->dram_base || p->dram_bytes != c.installed || p->live_main_end != c.main_end_4k)
+            return O80_POLICY;
+        end_limit = c.main_end_4k;
+        installed = c.installed;
+    }
     const O80Image *im = &p->image;
     if (!im->base || im->base % GRANULE || im->base > im->code_base ||
         im->code_base > im->entry || im->entry % 4 || im->entry >= im->code_end ||
         im->code_end - im->entry < 4 || im->code_end > im->end ||
         im->end - im->base > 254u * MIB || p->window > UINT64_MAX - im->base)
         return O80_IMAGE;
-    if (p->live_main_end <= MAIN || p->live_main_end > MAX_MAIN || p->live_main_end % EFI_UNIT ||
+    if (p->live_main_end <= MAIN || p->live_main_end > end_limit || p->live_main_end % EFI_UNIT ||
         p->load < MAIN || p->load >= p->live_main_end || p->load % BLOCK != im->base % BLOCK ||
         p->window > p->live_main_end - p->load || p->dram_base > MAIN ||
         !p->dram_bytes || p->dram_bytes > UINT64_MAX - p->dram_base ||
         p->dram_base + p->dram_bytes < p->live_main_end ||
-        p->dram_base + p->dram_bytes > 12ULL * 1024 * MIB ||
+        p->dram_base + p->dram_bytes > installed ||
         !p->tree_size || p->tree_size % 4 || p->tree_size > 2 * MIB ||
         !p->excluded_slots || !p->outside_slots || p->excluded_slots > O80_SLOTS ||
         p->outside_slots > O80_SLOTS || jh_gop_validate(&p->display, &gop) != JH_GOP_OK ||
@@ -113,7 +125,13 @@ O80TransferStatus o80_transfer_layout(const O80Plan *p, O80Layout *out)
     return O80_TRANSFER_OK;
 }
 
-static O80TransferStatus collect(const O80Plan *p, const O80Map *m, O80Scratch *s, O80Transfer *out)
+O80TransferStatus o80_transfer_layout(const O80Plan *p, O80Layout *out)
+{
+    return layout_for(p, NULL, out);
+}
+
+static O80TransferStatus collect(const O80Plan *p, const O80Inventory *inv, const O80Map *m,
+                                 O80Scratch *s, O80Transfer *out)
 {
     size_t n = 0, count = 0;
     const uint64_t alloc = out->layout.observed.allocation_end;
@@ -129,6 +147,12 @@ static O80TransferStatus collect(const O80Plan *p, const O80Map *m, O80Scratch *
     }
     for (uint32_t i = 0; i < p->held_count; ++i)
         s->input[n++] = (jh_span){p->held[i].start, p->held[i].end, JH_HELD};
+    /* Fixed low reservations must also be subtracted if the caller did not
+     * repeat them in held[]. Double coverage is a union, never extra RAM. */
+    if (inv) {
+        for (uint32_t i = 0; i < inv->fixed_count; ++i)
+            s->input[n++] = (jh_span){inv->fixed[i].start, inv->fixed[i].end, JH_HELD};
+    }
     /* Quarantine the whole GOP allocation, including unused stride and tail. */
     s->input[n++] = (jh_span){p->display.base, p->display.base + p->display.size, JH_HELD};
     if (out->layout.low_hold)
@@ -270,8 +294,8 @@ static O80TransferStatus encode(const O80Plan *p, O80Scratch *s, O80Transfer *t,
     return O80_TRANSFER_OK;
 }
 
-O80TransferStatus o80_transfer_replay(const O80Plan *p, O80ReadMap read_map, O80TryExit try_exit,
-                                      void *ctx, O80Scratch *s, O80Transfer *out)
+static O80TransferStatus replay_for(const O80Plan *p, const O80Inventory *inv, O80ReadMap read_map,
+                                    O80TryExit try_exit, void *ctx, O80Scratch *s, O80Transfer *out)
 {
     O80Layout layout;
     uint64_t rejected[O80_TRIES] = {0};
@@ -279,7 +303,7 @@ O80TransferStatus o80_transfer_replay(const O80Plan *p, O80ReadMap read_map, O80
     empty(out, sizeof(*out));
     if (s) empty(s, sizeof(*s));
     if (!p || !read_map || !try_exit || !s) return O80_ARGUMENT;
-    O80TransferStatus rc = o80_transfer_layout(p, &layout);
+    O80TransferStatus rc = layout_for(p, inv, &layout);
     if (rc != O80_TRANSFER_OK) return rc;
     for (uint32_t i = 0; i < O80_TRIES; ++i) {
         O80Map m = {0};
@@ -295,7 +319,7 @@ O80TransferStatus o80_transfer_replay(const O80Plan *p, O80ReadMap read_map, O80
         }
         rc = O80_STALE;
         for (uint32_t j = 0; j < i; ++j) if (m.key == rejected[j]) goto failed;
-        rc = collect(p, &m, s, out);
+        rc = collect(p, inv, &m, s, out);
         if (rc != O80_TRANSFER_OK) break;
         rc = tables(p, s, out, &actual);
         if (rc != O80_TRANSFER_OK) break;
@@ -312,4 +336,22 @@ failed:
     empty(out, sizeof(*out));
     empty(s, sizeof(*s));
     return rc;
+}
+
+O80TransferStatus o80_transfer_replay(const O80Plan *p, O80ReadMap read_map, O80TryExit try_exit,
+                                      void *ctx, O80Scratch *s, O80Transfer *out)
+{
+    return replay_for(p, NULL, read_map, try_exit, ctx, s, out);
+}
+
+O80TransferStatus o80_profile_replay(const O80Plan *p, const O80Inventory *inv,
+                                     O80ReadMap read_map, O80TryExit try_exit,
+                                     void *ctx, O80Scratch *s, O80Transfer *out)
+{
+    if (!inv) {
+        if (s) empty(s, sizeof(*s));
+        if (out) empty(out, sizeof(*out));
+        return O80_ARGUMENT;
+    }
+    return replay_for(p, inv, read_map, try_exit, ctx, s, out);
 }

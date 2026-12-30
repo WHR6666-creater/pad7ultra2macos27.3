@@ -174,6 +174,9 @@ def main():
     run("tools/span_bounds.py")
     run("tools/memory_lab.py")
     run("tools/board.py --offline")
+    run("tools/board.py --offline --ram-gb 12")
+    run("tools/board.py --offline --ram-gb 16 --require-boot", 2)
+    run("-m tools.bringup.capacity")
     run("tools/board.py --offline --require-boot", 2)
     # Check the Linux link receipt without reusing a local kernel or starting WSL.
     run("tools/xnu_host/evidence.py")
@@ -239,6 +242,10 @@ def main():
     run("tools/release_dry.py --report")
     run("tools/release_dry.py --require-target", 2)
     run("tools/energy_audit.py")
+    run("tools/acceptance.py --input fixtures/acceptance/o80-16.json --out reports/acceptance/o80-16")
+    run("tools/energy_audit.py --input fixtures/energy/o80-16.json --out reports/energy/o80-16")
+    run("tools/sleep_audit.py --input fixtures/sleep/o80-16.json "
+        "--energy fixtures/energy/o80-16.json --out reports/sleep/o80-16")
     run(
         "tools/energy_audit.py --input fixtures/energy/synthetic.json --out reports/energy/synthetic"
     )
@@ -294,7 +301,8 @@ def main():
         run("tools/rehearsal_sources.py")
         run("tools/tip_review.py")
         run("tools/uefi_sources.py")
-        run("-m tools.bringup.windows")
+        run("-m tools.bringup.windows --compare")
+        run("-m tools.bringup.capacity --mu")
         run("tools/entry_source.py --sources")
         run("tools/entry_source.py --sources --require-target", 2)
         run("tools/hob_review.py --check-sources")

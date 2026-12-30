@@ -18,6 +18,8 @@
 
 [正式版核验](docs/bringup.md)中的 Apple 恢复包成员仅在本地读取。公开结果限于版本、摘要、大小、分类和统计等核对信息，不包含系统组件。
 
+[O1 处理器设备树](https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/soc/O1_cpu.dtsi)的文件标识为 (GPL-2.0+ OR MIT)，Copyright 2022 XiaoMi。板级空闲时间和频点表采用该文件的事实数据，按 MIT 分支保留上述声明及[MIT 许可全文](LICENSE)。本库独立实现了决策和测试，不分发原始设备树。
+
 详细依据见[环境记录](reports/environment.md)、[第一批版本锁](repo-lock.json)、[补充锁](reports/p1-lock.json)和[板级来源表](reports/board-delta.md)。[仓库索引](fixtures/repositories.json)仅供发现和复核。列入索引不表示项目已参与、授权或通过本板测试。
 
 ## Linux 内核链接所用的本地外部材料

@@ -12,7 +12,7 @@ if errorlevel 1 exit /b 1
 for %%F in (msvc clang) do (
   link.exe /nologo /dll /incremental:no /brepro /out:%%F\check.dll /def:extra.def %%F\*.obj /defaultlib:libcmt /defaultlib:oldnames
   if errorlevel 1 exit /b 1
-  for %%T in (pauth transfer) do (
+  for %%T in (pauth transfer energy) do (
     cl.exe /nologo /std:c11 /W4 /WX /O2 /MT /Fo%%F\%%T.obj /Fe:%%F\%%T.exe @include.rsp ..\..\..\tests\native\o80_%%T.c %%F\check.lib
     if errorlevel 1 exit /b 1
     %%F\%%T.exe

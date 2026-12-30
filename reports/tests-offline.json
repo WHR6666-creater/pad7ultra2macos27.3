@@ -57,6 +57,24 @@
       "ok": true
     },
     {
+      "command": "python tools/board.py --offline --ram-gb 12",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/board.py --offline --ram-gb 16 --require-boot",
+      "expected": 2,
+      "actual": 2,
+      "ok": true
+    },
+    {
+      "command": "python -m tools.bringup.capacity",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
       "command": "python tools/board.py --offline --require-boot",
       "expected": 2,
       "actual": 2,
@@ -381,6 +399,24 @@
       "ok": true
     },
     {
+      "command": "python tools/acceptance.py --input fixtures/acceptance/o80-16.json --out reports/acceptance/o80-16",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/energy_audit.py --input fixtures/energy/o80-16.json --out reports/energy/o80-16",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "command": "python tools/sleep_audit.py --input fixtures/sleep/o80-16.json --energy fixtures/energy/o80-16.json --out reports/sleep/o80-16",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
       "command": "python tools/energy_audit.py --input fixtures/energy/synthetic.json --out reports/energy/synthetic",
       "expected": 0,
       "actual": 0,
@@ -463,8 +499,8 @@
       "expected": 0,
       "actual": 0,
       "ok": true,
-      "total": 1141,
-      "passed": 1141,
+      "total": 1192,
+      "passed": 1192,
       "failed": 0,
       "skipped": 0,
       "dtc_comparison": true,
@@ -475,8 +511,8 @@
       "expected": 0,
       "actual": 0,
       "ok": true,
-      "total": 1141,
-      "passed": 1141,
+      "total": 1192,
+      "passed": 1192,
       "failed": 0,
       "skipped": 0,
       "dtc_comparison": true,
@@ -485,9 +521,9 @@
     }
   ],
   "dtc_binary_sha256": "a2a37cb9cd2f2cad7541c6d117a37210c7687844d61a9a35b95fa39debb3382a",
-  "input_files": 478,
-  "input_sha256": "72dd50d9712273f4adda46c5e85d7930085367bed8d76cba27aef03716ea4f36",
+  "input_files": 499,
+  "input_sha256": "5627f5d7c580c6167ba57787c944bf5c826d70158efaecdbd74039595feb6cac",
   "inputs_changed": [],
   "ok": true,
-  "completed_utc": "2026-12-29T14:56:39+00:00"
+  "completed_utc": "2026-12-30T06:20:37+00:00"
 }

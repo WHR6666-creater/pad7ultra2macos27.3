@@ -222,7 +222,7 @@ def efi_ranges(blob: bytes, meta: dict):
         yield lo, hi, typ, attr, reason
 
 
-def validate_inputs(dtb, efi, m):
+def validate_inputs(dtb, efi, m, *, expected_gib=12):
     check(isinstance(m, dict) and type(m.get('schema_version')) is int and
           m['schema_version'] == 1, 'metadata_version')
     check(not m.get('unresolved') and not m.get('blocked'), 'unresolved_metadata')
@@ -231,7 +231,10 @@ def validate_inputs(dtb, efi, m):
     check(m.get('kind') in ('synthetic', 'capture') and m.get('board') == 'O80'
           and m.get('device') == 'jinghu' and m.get('build') == '26C62', 'wrong_target')
     check(type(m.get('page_size')) is int and m['page_size'] in (4096, 16384) and
-          type(m.get('installed_bytes')) is int and m['installed_bytes'] == 12 << 30,
+          type(m.get('installed_bytes')) is int and type(expected_gib) is int and
+          expected_gib in (12, 16) and m['installed_bytes'] == expected_gib << 30 and
+          (expected_gib == 12 or (type(m.get('storage_sku_gb')) is int and
+                                  m['storage_sku_gb'] == 1024)),
           'wrong_page_or_sku')
     for key in ('firmware', 'capture_id', 'source', 'compatible'):
         check(isinstance(m.get(key), str) and
@@ -396,9 +399,9 @@ def allocation(n, meta, record):
     return lo, hi
 
 
-def to_snapshot(dtb: bytes, efi: bytes, meta: dict) -> dict:
+def to_snapshot(dtb: bytes, efi: bytes, meta: dict, *, expected_gib=12) -> dict:
     """Produce the strict memory-audit v1 input, or fail without partial data."""
-    validate_inputs(dtb, efi, meta)
+    validate_inputs(dtb, efi, meta, expected_gib=expected_gib)
     nodes, rsv = parse_dtb(dtb)
     check_identity(nodes, meta)
     referenced = memory_regions(nodes)

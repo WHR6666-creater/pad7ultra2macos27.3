@@ -1,5 +1,5 @@
 {
-  "target": "O80 12GB+512GB / native macOS 27.3 26C62",
+  "target": "O80 16GB+1TB primary / 12GB+512GB regression / native macOS 27.3 26C62",
   "device_verified": false,
   "stages": [
     {
@@ -135,7 +135,7 @@
       "status": "host-verified",
       "evidence": "reports/memory/dynamic/native.json",
       "blocked": [
-        "缺少 12+512 同次 LiveFDT、EFI 与动态交接实证"
+        "两个规格均缺少同次 LiveFDT、EFI 与动态交接实证"
       ]
     },
     {
@@ -534,7 +534,7 @@
       ]
     },
     {
-      "feature": "26 模块 XNU 扩展内核与 50 个接口",
+      "feature": "30 模块 XNU 扩展内核与 56 个接口",
       "status": "host-verified",
       "evidence": "reports/bringup/kernel.json",
       "blocked": [
@@ -580,6 +580,46 @@
       "blocked": [
         "未实测任一充电协议、持续功率或电池温度"
       ]
+    },
+    {
+      "feature": "16 GB 与 12 GB 独立交接和物理容量核对",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "实机分区、最终保留区和 DMA 归属未知，Bank2 没有许可"
+      ]
+    },
+    {
+      "feature": "O1 四组 CPU 负载与降档决策",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "仅测试软件建议，未接入实际时钟服务，实际变体和当前许可档位未知"
+      ]
+    },
+    {
+      "feature": "后台定时任务合并和空闲机会判断",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "缺少实机固件能力、唤醒时钟和休眠驻留证据"
+      ]
+    },
+    {
+      "feature": "增量画面拷贝和重复画面省略",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "仅在主机普通内存测试，未接入真实显示链路和同步栅栏"
+      ]
+    },
+    {
+      "feature": "16 GB 同条件放电差异与休眠核对",
+      "status": "host-verified",
+      "evidence": "reports/energy/o80-16/summary.json",
+      "blocked": [
+        "无同机实测，不能给出整机功耗墙、节能比例或电池续航"
+      ]
     }
   ],
   "charge_goal": {
@@ -597,7 +637,7 @@
     "controller_writes": false
   },
   "memory_goal": {
-    "description": "尽量接近 10 GiB，优先长期稳定，不以取整替代实测。11 GiB 仅保留差额对照",
+    "description": "16 GB 主配置优先验证内存归属与长期稳定。10 GiB 和 11 GiB 保留作 12 GB 对照，未设实机达标值",
     "reference_bytes": 10737418240,
     "comparison_bytes": 11811160064,
     "minimum_verified_bytes": null,
@@ -620,11 +660,12 @@
         9696116736,
         9729130496
       ],
-      "actual_kernel_offset": null
+      "actual_kernel_offset": null,
+      "ram_gib": 12
     },
     "linked_layout_16k": {
       "kind": "synthetic",
-      "kernel_sha256": "f83c6765a42db41104783fdd10df3c022c58261fbbec7bb441fa565edd5e5645",
+      "kernel_sha256": "25561a3fb89c25d2eceba4515e928811fa568b3b08734406fcd0c3606b8e2acb",
       "load_offset_from_main_bytes": 16793600,
       "window_bytes": 8369733632,
       "bank0_candidate_bytes": 1605828608,
@@ -632,7 +673,49 @@
       "total_before_head_bytes": 9975562240,
       "head_bytes": 154337280,
       "total_after_head_bytes": 9821224960,
-      "measured_on_device": false
+      "measured_on_device": false,
+      "ram_gib": 12
+    },
+    "profiled_16g": {
+      "kind": "synthetic",
+      "storage_label": "1 TB",
+      "kernel_sha256": "25561a3fb89c25d2eceba4515e928811fa568b3b08734406fcd0c3606b8e2acb",
+      "bank2_granted": 0,
+      "real_layout": null,
+      "xnu_managed_bytes": null,
+      "free_after_boot_bytes": null,
+      "cases": [
+        {
+          "bank1_gib": 8,
+          "bank2_gib": 5,
+          "including_head_bytes": 9975562240,
+          "after_head_bytes": 9821224960
+        },
+        {
+          "bank1_gib": 9,
+          "bank2_gib": 4,
+          "including_head_bytes": 11049304064,
+          "after_head_bytes": 10878189568
+        },
+        {
+          "bank1_gib": 10,
+          "bank2_gib": 3,
+          "including_head_bytes": 12123045888,
+          "after_head_bytes": 11935154176
+        },
+        {
+          "bank1_gib": 11,
+          "bank2_gib": 2,
+          "including_head_bytes": 13196787712,
+          "after_head_bytes": 12992118784
+        },
+        {
+          "bank1_gib": 12,
+          "bank2_gib": 1,
+          "including_head_bytes": 14270529536,
+          "after_head_bytes": 14049083392
+        }
+      ]
     }
   },
   "official_compiler": {
@@ -649,5 +732,17 @@
     "flash_image_created": false,
     "charge_requests_sent": 0,
     "authorization_for_device": false
+  },
+  "power_review": {
+    "kind": "synthetic",
+    "battery_health_verified": null,
+    "measured_discharge_w": null,
+    "measured_savings_percent": null,
+    "sustained_soc_limit_w": null,
+    "estimated_runtime_h": null,
+    "clock_requests_sent": 0,
+    "display_refresh_changed": false,
+    "real_sleep_entered": false,
+    "source": "reports/bringup/matrix.json"
   }
 }

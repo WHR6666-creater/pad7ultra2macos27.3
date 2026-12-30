@@ -11,7 +11,11 @@ LOCAL = Path("/local")
 BOARD = Path("/o80")
 ROOT = Path("/work/26C62")
 ADDITION = "jinghu-extra/libO80Checks.a"
-EXPORTS = {"O80Transfer": ("o80_transfer_layout", "o80_transfer_replay"),
+EXPORTS = {"O80Transfer": ("o80_transfer_layout", "o80_transfer_replay", "o80_profile_replay"),
+           "O80Capacity": ("o80_capacity_review",),
+           "O80Demand": ("o80_review_demand",),
+           "O80Idle": ("o80_batch_wakes", "o80_idle_hint"),
+           "O80Blit": ("o80_copy_frame",),
            "O80PAuth": ("o80_pa_batch", "o80_pa_selftest")}
 
 
@@ -42,7 +46,7 @@ def compile_extra(stage):
         objects.append(output)
     command("xcrun", "ar", "rcs", Path("build") / ADDITION, *objects)
     (folder / "inputs.json").write_text(json.dumps(files, sort_keys=True, indent=2) + "\n")
-    # Retain every baseline archive and add two objects as an independent library.
+    # Retain every baseline archive and add the board objects as an independent library.
     link.ARCHIVES = link.ARCHIVES + (ADDITION,)
     link.make_kernel(env, stage, "link")
 
@@ -63,7 +67,7 @@ def inspect(stage):
     extra = sorted(s for group in EXPORTS.values() for s in group)
     image = (root / audit.OBJ / audit.KERNEL).read_bytes()
     full = audit_kernel(image, api + extra)
-    require(full["sha256"] == result["kernel"]["sha256"] and full["api_symbols"] == 50,
+    require(full["sha256"] == result["kernel"]["sha256"] and full["api_symbols"] == len(api) + len(extra) == 56,
             "extension not in the audited link")
     names = {}
     for match in re.finditer(r"^0x(\w+)\s+0x(\w+)\s+\[\s*(\d+)\]\s+_(o80_\w+)$", mapping, re.M):
@@ -83,7 +87,7 @@ def inspect(stage):
         "source_commits", "kernel_objects", "extra_objects", "llvm_undefined", "bootable",
         "prelinked", "target_executed", "device_accessed", "device_verified", "real_memory_bytes",
         "userspace_abi_verified", "compiler_sha256", "bootstrap_sha256", "libraries", "rejection_tests")}
-    summary.update(kernel=full, additional_exports=extra, board_modules=26, registered_drivers_verified=False,
+    summary.update(kernel=full, additional_exports=extra, board_modules=24+len(EXPORTS), registered_drivers_verified=False,
                    extension_files=files, baseline_api=len(api), extension_symbols_in_link_map=len(names),
                    scripts={name: digest(Path("/checks") / name) for name in ("kernel_build.py", "extra_link.py")})
     out.write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")

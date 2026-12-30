@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-29 14:14:38 UTC",
+  "checked_utc": "2026-12-30 05:41:28 UTC",
   "primary": 9,
   "scope": "branch heads only",
   "rows": [
@@ -24,27 +24,27 @@
     {
       "repo": "UniXNU/UniXNU",
       "branch": "main",
-      "previous": "c06ca3c49d1a3e18144421c80aa4386181f73b8c",
-      "current": "8d507acef18c003e276199af3a72edecf27fa881",
+      "previous": "8d507acef18c003e276199af3a72edecf27fa881",
+      "current": "58fd80fd6f5561f0a1e7397f4828f250f798989c",
       "updated": true,
-      "link": "https://github.com/UniXNU/UniXNU/commit/8d507acef18c003e276199af3a72edecf27fa881",
-      "commit_utc": "2026-12-29T08:57:45Z"
+      "link": "https://github.com/UniXNU/UniXNU/commit/58fd80fd6f5561f0a1e7397f4828f250f798989c",
+      "commit_utc": "2026-12-29T19:52:39Z"
     },
     {
       "repo": "ayyy7128/Mu-XringO1",
       "branch": "main",
-      "previous": "d2056215c99dee6fc2facd9a0a2dd2490889603b",
+      "previous": "f78cd0e96519a599ee89d1ab2446c45d2c2d318d",
       "current": "f78cd0e96519a599ee89d1ab2446c45d2c2d318d",
-      "updated": true,
+      "updated": false,
       "link": "https://github.com/ayyy7128/Mu-XringO1/commit/f78cd0e96519a599ee89d1ab2446c45d2c2d318d",
       "commit_utc": "2026-12-29T13:30:21Z"
     },
     {
       "repo": "ayyy7128/O1-WoA-Drivers",
       "branch": "main",
-      "previous": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "previous": "4cb5fbbf5959c1f16a03f2110b70678ff5390667",
       "current": "4cb5fbbf5959c1f16a03f2110b70678ff5390667",
-      "updated": true,
+      "updated": false,
       "link": "https://github.com/ayyy7128/O1-WoA-Drivers/commit/4cb5fbbf5959c1f16a03f2110b70678ff5390667",
       "commit_utc": "2026-12-29T13:54:05Z"
     },
@@ -79,28 +79,28 @@
       "repo": "yzddmr6/onepluspad-2pro-macos",
       "branch": "main",
       "previous": "c19de4b5e850b762a1ce3d471b4d2b8133ddfad8",
-      "current": "c19de4b5e850b762a1ce3d471b4d2b8133ddfad8",
-      "updated": false,
-      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/commit/c19de4b5e850b762a1ce3d471b4d2b8133ddfad8",
-      "commit_utc": "2026-12-28T17:29:50Z"
+      "current": "7e6ee045c7da64aacc8f24fb7ec8e6a7ea2e34e0",
+      "updated": true,
+      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/commit/7e6ee045c7da64aacc8f24fb7ec8e6a7ea2e34e0",
+      "commit_utc": "2026-12-29T16:01:27Z"
     },
     {
       "repo": "yanghoalin/UniXNU-jinghu",
       "branch": "main",
       "previous": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
-      "current": "8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
-      "updated": false,
-      "link": "https://github.com/yanghoalin/UniXNU-jinghu/commit/8fd49e15ecb4f781c9b8ce299a19310d1e54d314",
-      "commit_utc": "2026-12-27T16:18:54Z"
+      "current": "9ad85e91d70cf313d1ff80b072868c838b166bec",
+      "updated": true,
+      "link": "https://github.com/yanghoalin/UniXNU-jinghu/commit/9ad85e91d70cf313d1ff80b072868c838b166bec",
+      "commit_utc": "2026-12-30T03:39:14Z"
     },
     {
       "repo": "myendless1/UniXNU",
       "branch": "feat/macos-27.3-26C62",
       "previous": "324387f44c2f580043a719cf342329ec154811bc",
-      "current": "324387f44c2f580043a719cf342329ec154811bc",
-      "updated": false,
-      "link": "https://github.com/myendless1/UniXNU/commit/324387f44c2f580043a719cf342329ec154811bc",
-      "commit_utc": "2026-12-29T04:36:23Z"
+      "current": "0b84b24c835c73ad4e8159b0060d9691ffca54ab",
+      "updated": true,
+      "link": "https://github.com/myendless1/UniXNU/commit/0b84b24c835c73ad4e8159b0060d9691ffca54ab",
+      "commit_utc": "2026-12-30T05:23:22Z"
     }
   ]
 }

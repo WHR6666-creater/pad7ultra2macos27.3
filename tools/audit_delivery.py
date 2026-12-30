@@ -287,6 +287,16 @@ def main():
         check(
             not read("reports/" + key + ".json")["device_verified"], "telemetry provenance " + key
         )
+    for name in ("energy/o80-16/summary", "sleep/o80-16/summary", "acceptance/o80-16/acceptance"):
+        product = read("reports/"+name+".json")
+        check(product["target"]["ram_sku_gb"] == 16 and product["target"]["storage_sku_gb"] == 1024
+              and product["kind"] == "template" and product["device_verified"] is False and
+              product["status"] == "blocked", "16 GB template "+name)
+    for suite in suites:
+        ran = {row["command"] for row in suite["checks"]}
+        check("python -m tools.bringup.capacity" in ran and all(
+            ("python -m tools.bringup."+entry in ran) == suite["with_sources"]
+            for entry in ("capacity --mu", "windows --compare")), "missing profile checks")
     link = read("reports/xnu-host/link.json")
     kernel_digest = evidence.verify(link)
     compare.validate_receipt(link, read("reports/xnu-host/repeat.json"))

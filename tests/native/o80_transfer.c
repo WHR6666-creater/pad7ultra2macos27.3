@@ -29,7 +29,7 @@ typedef enum {
 typedef struct {
     Scenario scenario;
     uint32_t phase, reads, exits, wrong;
-    uint64_t load, head_end;
+    uint64_t load, head_end, limit;
 } Trial;
 
 static O80Scratch scratch;
@@ -102,11 +102,11 @@ static uint64_t read_map(void *opaque, O80Map *m, uint8_t *buf, size_t cap)
     if (k == OVERLAP) append(m, buf, 7, t->load, t->head_end, 8);
     if (k == WINDOW_HOLE || (k == NEW_HOLE && t->reads == 2)) {
         uint64_t cut = t->load + 2 * GB + 4096;
-        append(m, buf, 7, cut + 4096, END, 8);
+        append(m, buf, 7, cut + 4096, t->limit, 8);
         append(m, buf, 4, cut, cut + 4096, 8);
         append(m, buf, 7, t->head_end, cut, 8);
     } else {
-        append(m, buf, 7, t->head_end, END, 8);
+        append(m, buf, 7, t->head_end, t->limit, 8);
     }
     if (k != NO_HIGH_BANK) append(m, buf, 7, 0x800000000ULL, 0x840000000ULL, 8);
     append(m, buf, 7, MAIN, t->load, 8);
@@ -150,7 +150,7 @@ static int check(const O80Plan *p, Scenario k, O80TransferStatus expected, uint3
     O80Layout layout;
     O80TransferStatus init = o80_transfer_layout(p, &layout);
     if (init && !all_zero(&layout, sizeof(layout))) return 0;
-    Trial t = {k, 0, 0, 0, 0, p->load, layout.observed.allocation_end};
+    Trial t = {k, 0, 0, 0, 0, p->load, layout.observed.allocation_end, END};
     out.args[111] = 0xcc;
     O80TransferStatus status = o80_transfer_replay(p, read_map, accept, &t, &scratch, &out);
     if (status != expected || t.reads != reads || t.exits != exits || t.wrong) {
@@ -168,8 +168,103 @@ static int check(const O80Plan *p, Scenario k, O80TransferStatus expected, uint3
            out.layout.tree_offset == out.layout.args_offset + 16384;
 }
 
+/* The legacy 12 GiB route and the profiled route must remain distinct. */
+static int inventory_tests(void)
+{
+    O80Plan p = make_plan();
+    JhBootSpan runs[6];
+    for (unsigned i = 0; i < 6; ++i) runs[i] = grants[i];
+    p.grants = runs;
+    p.payload_sizes[0] = p.payload_sizes[1] = 0;
+    O80Inventory f = {0};
+    f.session = p.session;
+    f.checks = O80_INVENTORY_REQUIRED;
+    f.bank[0] = (JhBootSpan){0, 3*GB};
+    word(f.handoff, UINT64_C(0x314d41524e59444f), 8);
+    O80Capacity c;
+    for (unsigned i = 0; i < 6; ++i) {
+        unsigned gib = i == 0 ? 12 : 16;
+        unsigned main = i == 0 ? 8 : 7+i;
+        f.ram_gib = gib;
+        f.storage_gb = i ? 1024 : 512;
+        f.bank[1] = (JhBootSpan){4*GB, (4+main)*GB};
+        f.bank[2] = (JhBootSpan){32*GB, (32+gib-main-3)*GB};
+        p.live_main_end = runs[4].end = f.bank[1].end - 8192;
+        p.dram_bytes = gib * GB;
+        p.window = (p.live_main_end-p.load) / (2*MB) * (2*MB);
+        word(f.handoff+8, p.live_main_end, 8);
+        word(f.handoff+16, p.dram_bytes, 8);
+        word(f.handoff+24, main * GB, 8);
+        CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_OK);
+        CASE(c.installed == p.dram_bytes && c.main_end_4k == p.live_main_end &&
+             c.main_end_16k == p.live_main_end-8192 && c.high_excluded == (gib-main-3)*GB);
+        uint64_t used = ((p.image.end-p.image.base + 16383)/16384 + 1)*16384 + p.tree_size;
+        uint64_t head = (used + p.window/64 + 16383)/16384*16384;
+        Trial t = {NEW_HOLE, 0, 0, 0, 0, p.load, p.load+head, p.live_main_end};
+        CASE(o80_profile_replay(&p, &f, read_map, accept, &t, &scratch, &out) == O80_TRANSFER_OK);
+        CASE(!t.wrong && out.attempts == 2 && out.review.excluded == 16384 &&
+             out.review.actual == p.window-16384 && out.review.head == head);
+        uint64_t low = out.bank0_offered;
+        JhBootSpan cut = {runs[0].start, runs[0].start+MB};
+        f.fixed = &cut;
+        f.fixed_count = 1;
+        t.scenario = OK;
+        t.reads = t.exits = 0;
+        CASE(o80_profile_replay(&p, &f, read_map, accept, &t, &scratch, &out) == O80_TRANSFER_OK);
+        CASE(out.bank0_offered + MB == low && out.review.actual == p.window);
+        f.fixed_count = 0;
+        f.fixed = NULL;
+        t.exits = t.reads = 0;
+        p.grant_count = 6;
+        CASE(o80_profile_replay(&p, &f, read_map, accept, &t, &scratch, &out) == O80_POLICY);
+        CASE(!t.reads && all_zero(&out, sizeof(out)));
+        p.grant_count = 5;
+        if (i) {
+            CASE(o80_transfer_replay(&p, read_map, accept, &t, &scratch, &out) == O80_LAYOUT);
+            CASE(!t.reads && all_zero(&out, sizeof(out)));
+        }
+        for (unsigned n = 0; n < 32; ++n) {
+            f.handoff[n] ^= 1;
+            CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_HANDOFF && all_zero(&c, sizeof(c)));
+            CASE(o80_profile_replay(&p, &f, read_map, accept, &t, &scratch, &out) == O80_POLICY);
+            CASE(!t.reads && !t.exits && all_zero(&out, sizeof(out)));
+            f.handoff[n] ^= 1;
+        }
+    }
+    for (unsigned i = 0; i < 5; ++i) {
+        O80Inventory v = f;
+        v.checks ^= 1u << i;
+        CASE(o80_capacity_review(&v, 1, &c) == O80_CAP_IDENTITY);
+    }
+    CASE(o80_capacity_review(&f, 2, &c) == O80_CAP_IDENTITY);
+    f.storage_gb = 512;
+    CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_IDENTITY);
+    f.storage_gb = 1024;
+    f.bank[2].end = UINT64_MAX;
+    CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_GEOMETRY);
+    f.bank[2].end = 33*GB;
+    JhBootSpan reserved = {MAIN - 4096, MAIN + MB};
+    f.fixed = &reserved;
+    f.fixed_count = 1;
+    CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_FIXED);
+    reserved.start = MAIN;
+    CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_TOO_SMALL);
+    reserved.start = 11*GB+4095;
+    reserved.end = 11*GB+MB;
+    CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_HANDOFF);
+    word(f.handoff+8, 11*GB, 8);
+    CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_OK && c.main_end_4k == 11*GB);
+    CASE(o80_profile_replay(&p, &f, read_map, accept, NULL, &scratch, &out) == O80_POLICY);
+    f.fixed_count = 33;
+    CASE(o80_capacity_review(&f, 1, &c) == O80_CAP_INPUT);
+    CASE(o80_profile_replay(&p, NULL, read_map, accept, NULL, &scratch, &out) == O80_ARGUMENT);
+    return 0;
+}
+
 int o80_transfer_tests(void)
 {
+    int proof = inventory_tests();
+    if (proof) return proof;
     O80Plan p = make_plan();
     CASE(check(&p, OK, O80_TRANSFER_OK, 1, 1));
     uint64_t covered = out.review.actual, lower = out.bank0_offered, extra = out.bank1_lower_offered;

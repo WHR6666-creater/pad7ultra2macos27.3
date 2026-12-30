@@ -117,7 +117,7 @@ def projected(plan, holes, lower, floor):
                            dram_base=plan.dram_base, dram_bytes=plan.dram_bytes)
 
 
-def scenario(replay, oracle, shape, seed, index, source, scratch, out):
+def scenario(replay, oracle, shape, seed, index, source, scratch, out, *, profile=None):
     main = source["main"]
     ceiling = list(source["ceiling"])
     load = main + (shape[0] % BLOCK) + (index % 4) * BLOCK
@@ -136,7 +136,7 @@ def scenario(replay, oracle, shape, seed, index, source, scratch, out):
             slot = seed.choice(ceiling[:4])
             start = seed.randrange(slot[0], slot[1] - M)
             held.append((start, start + seed.randrange(1, M)))
-    p = Plan(Image(*shape), index+1, load, window, stop, 0, 12*G, (u64*4)(*sizes), display,
+    p = Plan(Image(*shape), index+1, load, window, stop, 0, source.get("ram", 12)*G, (u64*4)(*sizes), display,
              tree, 64, 64, len(ceiling), len(held), ranges(ceiling), ranges(held))
     offsets = (u64 * 3)()
     oracle.place_image(shape[0], shape[1], load, tree, p.sizes, offsets)
@@ -187,7 +187,11 @@ def scenario(replay, oracle, shape, seed, index, source, scratch, out):
         events.append("exit")
         return STALE if len(events)//2 < attempts else 0
 
-    code = replay(c.byref(p), feed, accept, None, c.byref(scratch), c.byref(out))
+    if profile is None:
+        code = replay(c.byref(p), feed, accept, None, c.byref(scratch), c.byref(out))
+    else:
+        from .sku_matrix import invoke
+        code = invoke(profile, p, source, held, batches, head, feed, accept, scratch, out)
     require(code == 0, f"replay failed at {index}: {code}")
     require(events == ["map", "exit"]*attempts and out.attempts == attempts, "wrong callback order")
     layout = out.layout

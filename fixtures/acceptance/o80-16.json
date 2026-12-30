@@ -1,0 +1,67 @@
+{
+  "kind": "template",
+  "observations": [],
+  "power": [
+    {
+      "adapter": "xiaomi_120",
+      "adapter_model": "unknown",
+      "at_utc": "unknown",
+      "battery_temp_c": "unknown",
+      "battery_w": "unknown",
+      "cable": "unknown",
+      "charge_pct": "unknown",
+      "firmware_sha256": "unknown",
+      "input_a": "unknown",
+      "input_v": "unknown",
+      "log_sha256": "unknown",
+      "negotiated_mode": "unknown",
+      "port": "unknown",
+      "protocol": "unknown"
+    },
+    {
+      "adapter": "huawei_100_a",
+      "adapter_model": "unknown",
+      "at_utc": "unknown",
+      "battery_temp_c": "unknown",
+      "battery_w": "unknown",
+      "cable": "unknown",
+      "charge_pct": "unknown",
+      "firmware_sha256": "unknown",
+      "input_a": "unknown",
+      "input_v": "unknown",
+      "log_sha256": "unknown",
+      "negotiated_mode": "unknown",
+      "port": "USB-A",
+      "protocol": "unknown"
+    },
+    {
+      "adapter": "huawei_100_c",
+      "adapter_model": "unknown",
+      "at_utc": "unknown",
+      "battery_temp_c": "unknown",
+      "battery_w": "unknown",
+      "cable": "unknown",
+      "charge_pct": "unknown",
+      "firmware_sha256": "unknown",
+      "input_a": "unknown",
+      "input_v": "unknown",
+      "log_sha256": "unknown",
+      "negotiated_mode": "unknown",
+      "port": "USB-C",
+      "protocol": "unknown"
+    }
+  ],
+  "protection_policy": "oem_unchanged",
+  "schema_version": 1,
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 16,
+    "soc": "XRING O1",
+    "storage_sku_gb": 1024
+  }
+}

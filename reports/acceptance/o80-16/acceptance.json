@@ -1,0 +1,418 @@
+{
+  "cases": [
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "uefi_handoff",
+      "level": "planned",
+      "observations": [],
+      "procedure": "同一轮启动的 LiveFDT、EFI map 与最终交接记录可对应，运行时与保留区未重用"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "cpu",
+      "level": "planned",
+      "observations": [],
+      "procedure": "核对冷启动与再次进入系统的 CPU 拓扑及在线状态"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "gic",
+      "level": "planned",
+      "observations": [],
+      "procedure": "独立记录中断分发及各核事件，确认无中断风暴"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "timer",
+      "level": "planned",
+      "observations": [],
+      "procedure": "核对计时器和单调时钟，测量前后无逆跳"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "logs",
+      "level": "planned",
+      "observations": [],
+      "procedure": "早期日志可连续关联到 XNU，导出只保留脱敏副本"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "ufs_read_only",
+      "level": "planned",
+      "observations": [],
+      "procedure": "只核对授权的只读样本摘要，保留无写请求的证据"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "native_xnu",
+      "level": "planned",
+      "observations": [],
+      "procedure": "O80 直接启动 ARM64 XNU，构建为 macOS 27.3 / 26C62"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "memory_stability",
+      "level": "planned",
+      "observations": [],
+      "procedure": "比对保留区、接管页与重复冷启动及负载记录，核查无别名、越界或异常复位"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "memory_10gib",
+      "level": "planned",
+      "observations": [],
+      "procedure": "稳定性成立后，XNU 实际接管量至少 10 GiB，运行期空闲量另记"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "memory_11gib",
+      "level": "planned",
+      "observations": [],
+      "procedure": "稳定性成立后，XNU 实际接管量至少 11 GiB，运行期空闲量另记"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "gop",
+      "level": "planned",
+      "observations": [],
+      "procedure": "全屏色块与边缘可见，亮屏稳定，记录像素格式、步幅、物理方向"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "oled_native",
+      "level": "planned",
+      "observations": [],
+      "procedure": "显示链路确认 OLED 3200×2136，四角与色序正确"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "windowserver",
+      "level": "planned",
+      "observations": [],
+      "procedure": "WindowServer 进入本机桌面，前后台切换可重复"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "touch_goodix",
+      "level": "planned",
+      "observations": [],
+      "procedure": "GT7997F 经 HID 输出双触点、边缘、抬起与旋转，核对重复触点"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "pogo_keyboard",
+      "level": "planned",
+      "observations": [],
+      "procedure": "键盘盖连接、断开、重连与中文输入均有事件"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "wifi_mt6639",
+      "level": "planned",
+      "observations": [],
+      "procedure": "MT6639 无线连接、传输与重连，记录脱敏丢包统计"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "bluetooth_keyboard",
+      "level": "planned",
+      "observations": [],
+      "procedure": "蓝牙键盘可重连，连续输入与修饰键释放正确"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "bluetooth_mouse",
+      "level": "planned",
+      "observations": [],
+      "procedure": "蓝牙鼠标重连后指针、滚轮及按键无卡滞"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "g925_metal",
+      "level": "planned",
+      "observations": [],
+      "procedure": "G925 提交、完成及呈现证据能对应，单独核对 WindowServer 硬件合成"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "display_120hz",
+      "level": "planned",
+      "observations": [],
+      "procedure": "稳定显示后用扫描输出或硬件 VSYNC 时间序列核对 120 Hz，排除触摸采样与软件计时"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "audio",
+      "level": "planned",
+      "observations": [],
+      "procedure": "本地播放、静音及音量恢复无异常，记录实际输出路径"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "deep_sleep",
+      "level": "planned",
+      "observations": [],
+      "procedure": "区分熄屏与深睡，记录电源状态和睡眠前后电量"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "wake",
+      "level": "planned",
+      "observations": [],
+      "procedure": "多次唤醒后分别核对画面、输入、网络与时钟恢复"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "word_zh_input",
+      "level": "planned",
+      "observations": [],
+      "procedure": "Word 中文组合输入、选词、标点与段落编辑无错位"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "word_save",
+      "level": "planned",
+      "observations": [],
+      "procedure": "本地测试副本保存并重开，核对中文、字体及分页"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "pdf_zoom",
+      "level": "planned",
+      "observations": [],
+      "procedure": "论文 PDF 连续缩放、翻页与返回原页，检查文字和图像"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "chatgpt_login",
+      "level": "planned",
+      "observations": [],
+      "procedure": "ChatGPT 桌面版独立核对授权登录及重启后的会话状态"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "chatgpt_message",
+      "level": "planned",
+      "observations": [],
+      "procedure": "ChatGPT 桌面版单独核对测试消息的发送与接收，不保留内容"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "codex_cli",
+      "level": "planned",
+      "observations": [],
+      "procedure": "Codex CLI 在隔离示例目录核对本地工作与退出状态"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "codex_desktop",
+      "level": "planned",
+      "observations": [],
+      "procedure": "Codex 桌面版可打开本地示例工程和任务视图"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "computer_use",
+      "level": "planned",
+      "observations": [],
+      "procedure": "单独核对跨应用授权、可见操作范围及撤销后的拒绝结果"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "clash_system_proxy",
+      "level": "planned",
+      "observations": [],
+      "procedure": "Clash Verge Rev 单独核对系统代理生效与恢复记录"
+    },
+    {
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "case": "clash_tun",
+      "level": "planned",
+      "observations": [],
+      "procedure": "Clash Verge Rev 单独核对 TUN 路由、DNS 和关闭后的恢复记录"
+    }
+  ],
+  "device_verified": false,
+  "input_sha256": "61d98d2b4b5ca48fc6fd568a41dc5f640b9281f9232b830703ad947134a0fb2e",
+  "kind": "template",
+  "power": [
+    {
+      "adapter": "xiaomi_120",
+      "adapter_model": "unknown",
+      "at_utc": "unknown",
+      "battery_temp_c": "unknown",
+      "battery_w": "unknown",
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "cable": "unknown",
+      "charge_pct": "unknown",
+      "firmware_sha256": "unknown",
+      "input_a": "unknown",
+      "input_v": "unknown",
+      "input_w": "unknown",
+      "level": "planned",
+      "log_sha256": "unknown",
+      "missing": [
+        "port",
+        "adapter_model",
+        "cable",
+        "protocol",
+        "negotiated_mode",
+        "input_v",
+        "input_a",
+        "battery_w",
+        "battery_temp_c",
+        "charge_pct"
+      ],
+      "negotiated_mode": "unknown",
+      "port": "unknown",
+      "protocol": "unknown"
+    },
+    {
+      "adapter": "huawei_100_a",
+      "adapter_model": "unknown",
+      "at_utc": "unknown",
+      "battery_temp_c": "unknown",
+      "battery_w": "unknown",
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "cable": "unknown",
+      "charge_pct": "unknown",
+      "firmware_sha256": "unknown",
+      "input_a": "unknown",
+      "input_v": "unknown",
+      "input_w": "unknown",
+      "level": "planned",
+      "log_sha256": "unknown",
+      "missing": [
+        "adapter_model",
+        "cable",
+        "protocol",
+        "negotiated_mode",
+        "input_v",
+        "input_a",
+        "battery_w",
+        "battery_temp_c",
+        "charge_pct"
+      ],
+      "negotiated_mode": "unknown",
+      "port": "USB-A",
+      "protocol": "unknown"
+    },
+    {
+      "adapter": "huawei_100_c",
+      "adapter_model": "unknown",
+      "at_utc": "unknown",
+      "battery_temp_c": "unknown",
+      "battery_w": "unknown",
+      "blocked": [
+        "no_device_evidence"
+      ],
+      "cable": "unknown",
+      "charge_pct": "unknown",
+      "firmware_sha256": "unknown",
+      "input_a": "unknown",
+      "input_v": "unknown",
+      "input_w": "unknown",
+      "level": "planned",
+      "log_sha256": "unknown",
+      "missing": [
+        "adapter_model",
+        "cable",
+        "protocol",
+        "negotiated_mode",
+        "input_v",
+        "input_a",
+        "battery_w",
+        "battery_temp_c",
+        "charge_pct"
+      ],
+      "negotiated_mode": "unknown",
+      "port": "USB-C",
+      "protocol": "unknown"
+    }
+  ],
+  "protection_policy": "oem_unchanged",
+  "record_valid": true,
+  "schema_version": 1,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 16,
+    "soc": "XRING O1",
+    "storage_sku_gb": 1024
+  }
+}

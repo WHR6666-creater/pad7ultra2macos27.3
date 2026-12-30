@@ -1,8 +1,10 @@
 # O80 只读功耗记录
 
-[实际结果空表](../reports/energy/summary.md) 记录目前能确认的结论。没有 jinghu 12 GB + 512 GB 原生 macOS 27.3 / 26C62 的放电记录、SoC 遥测、深睡驻留及可用电量数据。现阶段无法给出整机日常功率、SoC 持续功耗墙或整机续航。工具和测试已在主机验证，设备结论保持 `blocked`。
+[16 GB 空表](../reports/energy/o80-16/summary.md)和[12 GB 空表](../reports/energy/summary.md)分开使用。当前没有这两款 jinghu 在 原生 macOS 27.3 / 26C62 的放电记录、SoC 遥测、深睡驻留及可用电量数据。现阶段无法给出整机日常功率、SoC 持续功耗墙或整机续航。工具和测试已在主机验证，设备结论保持 `blocked`。
 
 [四组模拟数据的独立报告](../reports/energy/synthetic/summary.md) 仅供核算程序回归，数值全部人工构造。未套用一加或小米 7S Pro 的实机功耗。程序不访问设备，不采样，不发送协议请求，不修改任何功率、温控或保护设置。
+
+[双规格功耗策略](efficiency.md)包含定时任务、空闲核验、频率选择、画面拷贝以及实机放电差异复算。16 GB 版用[专用模板](../fixtures/energy/o80-16.json)。工具不会将两种规格的能耗相互替代。
 
 ## 复算
 

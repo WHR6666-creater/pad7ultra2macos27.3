@@ -11,7 +11,7 @@ import subprocess
 import tempfile
 import sys
 
-from . import darwin, sources, replay, restore
+from . import darwin, sources, replay, restore, sku_matrix, efficiency
 from .restore import require
 from .windows import INCLUDE, SOURCES
 from ..xnu_host.macho import audit_object
@@ -61,7 +61,7 @@ def native(work, geom, oracle, cc):
     flags = [cc, *INC, *WARN, "-fsanitize=undefined", "-fno-sanitize-recover=all"]
     runtime = ["-fno-sanitize-link-runtime", "-lubsan"] if cc == "clang" else []
     rows = []
-    for name in ("pauth", "transfer"):
+    for name in ("pauth", "transfer", "energy"):
         out = stem.with_suffix("." + name)
         invoke(*flags, *macros(geom), *SOURCES, TESTS / ("o80_" + name + ".c"),
                *runtime, "-o", out)
@@ -69,8 +69,9 @@ def native(work, geom, oracle, cc):
         rows.append(name)
     target = stem.with_suffix(".so")
     invoke(*flags, "-fPIC", "-shared", *SOURCES, TESTS / "o80_sizes.c", *runtime, "-o", target)
-    return dict(tests=rows, undefined_behavior_checks=True,
-                replay=replay.compare(c.CDLL(str(target)), oracle, geom))
+    lib = c.CDLL(str(target))
+    return dict(tests=rows, undefined_behavior_checks=True, replay=replay.compare(lib, oracle, geom),
+                efficiency=efficiency.results(lib), profiles=sku_matrix.compare(lib, oracle, geom))
 
 
 def arm(work, geom):
@@ -79,14 +80,14 @@ def arm(work, geom):
     apple = [CC, "-target", "arm64e-apple-ios27.0", *base, *PA]
     coff = [CC, "-target", "aarch64-pc-windows-msvc", *base]
     arm_objects = []
-    for src in [*SOURCES, TESTS/"o80_pauth.c", TESTS/"o80_transfer.c"]:
+    for src in [*SOURCES, TESTS/"o80_pauth.c", TESTS/"o80_transfer.c", TESTS/"o80_energy.c"]:
         out = work / (src.stem + ".elf.o")
         invoke(*linux, *macros(geom), "-DO80_LINUX_ENTRY=1", "-DO80_TRANSFER_SUITE=1",
                "-c", src, "-o", out)
         arm_objects.append(out)
     # Compile the same board sources to both target object formats. Do not execute them.
     evidence = {}
-    for src in SOURCES[:2]:
+    for src in SOURCES[:6]:
         obj = work / (src.stem + ".macho.o")
         win = work / (src.stem + ".obj")
         invoke(*apple, "-c", src, "-o", obj)
@@ -123,6 +124,7 @@ def arm(work, geom):
 def main():
     require(sys.platform.startswith("linux") and os.getuid() != 0 and not sys.flags.optimize,
             "unprivileged checks with assertions required")
+    efficiency.verify_source(Path("/cpu.dtsi"))
     kernel = restore.read_file(EXT, sources.EXTENDED_IMAGE)
     geom = darwin.image_geometry(kernel)
     core = sources.verified("/core", "core")

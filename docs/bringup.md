@@ -6,19 +6,19 @@
 
 ## 两份内核各自证明了什么
 
-两组使用同一份[配置](../boards/jinghu/host-26C62/board.toml)、同一组已审查补丁和相同编译器。目标是 12 GB + 512 GB 的 jinghu / O80。配置保留 `example = true`。公开 XNU 12377.121.6 在本工程报告 Darwin 25.5.0。两份内核均启用 `XNU_TARGET_OS_OSX`，面向 arm64e、16 KiB 页，Mach-O 部署字段为 iOS 27.0。
+两组使用同一份[配置](../boards/jinghu/host-26C62/board.toml)、同一组已审查补丁和相同编译器。两者沿用最初 12 GB + 512 GB 的构建基线。扩展构建的主规格是 16 GB + 1 TB，原规格继续回归。配置保留 `example = true`。公开 XNU 12377.121.6 在本工程报告 Darwin 25.5.0。两份内核均启用 `XNU_TARGET_OS_OSX`，面向 arm64e、16 KiB 页，Mach-O 部署字段为 iOS 27.0。
 
 | 本机验证项 | 原构建 | 扩展构建 |
 |---|---:|---:|
-| 板级 C 模块 | 24 | 26 |
-| 可追溯到原对象的板级接口 | 46 | 50 |
+| 板级 C 模块 | 24 | 30 |
+| 可追溯到原对象的板级接口 | 46 | 56 |
 | XNU 文件清单对象 | 1,088 | 1,088 |
 | 辅助对象 | 4 | 4 |
-| 静态库及成员 | 6 库、37 个成员 | 7 库、39 个成员 |
+| 静态库及成员 | 6 库、37 个成员 | 7 库、43 个成员 |
 | 内核未解析符号 | 0 | 0 |
-| 未剥离的内核文件 | 22,365,176 B | 22,381,808 B |
+| 未剥离的内核文件 | 22,365,176 B | 22,382,312 B |
 
-扩展构建保留六个原库。新增的 `libO80Checks.a` 提供十核能力核对、指针认证正向测试、参数布局和最终内存图回放四个接口。检查器核对每个接口的地址与对象归属。两次从新目录开始的构建分别比较内核、链接表和独立审计文件，三者逐字节相同。之后从 GitHub 匿名取回[复编所用提交](https://github.com/WHR6666-creater/pad7ultra2macos27.3/commit/f1b17035b4e76876563588ff1b3079be6e5f8dc3)，核对其 822 个文件，用相同固定依赖在新目录从头编译。内核、链接表和审计记录仍与本地结果完全相同。编译仍会出现上游警告。内核已链接这些符号，但没有证据显示它们在真实启动过程中被调用。
+扩展构建保留六个原库。新增的 `libO80Checks.a` 包含六个模块、十个接口，涉及十核指针认证、引导参数和内存表回放、容量核对、定时任务合并、空闲与频点选择，以及显示缓冲增量拷贝。两轮编译从独立目录开始，内核、链接表和审计文件逐字节相同。编译仍会出现上游警告。全部接口已通过链接来源检查，尚未在真实启动和运行期间调用。
 
 [原构建](../reports/xnu-host/link.json) · [扩展构建](../reports/bringup/kernel.json) · [独立构建对照](../reports/bringup/repeat.json)
 
@@ -83,7 +83,11 @@
 - [本板交接实现](../boards/jinghu/bringup/O80Transfer.c)用调用方预留的独立缓冲区解读最后一轮记录。要求已确认来源、设备树归属、加载器占用及 DMA 状态。主机替身模拟取图、提交键和确认退出。失效键最多触发两次重读。每轮重算所有表，拒绝旧键复用、重叠描述符、越界、表满、未知所有权以及不完整的加载首段。错误会清空交接输出。参照 [UEFI 2.11 Boot Services](https://uefi.org/specs/UEFI/2.11/07_Services_Boot_Services.html)。
 - [Mu 的 UFS 回调](https://github.com/ayyy7128/Mu-XringO1/blob/286b21be2f79b110718b13fa9cd2d434d8576a6b/Silicon/Xring/O1Pkg/Drivers/O1UfsDxe/O1UfsDxe.c#L990-L1013)把传输未结束视为异常。原厂状态是否确实恢复、USB 退出后的键鼠重枚举、GOP 画面能否保持，都需要同轮设备证据。
 
-### 12 GB 型号的容量
+### 16 GB 与 12 GB 的内存和功耗
+
+[双规格测试](efficiency.md)另有 1,152 轮、2,304 张合成内存图。若新增的 4 GiB 均位于无法使用的高区，候选量不变。若全部进入连续主区，最宽松的合成情景含首段 13.290 GiB，扣首段后 13.084 GiB。没有用零售标签推定实际分布。
+
+### 12 GB 回归基线的容量
 
 [实际内核布局与合成内存图](../reports/bringup/matrix.json)共 384 轮、768 张图。两套主机 C 编译器和独立 Python 计算对照，逐字节核实内存表投影。最宽松情景只有内核、引导参数和假设为 32 KiB 的树，没有实际系统载荷。此情景假设四段 Bank0 均得到许可，Bank2 即使标成普通内存仍不进入交接。
 
@@ -129,13 +133,14 @@ python3 -B tools/bringup/kernel_build.py --lab "$LAB" --name o80-second
 1. 按[独立锁文件](../tools/bringup/sources.lock.json)准备 `$WORK/src/darwin` 和 `$WORK/src/prelink` 两棵只读源码树。使用 `$LAB/src/UniXNU` 对应的版本。Mu basecore 头文件来自[原始 UEFI 来源清单](../reports/uefi-units/sources.json)。
 2. Mu 早期与新增版本分别放在 `refs/ayyy7128/Mu-XringO1/<提交>/`。清单中 11 份文本按 SHA-256 核查。后续菜单及旧版对照文件由[顺序检查器](../tools/bringup/route.py)锁定。单份 WoA 电池头文件的相对路径、提交和摘要见[对照结果](../reports/bringup/direction.json)，位置为 `refs/ayyy7128/O1-WoA-Drivers/<提交>/` 下的对应路径。
 3. 本轮使用 Ubuntu 24.04 的 Clang 18、GCC、LLD、libubsan、QEMU user 8.2.2 和项目自建 Clang 24。将 Ubuntu 的 qemu-user、libcapstone4、liburing2 在工程专用 `$WORK/deps` 下按包目录结构解包。无需注册系统服务或运行整机模拟器。
-4. 在 Windows 上复测两个新增模块可运行 `python -B -m tools.bringup.windows`。沿用本项目已有的 MSVC 和已校验便携 Zig，不替换系统编译器。
+4. 在 Windows 上复测六个板级模块可运行 `python -B -m tools.bringup.windows --compare`。沿用本项目已有的 MSVC 和已校验便携 Zig，不替换系统编译器。
+5. Linux 完整回放还读取 `refs/MiCode/Xiaomi_Kernel_OpenSource/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/soc/O1_cpu.dtsi`。按[时间表核对器](../tools/bringup/efficiency.py)的摘要和[频点核对器](../tools/bringup/demand.py)的筛选规则验证以后才运行。
 
 ```sh
 python3 -B -m tools.bringup.host --lab "$LAB" --work "$WORK" --name o80-first --repeat o80-second
 ```
 
-如持有获准本地使用且版本精确匹配的文件，另可传入 `--members`、`--cache` 与 `--baseline` 三个本地路径，分别指向七个原始文件所在目录、未经修改的解压后文件和 24 模块旧内核。恢复包成员只挂给离线核验进程。没有这些文件时，主机回放仍可进行，核对依据限于已发布的统计记录。
+如持有获准本地使用且版本精确匹配的文件，另可传入 `--members`、`--cache` 与 `--baseline` 三个本地路径，分别指向七个原始文件所在目录、未经修改的解压后文件和 24 模块旧内核。恢复包成员只挂给离线核验进程。没有这些文件时，主机回放仍可进行，组件对照仅能检查已发布的统计记录。板级源码变化后可在两次独立构建并提供全部合法输入的条件下使用 `--stage-records`。输出留在 `build/bringup/review-<构建名>`，仅供人工复核，不自动更新发布记录。
 
 [本地输入程序](../tools/bringup/local_inputs.py)读取指定的已选文件，或从已持有的完整同版 ZIP64 中读取固定条目。只接受本工程核对过的 LZFSE 解码器。输入应包括两份原名 plist 和五份以清单键命名的 IM4P，文件名中逗号换成短横线。输出到受忽略的 `build/bringup/local-26C62`，已有输出时拒绝覆盖。本轮验证使用了分段读取后的七份成员，未下载完整约 26 GB 的恢复包。完整本地 ZIP 入口只验证了合成 ZIP 的读取和拒绝条件。
 

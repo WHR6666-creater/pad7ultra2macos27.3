@@ -1,0 +1,56 @@
+{
+  "blocked": [
+    "no_device_evidence"
+  ],
+  "device_verified": false,
+  "input_sha256": "d5ab34092eddb49b526d91e4bf5a6e2dcf681ec33315855fe3c8390714075422",
+  "kind": "template",
+  "protection_policy": "oem_unchanged",
+  "record_valid": true,
+  "schema_version": 1,
+  "status": "blocked",
+  "target": {
+    "ProductBuildVersion": "26C62",
+    "ProductVersion": "27.3",
+    "arch": "arm64",
+    "board": "O80",
+    "device": "jinghu",
+    "execution": "native XNU",
+    "ram_sku_gb": 16,
+    "soc": "XRING O1",
+    "storage_sku_gb": 1024
+  },
+  "trace_summaries": [],
+  "unit_budget": {
+    "kind": "arithmetic_only",
+    "mean_w_for_target_h": {
+      "10": 0.1,
+      "12": 0.083333333,
+      "4": 0.25,
+      "6": 0.166666667,
+      "8": 0.125
+    },
+    "minutes_at_constant_w": {
+      "1": 60.0,
+      "2": 30.0,
+      "4": 15.0,
+      "6": 10.0,
+      "8": 7.5
+    },
+    "usable_energy_wh": 1
+  },
+  "verified_daily_w": {
+    "chatgpt": null,
+    "codex_cli": null,
+    "codex_desktop": null,
+    "deep_sleep": null,
+    "desktop_idle": null,
+    "pdf": null,
+    "screen_off": null,
+    "steady_load": null,
+    "video": null,
+    "word": null
+  },
+  "verified_power_wall_w": null,
+  "verified_runtime_h": null
+}

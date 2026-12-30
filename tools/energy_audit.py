@@ -12,10 +12,10 @@ from pathlib import Path
 import re
 
 if __package__:
-    from .acceptance import TARGET, ADAPTERS
+    from .acceptance import TARGET, ADAPTERS, is_supported, sku_label
     from .os_records import read_bytes, parse_json, publish, digest
 else:
-    from acceptance import TARGET, ADAPTERS
+    from acceptance import TARGET, ADAPTERS, is_supported, sku_label
     from os_records import read_bytes, parse_json, publish, digest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -263,8 +263,8 @@ def check_run(row, kind):
 def review(doc):
     fields(doc, {*CONTRACT, "kind", "runs"}, "document")
     fields(doc["target"], TARGET, "target")
-    require(all(doc[k] == v and type(doc[k]) is type(v) for k, v in CONTRACT.items()) and
-            all(type(doc["target"][k]) is type(v) for k, v in TARGET.items()), "contract")
+    require(all(doc[k] == v and type(doc[k]) is type(v) for k, v in CONTRACT.items() if k != "target")
+            and is_supported(doc["target"]), "contract")
     kind = doc["kind"]
     require(kind in ("template", "synthetic", "observation"), "kind")
     require(type(doc["runs"]) is list and (not doc["runs"]) == (kind == "template"), "runs")
@@ -277,7 +277,7 @@ def review(doc):
         rows.append(entry)
     rows.sort(key=lambda x: x["capture_id"])
     return {
-        "schema_version": 1, "record_valid": True, "kind": kind, "target": dict(TARGET),
+        "schema_version": 1, "record_valid": True, "kind": kind, "target": dict(doc["target"]),
         "status": "blocked", "device_verified": False, "protection_policy": "oem_unchanged",
         "blocked": ["manual_evidence_review" if kind == "observation" else "no_device_evidence"],
         "verified_power_wall_w": None, "verified_runtime_h": None,
@@ -296,7 +296,7 @@ def render(report):
     marks = {"template": "空白记录，暂无实机数据", "observation": "待复核的脱敏记录",
              "synthetic": "合成回归数据，所有数值均为程序测试输入或其计算结果"}
     lines = ["# O80 功耗与续航", "", "**" + marks[report["kind"]] + "。**", "",
-             "目标为 jinghu 12 GB + 512 GB、原生 macOS 27.3 / 26C62。功耗墙与实机续航均未知。", "",
+             f"目标为 jinghu {sku_label(report['target'])}、原生 macOS 27.3 / 26C62。功耗墙与实机续航均未知。", "",
              "## 待实机复核", "",
              "| 场景 | 拔电平均 W | 最高 300 秒放电均值 W | SoC 持续上限 W |",
              "|---|---:|---:|---:|"]

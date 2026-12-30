@@ -3,19 +3,24 @@ from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+import json
 import os
 import subprocess
 import tempfile
+import sys
 
 from .. import arm_objects as arm
 from .restore import require
 from .sources import HERE, PROJECT
 
 INCLUDE = [PROJECT / "boards/jinghu/bringup", PROJECT / "drivers/handoff"]
-SOURCES = ([INCLUDE[0] / name for name in ("O80PAuth.c", "O80Transfer.c")] +
+SOURCES = ([INCLUDE[0] / name for name in ("O80PAuth.c", "O80Transfer.c", "O80Capacity.c",
+                                               "O80Idle.c", "O80Blit.c", "O80Demand.c")] +
            [INCLUDE[1] / name for name in ("JinghuBoot.c", "JinghuMemory.c", "JinghuSpan.c")] +
            [PROJECT / "drivers/display/JinghuGop.c"])
-EXPORT = ("o80_pa_batch", "o80_pa_selftest", "o80_transfer_layout", "o80_transfer_replay")
+EXPORT = ("o80_pa_batch", "o80_pa_selftest", "o80_transfer_layout", "o80_transfer_replay",
+          "o80_capacity_review", "o80_profile_replay", "o80_idle_hint", "o80_batch_wakes",
+          "o80_copy_frame", "o80_review_demand", "host_policy_sizes")
 
 
 def build(temp):
@@ -24,8 +29,9 @@ def build(temp):
     (temp / "extra.def").write_text("EXPORTS\n" + "\n".join(EXPORT) + "\n", "ascii")
     includes = "".join('/I"' + os.path.relpath(p, temp) + '"\n' for p in INCLUDE)
     (temp / "include.rsp").write_text(includes, "ascii")
+    units = SOURCES + [PROJECT / "tests/native/o80_sizes.c"]
     (temp / "driver.rsp").write_text(includes + "".join(
-        '"' + os.path.relpath(p, temp) + '"\n' for p in SOURCES), "ascii")
+        '"' + os.path.relpath(p, temp) + '"\n' for p in units), "ascii")
 
     def compile_one(src):
         arm.invoke(["clang", "-target", "x86_64-pc-windows-msvc", "-std=c11", "-O2",
@@ -34,14 +40,15 @@ def build(temp):
                     *["-I" + str(x) for x in INCLUDE], "-c", str(src),
                     "-o", str(temp / "clang" / (src.stem + ".obj"))], PROJECT)
     with ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(compile_one, SOURCES))
+        list(pool.map(compile_one, units))
     sub = subprocess.run(["cmd.exe", "/d", "/c", str(HERE / "build.cmd")],
                          capture_output=True, cwd=temp, timeout=120, env=arm.zig.environment())
     if sub.returncode:
         detail = (sub.stdout + sub.stderr).decode("utf8", "replace")[-1550:]
         raise ValueError(detail.replace(str(PROJECT), "<project>"))
-    require(sub.stdout.count(b"PASS transfer:") == sub.stdout.count(b"PASS pauth") == 2,
-            "both tests must run on both builds")
+    require(sub.stdout.count(b"PASS transfer:") == sub.stdout.count(b"PASS pauth") ==
+            sub.stdout.count(b"PASS energy:") == 2,
+            "all three tests must run on both builds")
 
 
 def replay():
@@ -53,12 +60,29 @@ def replay():
     build_dir.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=build_dir, prefix="wcheck-") as temp:
         build(Path(temp))
+        results = []
         for name in ("msvc", "clang"):
             path = Path(temp) / name / "check.dll"
             require(path.is_file() and path.resolve() == path, "linked or missing native library")
-            print("PASS", name, "x64 native transfer and CPU harnesses")
-    return 0
+            # A short-lived process releases the DLL before the temporary tree is removed.
+            program = ("import ctypes,json,sys; from tools.bringup import efficiency as e; "
+                       "lib=ctypes.CDLL(sys.argv[1]); print(json.dumps(e.results(lib),sort_keys=True))")
+            test = subprocess.run([sys.executable, "-B", "-X", "utf8", "-c", program, str(path)],
+                                  cwd=PROJECT, text=True, capture_output=True, timeout=160)
+            require(test.returncode == 0, "native work comparison: " + test.stderr[-900:])
+            results.append(json.loads(test.stdout))
+            print("PASS", name, "dual SKU, 4096 OPP, 38400 idle, 512 wake and 640 display trials")
+        require(results[0] == results[1], "Windows compilers disagree")
+        return results[0]
 
 
 if __name__ == "__main__":
-    raise SystemExit(replay())
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--compare", action="store_true", help="require the recorded Linux result")
+    options = ap.parse_args()
+    result = replay()
+    if options.compare:
+        evidence = json.loads((PROJECT/"reports/bringup/matrix.json").read_bytes())
+        require(result == evidence["native"]["efficiency"], "Windows and Linux outcomes disagree")
+        print("PASS cross-platform comparison")

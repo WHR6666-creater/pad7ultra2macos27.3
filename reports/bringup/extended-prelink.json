@@ -71,7 +71,7 @@
   "difference": 8,
   "exclusions_in_profile": 4,
   "fileset_entries": 370,
-  "host_sha256": "f83c6765a42db41104783fdd10df3c022c58261fbbec7bb441fa565edd5e5645",
+  "host_sha256": "25561a3fb89c25d2eceba4515e928811fa568b3b08734406fcd0c3606b8e2acb",
   "open_xnu": "12377.121.6",
   "output_image": false,
   "roots": 73,

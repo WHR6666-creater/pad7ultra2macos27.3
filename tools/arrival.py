@@ -61,7 +61,12 @@ def evaluate(doc):
         need(x is None or any(type(x) == type(v) and x == v for v in allowed), "E_CHOICE")
     v = doc["hyperos_build"]
     need(v is None or (type(v) is str and re.fullmatch(PATTERN, v, re.ASCII)), "E_SYSTEM_FORMAT")
-    wrong = [k for k, want in WANTED.items() if doc[k] is not None and doc[k] != want]
+    # Keep the legacy generated checklist unchanged. Manual CLI records accept
+    # both exact pairs and never treat memory expansion as physical memory.
+    selected = WANTED
+    if doc["physical_ram_gb"] == 16 or (doc["physical_ram_gb"] is None and doc["storage_gb"] == 1024):
+        selected = dict(WANTED, physical_ram_gb=16, storage_gb=1024)
+    wrong = [k for k, want in selected.items() if doc[k] is not None and doc[k] != want]
     absent = [k for k in [*WANTED, "hyperos_build"] if doc[k] is None]
     state = "different-product" if wrong else "incomplete" if absent else "matching-labels"
     return dict(

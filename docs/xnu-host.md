@@ -4,7 +4,7 @@
 
 [板级配置](../boards/jinghu/host-26C62/board.toml) · [工具入口](../tools/xnu_host/run.py) · [18 个源码提交](../tools/xnu_host/sources.lock) · [链接记录](../reports/xnu-host/link.json) · [复编记录](../reports/xnu-host/repeat.json)
 
-下文保留 24 个模块的基线，便于独立复查。新增的 26 模块内核、正式版原始组件核验和预链接缺口见[扩展构建](bringup.md)。
+下文保留 24 个模块的基线，便于独立复查。新增的 30 模块内核、正式版原始组件核验和预链接缺口见[扩展构建](bringup.md)。
 
 ## 这次构建的是什么
 

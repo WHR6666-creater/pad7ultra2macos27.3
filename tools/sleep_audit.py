@@ -182,8 +182,8 @@ def blank_result():
 def review(doc, power):
     checked = energy.review(power)
     fields(doc, {*CONTRACT, "kind", "runs"}, "document")
-    check(all(doc[k] == v and type(doc[k]) is type(v) for k, v in CONTRACT.items()) and
-          all(type(doc["target"][k]) is type(v) for k, v in energy.TARGET.items()), "contract")
+    check(all(doc[k] == v and type(doc[k]) is type(v) for k, v in CONTRACT.items() if k != "target")
+          and energy.is_supported(doc["target"]) and doc["target"] == checked["target"], "contract")
     check(doc["kind"] == checked["kind"], "energy_kind")
     check(type(doc["runs"]) is list and (not doc["runs"]) == (doc["kind"] == "template"), "runs")
     energy_rows = {r["capture_id"]: r for r in power["runs"]}
@@ -211,7 +211,7 @@ def review(doc, power):
         reasons.append("repeated_full_cycles_missing")
     if any(not r["all_probes_observed"] for r in runs):
         reasons.append("incomplete_recovery_evidence")
-    return {**blank_result(), "record_valid": True, "kind": doc["kind"], "blocked": reasons,
+    return {**blank_result(), "target": dict(checked["target"]), "record_valid": True, "kind": doc["kind"], "blocked": reasons,
             "state_counts": counts, "full_deep_cycle_records": complete,
             "trace_summaries": runs}
 
@@ -223,7 +223,7 @@ def render(result):
     labels = {"template": "空白记录，未取得实机日志", "synthetic": "仅为合成回归，所有事件及数值均为测试数据",
               "observation": "待人工复核的脱敏记录"}
     lines += ["**" + labels[result["kind"]] + "。**", "",
-              "目标为 jinghu 12 GB + 512 GB、原生 macOS 27.3 / 26C62。实机深睡时长、唤醒延迟及各项恢复结果均未知。",
+              f"目标为 jinghu {energy.sku_label(result['target'])}、原生 macOS 27.3 / 26C62。实机深睡时长、唤醒延迟及各项恢复结果均未知。",
               "", "## 实机恢复验收", "", "| 检查项 | 实机结论 |", "|---|---|"]
     lines += [f"| {label} | 未知 |" for label in PROBES.values()]
     if result["trace_summaries"]:

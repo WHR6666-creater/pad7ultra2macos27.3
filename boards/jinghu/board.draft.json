@@ -545,7 +545,7 @@
   "kind": "board-draft",
   "os": "27.3",
   "product": "Xiaomi Pad 7 Ultra",
-  "ram_sku_gb": 12,
+  "ram_sku_gb": 16,
   "resources": {
     "abi_26C62": null,
     "gop": null,
@@ -555,9 +555,25 @@
     "ufs_lun": null,
     "ufs_partition_bounds": null
   },
+  "retail_profiles": [
+    {
+      "hardware_verified": false,
+      "ram_sku_gb": 16,
+      "requires_fresh_inventory": true,
+      "role": "primary",
+      "storage_sku_gb": 1024
+    },
+    {
+      "hardware_verified": false,
+      "ram_sku_gb": 12,
+      "requires_fresh_inventory": true,
+      "role": "regression",
+      "storage_sku_gb": 512
+    }
+  ],
   "schema_version": 1,
   "soc": "XRING O1",
-  "storage_sku_gb": 512,
+  "storage_sku_gb": 1024,
   "supplemental": [
     {
       "area": "动态 Bank1",
