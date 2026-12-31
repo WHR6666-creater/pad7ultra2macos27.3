@@ -1,8 +1,8 @@
 # Windows 主机复核
 
-主测试集共 1192 项，通过 1192，失败或错误 0，跳过 0。重复运行与原生对照不重复计入用例数。
+主测试集共 1220 项，通过 1220，失败或错误 0，跳过 0。重复运行与原生对照不重复计入用例数。
 
-命令与检查共 84 项，符合预期 84 项。非零期望值为主动拒绝测试。复核时间 2026-12-30T06:20:37+00:00。
+命令与检查共 85 项，符合预期 85 项。非零期望值为主动拒绝测试。复核时间 2026-12-31T13:57:50+00:00。
 
 原始 DTC 对照使用工程内由公开源码编译的工具。验证可执行文件和来源后仅为单元测试子进程提供，不改系统设置。干净副本也使用这个独立主机工具。所有板级回放均使用合成输入。预期拒绝属于防误判测试，不表示相关功能已在平板上实现。
 
@@ -20,6 +20,7 @@
 | `python tools/board.py --offline --ram-gb 12` | 0 | 0 | 通过 |
 | `python tools/board.py --offline --ram-gb 16 --require-boot` | 2 | 2 | 通过 |
 | `python -m tools.bringup.capacity` | 0 | 0 | 通过 |
+| `python -m tools.bringup.dual` | 0 | 0 | 通过 |
 | `python tools/board.py --offline --require-boot` | 2 | 2 | 通过 |
 | `python tools/xnu_host/evidence.py` | 0 | 0 | 通过 |
 | `python tools/xnu_host/evidence.py --require-boot` | 2 | 2 | 通过 |
@@ -93,8 +94,8 @@
 | `python -m unittest discover -s tests -v` | 0 | 0 | 通过 |
 | `python -m unittest discover -s tests -v`（无 refs 副本） | 0 | 0 | 通过 |
 
-本轮覆盖的工具、驱动、板级输入、测试与固定夹具共 499 项。
+本轮覆盖的工具、驱动、板级输入、测试与固定夹具共 528 项。
 
-输入清单 SHA-256 5627f5d7c580c6167ba57787c944bf5c826d70158efaecdbd74039595feb6cac
+输入清单 SHA-256 231a54f6e60d318baf9f48d3c5b900b288e86282a8954935cd0c05abc66a98cc
 
 运行前后输入一致。

@@ -242,7 +242,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     for key in ("members", "cache", "kernel", "core", "prelink"):
         p.add_argument("--" + key, type=Path, required=True)
-    p.add_argument("--extended", action="store_true", help="select the 30-module image pin")
+    p.add_argument("--extended", action="store_true", help="select the 37-module image pin")
     p.add_argument("--require-prelinked", action="store_true")
     args = p.parse_args()
     try:

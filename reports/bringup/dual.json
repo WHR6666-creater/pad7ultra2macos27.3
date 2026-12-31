@@ -1,0 +1,198 @@
+{
+  "alternate_os": "macOS",
+  "arithmetic_upper_bound_bytes": 744000000000,
+  "bootable": false,
+  "default_os": "HyperOS",
+  "device": "jinghu",
+  "device_accessed": false,
+  "device_verified": false,
+  "installed_storage_bytes": null,
+  "nominal_bytes": 1000000000000,
+  "persistent_default_written": false,
+  "preserve_all_existing_partitions": true,
+  "real_macos_bytes": null,
+  "real_remaining_bytes": null,
+  "regression": "12+512GB",
+  "resizing_supported": false,
+  "selection": "manual-once",
+  "sku": "16+1TB",
+  "status": "blocked",
+  "storage_floor_bytes": 256000000000,
+  "synthetic_cases": {
+    "independent-at-floor": {
+      "given": {
+        "checks": {
+          "gpt_mirrored": true,
+          "ota_idle": true,
+          "ownership_proven": true,
+          "same_capture": true,
+          "stock_intact": true
+        },
+        "drive": 962072674304,
+        "fs_free": 272000000000,
+        "fs_size": 322122547200,
+        "ota": 16000000000,
+        "required": 412316860416,
+        "separate": 481036337152,
+        "userdata": 343597383680
+      },
+      "outcome": {
+        "bootable": false,
+        "candidate_capacity": 481036337152,
+        "install_authorized": false,
+        "minimum_free": 256000000000,
+        "ota_headroom": 16000000000,
+        "result": "capacity-only",
+        "shortfall": 0,
+        "userdata_reallocated_bytes": 0
+      },
+      "synthetic": true
+    },
+    "independent-too-small": {
+      "given": {
+        "checks": {
+          "gpt_mirrored": true,
+          "ota_idle": true,
+          "ownership_proven": true,
+          "same_capture": true,
+          "stock_intact": true
+        },
+        "drive": 962072674304,
+        "fs_free": 272000000000,
+        "fs_size": 322122547200,
+        "ota": 16000000000,
+        "required": 481036337153,
+        "separate": 481036337152,
+        "userdata": 343597383680
+      },
+      "outcome": {
+        "bootable": false,
+        "candidate_capacity": null,
+        "install_authorized": false,
+        "minimum_free": 256000000000,
+        "ota_headroom": 16000000000,
+        "result": "independent-volume-too-small",
+        "shortfall": 0,
+        "userdata_reallocated_bytes": 0
+      },
+      "synthetic": true
+    },
+    "missing-owner": {
+      "given": {
+        "checks": {
+          "gpt_mirrored": true,
+          "ota_idle": true,
+          "ownership_proven": false,
+          "same_capture": true,
+          "stock_intact": true
+        },
+        "drive": 962072674304,
+        "fs_free": 272000000000,
+        "fs_size": 322122547200,
+        "ota": 16000000000,
+        "required": 412316860416,
+        "separate": 481036337152,
+        "userdata": 343597383680
+      },
+      "outcome": {
+        "bootable": false,
+        "candidate_capacity": null,
+        "install_authorized": false,
+        "minimum_free": 256000000000,
+        "ota_headroom": 16000000000,
+        "result": "no-independent-volume",
+        "shortfall": 0,
+        "userdata_reallocated_bytes": 0
+      },
+      "synthetic": true
+    },
+    "no-independent-area": {
+      "given": {
+        "checks": {
+          "gpt_mirrored": true,
+          "ota_idle": true,
+          "ownership_proven": true,
+          "same_capture": true,
+          "stock_intact": true
+        },
+        "drive": 962072674304,
+        "fs_free": 272000000000,
+        "fs_size": 322122547200,
+        "ota": 16000000000,
+        "required": 412316860416,
+        "separate": 0,
+        "userdata": 343597383680
+      },
+      "outcome": {
+        "bootable": false,
+        "candidate_capacity": null,
+        "install_authorized": false,
+        "minimum_free": 256000000000,
+        "ota_headroom": 16000000000,
+        "result": "no-independent-volume",
+        "shortfall": 0,
+        "userdata_reallocated_bytes": 0
+      },
+      "synthetic": true
+    },
+    "one-byte-short": {
+      "given": {
+        "checks": {
+          "gpt_mirrored": true,
+          "ota_idle": true,
+          "ownership_proven": true,
+          "same_capture": true,
+          "stock_intact": true
+        },
+        "drive": 962072674304,
+        "fs_free": 271999999999,
+        "fs_size": 322122547200,
+        "ota": 16000000000,
+        "required": 412316860416,
+        "separate": 481036337152,
+        "userdata": 343597383680
+      },
+      "outcome": {
+        "bootable": false,
+        "candidate_capacity": null,
+        "install_authorized": false,
+        "minimum_free": 256000000000,
+        "ota_headroom": 16000000000,
+        "result": "insufficient-hyperos-space",
+        "shortfall": 1,
+        "userdata_reallocated_bytes": 0
+      },
+      "synthetic": true
+    },
+    "ota-in-progress": {
+      "given": {
+        "checks": {
+          "gpt_mirrored": true,
+          "ota_idle": false,
+          "ownership_proven": true,
+          "same_capture": true,
+          "stock_intact": true
+        },
+        "drive": 962072674304,
+        "fs_free": 272000000000,
+        "fs_size": 322122547200,
+        "ota": 16000000000,
+        "required": 412316860416,
+        "separate": 481036337152,
+        "userdata": 343597383680
+      },
+      "outcome": {
+        "bootable": false,
+        "candidate_capacity": null,
+        "install_authorized": false,
+        "minimum_free": 256000000000,
+        "ota_headroom": 16000000000,
+        "result": "unknown",
+        "shortfall": null,
+        "userdata_reallocated_bytes": 0
+      },
+      "synthetic": true
+    }
+  },
+  "target": "26C62"
+}

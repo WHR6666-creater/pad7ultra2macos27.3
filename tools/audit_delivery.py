@@ -294,14 +294,18 @@ def main():
               product["status"] == "blocked", "16 GB template "+name)
     for suite in suites:
         ran = {row["command"] for row in suite["checks"]}
-        check("python -m tools.bringup.capacity" in ran and all(
+        check("python -m tools.bringup.capacity" in ran and "python -m tools.bringup.dual" in ran and all(
             ("python -m tools.bringup."+entry in ran) == suite["with_sources"]
-            for entry in ("capacity --mu", "windows --compare")), "missing profile checks")
+            for entry in ("capacity --mu", "windows --compare", "board_sources")), "missing profile checks")
     link = read("reports/xnu-host/link.json")
     kernel_digest = evidence.verify(link)
     compare.validate_receipt(link, read("reports/xnu-host/repeat.json"))
     subprocess.run([sys.executable, "-B", "-m", "tools.bringup.evidence"], cwd=ROOT, check=True)
     extended = read("reports/bringup/kernel.json")
+    guest = read("reports/bringup/firstboot.json")
+    check(guest["status"] == "kernel-panic" and guest["xnu_executed_in_qemu"] and
+          not guest["device_verified"] and guest["kernel_sha256"] == extended["kernel"]["sha256"],
+          "virtual kernel scope")
     milestones = rehearsal.verify(suites)
     summary = dict(
         status="host-verified",
@@ -309,6 +313,10 @@ def main():
         linked_kernel_sha256=kernel_digest,
         extended_kernel_sha256=extended["kernel"]["sha256"],
         arm_user_tests_emulated=True,
+        virtual_efi_executed=True,
+        source_xnu_executed_in_qemu=True,
+        virtual_kernel_stop="kernel-panic",
+        macos_desktop=False,
         system_prelinked=False,
         target_executed=False,
         bootable=False,

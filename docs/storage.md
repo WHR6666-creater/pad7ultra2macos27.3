@@ -1,5 +1,7 @@
 # O80 只读 UFS 主机原型
 
+新工作见[双系统的 256 GB 保留与 GPT 检查](dual-boot.md)。下文的 UFS 传输模型维持旧边界。新增的 [O80Dual](../boards/jinghu/bringup/O80Dual.c) 单独检查脱离介质的 GPT 副本，不自动把候选空间传入 UFS。
+
 **host-verified，设备链路 blocked。** [JinghuUfs.c](../drivers/storage/JinghuUfs.c) 和 [接口](../drivers/storage/JinghuUfs.h) 独立实现了读取请求检查、READ(10) 分块、命令编码和应答校验。它们没有 MMIO、设备枚举、文件系统、介质写入、分区识别或外部命令透传接口。全部回放只使用内存中的合成数据，无法挂载存储。
 
 在工程根目录运行下列命令。

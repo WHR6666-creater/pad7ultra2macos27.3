@@ -177,6 +177,7 @@ def main():
     run("tools/board.py --offline --ram-gb 12")
     run("tools/board.py --offline --ram-gb 16 --require-boot", 2)
     run("-m tools.bringup.capacity")
+    run("-m tools.bringup.dual")
     run("tools/board.py --offline --require-boot", 2)
     # Check the Linux link receipt without reusing a local kernel or starting WSL.
     run("tools/xnu_host/evidence.py")
@@ -303,6 +304,7 @@ def main():
         run("tools/uefi_sources.py")
         run("-m tools.bringup.windows --compare")
         run("-m tools.bringup.capacity --mu")
+        run("-m tools.bringup.board_sources")
         run("tools/entry_source.py --sources")
         run("tools/entry_source.py --sources --require-target", 2)
         run("tools/hob_review.py --check-sources")

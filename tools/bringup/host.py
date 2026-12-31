@@ -78,6 +78,23 @@ def headers():
     return folder/"MdePkg/Include"
 
 
+def probe_mounts(lab, work, stage):
+    """Only the official emulator, virtual firmware and their required libraries."""
+    emu = work/"kernel-probe/extracted/usr"
+    mounts = {"/project/tools": ROOT/"tools", "/project/tests/native": ROOT/"tests/native",
+              "/project/boards/jinghu/bringup": ROOT/"boards/jinghu/bringup",
+              "/headers": headers(), "/extra/kernel.macho": stage/IMAGE,
+              "/probe/usr/bin/qemu-system-aarch64": emu/"bin/qemu-system-aarch64",
+              "/probe/usr/lib/x86_64-linux-gnu": emu/"lib/x86_64-linux-gnu",
+              "/aux": work/"deps/usr/lib/x86_64-linux-gnu",
+              "/QEMU_EFI.fd": emu/"share/qemu-efi-aarch64/QEMU_EFI.fd",
+              "/darwin": work/"src/darwin"}
+    from .firstboot import HELPERS
+    for name in HELPERS:
+        mounts["/core/unixnu/"+name] = lab/"src/UniXNU/scripts/unixnu"/name
+    return mounts
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--lab", type=Path, required=True, help="prepared xnu_host lab")
@@ -105,7 +122,7 @@ def main():
     staged = {}
 
     def record(name, value):
-        if args.stage_records and name in ("kernel", "repeat", "matrix", "extended-prelink"):
+        if args.stage_records and name in ("kernel", "repeat", "matrix", "extended-prelink", "firstboot"):
             staged[name] = value
         else:
             compare(name, value)
@@ -130,6 +147,7 @@ def main():
     record("direction", launch({**host, "/reference.h": battery}, "direction", "--reference", "/reference.h"))
     record("route", launch(host, "route"))
     record("matrix", launch(host, "linux"))
+    record("firstboot", launch(probe_mounts(lab, work, stage), "firstboot"))
     if all(refs):
         # Do not mount an entire private folder. Bind the seven pinned member names only.
         from .restore import MEMBERS
@@ -144,14 +162,15 @@ def main():
         record("bundles", launch({**base, "/stock.kc": args.cache, "/prelink": work/"src/prelink",
                                    "/version.c": stage/"tree/.cache/xnu-work/libkern/OSKextVersion.c"}, "bundles"))
         common = (*params, "--core", "/core", "--prelink", "/prelink")
+        record("provider", launch({**base, "/stock.kc": args.cache, "/prelink": work/"src/prelink"}, "provider"))
         record("prelink", launch(private, "prelink", *common, "--kernel", "/base.macho"))
         record("extended-prelink", launch(private, "prelink", *common, "--kernel",
                                             "/extra/kernel.macho", "--extended",
                                             "--require-prelinked", result=2))
     if args.stage_records:
-        require(set(staged) == {"kernel", "repeat", "matrix", "extended-prelink"}, "missing records")
+        require(set(staged) == {"kernel", "repeat", "matrix", "extended-prelink", "firstboot"}, "missing records")
         require(staged["kernel"]["kernel"]["sha256"] == staged["matrix"]["kernel_sha256"] ==
-                staged["extended-prelink"]["host_sha256"] ==
+                staged["extended-prelink"]["host_sha256"] == staged["firstboot"]["kernel_sha256"] ==
                 staged["repeat"]["matching"]["kernel"]["sha256"] == sources.EXTENDED_IMAGE[1],
                 "inconsistent new image")
         folder = ROOT/"build"/"bringup"/("review-"+args.name)
@@ -165,7 +184,7 @@ def main():
                 f.write(raw)
         print("Staged for review. Published comparison still required.")
     else:
-        print("Checked local receipts. No kernel, firmware or target OS was run.")
+        print("Checked host receipts. Virtual UEFI and the source kernel ran in QEMU only. No target OS or device.")
 
 
 if __name__ == "__main__":

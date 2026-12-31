@@ -1,0 +1,138 @@
+{
+  "captured_utc": "2026-12-31",
+  "scope": "additional-read-only-source-hashes",
+  "pins_replaced": false,
+  "rows": [
+    {
+      "repo": "MiCode/Xiaomi_Kernel_OpenSource",
+      "branch": "dijun-v-oss",
+      "previous": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "current": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "primary": true,
+      "link": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/commit/0b426219a9a24b56c1593ebc84edb8a3f3b897b0"
+    },
+    {
+      "repo": "UniXNU/DarwinBoot",
+      "branch": "main",
+      "previous": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "current": "e27fa7b0708023282b7bc9850e2b913efe96b51c",
+      "primary": true,
+      "link": "https://github.com/UniXNU/DarwinBoot/commit/e27fa7b0708023282b7bc9850e2b913efe96b51c"
+    },
+    {
+      "repo": "UniXNU/UniXNU",
+      "branch": "main",
+      "previous": "58fd80fd6f5561f0a1e7397f4828f250f798989c",
+      "current": "061e9f2b7545d7fbe5771ced7fb11b8daef902b6",
+      "primary": true,
+      "link": "https://github.com/UniXNU/UniXNU/commit/061e9f2b7545d7fbe5771ced7fb11b8daef902b6"
+    },
+    {
+      "repo": "ayyy7128/Mu-XringO1",
+      "branch": "main",
+      "previous": "f78cd0e96519a599ee89d1ab2446c45d2c2d318d",
+      "current": "01faf3d7cc950f7b2510079e81e9ac772e6d72b8",
+      "primary": true,
+      "link": "https://github.com/ayyy7128/Mu-XringO1/commit/01faf3d7cc950f7b2510079e81e9ac772e6d72b8"
+    },
+    {
+      "repo": "ayyy7128/O1-WoA-Drivers",
+      "branch": "main",
+      "previous": "4cb5fbbf5959c1f16a03f2110b70678ff5390667",
+      "current": "4cb5fbbf5959c1f16a03f2110b70678ff5390667",
+      "primary": true,
+      "link": "https://github.com/ayyy7128/O1-WoA-Drivers/commit/4cb5fbbf5959c1f16a03f2110b70678ff5390667"
+    },
+    {
+      "repo": "ayyy7128/jinghu-linux",
+      "branch": "main",
+      "previous": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "current": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "primary": true,
+      "link": "https://github.com/ayyy7128/jinghu-linux/commit/592599bcb171bcc1840cb4dfe0aa0816c29fdad2"
+    },
+    {
+      "repo": "liang1228/UniXNU-violin",
+      "branch": "main",
+      "previous": "a098e1f93b9424e20e7449a4d91c9d0248af3c5b",
+      "current": "6e95d7ef65b94eafc73de939658cbe4861f34f36",
+      "primary": true,
+      "link": "https://github.com/liang1228/UniXNU-violin/commit/6e95d7ef65b94eafc73de939658cbe4861f34f36"
+    },
+    {
+      "repo": "liang1228/UniXNU-xring-o1-common",
+      "branch": "main",
+      "previous": "42939304126d8d211d0a5f234c2f0ec7cd6487be",
+      "current": "683a179f1fdbb6051fe1913f0b053af49dad7468",
+      "primary": true,
+      "link": "https://github.com/liang1228/UniXNU-xring-o1-common/commit/683a179f1fdbb6051fe1913f0b053af49dad7468"
+    },
+    {
+      "repo": "yzddmr6/onepluspad-2pro-macos",
+      "branch": "main",
+      "previous": "7e6ee045c7da64aacc8f24fb7ec8e6a7ea2e34e0",
+      "current": "f54fbf6c57a8a744725562eb211d82712d6c9869",
+      "primary": true,
+      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/commit/f54fbf6c57a8a744725562eb211d82712d6c9869"
+    },
+    {
+      "repo": "yanghoalin/UniXNU-jinghu",
+      "branch": "main",
+      "previous": "9ad85e91d70cf313d1ff80b072868c838b166bec",
+      "current": "4ecd86095915fcfc9445c840c02e4a28b57da5c4",
+      "primary": false,
+      "link": "https://github.com/yanghoalin/UniXNU-jinghu/commit/4ecd86095915fcfc9445c840c02e4a28b57da5c4"
+    },
+    {
+      "repo": "myendless1/UniXNU",
+      "branch": "feat/macos-27.3-26C62",
+      "previous": "0b84b24c835c73ad4e8159b0060d9691ffca54ab",
+      "current": "0b84b24c835c73ad4e8159b0060d9691ffca54ab",
+      "primary": false,
+      "link": "https://github.com/myendless1/UniXNU/commit/0b84b24c835c73ad4e8159b0060d9691ffca54ab"
+    }
+  ],
+  "use": [
+    {
+      "repo": "ayyy7128/UniXNU-jinghu",
+      "commit": "f9be44617367833b23cf505d06498d66ef479158",
+      "files": {
+        "LICENSE": "6cc667bf53fa76da113e7d96367e26baf1e877f6ba8561a0d9d2f852f0517997",
+        "README.md": "17ee5fdc494595826b097cc323e3f32f03495e8f6b8d1cf4564e94b4c2dc74c2",
+        "board.toml": "ab083e6758b7111037c1c0f8232ba62a3dd31fc5e37c925eb97802c0c20e3fd0",
+        "drivers/JinghuAudio/JinghuAudio.cpp": "2e11e36443977f4e59a2cbcc6bfefcf4e5f34c45f06e636a2a16567e37ec1fd2",
+        "drivers/JinghuAudio/JinghuHaloDsp.c": "719066938d77b9286a1ff7d5e909b09806876fd883e033c72a38aef2bc51d513",
+        "drivers/JinghuDisplay/JinghuDisplayPerf.cpp": "ed34d1821410d4c2613beb9620f61668dcc1347868ef72443b808ffcfe024bcc",
+        "drivers/JinghuPower/JinghuAls.cpp": "0d91bb301013f1606326d9088b23aa6e347590bf985c3924a1b53f602af53346",
+        "drivers/JinghuPower/JinghuSleep.cpp": "bb0a8d4c6ee0ff5cf18c6cd2b97117e7c30c1802bb1981269e07777776941bea",
+        "dts/jinghu.dts": "9547ea7546fea068c7a38c5615b5da45857ab9dbd5c362c37fdcf84c35bb4d2b",
+        "porting.toml": "c91e540d5204028aeee631ac0e4001822936256c38b7b7d31eeae0c352236e33"
+      }
+    },
+    {
+      "repo": "MiCode/Xiaomi_Kernel_OpenSource",
+      "commit": "0b426219a9a24b56c1593ebc84edb8a3f3b897b0",
+      "files": {
+        "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_display_overlay.dtsi": "ba0b5e7cea478831c39a9fac18b5b5402c430f828822ae2bea9abd43f0859598",
+        "xring-dts/O1/panel/dsi_panel_o80_42_02_0a_p1_dualdsi_dsc_cmd.dtsi": "3414dd92b9672824b853efc97562afe76d323c3043bbd67d1754bffdf9170d5b",
+        "xring-dts/O1/panel/dsi_panel_o80_42_02_0a_p2_dualdsi_dsc_cmd.dtsi": "11dfbe6fafeefa8eaeb14c20b1f1966a8fa292b5f283d0c678f76767a33d3a7c",
+        "xring-dts/O1/panel/dsi_panel_o80_42_02_0a_p3_dualdsi_dsc_cmd.dtsi": "5f4ac3c1381d5909a0d9564129c262350c5eca71a1303c8f96a21d101db1e051",
+        "xring-dts/O1/overlay/product/pad/pad_o80/o80_pad_audio_overlay.dtsi": "abd1f7d71e1aae1ff4d52a68aaa2f04d9face0de0dea223e73fa198433bf0b76"
+      }
+    },
+    {
+      "repo": "ayyy7128/jinghu-linux",
+      "commit": "592599bcb171bcc1840cb4dfe0aa0816c29fdad2",
+      "files": {
+        "rootfs-overlay/etc/pipewire/pipewire.conf.d/50-jinghu-speaker.conf": "6f89d803579037b689aac827497cdbaa11623fac1812871849512e0f3d751119"
+      }
+    },
+    {
+      "repo": "ayyy7128/O1-WoA-Drivers",
+      "commit": "b3fec281e2fbdb24ae8d24b7b5734ba7933235fc",
+      "files": {
+        "drivers/audio/o1audio_smartpa.h": "94d7b65eaff771379a5f8c67ee93ed1f1519baaecd5093392579338b5a79d5e7"
+      }
+    }
+  ]
+}

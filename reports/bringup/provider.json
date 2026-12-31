@@ -1,0 +1,45 @@
+{
+  "bootable": false,
+  "build": "26C62",
+  "cache_sha256": "7e467fe71f477b9ccdb9aa6381f0531cf604d407d7df9cbdf69d4e95937b109e",
+  "comparison": "name-kind-visibility-only",
+  "component_executed": false,
+  "declaration_ranges": {
+    "above_version": 0,
+    "below_floor": 0,
+    "declarations": 6,
+    "outside_selection": 0,
+    "unique_versions": 9
+  },
+  "device_verified": false,
+  "exact_registration_edges": {
+    "_register_and_init_prng": 1,
+    "_register_crypto_functions": 1
+  },
+  "full_abi_confirmed": false,
+  "group": {
+    "absent": 0,
+    "bundles": 7,
+    "code": 34,
+    "conflict": 0,
+    "consumers": 1,
+    "consumers_with_nonpublic_or_mismatched": 0,
+    "consumers_with_unresolved": 0,
+    "data": 2,
+    "different_kind": 0,
+    "local_only": 0,
+    "matched_data": 2,
+    "matched_functions": 34,
+    "reference_sites": 37,
+    "strict_blockers": 0,
+    "unique_targets": 36,
+    "unnamed": 0,
+    "unresolved": 0,
+    "with_image": 1
+  },
+  "kernel_sha256": "caa16da96d615816a7b3d3968ef00e09cd9280d19c551d1f598db386ce09df4b",
+  "prelinked": false,
+  "provider": "com.apple.kec.corecrypto",
+  "provider_loaded": false,
+  "runtime_registration_seen": false
+}

@@ -534,7 +534,7 @@
       ]
     },
     {
-      "feature": "30 模块 XNU 扩展内核与 56 个接口",
+      "feature": "37 模块 XNU 扩展内核与 70 个接口",
       "status": "host-verified",
       "evidence": "reports/bringup/kernel.json",
       "blocked": [
@@ -620,6 +620,62 @@
       "blocked": [
         "无同机实测，不能给出整机功耗墙、节能比例或电池续航"
       ]
+    },
+    {
+      "feature": "QEMU 虚拟 UEFI 的四种双系统选择结果",
+      "status": "host-verified",
+      "evidence": "reports/bringup/firstboot.json",
+      "blocked": [
+        "仅在合成配置里测试。未运行澎湃系统，零售机官方启动和恢复条件未知"
+      ]
+    },
+    {
+      "feature": "1 TB 澎湃保留 256 GB 与独立卷容量核对",
+      "status": "host-verified",
+      "evidence": "reports/bringup/dual.json",
+      "blocked": [
+        "未测实际分区、文件系统可用空间、OTA 预留和独立卷归属，禁止自动挪用 userdata"
+      ]
+    },
+    {
+      "feature": "XNU 早期启动与 O80 屏幕识别回调",
+      "status": "host-verified",
+      "evidence": "reports/bringup/firstboot.json",
+      "blocked": [
+        "模拟环境到达 IOKit 配置后在 read_random 停机。未预链接系统、未进入驱动匹配和桌面"
+      ]
+    },
+    {
+      "feature": "26C62 启动组件的注册接口归属",
+      "status": "host-verified",
+      "evidence": "reports/bringup/provider.json",
+      "blocked": [
+        "核对名称、类别和可见性，尚未确认完整调用约定、组件加载和注册"
+      ]
+    },
+    {
+      "feature": "OLED 变刷新与亮度、色阶控制",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "只使用模拟完成信号和合成色阶。未取得面板校准曲线和测量数据，未写入硬件"
+      ]
+    },
+    {
+      "feature": "八功放身份、保护检查与双声道分槽",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "无设备专用校准与 DSP 保护实测、HAL 出声或 Dolby Atmos 授权渲染验证"
+      ]
+    },
+    {
+      "feature": "休眠前五项确认与唤醒重新校验",
+      "status": "host-verified",
+      "evidence": "reports/bringup/matrix.json",
+      "blocked": [
+        "无真实唤醒中断和休眠耗电记录，未请求平台休眠"
+      ]
     }
   ],
   "charge_goal": {
@@ -665,21 +721,21 @@
     },
     "linked_layout_16k": {
       "kind": "synthetic",
-      "kernel_sha256": "25561a3fb89c25d2eceba4515e928811fa568b3b08734406fcd0c3606b8e2acb",
+      "kernel_sha256": "caa16da96d615816a7b3d3968ef00e09cd9280d19c551d1f598db386ce09df4b",
       "load_offset_from_main_bytes": 16793600,
       "window_bytes": 8369733632,
       "bank0_candidate_bytes": 1605828608,
       "bank2_candidate_bytes": 0,
       "total_before_head_bytes": 9975562240,
-      "head_bytes": 154337280,
-      "total_after_head_bytes": 9821224960,
+      "head_bytes": 154353664,
+      "total_after_head_bytes": 9821208576,
       "measured_on_device": false,
       "ram_gib": 12
     },
     "profiled_16g": {
       "kind": "synthetic",
       "storage_label": "1 TB",
-      "kernel_sha256": "25561a3fb89c25d2eceba4515e928811fa568b3b08734406fcd0c3606b8e2acb",
+      "kernel_sha256": "caa16da96d615816a7b3d3968ef00e09cd9280d19c551d1f598db386ce09df4b",
       "bank2_granted": 0,
       "real_layout": null,
       "xnu_managed_bytes": null,
@@ -689,31 +745,31 @@
           "bank1_gib": 8,
           "bank2_gib": 5,
           "including_head_bytes": 9975562240,
-          "after_head_bytes": 9821224960
+          "after_head_bytes": 9821208576
         },
         {
           "bank1_gib": 9,
           "bank2_gib": 4,
           "including_head_bytes": 11049304064,
-          "after_head_bytes": 10878189568
+          "after_head_bytes": 10878173184
         },
         {
           "bank1_gib": 10,
           "bank2_gib": 3,
           "including_head_bytes": 12123045888,
-          "after_head_bytes": 11935154176
+          "after_head_bytes": 11935137792
         },
         {
           "bank1_gib": 11,
           "bank2_gib": 2,
           "including_head_bytes": 13196787712,
-          "after_head_bytes": 12992118784
+          "after_head_bytes": 12992102400
         },
         {
           "bank1_gib": 12,
           "bank2_gib": 1,
           "including_head_bytes": 14270529536,
-          "after_head_bytes": 14049083392
+          "after_head_bytes": 14049067008
         }
       ]
     }
@@ -743,6 +799,31 @@
     "clock_requests_sent": 0,
     "display_refresh_changed": false,
     "real_sleep_entered": false,
-    "source": "reports/bringup/matrix.json"
+    "source": "reports/bringup/matrix.json",
+    "synthetic_scheduled_scans": 288006,
+    "synthetic_fixed_120hz_scans": 432000
+  },
+  "dual_boot": {
+    "default": "HyperOS",
+    "manual_once": "macOS 27.3 26C62",
+    "device_status": "blocked",
+    "hyperos_free_floor_bytes": 256000000000,
+    "existing_data_preserved": true,
+    "ota_budget_in_floor": false,
+    "device_map_verified": false,
+    "real_macos_capacity_bytes": null,
+    "disk_writes": false,
+    "device_bootable": false
+  },
+  "virtual_execution": {
+    "platform": "QEMU virt ARM64",
+    "guest_uefi": true,
+    "guest_xnu": true,
+    "desktop": false,
+    "stop": "kernel-panic",
+    "first_fault_in": "read_random",
+    "component_prelinked": false,
+    "loaded_hyperos": false,
+    "xring_device": false
   }
 }

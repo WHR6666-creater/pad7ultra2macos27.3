@@ -20,15 +20,30 @@
         "coff_machine": "ARM64",
         "linux_sha256": "23573b12aba18d67c5081676259d28315ec3e5a687e620fe6506d72a1a346e92"
       },
+      "O80Color": {
+        "apple_sha256": "e1ccc2fa0e7f929ec471a78dc60c21440245b4fdf8ad01d77242c01559d7121a",
+        "coff_machine": "ARM64",
+        "linux_sha256": "fc199cd00cc10d21af535c0734dcafa06810094139ebab33f10b3be4c7a27ed9"
+      },
       "O80Demand": {
         "apple_sha256": "4bc5b3f875b87a564bf8e254bcaae560944cf57c7108c188cffb9cb5f4105d16",
         "coff_machine": "ARM64",
         "linux_sha256": "04597ca959ecdc0fd894e07e930eed5517d52ba617bdc48be9b84c44efcf0fe1"
       },
+      "O80Dual": {
+        "apple_sha256": "d1a054994058ec98e84f23c7fc65c214141e304327620bc02d5826f09c8cf7da",
+        "coff_machine": "ARM64",
+        "linux_sha256": "9b5be6c5b8267847956b81edaf4d449de5682d9b627aa3e841a64acde2858bef"
+      },
       "O80Idle": {
         "apple_sha256": "30abb298a9a0a340df4223cfb916065179b7b33ab5a1e09a05637f5933f03cc6",
         "coff_machine": "ARM64",
         "linux_sha256": "59824bfe2f84aaca78f2476aba8ae22709264d91991133c29a81ff5762c5ef76"
+      },
+      "O80Light": {
+        "apple_sha256": "81e3664cb4c96583adec772cf1dfa0c0ae00281394a24013c8c040049441d4aa",
+        "coff_machine": "ARM64",
+        "linux_sha256": "7c1056b25b16a413925afe9850c8b22406f023f020b7f86dba9edfe6579c27e0"
       },
       "O80PAuth": {
         "apple_sha256": "146f6b0182f25e15b816709c77d9346be568b21c8d0e7dbd8dca41cfd704a6f1",
@@ -47,6 +62,26 @@
           "retab": 3
         }
       },
+      "O80Panel": {
+        "apple_sha256": "1f627827cb7f1c748e1416c745028af106d63a05ae245e4d973926e6b7796dda",
+        "coff_machine": "ARM64",
+        "linux_sha256": "1ae3913b7023a921c0efe860dd7c673fda756b95428ed42dc74e6c085beed5b5"
+      },
+      "O80Quiet": {
+        "apple_sha256": "a3bac0ea4523b6e79f0ba06ccddad0e34ce11ad188bed5bcd3282931671491d3",
+        "coff_machine": "ARM64",
+        "linux_sha256": "2a29224e0379a53440229aed6350aabae4ce620ccc00706b8bc66a351672bda1"
+      },
+      "O80Speakers": {
+        "apple_sha256": "683676bbd7498e2c8b18ec27bc048dc2f7d00a63370bcb6f204fbc63b4fa215d",
+        "coff_machine": "ARM64",
+        "linux_sha256": "6a69b3af068471520edb396bf5ff780e9666d35e08a9cdb6fe1914577ba8330e"
+      },
+      "O80Startup": {
+        "apple_sha256": "4a2727cdde2bbb69005d49c456911f8780e869900d3ebaab7aba0a6d0567f58f",
+        "coff_machine": "ARM64",
+        "linux_sha256": "277f82a4d340318eb171fef2effce938c7e51d27fa6a6d94a9c49696ec351e48"
+      },
       "O80Transfer": {
         "apple_sha256": "8c767ec4ff945bd2d552f915e5276830c535da9028f4096589f7920b60c06ada",
         "coff_machine": "ARM64",
@@ -63,12 +98,12 @@
       "autibsp": 1,
       "blraa": 3,
       "pacia": 26,
-      "pacibsp": 15,
-      "retab": 14
+      "pacibsp": 26,
+      "retab": 25
     },
     "pac_on_o80_verified": false,
     "target": "aarch64-linux-pauthtest",
-    "test_elf_sha256": "591865c74b7a5b3983ef58ef649f1d2ce779a30d5b6828bbdb6a126c770136db"
+    "test_elf_sha256": "78b086d3940ab028b62fedac2f89356dca6a92c7bf9be4fd3c29a9dcd059311e"
   },
   "bootable": false,
   "darwin": {
@@ -89,10 +124,10 @@
   "geometry": {
     "entry_offset": 5555344,
     "file_executed": false,
-    "memory_span": 23511040,
+    "memory_span": 23527424,
     "real_kernel_metadata": true
   },
-  "kernel_sha256": "25561a3fb89c25d2eceba4515e928811fa568b3b08734406fcd0c3606b8e2acb",
+  "kernel_sha256": "caa16da96d615816a7b3d3968ef00e09cd9280d19c551d1f598db386ce09df4b",
   "linked_kernel_ops": {
     "autda": 12964,
     "autia": 232,
@@ -110,11 +145,11 @@
     "pacia1716": 1,
     "paciasp": 3,
     "pacib": 3,
-    "pacibsp": 20259,
+    "pacibsp": 20268,
     "paciza": 228,
     "pacizb": 1,
     "retaa": 3,
-    "retab": 17022
+    "retab": 17031
   },
   "native": {
     "compilers": [
@@ -312,21 +347,65 @@
         }
       }
     },
+    "experience": {
+      "ambient": {
+        "binary32_inputs": 200000,
+        "curve_measured": false,
+        "gray_samples": 16384
+      },
+      "frame_control": {
+        "baseline_scans": 432000,
+        "frame_references": 330132,
+        "observed_watts": null,
+        "scheduled_scans": 288006,
+        "screen_measured": false,
+        "seconds": 3600,
+        "tenths_by_hz": {
+          "120": 9001,
+          "60": 20999,
+          "90": 6000
+        },
+        "two_link_changes": 242
+      },
+      "speakers": {
+        "amp_paths": 8,
+        "audio_device_opened": false,
+        "calibration_verified": false,
+        "dolby_atmos_available": false,
+        "frames_checked": 92640,
+        "output_slots": 4,
+        "per_path_rejections": 160,
+        "periods": 193,
+        "physical_amp_enabled": false,
+        "queued": 1440,
+        "stream_channels": 2
+      },
+      "storage": {
+        "budget_checks": 288,
+        "corrupt_rejected": 384,
+        "device_bytes": null,
+        "hyperos_free_floor_bytes": 256000000000,
+        "physical_io": false,
+        "synthetic": true,
+        "valid_pairs": 96
+      },
+      "synthetic": true
+    },
     "profiles": {
       "bootable": false,
       "cases": [
         {
-          "after_head": 9821224960,
+          "after_head": 9821208576,
           "first": {
             "attempts": 1,
             "bank0": 1605828608,
             "bank1_lower": 0,
-            "head": 154337280,
+            "head": 154353664,
             "load_offset": 16793600,
             "main": 8369733632,
             "total": 9975562240,
             "upper_withheld": 2064384,
-            "used": 23560192,
+            "used": 23576576,
             "window": 8369733632
           },
           "high_gib": 1,
@@ -336,21 +415,21 @@
           "ram_gib": 12,
           "seed": 26014408,
           "storage_gb": 512,
-          "trace_sha256": "f4392e47b8b7ee49540c2f712e810d45651d8270ca9de6a64db8ef4906101823",
+          "trace_sha256": "0dfcf4cbf56954c569e3cd4cb93e2c7acb27ae9059b70435a6995732318f484a",
           "trials": 192
         },
         {
-          "after_head": 9821224960,
+          "after_head": 9821208576,
           "first": {
             "attempts": 1,
             "bank0": 1605828608,
             "bank1_lower": 0,
-            "head": 154337280,
+            "head": 154353664,
             "load_offset": 16793600,
             "main": 8369733632,
             "total": 9975562240,
             "upper_withheld": 2064384,
-            "used": 23560192,
+            "used": 23576576,
             "window": 8369733632
           },
           "high_gib": 5,
@@ -360,21 +439,21 @@
           "ram_gib": 16,
           "seed": 26014408,
           "storage_gb": 1024,
-          "trace_sha256": "f4392e47b8b7ee49540c2f712e810d45651d8270ca9de6a64db8ef4906101823",
+          "trace_sha256": "0dfcf4cbf56954c569e3cd4cb93e2c7acb27ae9059b70435a6995732318f484a",
           "trials": 192
         },
         {
-          "after_head": 10878189568,
+          "after_head": 10878173184,
           "first": {
             "attempts": 1,
             "bank0": 1605828608,
             "bank1_lower": 0,
-            "head": 171114496,
+            "head": 171130880,
             "load_offset": 16793600,
             "main": 9443475456,
             "total": 11049304064,
             "upper_withheld": 2064384,
-            "used": 23560192,
+            "used": 23576576,
             "window": 9443475456
           },
           "high_gib": 4,
@@ -384,21 +463,21 @@
           "ram_gib": 16,
           "seed": 26014408,
           "storage_gb": 1024,
-          "trace_sha256": "b03a195017157edb23130969201fe9f6b0bbbe984fbf59b2446858e38de68f96",
+          "trace_sha256": "7bc336b59c3d465c1feac2dd18a502fd29c86b6843a87d2867940edf9a30b845",
           "trials": 192
         },
         {
-          "after_head": 11935154176,
+          "after_head": 11935137792,
           "first": {
             "attempts": 1,
             "bank0": 1605828608,
             "bank1_lower": 0,
-            "head": 187891712,
+            "head": 187908096,
             "load_offset": 16793600,
             "main": 10517217280,
             "total": 12123045888,
             "upper_withheld": 2064384,
-            "used": 23560192,
+            "used": 23576576,
             "window": 10517217280
           },
           "high_gib": 3,
@@ -408,21 +487,21 @@
           "ram_gib": 16,
           "seed": 26014408,
           "storage_gb": 1024,
-          "trace_sha256": "6bb842597db61f6acb5c7e33f38ea54dc39667c9d3eb287f51b782c15c49b990",
+          "trace_sha256": "565097c59ea5f9018e2a6f722232434e0b735d76bd2a994e9dac35f60d95acd1",
           "trials": 192
         },
         {
-          "after_head": 12992118784,
+          "after_head": 12992102400,
           "first": {
             "attempts": 1,
             "bank0": 1605828608,
             "bank1_lower": 0,
-            "head": 204668928,
+            "head": 204685312,
             "load_offset": 16793600,
             "main": 11590959104,
             "total": 13196787712,
             "upper_withheld": 2064384,
-            "used": 23560192,
+            "used": 23576576,
             "window": 11590959104
           },
           "high_gib": 2,
@@ -432,21 +511,21 @@
           "ram_gib": 16,
           "seed": 26014408,
           "storage_gb": 1024,
-          "trace_sha256": "f2915d979e720a4469ba117900832e8e45563d7ce076378f545f65a7ac6dfbf4",
+          "trace_sha256": "d75adfda5bfcab501f01b300c2d7fdf852134e25267ccb30b63f8b9f8c32bbd9",
           "trials": 192
         },
         {
-          "after_head": 14049083392,
+          "after_head": 14049067008,
           "first": {
             "attempts": 1,
             "bank0": 1605828608,
             "bank1_lower": 0,
-            "head": 221446144,
+            "head": 221462528,
             "load_offset": 16793600,
             "main": 12664700928,
             "total": 14270529536,
             "upper_withheld": 2064384,
-            "used": 23560192,
+            "used": 23576576,
             "window": 12664700928
           },
           "high_gib": 1,
@@ -456,7 +535,7 @@
           "ram_gib": 16,
           "seed": 26014408,
           "storage_gb": 1024,
-          "trace_sha256": "32404f4da1c7fd9206ee503d3fadbad374a5c008e6b4782ceff9b6332e044d37",
+          "trace_sha256": "1694594627fdaff4ceb9b0e385c9f82e2779e2cc92907ab3afa7f072c7e24759",
           "trials": 192
         }
       ],
@@ -473,25 +552,27 @@
         "attempts": 1,
         "bank0": 1605828608,
         "bank1_lower": 0,
-        "head": 154337280,
+        "head": 154353664,
         "load_offset": 16793600,
         "main": 8369733632,
         "total": 9975562240,
         "upper_withheld": 2064384,
-        "used": 23560192,
+        "used": 23576576,
         "window": 8369733632
       },
       "maps": 768,
       "real_memory_bytes": null,
       "seed": 26006280,
       "synthetic": true,
-      "trace_sha256": "a3cec4c204086385c0b7f189019d724f50a97c7ad708ab9c40a45db98f5f9689",
+      "trace_sha256": "94224c6e0ac7015e248fcd51ae4a4ee693a64e76f0d6a424778280d59d364e75",
       "trials": 384
     },
     "tests": [
       "pauth",
       "transfer",
-      "energy"
+      "energy",
+      "media",
+      "dual"
     ],
     "undefined_behavior_checks": true
   },

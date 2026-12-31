@@ -134,6 +134,64 @@ def section(text, start, end):
     return text[i:text.index(end, i + len(start))]
 
 
+def scatter_source(files):
+    """Compile the original segment copy / BootArgs block, independent of real EFI services.
+
+    In the host shim Address points at an aligned private buffer. Rebase just
+    the two host physical fields after the copy. DeviceTree is already virtual.
+    The caller checks the entire resulting buffer, including zero-fill.
+    """
+    driver = files[LOADER]
+    types = files["DarwinBootPkg/Driver/BootArgs.h"]
+    checks = types[types.index("typedef struct {"):types.index("#endif")]
+    start = "  ZeroMem ((VOID *)(UINTN)Address, (UINTN)Used);"
+    stop = "  CopyMem ((VOID *)(UINTN)TreeAddress, Tree, TreeSize);"
+    require(driver.count(stop) == 1, "copy block end")
+    copy = section(driver, start, stop) + stop
+    return r"""
+typedef uint16_t UINT16;
+typedef char CHAR8;
+#define OFFSET_OF(t, m) offsetof(t, m)
+#define STATIC_ASSERT _Static_assert
+#define CopyMem(d,s,n) memcpy(d,s,n)
+""" + checks + r"""
+int replay_scatter(void *out, UINTN size, const UINT8 *Image, UINTN n,
+                   const void *Tree, UINTN TreeSize, const UINT64 video_input[6],
+                   const char *command, UINT64 guest, UINT64 WindowSize) {
+    UINT64 Address = (UINTN)out;
+    UINTN Index;
+    KERNEL Kernel = {0}; LAYOUT Layout = {0};
+    CHAR8 CommandLine[1024] = {0};
+    UINT64 Video[6];
+    DARWIN_BOOT_ARGS *Args;
+    if (!size || !TreeSize || TreeSize > (1u << 20) || !out || !Image || !Tree || !video_input ||
+        !command || strlen(command) >= sizeof(CommandLine) || (Address & (SIZE_16KB-1)) ||
+        size > WINDOW_SIZE || Address > MAX_UINT64 - size || guest > MAX_UINT64 - WindowSize ||
+        size > WindowSize || n > WINDOW_SIZE) return 1;
+    if (ParseKernel(Image, n, &Kernel) != EFI_SUCCESS || Kernel.Base >= Kernel.End ||
+        Kernel.End - Kernel.Base > size || Kernel.Base > MAX_UINT64 - size) return 2;
+    PlaceImage(Address, &Kernel, TreeSize, 0, 0, 0, 0, &Layout);
+    UINT64 ArgsAddress = Layout.Args, TreeAddress = Layout.Tree, Used = Layout.Used;
+    if (Used != size || ArgsAddress < Address || ArgsAddress > Address + size - sizeof(*Args) ||
+        TreeSize > size || TreeAddress < ArgsAddress + sizeof(*Args) ||
+        TreeAddress > Address + size - TreeSize) return 3;
+    for (Index = 0; Index < Kernel.Count; Index++) {
+        SEGMENT s = Kernel.Segments[Index];
+        if (!s.FileSize) continue;
+        if (s.FileSize > n || s.FileOffset > n - s.FileSize || s.Address < Kernel.Base ||
+            s.FileSize > Kernel.End - Kernel.Base || s.Address > Kernel.End - s.FileSize) return 4;
+    }
+    memcpy(CommandLine, command, strlen(command));
+    memcpy(Video, video_input, sizeof(Video));
+""" + copy + r"""
+    if (Args->PhysicalBase != Address || Args->TopOfKernelData != Address + size) return 5;
+    Args->PhysicalBase = guest;
+    Args->TopOfKernelData = guest + size;
+    return 0;
+}
+"""
+
+
 def oracle(files, work):
     """Compile the actual ParseKernel and PlaceImage functions with the upstream test types."""
     tree = ast.parse(files[KERNEL_TEST])
@@ -164,7 +222,7 @@ void place_image(UINT64 base, UINT64 end, UINT64 load, UINTN tree,
     offsets[0] = l.Args-load; offsets[1] = l.Tree-load; offsets[2] = l.Used;
 }
 """
-    code = ast.literal_eval(nodes[0].value) + bridge + abi + parser + place + probe
+    code = ast.literal_eval(nodes[0].value) + bridge + abi + parser + place + probe + scatter_source(files)
     lib = work / "darwin-geometry.so"
     subprocess.run(["clang", "-Wall", "-Wextra", "-Werror", "-O2", "-fPIC", "-shared",
                     "-fsanitize=undefined", "-fno-sanitize-recover=all", "-fno-sanitize-link-runtime",
@@ -175,6 +233,9 @@ void place_image(UINT64 base, UINT64 end, UINT64 load, UINTN tree,
     dll.geometry.restype = c.c_int
     dll.place_image.argtypes = [U64, U64, U64, U64, c.POINTER(U64), c.POINTER(U64)]
     dll.place_image.restype = None
+    dll.replay_scatter.argtypes = [c.c_void_p, c.c_size_t, c.c_char_p, c.c_size_t, c.c_char_p,
+                                   c.c_size_t, c.POINTER(U64), c.c_char_p, U64, U64]
+    dll.replay_scatter.restype = c.c_int
     return dll
 
 

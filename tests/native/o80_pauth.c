@@ -138,8 +138,12 @@ int o80_test_main(void)
     }
 #if defined(O80_TRANSFER_SUITE)
     extern int o80_energy_tests(void);
+    extern int o80_media_tests(void);
+    extern int o80_dual_tests(void);
     CHECK(!o80_transfer_tests());
     CHECK(!o80_energy_tests());
+    CHECK(!o80_media_tests());
+    CHECK(!o80_dual_tests());
 #endif
     return 0;
 }

@@ -1,6 +1,6 @@
 # 小米 Pad 7 Ultra 的扩展内核与启动交接
 
-**当前没有可供平板启动的 macOS 镜像。** 本次在电脑上编译并链接了内核，核对了正式版原始组件，也跑通了使用测试回调的引导交接。尚未完成系统组件预链接、固件实机交接和设备驱动注册。无实体设备参与本轮工作。
+**当前没有可供平板启动的 macOS 镜像。** 本次在电脑上编译并链接了内核，核对了正式版原始组件，并在 QEMU virt 中执行了真实的 EFI 应用、退出启动服务、DarwinBoot 汇编入口和自编 XNU。[内核在早期初始化后停机](dual-boot.md)，尚未进入驱动匹配和桌面。尚未完成系统组件预链接、固件实机交接和设备驱动注册。无实体设备参与本轮工作。
 
 [本板源码](../boards/jinghu/bringup) · [验证程序](../tools/bringup) · [逐项进度](../reports/status.json)
 
@@ -10,15 +10,15 @@
 
 | 本机验证项 | 原构建 | 扩展构建 |
 |---|---:|---:|
-| 板级 C 模块 | 24 | 30 |
-| 可追溯到原对象的板级接口 | 46 | 56 |
+| 板级 C 模块 | 24 | 37 |
+| 可追溯到原对象的板级接口 | 46 | 70 |
 | XNU 文件清单对象 | 1,088 | 1,088 |
 | 辅助对象 | 4 | 4 |
-| 静态库及成员 | 6 库、37 个成员 | 7 库、43 个成员 |
+| 静态库及成员 | 6 库、37 个成员 | 7 库、50 个成员 |
 | 内核未解析符号 | 0 | 0 |
-| 未剥离的内核文件 | 22,365,176 B | 22,382,312 B |
+| 未剥离的内核文件 | 22,365,176 B | 22,399,648 B |
 
-扩展构建保留六个原库。新增的 `libO80Checks.a` 包含六个模块、十个接口，涉及十核指针认证、引导参数和内存表回放、容量核对、定时任务合并、空闲与频点选择，以及显示缓冲增量拷贝。两轮编译从独立目录开始，内核、链接表和审计文件逐字节相同。编译仍会出现上游警告。全部接口已通过链接来源检查，尚未在真实启动和运行期间调用。
+扩展构建保留六个原库。新增的 `libO80Checks.a` 包含十三个模块、二十四个接口，涉及十核指针认证、引导参数和内存表回放、容量核对、定时任务合并、空闲与频点选择，以及显示缓冲增量拷贝。新模块包括启动回调、双系统、OLED 刷新、环境光、色阶、音频与休眠。两轮编译从独立目录开始，内核、链接表和审计文件逐字节相同。编译仍会出现上游警告。全部接口已通过链接来源检查。只有部分代码已在虚拟固件和自编内核中执行，未在 O80 上调用。
 
 [原构建](../reports/xnu-host/link.json) · [扩展构建](../reports/bringup/kernel.json) · [独立构建对照](../reports/bringup/repeat.json)
 
@@ -67,7 +67,7 @@
 
 1. 两个主机系统四套编译器配置完成合成冷启动、上线和两轮唤醒检查。
 2. 同一份板级源文件分别生成 Apple arm64e 对象和 LLVM 的 AArch64 指针认证测试 ABI 对象。检查了认证调用、返回及函数指针相关指令。额外核对本项目链接内核含通用认证指令。
-3. QEMU 8.2.2 用户态只执行自编 Linux 测试程序。正向组合完成 65,536 次认证回调以及内存交接场景。无相应能力的对照处理器在执行测试调用前以 77 退出。未执行 Apple 组件、XNU 或固件。
+3. QEMU 8.2.2 用户态只执行自编 Linux 测试程序。正向组合完成 65,536 次认证回调以及内存交接场景。无相应能力的对照处理器在执行测试调用前以 77 退出。该用户态测试不运行系统组件、XNU 或固件。另有独立的[整机模拟](dual-boot.md)。
 4. 板上还需分别证明各核能力、异常级环境、隔离的认证上下文、线程切换和休眠恢复行为。模拟结果不能代替这些证据。
 
 接口依据见 [Clang 指针认证说明](https://clang.llvm.org/docs/PointerAuthentication.html)、[Linux ARM64 能力说明](https://docs.kernel.org/arch/arm64/pointer-authentication.html)及[寄存器字段定义](https://github.com/torvalds/linux/blob/master/arch/arm64/tools/sysreg)。
@@ -79,7 +79,7 @@
 - [菜单到应用](../reports/bringup/route.json)核实了条件打包、两个标识、应用入口、协议版本和加载顺序。发送请求前需要实际可读的卷和有效路径。旧入口路径的 HOB 证据仍缺失。不同路径要分开记录。
 - [请求测试](../tests/native/o80_protocol.c)使用固定上游 `RunXnu` 函数与真实协议声明。72 字节请求在主机和 ARM64 COFF 上编译，九个主机案例验证状态、参数、临时对象释放与回调返回。回调刻意返回，不跳往内核。
 - [DarwinBoot 对照](../tools/bringup/darwin.py)编译上游解析与布局函数。六套上游测试包含 2,600 个随机内存图，解析器接受本项目内核。原测试的 8 处未对齐读写辅助函数声明在 Linux 上触发 UBSan。只在临时测试副本中将指针参数改为允许未对齐地址的类型，保留原有字节复制、断言与检测。生产源码未改。
-- 固件端用 ARM64 COFF 目标，XNU 端用 Apple arm64e 目标分别编译原始头文件。13 个字段的大小和偏移、整体 1,152 字节与 8 字节对齐完全相符。实际链接内核的加载跨度为 23,511,040 字节，入口相对起点偏移 5,555,344 字节。没有把内核入口转换为可执行指针。
+- 固件端用 ARM64 COFF 目标，XNU 端用 Apple arm64e 目标分别编译原始头文件。13 个字段的大小和偏移、整体 1,152 字节与 8 字节对齐完全相符。实际链接内核的加载跨度为 23,527,424 字节，入口相对起点偏移 5,555,344 字节。此处只核对 ABI。内核在独立的 QEMU 进程中运行。
 - [本板交接实现](../boards/jinghu/bringup/O80Transfer.c)用调用方预留的独立缓冲区解读最后一轮记录。要求已确认来源、设备树归属、加载器占用及 DMA 状态。主机替身模拟取图、提交键和确认退出。失效键最多触发两次重读。每轮重算所有表，拒绝旧键复用、重叠描述符、越界、表满、未知所有权以及不完整的加载首段。错误会清空交接输出。参照 [UEFI 2.11 Boot Services](https://uefi.org/specs/UEFI/2.11/07_Services_Boot_Services.html)。
 - [Mu 的 UFS 回调](https://github.com/ayyy7128/Mu-XringO1/blob/286b21be2f79b110718b13fa9cd2d434d8576a6b/Silicon/Xring/O1Pkg/Drivers/O1UfsDxe/O1UfsDxe.c#L990-L1013)把传输未结束视为异常。原厂状态是否确实恢复、USB 退出后的键鼠重枚举、GOP 画面能否保持，都需要同轮设备证据。
 
@@ -95,10 +95,10 @@
 |---|---:|---:|---:|
 | 原有 16 KiB 静态上限 | 9,994,420,224 | 9.994 | 9.308 |
 | 按链接偏移和窗口粒度筛选后，含加载首段 | 9,975,562,240 | 9.976 | 9.290 |
-| 上一行再扣除加载首段 | 9,821,224,960 | 9.821 | 9.147 |
+| 上一行再扣除加载首段 | 9,821,208,576 | 9.821 | 9.147 |
 | 不计 Bank0，仍含加载首段 | 8,369,733,632 | 8.370 | 7.795 |
 
-在第二行，加载起点低侧保留 16,793,600 字节，窗口上方另有 2,064,384 字节未计入。若固定 10 GiB 为参照，还差 726.5625 MiB。四段低地址共 1,605,828,608 字节，已经计入。147.1875 MiB 的加载首段包含内核、参数和早期预留。仅扣首段还不能得到运行期空闲量。动态池、设备访问能力、XNU 管理页数和长期稳定性仍无实测。
+在第二行，加载起点低侧保留 16,793,600 字节，窗口上方另有 2,064,384 字节未计入。若固定 10 GiB 为参照，还差 726.5625 MiB。四段低地址共 1,605,828,608 字节，已经计入。147.203125 MiB 的加载首段包含内核、参数和早期预留。仅扣首段还不能得到运行期空闲量。动态池、设备访问能力、XNU 管理页数和长期稳定性仍无实测。
 
 ## 供电方向对照
 
@@ -132,9 +132,12 @@ python3 -B tools/bringup/kernel_build.py --lab "$LAB" --name o80-second
 
 1. 按[独立锁文件](../tools/bringup/sources.lock.json)准备 `$WORK/src/darwin` 和 `$WORK/src/prelink` 两棵只读源码树。使用 `$LAB/src/UniXNU` 对应的版本。Mu basecore 头文件来自[原始 UEFI 来源清单](../reports/uefi-units/sources.json)。
 2. Mu 早期与新增版本分别放在 `refs/ayyy7128/Mu-XringO1/<提交>/`。清单中 11 份文本按 SHA-256 核查。后续菜单及旧版对照文件由[顺序检查器](../tools/bringup/route.py)锁定。单份 WoA 电池头文件的相对路径、提交和摘要见[对照结果](../reports/bringup/direction.json)，位置为 `refs/ayyy7128/O1-WoA-Drivers/<提交>/` 下的对应路径。
-3. 本轮使用 Ubuntu 24.04 的 Clang 18、GCC、LLD、libubsan、QEMU user 8.2.2 和项目自建 Clang 24。将 Ubuntu 的 qemu-user、libcapstone4、liburing2 在工程专用 `$WORK/deps` 下按包目录结构解包。无需注册系统服务或运行整机模拟器。
-4. 在 Windows 上复测六个板级模块可运行 `python -B -m tools.bringup.windows --compare`。沿用本项目已有的 MSVC 和已校验便携 Zig，不替换系统编译器。
+3. 本轮使用 Ubuntu 24.04 的 Clang 18、GCC、LLD、libubsan、QEMU user 8.2.2 和项目自建 Clang 24。将 Ubuntu 的 qemu-user、libcapstone4、liburing2 在工程专用 `$WORK/deps` 下按包目录结构解包。另有单独的 QEMU 系统测试，不需要在电脑上注册任何模拟器服务。
+4. 在 Windows 上复测十三个扩展模块可运行 `python -B -m tools.bringup.windows --compare`。沿用本项目已有的 MSVC 和已校验便携 Zig，不替换系统编译器。
 5. Linux 完整回放还读取 `refs/MiCode/Xiaomi_Kernel_OpenSource/0b426219a9a24b56c1593ebc84edb8a3f3b897b0/xring-dts/O1/soc/O1_cpu.dtsi`。按[时间表核对器](../tools/bringup/efficiency.py)的摘要和[频点核对器](../tools/bringup/demand.py)的筛选规则验证以后才运行。
+
+6. 在 `$WORK/kernel-probe/extracted` 下保留 Ubuntu 24.04 的 qemu-system-arm、qemu-efi-aarch64、libpmem1、libnuma1、librdmacm1t64、libibverbs1、libslirp0、libaio1t64、libnl-3-200、libnl-route-3-200、libdaxctl1、libndctl6 的解包结构。模拟器为 8.2.2，测试固件为 2024.02-2ubuntu0.10。二者摘要保存在[虚拟执行记录](../reports/bringup/firstboot.json)。虚拟机只挂载 RAM 中用于检查的临时只读介质。未向模拟器提供 Apple 恢复包、设备固件或实体存储。
+7. [增补来源清单](../tools/bringup/o80.lock.json)锁定了 17 份板级源码，路径为 `refs/<仓库>/<提交>/<文件>`。独立检查命令为 `python -B -m tools.bringup.board_sources`。
 
 ```sh
 python3 -B -m tools.bringup.host --lab "$LAB" --work "$WORK" --name o80-first --repeat o80-second

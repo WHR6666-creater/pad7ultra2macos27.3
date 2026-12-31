@@ -1,19 +1,33 @@
 {
   "additional_exports": [
     "o80_batch_wakes",
+    "o80_boot_choice",
+    "o80_boot_key",
     "o80_capacity_review",
+    "o80_console_probe",
+    "o80_convert_row",
     "o80_copy_frame",
+    "o80_frame_at_scan",
+    "o80_gpt_review",
     "o80_idle_hint",
+    "o80_light_step",
+    "o80_millilux",
     "o80_pa_batch",
     "o80_pa_selftest",
+    "o80_panel_step",
+    "o80_panel_variant",
     "o80_profile_replay",
+    "o80_quiesce_step",
     "o80_review_demand",
+    "o80_speaker_cycle",
+    "o80_speaker_path",
+    "o80_storage_budget",
     "o80_transfer_layout",
     "o80_transfer_replay"
   ],
   "baseline_api": 46,
   "board": "jinghu",
-  "board_modules": 30,
+  "board_modules": 37,
   "bootable": false,
   "bootstrap_sha256": "d4eae51e6c2e1f0120a99d4b52069f776c3af1093602ad2b54461f1e74b8db37",
   "compiler_sha256": "85d520924b519b4639857281050daeff1e7e609c2f82e3111019534e36d37119",
@@ -26,21 +40,35 @@
     "O80Blit.h": "784c21956cfad9c8b07898ee3912add1ed962fa4477243e9b26abed196b084d4",
     "O80Capacity.c": "5600cb9c6d6c370ab79422bacc35b9a6df5c8b33edb7d203cb1c367fa7628f1e",
     "O80Capacity.h": "2542857d267b62a559c5e7db78db28fce77f1777a9f43e9e34e8c31e3bfaa29d",
+    "O80Color.c": "c7fe3dc97db5cf5108fc3686490ef2af7f63dfe1691b34ffada19c367a9bd261",
+    "O80Color.h": "1310fb5144ceed4cae31417576008cd1dd4ae8a991d4b8cc61f6fbfbc6b0233b",
     "O80Demand.c": "1a9e220574ee8fae15aac12a860c622d5d9333e9757a9dec1f622f7ffdbb5400",
     "O80Demand.h": "cd8c95febe3a6d02c1eefa5d6f17d4d8d2b5c96ee7a088ffd9129af0f162688f",
+    "O80Dual.c": "e4c53280e7c14acff180f69ca518a93242adafb78732963e848f6055a46ea71f",
+    "O80Dual.h": "ff9a1e188c60819ab899a3ee6e0ac02d3c764a0e97dca73b9e8033eca9c31cce",
     "O80Idle.c": "eb848abb1442e74f5dbac87e056dd26bdcadc404f416a5bab186effd5db8960d",
     "O80Idle.h": "45b6b51c0c8918456229a673ee23fe3b052cac4e46c3d2141660a6564d1734f7",
+    "O80Light.c": "aafc509e3b68d3666037bd46fa7602bc768d3d9fbc1e42f5f3539bc6c1b61198",
+    "O80Light.h": "12735e5cf9de8dcf4c9d7ee95b74366c2d99be1b6ce2cd0f76becfcd5f5d52f1",
     "O80PAuth.c": "0f0c9742c8956deff838be1859f667e0bdf241fddb447882e4d639a4a18072a9",
     "O80PAuth.h": "46f345ec7b25bd7e491b517de9ead791be63ac512733f210d9cf6412855fa536",
+    "O80Panel.c": "1f379310f5acf4dc8dc842d39562850c79837f260e4d689957d250223c21ed81",
+    "O80Panel.h": "a3b3fd1b87ad2f666712dc8560925194438cc588f508e62518c3c372b3e62356",
+    "O80Quiet.c": "5782492f2a6bd1ec8bfddf661847a82a526f2873177ba351c3b068686c9aaa00",
+    "O80Quiet.h": "92695742596d3cccab31425bee24f81e77e098662c311f6ced559493d4eccbe8",
+    "O80Speakers.c": "741f73b03e229250a4fb3b9768b97dc636f82563cef926b6ff547ba585305873",
+    "O80Speakers.h": "7f5fab4cf50fcacc46ae23844615358a1d7b367ae1900fddb4985de30a1963b5",
+    "O80Startup.c": "ef7a71a9d911ccbb4be9584a7395958ffddf2a3cbde1b3f7bc04b8df04c67089",
+    "O80Startup.h": "0fd928bd9ebfdb6240a5c0c97df9fdaf28e386dc5438e18f5a88e38635fb1127",
     "O80Transfer.c": "5dfe3be1b059259ed70caa72d8be33454f418634671f7fb7fbacd19eafcf3e63",
     "O80Transfer.h": "f5bd246a26f3f2ee8810a000d623d91276e133db1000dc7be92542ea913f9cf6"
   },
-  "extension_symbols_in_link_map": 10,
+  "extension_symbols_in_link_map": 24,
   "extra_objects": 4,
   "kernel": {
-    "api_symbols": 56,
+    "api_symbols": 70,
     "arch": "arm64e",
-    "bytes": 22382312,
+    "bytes": 22399648,
     "commands": 25,
     "entry": "0xfffffff007550490",
     "entry_section": "__TEXT_EXEC,__text",
@@ -53,8 +81,8 @@
     "sdk_field": 1769472,
     "sections": 53,
     "segments": 18,
-    "sha256": "25561a3fb89c25d2eceba4515e928811fa568b3b08734406fcd0c3606b8e2acb",
-    "symbols": 225615,
+    "sha256": "caa16da96d615816a7b3d3968ef00e09cd9280d19c551d1f598db386ce09df4b",
+    "symbols": 225643,
     "thread_starts_bytes": 100,
     "undefined": 0
   },
@@ -73,8 +101,8 @@
       "sha256": "a084975f404c7dad1327a38ce5928401558d530053479117e0c10149c02b8d22"
     },
     "libO80Checks.a": {
-      "members": 6,
-      "sha256": "05053a009abe01b2d01d6593d44d093f7743344f8b8a7087fc84ad73ace29201"
+      "members": 13,
+      "sha256": "a82a5756c2e35f4dca050e4c213453c4abf573436ad652f492ae8cd50307ba88"
     },
     "libcc_kext.a": {
       "members": 6,
@@ -89,7 +117,7 @@
       "sha256": "cd26631f127c801f0671919f6bc424cf45f6d99c3ee9efb3ef9db321b57e7a45"
     }
   },
-  "link_map_sha256": "0af454b01513c245ccc3acd4f2f1d37f947a8f93b52ed301dbfac2c8f9886ed1",
+  "link_map_sha256": "3425c9467f9296cfb8eafd996cb41b8231e84554bd1578e0e05a9bffa20a256f",
   "llvm_undefined": 0,
   "os_profile": "macos-27.3-26C62",
   "page_shift": 14,
@@ -109,7 +137,7 @@
   ],
   "result": "host-linked",
   "scripts": {
-    "extra_link.py": "fff793cd36d3332a7ae4eb9707abee1af259a1b863edaf23a6fc059017ce494c",
+    "extra_link.py": "4bba2153ecd67d5302d4144443b9b9d4b5fc09b95e78cf16a5f1d95614e3c6b7",
     "kernel_build.py": "597119ddb42512c71956bbea88579bf18fe4cdf1c1fd8f3f053d77e97fb94237"
   },
   "source_commits": {
@@ -131,6 +159,15 @@
     "trust-xnu": "aca3beaa3dfbd42498b42c5e5ce20a938e6554e5",
     "xnu": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
     "xring": "42939304126d8d211d0a5f234c2f0ec7cd6487be"
+  },
+  "startup": {
+    "callback": "jinghu_observe_console",
+    "entries": 1,
+    "entry_bytes": 24,
+    "object": "O80Startup.o",
+    "phase": "EARLY_BOOT",
+    "section": "__BOOTDATA,__init_entry_set",
+    "writes_to_hardware": false
   },
   "target_define": "XNU_TARGET_OS_OSX",
   "target_executed": false,

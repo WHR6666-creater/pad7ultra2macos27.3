@@ -7,14 +7,25 @@ from pathlib import Path
 import re
 import sys
 
-from . import bundles, prelink, restore, route, sources, qualification
+from . import bundles, prelink, restore, route, sources, qualification, firstboot, virtual_efi, dual
 from .restore import require
 from ..xnu_host.macho import audit_kernel
 
 BASE = sources.PROJECT
 REPORT = BASE / "reports/bringup"
-NAMES = ("kernel", "repeat", "matrix", "restore", "route", "prelink", "extended-prelink", "bundles")
-UNITS = ("O80PAuth", "O80Transfer", "O80Capacity", "O80Blit", "O80Demand", "O80Idle")
+NAMES = ("kernel", "repeat", "matrix", "restore", "route", "prelink", "extended-prelink", "bundles", "firstboot", "dual", "provider")
+UNITS = ("O80PAuth", "O80Transfer", "O80Capacity", "O80Blit", "O80Demand", "O80Idle",
+         "O80Startup", "O80Panel", "O80Light", "O80Color", "O80Speakers", "O80Dual", "O80Quiet")
+EXTRA_API = [
+    "o80_batch_wakes", "o80_boot_choice", "o80_boot_key",
+    "o80_capacity_review", "o80_console_probe", "o80_convert_row",
+    "o80_copy_frame", "o80_frame_at_scan", "o80_gpt_review",
+    "o80_idle_hint", "o80_light_step", "o80_millilux",
+    "o80_pa_batch", "o80_pa_selftest", "o80_panel_step",
+    "o80_panel_variant", "o80_profile_replay", "o80_quiesce_step",
+    "o80_review_demand", "o80_speaker_cycle", "o80_speaker_path",
+    "o80_storage_budget", "o80_transfer_layout", "o80_transfer_replay",
+]
 
 
 def equal(a, b):
@@ -47,12 +58,11 @@ def validate_kernel(observed, base, repeat):
             image["flags_noundefs"] is True and type(image["undefined"]) is int and
             image["undefined"] == observed["llvm_undefined"] == 0 and image["kind"] == "MH_EXECUTE" and
             image["arch"] == "arm64e" and image["entry_symbol"] == "__start" and
-            image["api_symbols"] == 56 and observed["board_modules"] == 30 and
-            observed["baseline_api"] == 46 and observed["extension_symbols_in_link_map"] == 10 and
-            observed["additional_exports"] == ["o80_batch_wakes", "o80_capacity_review", "o80_copy_frame",
-                                               "o80_idle_hint", "o80_pa_batch", "o80_pa_selftest",
-                                               "o80_profile_replay", "o80_review_demand",
-                                               "o80_transfer_layout", "o80_transfer_replay"],
+            image["api_symbols"] == 70 and observed["board_modules"] == 37 and
+            observed["baseline_api"] == 46 and observed["extension_symbols_in_link_map"] == 24 and
+            observed["additional_exports"] == EXTRA_API and equal(observed["startup"], dict(
+                entry_bytes=24, entries=1, section="__BOOTDATA,__init_entry_set", phase="EARLY_BOOT",
+                object="O80Startup.o", callback="jinghu_observe_console", writes_to_hardware=False)),
             "wrong extended kernel")
     libs = observed["libraries"]
     require(set(libs) == set(base["libraries"]) | {"libO80Checks.a"} and
@@ -200,8 +210,20 @@ def verify_matrix(row):
             "candidate totals")
     qualification.profiles(row["native"], row["geometry"])
     qualification.power(row["native"]["efficiency"])
+    observed = row["native"]["experience"]
+    expected = dict(synthetic=True, frame_control=dict(
+        seconds=3600, tenths_by_hz={"60": 20999, "90": 6000, "120": 9001},
+        two_link_changes=242, baseline_scans=432000, scheduled_scans=288006, frame_references=330132,
+        observed_watts=None, screen_measured=False),
+        ambient=dict(binary32_inputs=200000, gray_samples=16384, curve_measured=False),
+        speakers=dict(frames_checked=92640, queued=1440, periods=193, output_slots=4,
+                      stream_channels=2, amp_paths=8, per_path_rejections=160, physical_amp_enabled=False,
+                      dolby_atmos_available=False, audio_device_opened=False, calibration_verified=False),
+        storage=dict(valid_pairs=96, corrupt_rejected=384, budget_checks=288, synthetic=True,
+                     hyperos_free_floor_bytes=256000000000, device_bytes=None, physical_io=False))
+    require(equal(observed, expected), "wrong input trace or elevated media claims")
     arm = row["arm"]
-    require(row["native"]["tests"] == ["pauth", "transfer", "energy"] and
+    require(row["native"]["tests"] == ["pauth", "transfer", "energy", "media", "dual"] and
             set(arm["assembler_objects"]) == set(UNITS), "missing native tests or target objects")
     for obj in arm["assembler_objects"].values():
         require(obj["coff_machine"] == "ARM64" and all(
@@ -218,6 +240,58 @@ def verify_matrix(row):
     require(arm["operations"]["blraa"] >= 3 and row["linked_kernel_ops"]["pacga"] > 0, "missing callbacks")
 
 
+def verify_firstboot(row):
+    # Explicitly validate both the observed entry and the failure to boot.
+    # Changing the stop point requires reviewing the new trace, not dropping it.
+    traces = ["DarwinEnter", "__start", "_arm_init", "_PE_init_platform", "_ml_parse_cpu_topology",
+              "_arm_vm_init", "_PE_init_platform", "_kernel_bootstrap", "_kernel_bootstrap_thread",
+              "_PE_init_iokit", "_InitIOKit", "_ConfigureIOKit", "_jinghu_observe_console",
+              "_o80_console_probe", "probe_return", "_read_random", "_panic", "_panic_trap_to_debugger"]
+    require(row["status"] == "kernel-panic" and row["first_fault_in"] == "read_random" and
+            row["kernel_sha256"] == sources.EXTENDED_IMAGE[1] and row["guest"] == "virt-aarch64" and
+            row["stages"] == traces and equal(row["not_seen"], firstboot.WATCH) and
+            row["qemu_sha256"] == firstboot.QEMU_SHA and row["entry_source_sha256"] ==
+            sources.pins()["darwin"]["files"][firstboot.ENTRY] and
+            row["cases"] == row["short_buffers_rejected"] == 7 and row["boot_args_bytes"] == 1152 and
+            equal(row["video_results"], {"no-video": 1, "other-board": 0, "prefix-only": 0,
+                 "short-row": 3, "source-compatible": 4, "two-compatible": 4, "wrong-geometry": 2}),
+            "guest trace or first stop changed")
+    for flag in ("synthetic", "guest_firmware_executed", "compared_entire_buffer",
+                 "startup_hook_called", "xnu_executed_in_qemu"):
+        require(row[flag] is True, "missing guest observation")
+    for flag in ("system_components_loaded", "device_accessed", "macos_desktop", "device_verified", "bootable"):
+        require(row[flag] is False, "unsafe guest claim")
+    files = [BASE / "boards/jinghu/bringup" / ("O80Dual." + suffix) for suffix in ("c", "h")]
+    files += [BASE / "tests/native" / rel for rel in ("o80_efi.c", "o80_virt.h")]
+    selections = {k: "stock-selection-only" for k in ("timeout", "cancel", "enter-only")}
+    selections["manual"] = "xnu-kernel-panic"
+    require(equal(row["virtual_efi"], dict(sha256=virtual_efi.FIRMWARE, menu=selections,
+            keys_injected_into_vm_only=True, readiness_masks=64, guest_efi_application=True,
+            guest_exit_boot_services=True, verified_final_allocations=True, console_probe=4,
+            guest_stages=traces[1:], hyperos_executed=False, macos_executed=False,
+            persistent_writes=False, machine="virt", source_files={p.name: sha(p) for p in files})),
+            "wrong virtual firmware scope")
+
+
+def verify_provider(row):
+    require(row["provider"] == "com.apple.kec.corecrypto" and row["build"] == "26C62" and
+            row["kernel_sha256"] == sources.EXTENDED_IMAGE[1] and
+            row["cache_sha256"] == restore.CACHE[1] and row["comparison"] == "name-kind-visibility-only",
+            "provider identity")
+    g = row["group"]
+    prelink.verify_totals(g)
+    require((g["bundles"], g["with_image"], g["consumers"], g["reference_sites"], g["unique_targets"],
+             g["code"], g["data"], g["strict_blockers"]) == (7, 1, 1, 37, 36, 34, 2, 0) and
+            equal(row["exact_registration_edges"], {"_register_and_init_prng": 1,
+                                                    "_register_crypto_functions": 1}) and
+            equal(row["declaration_ranges"], dict(declarations=6, outside_selection=0, below_floor=0,
+                                                   above_version=0, unique_versions=9)),
+            "unexpected provider coverage")
+    for key in ("component_executed", "provider_loaded", "runtime_registration_seen",
+                "full_abi_confirmed", "prelinked", "device_verified", "bootable"):
+        require(row[key] is False, "provider evidence is offline only")
+
+
 def verify(kernel=None):
     base = json.loads((BASE/"reports/xnu-host/link.json").read_bytes())
     extended = read("kernel")
@@ -226,6 +300,9 @@ def verify(kernel=None):
     verify_dependencies(read("prelink"), read("extended-prelink"), read("bundles"))
     verify_route(read("route"))
     verify_matrix(read("matrix"))
+    verify_firstboot(read("firstboot"))
+    verify_provider(read("provider"))
+    require(equal(read("dual"), dual.scenarios()) and dual.FLOOR == 256000000000, "HyperOS floor")
     heads = json.loads((REPORT/"heads.json").read_bytes())
     require(heads["primary"] == 9 and len(heads["rows"]) == 11 and
             len({x["repo"] for x in heads["rows"]}) == 11 and all(

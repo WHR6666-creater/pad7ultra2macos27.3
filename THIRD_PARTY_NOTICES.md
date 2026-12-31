@@ -10,6 +10,8 @@
 | [Mu-XringO1](https://github.com/ayyy7128/Mu-XringO1)、[Mu-Silicium](https://github.com/Project-Silicium/Mu-Silicium)、[Mu Basecore](https://github.com/microsoft/mu_basecore) | O80 引导交接与 UEFI 类型。以所选文件中的许可证声明为准 |
 | [violin](https://github.com/liang1228/UniXNU-violin)、[Xring O1 common](https://github.com/liang1228/UniXNU-xring-o1-common)、[NativeMaliMetal](https://github.com/liang1228/NativeMaliMetal) | 同芯片板级差异、图形接口对照。对照提交的仓库许可为 BSD-2-Clause-Patent |
 | [jinghu-linux](https://github.com/ayyy7128/jinghu-linux)、[O1-WoA-Drivers](https://github.com/ayyy7128/O1-WoA-Drivers) | 设备识别、触控、显示及电源线索。对照提交的仓库许可为 MIT |
+| [UniXNU-jinghu](https://github.com/ayyy7128/UniXNU-jinghu/tree/f9be44617367833b23cf505d06498d66ef479158) | Boot 140 的 O80 标识、显示确认、功放顺序和休眠对照。仓库[许可](https://github.com/ayyy7128/UniXNU-jinghu/blob/f9be44617367833b23cf505d06498d66ef479158/LICENSE)为 BSD-2-Clause-Patent，各文件声明优先。未随本工程分发上游驱动 |
+| [QEMU](https://www.qemu.org/)、[EDK II](https://github.com/tianocore/edk2) | Ubuntu 提供的模拟器和虚拟固件只用于本地验证。分发内容不含模拟器、固件、引导介质或临时编译产物 |
 | [MiCode](https://github.com/MiCode/Xiaomi_Kernel_OpenSource/tree/dijun-v-oss) | 从公开设备树及头文件中提取板级事实。逐文件查看 SPDX，未分发原厂设备树或内核 |
 | [Apple XNU](https://github.com/apple-oss-distributions/xnu)、[26C62 候选](https://github.com/myendless1/UniXNU) | 公共源码和结构布局对照。XNU 文件含 APSL 等许可声明，具体内容以对应提交为准 |
 | [XnuPrelink](https://github.com/UniXNU/XnuPrelink/tree/a16e1e59edf494ceb82bf96279b5aa942d7d89e2) | 本地使用只读解析部分核对参考缓存、依赖与接口。对照仓库许可为 BSD-2-Clause-Patent |

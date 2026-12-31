@@ -41,3 +41,33 @@ void host_policy_sizes(uint64_t *result)
     result[16] = sizeof(O80Advice);
     result[17] = offsetof(O80Demand, cycles);
 }
+
+#include "O80Dual.h"
+#include "O80Panel.h"
+#include "O80Speakers.h"
+#include "O80Quiet.h"
+#include "O80Color.h"
+#include "O80Light.h"
+#include "O80Startup.h"
+
+void host_experience_sizes(uint64_t *result)
+{
+    result[0] = sizeof(O80PanelSample);
+    result[1] = sizeof(O80PanelState);
+    result[2] = sizeof(O80PanelPlan);
+    result[3] = sizeof(O80StorageLayout);
+    result[4] = sizeof(O80Space);
+    result[5] = sizeof(O80Budget);
+    result[6] = sizeof(O80AmpPath);
+    result[7] = sizeof(O80AmpCheck);
+    result[8] = sizeof(O80SpeakerInput);
+    result[9] = sizeof(O80SpeakerState);
+    result[10] = sizeof(O80SpeakerBlock);
+    result[11] = offsetof(O80PanelSample, acq_hz);
+    result[12] = offsetof(O80PanelState, observed_hz);
+    result[13] = offsetof(O80SpeakerInput, amps);
+    result[14] = offsetof(O80AmpCheck, session);
+    result[15] = offsetof(O80SpeakerState, ring);
+    result[16] = offsetof(O80SpeakerBlock, slots);
+    result[17] = offsetof(O80Budget, status);
+}

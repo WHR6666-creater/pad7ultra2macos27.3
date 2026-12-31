@@ -32,7 +32,7 @@ EXTRA = {"repo-lock.json", "reports/platform.json", "reports/memory/source-delta
          "reports/xnu-host/link.json"}
 EXTRA.update("reports/bringup/" + name + ".json" for name in
              ("kernel", "repeat", "matrix", "prelink", "extended-prelink", "restore", "bundles", "route",
-              "direction", "heads"))
+              "direction", "heads", "firstboot", "dual", "provider"))
 
 
 def exact_file(root: Path, name: str) -> Path:
@@ -85,6 +85,24 @@ def inspect(root=ROOT):
             "tests/test_bringup.py",
             "tests/native/o80_transfer.c",
             "tests/native/o80_energy.c",
+            "tests/native/o80_media.c",
+            "tests/native/o80_dual.c",
+            "tests/native/o80_efi.c",
+            "tests/native/o80_virt.h",
+            "tests/test_o80_system.py",
+            "tools/bringup/o80.lock.json",
+            "tools/bringup/firstboot.py",
+            "tools/bringup/virtual_efi.py",
+            "tools/bringup/experience.py",
+            "tools/bringup/provider.py",
+            "tools/bringup/dual.py",
+            "boards/jinghu/bringup/O80Dual.c",
+            "boards/jinghu/bringup/O80Startup.c",
+            "boards/jinghu/bringup/O80Panel.c",
+            "boards/jinghu/bringup/O80Color.c",
+            "boards/jinghu/bringup/O80Light.c",
+            "boards/jinghu/bringup/O80Speakers.c",
+            "boards/jinghu/bringup/O80Quiet.c",
             "tests/test_o80_capacity.py",
             "tests/test_o80_efficiency.py",
             "tools/bringup/capacity.py",
@@ -100,6 +118,13 @@ def inspect(root=ROOT):
     )
     if not required.issubset(rows):
         raise ValueError("incomplete source manifest")
+    guest = json.loads(rows["reports/bringup/firstboot.json"])
+    if (report.get("virtual_efi_executed") is not True or report.get("source_xnu_executed_in_qemu") is not True
+            or report.get("target_executed") is not False or report.get("system_prelinked") is not False
+            or report.get("macos_desktop") is not False or report.get("virtual_kernel_stop") != "kernel-panic"
+            or guest.get("status") != report["virtual_kernel_stop"]
+            or guest.get("kernel_sha256") != report.get("extended_kernel_sha256")):
+        raise ValueError("wrong virtual or device execution scope")
     return rows, report["unittests"]["total"]
 
 

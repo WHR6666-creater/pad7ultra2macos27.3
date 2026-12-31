@@ -14,13 +14,18 @@ from .restore import require
 from .sources import HERE, PROJECT
 
 INCLUDE = [PROJECT / "boards/jinghu/bringup", PROJECT / "drivers/handoff"]
-SOURCES = ([INCLUDE[0] / name for name in ("O80PAuth.c", "O80Transfer.c", "O80Capacity.c",
-                                               "O80Idle.c", "O80Blit.c", "O80Demand.c")] +
+UNITS = ("O80PAuth", "O80Transfer", "O80Capacity", "O80Idle", "O80Blit", "O80Demand",
+         "O80Startup", "O80Panel", "O80Light", "O80Color", "O80Speakers", "O80Dual", "O80Quiet")
+SOURCES = ([INCLUDE[0] / (name + ".c") for name in UNITS] +
            [INCLUDE[1] / name for name in ("JinghuBoot.c", "JinghuMemory.c", "JinghuSpan.c")] +
            [PROJECT / "drivers/display/JinghuGop.c"])
 EXPORT = ("o80_pa_batch", "o80_pa_selftest", "o80_transfer_layout", "o80_transfer_replay",
           "o80_capacity_review", "o80_profile_replay", "o80_idle_hint", "o80_batch_wakes",
-          "o80_copy_frame", "o80_review_demand", "host_policy_sizes")
+          "o80_copy_frame", "o80_review_demand", "host_policy_sizes", "host_experience_sizes",
+          "o80_console_probe", "o80_panel_variant", "o80_panel_step", "o80_frame_at_scan",
+          "o80_millilux", "o80_light_step", "o80_convert_row", "o80_speaker_path",
+          "o80_speaker_cycle", "o80_gpt_review", "o80_storage_budget", "o80_boot_choice",
+          "o80_boot_key", "o80_quiesce_step")
 
 
 def build(temp):
@@ -43,12 +48,13 @@ def build(temp):
         list(pool.map(compile_one, units))
     sub = subprocess.run(["cmd.exe", "/d", "/c", str(HERE / "build.cmd")],
                          capture_output=True, cwd=temp, timeout=120, env=arm.zig.environment())
-    if sub.returncode:
+    if sub.returncode or sub.stdout.count(b"PASS ") != 10:
         detail = (sub.stdout + sub.stderr).decode("utf8", "replace")[-1550:]
         raise ValueError(detail.replace(str(PROJECT), "<project>"))
     require(sub.stdout.count(b"PASS transfer:") == sub.stdout.count(b"PASS pauth") ==
-            sub.stdout.count(b"PASS energy:") == 2,
-            "all three tests must run on both builds")
+            sub.stdout.count(b"PASS energy:") == sub.stdout.count(b"PASS dual:") ==
+            sub.stdout.count(b"PASS media:") == 2,
+            "all five tests must run on both builds")
 
 
 def replay():
@@ -65,13 +71,13 @@ def replay():
             path = Path(temp) / name / "check.dll"
             require(path.is_file() and path.resolve() == path, "linked or missing native library")
             # A short-lived process releases the DLL before the temporary tree is removed.
-            program = ("import ctypes,json,sys; from tools.bringup import efficiency as e; "
-                       "lib=ctypes.CDLL(sys.argv[1]); print(json.dumps(e.results(lib),sort_keys=True))")
+            program = ("import ctypes,json,sys; from tools.bringup import efficiency as e, experience as x; "
+                       "lib=ctypes.CDLL(sys.argv[1]); print(json.dumps([e.results(lib),x.results(lib)],sort_keys=True))")
             test = subprocess.run([sys.executable, "-B", "-X", "utf8", "-c", program, str(path)],
                                   cwd=PROJECT, text=True, capture_output=True, timeout=160)
             require(test.returncode == 0, "native work comparison: " + test.stderr[-900:])
             results.append(json.loads(test.stdout))
-            print("PASS", name, "dual SKU, 4096 OPP, 38400 idle, 512 wake and 640 display trials")
+            print("PASS", name, "dual SKU, timers, OLED, audio and mirrored GPT")
         require(results[0] == results[1], "Windows compilers disagree")
         return results[0]
 
@@ -84,5 +90,5 @@ if __name__ == "__main__":
     result = replay()
     if options.compare:
         evidence = json.loads((PROJECT/"reports/bringup/matrix.json").read_bytes())
-        require(result == evidence["native"]["efficiency"], "Windows and Linux outcomes disagree")
+        require(result == [evidence["native"]["efficiency"], evidence["native"]["experience"]], "Windows and Linux outcomes disagree")
         print("PASS cross-platform comparison")

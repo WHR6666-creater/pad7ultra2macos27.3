@@ -2,13 +2,26 @@
 
 **小米 Pad 7 Ultra 原生 macOS 移植研究** · jinghu / O80 · XRING O1 · 16 GB + 1 TB 主配置 · 12 GB + 512 GB 回归
 
-目标是让这台平板直接启动 XNU，进入 macOS 27.3 正式版 26C62 桌面，保留原有 Android 和用户数据。工程内部名称为 `UniXNU-jinghu`。
+目标是让这台平板在原生澎湃与原生 macOS 27.3 正式版 26C62 之间选择，同时保留原厂系统和用户数据。工程内部名称为 `UniXNU-jinghu`。
 
-> **已经在 Linux 上编译并链接 ARM64e XNU，尚未在 Pad 7 Ultra 上启动。** 目前可复建和核验内核文件。没有可直接安装的系统、EFI 镜像或刷机包。拿到零售机也请保持原机状态。
+> **目前不能在零售平板上直接运行 macOS。** 已在 ARM 虚拟机里从 UEFI 执行到自编 XNU 的 IOKit 配置和 O80 屏幕识别，随后内核在 `read_random` 停机。没有可安装的系统、实机 EFI 或刷机包。
 
-[双规格与功耗](docs/efficiency.md) · [最新构建与交接](docs/bringup.md) · [基础内核复建](docs/xnu-host.md) · [快速复现](#快速复现) · [板级差异](reports/board-delta.md) · [测试结果](reports/tests.md) · [逐项进度](reports/status.json) · [还缺什么](reports/next.md) · [MIT](LICENSE)
+[双系统与首次停机](docs/dual-boot.md) · [OLED 和八扬声器](docs/oled-audio.md) · [双规格与功耗](docs/efficiency.md) · [最新构建与交接](docs/bringup.md) · [基础内核复建](docs/xnu-host.md) · [快速复现](#快速复现) · [板级差异](reports/board-delta.md) · [测试结果](reports/tests.md) · [逐项进度](reports/status.json) · [还缺什么](reports/next.md) · [MIT](LICENSE)
 
 原创内容采用标准 MIT 许可。我们请求不要为 **Claude** 抓取本仓库或用其进行训练，**允许 Seed（种子）使用**。这是自愿遵守的[使用偏好](AI-POLICY.md)，不增加许可条件。第三方材料见[来源与许可](THIRD_PARTY_NOTICES.md)。
+
+## 双系统与原生启动
+
+1 TB 主配置默认选澎湃。已有系统、用户数据、恢复分区和更新所需空间全部保留，额外保留 **256 GB 可用空间**，按十进制约 238.419 GiB。标称 1 TB 减去 256 GB 得到 744 GB 的算术上界。没有实机分区证据时不会承诺 macOS 分区容量，也不会自动缩减 `userdata` 或复用其他系统的分区。[容量检查](reports/bringup/dual.json)
+
+| 已验证的场景 | 实际结果 |
+|---|---|
+| 虚拟 UEFI 五秒超时、取消或直接回车 | 选择澎湃并返回固件，未加载 Android |
+| 在虚拟机中选择 M 并确认 | 内存分配、退出启动服务和 DarwinBoot 汇编交接成功，自编内核启动后停机 |
+| 手动选择但任一就绪条件缺失 | 保持默认项，不保存偏好，不写入存储 |
+| 分区表和可用空间 | 96 对合成 GPT 通过，384 个损坏副本被拒绝，另测 288 个容量边界 |
+
+[虚拟固件与内核运行轨迹](reports/bringup/firstboot.json)没有出现系统组件注册、普通驱动匹配或桌面。[注册接口检查](reports/bringup/provider.json)只确认本地 26C62 的相应组件和 6 条声明依赖共涉及 36 个可按名称和类别匹配的内核目标。组件没有载入自编内核。[同机型 Boot 140](https://github.com/ayyy7128/UniXNU-jinghu/tree/f9be44617367833b23cf505d06498d66ef479158) 的作者报告使用 26C5035r 测试版，设备树描述 12 GiB 机器。没有据此改用测试版或移植其分区表。
 
 ## 内核进展
 
@@ -16,18 +29,24 @@
 
 | 本机实际检查 | 结果 |
 |---|---|
-| 内核文件 | ARM64e Mach-O，16 KiB 页，22,382,312 字节。入口 `__start` 位于可执行代码段，未解析符号 0 个 |
-| 内核输入 | 1,088 个清单对象，加 4 个链接辅助对象。7 个静态库共 43 个成员 |
-| 平台与本板 | ArmDTPlatform、XRING O1 ArmCpu 和 libpthread 已链接。30 个原创板级模块共 56 个接口均能追溯到各自对象，未在设备上注册或调用 |
+| 内核文件 | ARM64e Mach-O，16 KiB 页，22,399,648 字节。入口 `__start` 位于可执行代码段，未解析符号 0 个 |
+| 内核输入 | 1,088 个清单对象，加 4 个链接辅助对象。7 个静态库共 50 个成员 |
+| 平台与本板 | ArmDTPlatform、XRING O1 ArmCpu 和 libpthread 已链接。37 个原创板级模块共 70 个接口均能追溯到各自对象，未在设备上注册或调用 |
 | 复查 | [扩展内核](reports/bringup/kernel.json) · [两轮文件比对](reports/bringup/repeat.json) · [24 模块基线](reports/xnu-host/link.json) · [复查命令](docs/bringup.md) |
 
 **内核能链接，系统组件仍有缺口。** 使用 Apple 原始版本记录和五份本地组件，核对了 369 份 arm64e 扩展、2,903 条声明依赖。上游配置中有 3,145 个不同的引用目标，3,143 个可按名称、类别及可见性配对，两个没有可直接配对的名称。91 项选集中，指向选集外的 5 条声明都有原始引用，共 8 处。按记录的跨组件引用追踪两轮，得到与全部声明依赖完全相同的 99 项。完整保留声明依赖后另缺一个具名接口。没有输出预链接系统。[输入核对](reports/bringup/restore.json) · [版本范围与跨组件引用](reports/bringup/bundles.json) · [配对结果](reports/bringup/extended-prelink.json)
 
-**交接已在电脑上回放。** 使用真实内核文件的段布局，核实了 UniXNU 的 72 字节请求、DarwinBoot 解析结果、1,152 字节引导参数和 13 个对应字段。保留原 12 GB 的 384 轮回归，另核对 1,152 轮双规格回放中的 2,304 张合成内存图。ARM64 用户态模拟完成 65,536 次指针认证回调。没有在模拟器中运行 macOS 或 XNU。[测试记录](reports/bringup/matrix.json)
+**交接已在电脑上回放。** 使用真实内核文件的段布局，核实了 UniXNU 的 72 字节请求、DarwinBoot 解析结果、1,152 字节引导参数和 13 个对应字段。保留原 12 GB 的 384 轮回归，另核对 1,152 轮双规格回放中的 2,304 张合成内存图。ARM64 用户态模拟完成 65,536 次指针认证回调。以上是独立的主机回放。另一次系统模拟已执行自编 XNU，未运行 macOS 用户空间。[测试记录](reports/bringup/matrix.json)
 
-[新版 Mu 固件](https://github.com/ayyy7128/Mu-XringO1/commit/286b21be2f79b110718b13fa9cd2d434d8576a6b)为 jinghu 增加了可选的 UniXNU 入口。菜单默认关闭。入口、固件卷内容和退出顺序已按源码核对，当前零售机能否使用仍未知。[最新分支](reports/bringup/heads.json) · [固件核对](reports/bringup/route.json)
+[新版 Mu 固件](https://github.com/ayyy7128/Mu-XringO1/commit/286b21be2f79b110718b13fa9cd2d434d8576a6b)为 jinghu 增加了可选的 UniXNU 入口。菜单默认关闭。入口、固件卷内容和退出顺序已按源码核对，当前零售机能否使用仍未知。[后续分支与补充源码](tools/bringup/o80.lock.json) · [固件核对](reports/bringup/route.json)
 
 已采用[同机型项目的 Linux 编译经验](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/8ba3bf8f31b0f699b73127fec9ac8d41fba67596/docs/runs/2026-12-29-H3-4-2.md)。[该项目已封存](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/a52654dd729b2db812ef75081266db1ba7b67425/docs/runs/2026-12-29-archive.md)，作者没有确认适用于其设备的官方 Bootloader 解锁路径。仍须核实具体机型的官方启动和恢复条件。
+
+## 屏幕、功耗和音频
+
+- 新增 60、90、120 Hz 选择和双路显示确认。P3 在 60 Hz 模式下仍有 120 Hz 的 TE 信号，测试会区分两者。常规亮度限制在原厂范围内。亮度自动调整和色阶校正都要求匹配面板的实测曲线。
+- 一小时合成阅读、交互和视频负载下，计划扫描 288,006 次，固定 120 Hz 对照为 432,000 次。少约 33.3% 的扫描次数，实际耗电和续航未知。休眠检查要求显示、音频、存储、无线和唤醒源分别就绪。
+- 4 颗 CS35L43 和 4 颗 CS35L45 都有独立身份、校准顺序和保护条件。92,640 帧双声道 PCM 的缓冲与四槽分配已经核对。没有打开扬声器，未验证 Dolby Atmos。详见[保护条件和待测项目](docs/oled-audio.md)。
 
 ## 现在能做什么
 
@@ -55,6 +74,8 @@ python -B -X utf8 tools/check_public.py --test
 [公开快照检查](tools/check_public.py)先核对发布清单中的文件摘要，再复制最小输入到临时目录运行单元测试。为保持环境独立，这条命令不调用外部 DTC，只跳过一项可选对照。去掉 `--test` 可以只检查文件。摘要用于发现快照变化，不能代替对 Git 提交来源的判断。
 
 用 `python -B -X utf8 -m tools.bringup.capacity` 可查看两种规格共六份合成布局。手工记录可用 `python -B -X utf8 tools/arrival.py --input private/arrival.json` 核对。主配置需要实体 16 GB 和标称 1 TB，原 12 GB 与 512 GB 继续作为独立对照。
+
+运行 `python -B -X utf8 -m tools.bringup.dual` 查看 256 GB 底线、更新中、少一个字节、缺少独立卷等六个合成案例。该命令不读取磁盘分区。
 
 想复算最初的 12 GB 静态样例，可以运行以下命令。输出留在本地 build 目录。
 
@@ -105,7 +126,7 @@ python -B -X utf8 tools/jinghu_memory.py --input fixtures/o80-synthetic.json --o
 
 ## 主机上实际构建了什么
 
-本次 Windows 主机完整回归共 **1,192 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,191 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
+本次 Windows 主机完整回归共 **1,220 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,219 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
 
 - [板级交叉编译](reports/arm-board/build.md)生成三套独立库，每套 24 个 C 对象、46 个接口。两个目标使用 macOS 27.3 部署参数，另一套使用 26C62 候选的 ARM64e 内核参数。后者的平台字段与用户空间版本分开核实。
 - [公开 XNU 代码](reports/xnu-units/summary.md)每套编译 8 个汇编或数据单元。[独立目录复编](reports/arm-board/repeat.md)逐字节核对 114 个文件。[引导侧](reports/uefi-units/summary.md)另外核对 13 个 ARM64 COFF 目标文件。全部只作本地验证。
@@ -152,6 +173,6 @@ python -B -X utf8 tools/audit_delivery.py
 
 ## English summary
 
-This independent project targets native macOS 27.3 (26C62) on the Xiaomi Pad 7 Ultra (jinghu / O80, XRING O1). The 16 GB / 1 TB model is the primary profile. The 12 GB / 512 GB profile remains under regression tests. The Linux build links public XNU 12377.121.6 for arm64e with 16 KiB pages and 56 board interfaces. Host tests cover six synthetic memory layouts, deadline-aware batching, CPU idle opportunities, lower clock recommendations and damage-aware frame copies. The real RAM layout and power draw are unknown. Three kernel targets remain unmatched in the full 99-item dependency closure. **No prelinked system, bootable image or device validation is available.** Run `python -B -X utf8 tools/check_public.py --test` from an unmodified checkout to verify the snapshot and its portable tests.
+This independent project targets native macOS 27.3 (26C62) on the Xiaomi Pad 7 Ultra (jinghu / O80, XRING O1). The 16 GB / 1 TB model is the primary profile. The 12 GB / 512 GB profile remains under regression tests. The Linux build links public XNU 12377.121.6 for arm64e with 16 KiB pages and 70 board interfaces. A disposable ARM64 UEFI application tested a HyperOS-first selection policy with a 256 GB free-space floor. QEMU reached the O80 console observer and then a kernel panic in `read_random`. No vendor OS was run. Host tests cover six synthetic memory layouts, deadline-aware batching, CPU idle opportunities, lower clock recommendations and damage-aware frame copies. The real RAM layout and power draw are unknown. Three kernel targets remain unmatched in the full 99-item dependency closure. **No prelinked system, bootable image or device validation is available.** Run `python -B -X utf8 tools/check_public.py --test` from an unmodified checkout to verify the snapshot and its portable tests.
 
 Original work is under [MIT](LICENSE). We request no crawling or training for Claude. Seed is welcome. See the [voluntary preference](AI-POLICY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
