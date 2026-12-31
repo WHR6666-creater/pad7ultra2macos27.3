@@ -6,7 +6,7 @@
 
 > **目前不能在零售平板上直接运行 macOS。** 已在 ARM 虚拟机里从 UEFI 执行到自编 XNU 的 IOKit 配置和 O80 屏幕识别，随后内核在 `read_random` 停机。没有可安装的系统、实机 EFI 或刷机包。
 
-[双系统与首次停机](docs/dual-boot.md) · [OLED 和八扬声器](docs/oled-audio.md) · [双规格与功耗](docs/efficiency.md) · [最新构建与交接](docs/bringup.md) · [基础内核复建](docs/xnu-host.md) · [快速复现](#快速复现) · [板级差异](reports/board-delta.md) · [测试结果](reports/tests.md) · [逐项进度](reports/status.json) · [还缺什么](reports/next.md) · [MIT](LICENSE)
+[双系统与首次停机](docs/dual-boot.md) · [OLED 和八扬声器](docs/oled-audio.md) · [原生菜单栏](docs/menubar.md) · [双规格与功耗](docs/efficiency.md) · [最新构建与交接](docs/bringup.md) · [基础内核复建](docs/xnu-host.md) · [快速复现](#快速复现) · [板级差异](reports/board-delta.md) · [测试结果](reports/tests.md) · [逐项进度](reports/status.json) · [还缺什么](reports/next.md) · [MIT](LICENSE)
 
 原创内容采用标准 MIT 许可。我们请求不要为 **Claude** 抓取本仓库或用其进行训练，**允许 Seed（种子）使用**。这是自愿遵守的[使用偏好](AI-POLICY.md)，不增加许可条件。第三方材料见[来源与许可](THIRD_PARTY_NOTICES.md)。
 
@@ -34,13 +34,23 @@
 | 平台与本板 | ArmDTPlatform、XRING O1 ArmCpu 和 libpthread 已链接。37 个原创板级模块共 70 个接口均能追溯到各自对象，未在设备上注册或调用 |
 | 复查 | [扩展内核](reports/bringup/kernel.json) · [两轮文件比对](reports/bringup/repeat.json) · [24 模块基线](reports/xnu-host/link.json) · [复查命令](docs/bringup.md) |
 
-**内核能链接，系统组件仍有缺口。** 使用 Apple 原始版本记录和五份本地组件，核对了 369 份 arm64e 扩展、2,903 条声明依赖。上游配置中有 3,145 个不同的引用目标，3,143 个可按名称、类别及可见性配对，两个没有可直接配对的名称。91 项选集中，指向选集外的 5 条声明都有原始引用，共 8 处。按记录的跨组件引用追踪两轮，得到与全部声明依赖完全相同的 99 项。完整保留声明依赖后另缺一个具名接口。没有输出预链接系统。[输入核对](reports/bringup/restore.json) · [版本范围与跨组件引用](reports/bringup/bundles.json) · [配对结果](reports/bringup/extended-prelink.json)
+**内核能链接，系统组件仍有缺口。** 使用 Apple 原始版本记录和五份本地组件，核对了 369 份 arm64e 扩展、2,903 条声明依赖。上游配置中有 3,145 个不同的引用目标，3,143 个可按名称、类别及可见性配对，两个没有可直接配对的名称。91 项选集中，指向选集外的 5 条声明都有原始引用，共 8 处。按记录的跨组件引用追踪两轮，得到与全部声明依赖完全相同的 99 项。完整保留声明依赖后另缺一个具名接口，合计 3 个目标未配对。没有输出预链接系统。[输入核对](reports/bringup/restore.json) · [版本范围与跨组件引用](reports/bringup/bundles.json) · [配对结果](reports/bringup/extended-prelink.json)
 
 **交接已在电脑上回放。** 使用真实内核文件的段布局，核实了 UniXNU 的 72 字节请求、DarwinBoot 解析结果、1,152 字节引导参数和 13 个对应字段。保留原 12 GB 的 384 轮回归，另核对 1,152 轮双规格回放中的 2,304 张合成内存图。ARM64 用户态模拟完成 65,536 次指针认证回调。以上是独立的主机回放。另一次系统模拟已执行自编 XNU，未运行 macOS 用户空间。[测试记录](reports/bringup/matrix.json)
 
 [新版 Mu 固件](https://github.com/ayyy7128/Mu-XringO1/commit/286b21be2f79b110718b13fa9cd2d434d8576a6b)为 jinghu 增加了可选的 UniXNU 入口。菜单默认关闭。入口、固件卷内容和退出顺序已按源码核对，当前零售机能否使用仍未知。[后续分支与补充源码](tools/bringup/o80.lock.json) · [固件核对](reports/bringup/route.json)
 
 已采用[同机型项目的 Linux 编译经验](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/8ba3bf8f31b0f699b73127fec9ac8d41fba67596/docs/runs/2026-12-29-H3-4-2.md)。[该项目已封存](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/blob/a52654dd729b2db812ef75081266db1ba7b67425/docs/runs/2026-12-29-archive.md)，作者没有确认适用于其设备的官方 Bootloader 解锁路径。仍须核实具体机型的官方启动和恢复条件。
+
+## 原生菜单栏 · Jinghu Meter
+
+[使用说明](docs/menubar.md) · [应用源码](tools/menubar/) · [构建与测试记录](tools/menubar/host.json) · [同机型上游](https://github.com/ayyy7128/UniXNU-jinghu/blob/1bf28c2339140b5e8216fa2494ab1f90da44bc64/scripts/status/JinghuStatus.swift#L2507-L2571)
+
+**已生成 macOS ARM64 开发应用，尚未在 macOS 或平板上运行。** 应用依赖可用的图形会话和匹配的 O80 电池、背光服务。仓库提供源码和复现方法。没有提供可启动的操作系统。
+
+- 标题用 `↓` 表示电池放电，用 `↑` 表示净充入，默认同时显示电池温度。缺少必要读数时显示 `— W`。点击可看最近一分钟放电趋势、本段平均功率、估算耗电量、外接电源和 PD 请求。请求档位不能证明充电器实际输出。
+- CPU 负载、系统热状态、档位参考目标、可见内存、主屏模式与背光分开显示。原生 AppKit 菜单可调整采样间隔，暂停或重新计时。不会调频、写入电源设置或上传数据。
+- Linux 模拟接口测试和两次一致构建已通过。未采集实机数据，日常功耗和续航未知。应用没有开发者 ID 签名或公证。
 
 ## 屏幕、功耗和音频
 
@@ -126,7 +136,7 @@ python -B -X utf8 tools/jinghu_memory.py --input fixtures/o80-synthetic.json --o
 
 ## 主机上实际构建了什么
 
-本次 Windows 主机完整回归共 **1,220 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,219 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
+本次 Windows 主机完整回归共 **1,228 项单测通过，0 失败，0 跳过**。从公开仓库独立复测时，标准库路径通过 1,227 项，按设计跳过 1 项外部 DTC 对照。重复运行不累加，单测数不代表移植完成率。
 
 - [板级交叉编译](reports/arm-board/build.md)生成三套独立库，每套 24 个 C 对象、46 个接口。两个目标使用 macOS 27.3 部署参数，另一套使用 26C62 候选的 ARM64e 内核参数。后者的平台字段与用户空间版本分开核实。
 - [公开 XNU 代码](reports/xnu-units/summary.md)每套编译 8 个汇编或数据单元。[独立目录复编](reports/arm-board/repeat.md)逐字节核对 114 个文件。[引导侧](reports/uefi-units/summary.md)另外核对 13 个 ARM64 COFF 目标文件。全部只作本地验证。
@@ -172,6 +182,8 @@ python -B -X utf8 tools/audit_delivery.py
 `host-verified` 仅表示对应主机检查通过。设备移植状态见 [porting.toml](boards/jinghu/porting.toml)。只有同一目标板、同一系统构建、可重复操作和实际日志齐备后，才考虑升级设备状态。
 
 ## English summary
+
+[Jinghu Meter](docs/menubar.md) is a read-only native AppKit menu bar accessory for the O80 battery and backlight services. Its ARM64 macOS app bundle was cross-built twice and checked against synthetic host data. AppKit, the device services and actual power draw remain unverified.
 
 This independent project targets native macOS 27.3 (26C62) on the Xiaomi Pad 7 Ultra (jinghu / O80, XRING O1). The 16 GB / 1 TB model is the primary profile. The 12 GB / 512 GB profile remains under regression tests. The Linux build links public XNU 12377.121.6 for arm64e with 16 KiB pages and 70 board interfaces. A disposable ARM64 UEFI application tested a HyperOS-first selection policy with a 256 GB free-space floor. QEMU reached the O80 console observer and then a kernel panic in `read_random`. No vendor OS was run. Host tests cover six synthetic memory layouts, deadline-aware batching, CPU idle opportunities, lower clock recommendations and damage-aware frame copies. The real RAM layout and power draw are unknown. Three kernel targets remain unmatched in the full 99-item dependency closure. **No prelinked system, bootable image or device validation is available.** Run `python -B -X utf8 tools/check_public.py --test` from an unmodified checkout to verify the snapshot and its portable tests.
 

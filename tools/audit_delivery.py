@@ -294,6 +294,8 @@ def main():
               product["status"] == "blocked", "16 GB template "+name)
     for suite in suites:
         ran = {row["command"] for row in suite["checks"]}
+        meter_check = "python tools/menubar/verify_meter.py" + (" --sources" if suite["with_sources"] else "")
+        check(meter_check in ran, "missing menu bar host record check")
         check("python -m tools.bringup.capacity" in ran and "python -m tools.bringup.dual" in ran and all(
             ("python -m tools.bringup."+entry in ran) == suite["with_sources"]
             for entry in ("capacity --mu", "windows --compare", "board_sources")), "missing profile checks")

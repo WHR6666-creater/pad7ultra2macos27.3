@@ -405,6 +405,12 @@
       "ok": true
     },
     {
+      "command": "python tools/menubar/verify_meter.py",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
       "command": "python tools/acceptance.py --input fixtures/acceptance/o80-16.json --out reports/acceptance/o80-16",
       "expected": 0,
       "actual": 0,
@@ -505,8 +511,8 @@
       "expected": 0,
       "actual": 0,
       "ok": true,
-      "total": 1220,
-      "passed": 1220,
+      "total": 1228,
+      "passed": 1228,
       "failed": 0,
       "skipped": 0,
       "dtc_comparison": true,
@@ -517,8 +523,8 @@
       "expected": 0,
       "actual": 0,
       "ok": true,
-      "total": 1220,
-      "passed": 1220,
+      "total": 1228,
+      "passed": 1228,
       "failed": 0,
       "skipped": 0,
       "dtc_comparison": true,
@@ -527,9 +533,9 @@
     }
   ],
   "dtc_binary_sha256": "a2a37cb9cd2f2cad7541c6d117a37210c7687844d61a9a35b95fa39debb3382a",
-  "input_files": 528,
-  "input_sha256": "231a54f6e60d318baf9f48d3c5b900b288e86282a8954935cd0c05abc66a98cc",
+  "input_files": 547,
+  "input_sha256": "e01cf3e685f514c8f45cd8051686ca988b178c952aaf20970f9d636f26da1568",
   "inputs_changed": [],
   "ok": true,
-  "completed_utc": "2026-12-31T13:57:50+00:00"
+  "completed_utc": "2026-12-31T16:12:00+00:00"
 }

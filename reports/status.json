@@ -676,6 +676,14 @@
       "blocked": [
         "无真实唤醒中断和休眠耗电记录，未请求平台休眠"
       ]
+    },
+    {
+      "feature": "Jinghu Meter 原生 macOS 菜单栏",
+      "status": "host-verified",
+      "evidence": "tools/menubar/host.json",
+      "blocked": [
+        "已交叉编译和验证模拟接口，缺 AppKit 运行、O80 驱动实测和真实功耗校准"
+      ]
     }
   ],
   "charge_goal": {

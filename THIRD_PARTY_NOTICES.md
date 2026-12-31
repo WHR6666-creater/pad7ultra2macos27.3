@@ -33,6 +33,12 @@
 - [ArmDTPlatform](https://github.com/UniXNU/ArmDTPlatform)、[XRING O1](https://github.com/liang1228/UniXNU-xring-o1-common)和 [26C62 适配分支](https://github.com/myendless1/UniXNU)用于独立设备配置及平台库构建，根目录标明 BSD-2-Clause-Patent。Apple 及其他第三方材料适用各自声明。
 - [同机型 Linux 构建参考](https://github.com/wenjinliuu/Xiaomi-Pad-7-Ultra-OS/tree/8ba3bf8f31b0f699b73127fec9ac8d41fba67596)固定版本未见根许可证。仅对照其公开记录，在本机工作副本引用三项兼容补丁。未将其脚本或补丁作为 MIT 内容发布。复建者应自行确认适用权限。
 
+## Jinghu Meter 原生菜单栏
+
+[同机型上游](https://github.com/ayyy7128/UniXNU-jinghu/tree/1bf28c2339140b5e8216fa2494ab1f90da44bc64) 的 JinghuStatus、电池和显示驱动用于核对公开字段、单位与更新方式。[来源清单](tools/menubar/sources.lock.json)单独记录固定提交及文件摘要。仓库许可为 BSD-2-Clause-Patent，各源文件声明优先。应用由本项目独立实现，没有打包上游源码、驱动或苹果系统库。
+
+应用构建依赖 [purego v0.11.3](https://github.com/ebitengine/purego/tree/v0.11.3)，作者为 The Ebitengine Authors，采用 [Apache-2.0](https://github.com/ebitengine/purego/blob/v0.11.3/LICENSE)。[Go 运行库](https://go.dev/LICENSE)的许可独立适用。公开树只保留版本与摘要。构建脚本会在本地应用的 Resources 中包含项目 MIT 许可、Go 许可、purego 许可及说明。
+
 ## 自编应用样本
 
 [湖畔阅读笔记](docs/app-session.md)是虚构的中文样本。图表和正文由本项目编写，DOCX 内没有宏或外部关系。PDF 内嵌 Noto Sans SC 字体子集。字体信息为 © 2014–2021 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’. 字体采用 [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)，其许可独立于文档正文。仓库不分发独立字体文件。

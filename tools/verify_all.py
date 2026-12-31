@@ -243,6 +243,7 @@ def main():
     run("tools/release_dry.py --report")
     run("tools/release_dry.py --require-target", 2)
     run("tools/energy_audit.py")
+    run("tools/menubar/verify_meter.py" + (" --sources" if report["with_sources"] else ""))
     run("tools/acceptance.py --input fixtures/acceptance/o80-16.json --out reports/acceptance/o80-16")
     run("tools/energy_audit.py --input fixtures/energy/o80-16.json --out reports/energy/o80-16")
     run("tools/sleep_audit.py --input fixtures/sleep/o80-16.json "

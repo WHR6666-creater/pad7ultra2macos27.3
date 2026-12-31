@@ -1,0 +1,32 @@
+{
+  "repo": "ayyy7128/UniXNU-jinghu",
+  "commit": "1bf28c2339140b5e8216fa2494ab1f90da44bc64",
+  "purpose": "Driver and menu interface review only. No code or firmware bundled.",
+  "files": {
+    "LICENSE": {
+      "bytes": 2642,
+      "git_blob": "6e81623220019c9ddc2be2eb51fd5448fd8c75ae",
+      "sha256": "6cc667bf53fa76da113e7d96367e26baf1e877f6ba8561a0d9d2f852f0517997"
+    },
+    "README.md": {
+      "bytes": 12533,
+      "git_blob": "d4dcdc574da64229fc0d3bc93aabb509218a86f7",
+      "sha256": "17ee5fdc494595826b097cc323e3f32f03495e8f6b8d1cf4564e94b4c2dc74c2"
+    },
+    "drivers/JinghuDisplay/JinghuDisplayPerf.cpp": {
+      "bytes": 58586,
+      "git_blob": "0cff9d0e1fcf628c6f269b96eca2657b6647d1a4",
+      "sha256": "ed34d1821410d4c2613beb9620f61668dcc1347868ef72443b808ffcfe024bcc"
+    },
+    "drivers/JinghuPower/JinghuBattery.cpp": {
+      "bytes": 98277,
+      "git_blob": "87dcf46eed372250cebc5909766777c91301edc2",
+      "sha256": "03db0dbce707a328dd3507834c655a49189010e0479c2d8ba46a24a543e0e1f0"
+    },
+    "scripts/status/JinghuStatus.swift": {
+      "bytes": 124112,
+      "git_blob": "b4b127a6681b414d0796e7c9f8f2202b2ac6bc30",
+      "sha256": "84a17b4fd72ed243864aea8ddf1441267b4168a934b4974309fb7507a5ccb035"
+    }
+  }
+}
